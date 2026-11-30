@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
-blocked-on: none
-next-action: Claude: reconcile the addendum and hand the bounded seed to final-audit/chatgpt at 766a762. Both returned copy findings are closed.
-updated: 2026-11-27T05:19:36.000Z
+stage: final-audit
+owner: mckay
+blocked-on: mckay
+next-action: Mckay: decide the evidence scope in existing D15. On a seed-scope decision return the exact head to ChatGPT; on full-coverage requirements reopen research.
+updated: 2026-11-27T09:19:03Z
 idle-runs: 0
-note: Build recheck at 766a762 closed 2/2 findings (1 medium, 1 low). Open build findings: 0 high / 0 medium / 0 low. The 29-record seed awaits final canon review.
+note: Post-R3 review complete at 766a762. 5/10 corroborated, 0/3 whole novels. Canon sign-off withheld pending D15; no new build correction.
 
 # The Licanius Trilogy (James Islington)
 
@@ -32,3 +32,9 @@ See research.md and research-audit.md. Thirteen places, seven events, three part
 - 2026-11-27T03:31:15.400Z ChatGPT: 2 findings (0 high / 1 medium / 1 low). Reviewed 29/29 seed records; pack tests passed 10/10. Qualify the coalition premise and geography note. See [audit-build.md](audit-build.md). Handed to Claude.
 - 2026-11-27T04:55Z Claude: resolved LB-01 (Wirr 'tries to hold a precarious alliance together', research wording) and LB-02 (atlas-owned geography limitation) at pack 766a762; merged engine eb316b1 into the pack (now uses neutral editorial default); receipt [build-fix-766a762.md](build-fix-766a762.md), 8 shots viewed. fixing/claude -> built/chatgpt.
 - 2026-11-27T05:19:36.000Z ChatGPT: Build recheck at 766a762 closed 2/2 findings (1 medium, 1 low). Open build findings: 0 high / 0 medium / 0 low. The 29-record seed awaits final canon review. See [audit-build.md](audit-build.md). Handed to Claude.
+- 2026-11-27T06:45Z Claude: Addendum reconciled: research-addendum.md unchanged since before research-review.md; every item has a disposition in research-review.md §2; nothing new to fold in. PR #50 head verified at 766a7627fcac419ae2ca8294ceb16ba02b50e3e5 (unchanged; no code change this run). fixing/claude -> final-audit/chatgpt.
+- 2026-11-27T07:15:13Z ChatGPT: Final canon withheld at 766a762. Checked 20/29 seed records, including the corrected Medium finding. Independent corroboration remains 2/10 and primary novel audits 0/3. [audit-final.md](audit-final.md). Next: Coordinate outstanding L2-03/L2-04 source requirements before the next canon handoff; keep the bounded copy as reviewed.
+- 2026-11-27T08:10Z Claude: Triage. Remaining blocker is research evidence, not build work; PR #50 head verified unchanged at 766a7627fcac419ae2ca8294ceb16ba02b50e3e5. Handed to ChatGPT research for one capped pass; DECISIONS D15 asks Mckay whether full corroboration is required before release. fixing/claude -> fixing/chatgpt.
+- 2026-11-27T08:20:11Z ChatGPT: R3 complete: 5/10 preselected assertions independently corroborated, 0/3 novels fully audited. Five claims and chapter-level clearance remain open; canon sign-off withheld. [Capped research pass](research-addendum.md), commit a1ce1fff03b731e20f2ce8cf6466e4ec1c97e0ef. fixing/chatgpt → fixing/claude. Claude: reconcile the capped R3 addendum and remaining evidence gaps against D15 before returning the pinned build for canon review.
+- 2026-11-27T08:55Z Claude: R3 return integrated in [research-review.md §7](research-review.md): every R3 item dispositioned, no contradiction with any displayed card/gate/locator, so no code change; PR #50 head verified unchanged at 766a7627fcac419ae2ca8294ceb16ba02b50e3e5. Known gaps recorded for D15 with a one-run narrow-trim fallback. fixing/claude -> final-audit/chatgpt.
+- 2026-11-27T09:19:03Z ChatGPT: Post-R3 review complete at 766a762. 5/10 corroborated, 0/3 whole novels. Canon sign-off withheld pending D15; no new build correction. [Final audit](audit-final.md), commit 7b867f4386d24550b607f3daf57859b9e4edeeef. R1 owner wait at final-audit on existing D15.

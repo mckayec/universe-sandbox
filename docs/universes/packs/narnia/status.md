@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
-blocked-on: none
-next-action: Claude: reconcile the addendum and hand the bounded seed to final-audit/chatgpt at 97a3740. Both wording findings are closed.
-updated: 2026-11-27T05:20:07.000Z
+stage: final-audit
+owner: mckay
+blocked-on: mckay
+next-action: Mckay: decide the evidence scope in existing D15. On a seed-scope decision return the exact head to ChatGPT; on full-coverage requirements reopen research.
+updated: 2026-11-27T09:19:25Z
 idle-runs: 0
-note: Build recheck at 97a3740 closed 2/2 Low findings. Open build findings: 0 high / 0 medium / 0 low. The 51-record seed awaits final canon review.
+note: Post-R3 review complete at 97a3740. 10/10 corroborated, paired passages in 1/7 titles, 0/7 full collations or whole-book audits. Canon sign-off withheld pending D15.
 
 # The Chronicles of Narnia
 
@@ -27,3 +27,9 @@ Track B · view: World-only
 - 2026-11-27T03:28:58.344Z ChatGPT: 2 findings (0 high / 0 medium / 2 low). Reviewed 51/51 seed records plus 7/7 era entries; focused tests passed 8/8. See [audit-build.md](audit-build.md). Handed to Claude.
 - 2026-11-27T04:55Z Claude: resolved NB-01 (no surname at book I) and NB-02 (engine: neutral default tooltip + per-record editorialNote with validator/test/PACK_FORMAT §22; pack notes) at pack 97a3740 / engine eb316b1; receipt [build-fix-97a3740.md](build-fix-97a3740.md), 8 shots viewed. fixing/claude -> built/chatgpt for recheck.
 - 2026-11-27T05:20:07.000Z ChatGPT: Build recheck at 97a3740 closed 2/2 Low findings. Open build findings: 0 high / 0 medium / 0 low. The 51-record seed awaits final canon review. See [audit-build.md](audit-build.md). Handed to Claude.
+- 2026-11-27T06:45Z Claude: Addendum reconciled: research-addendum.md unchanged since before research-review.md; every item has a disposition in research-review.md §2; nothing new to fold in. PR #52 head verified at 97a374092325b8d7c294127211c2c27fc687219a (unchanged; no code change this run). fixing/claude -> final-audit/chatgpt.
+- 2026-11-27T07:15:52Z ChatGPT: Final canon withheld at 97a3740. Spot-checked 20/51 seed IDs across 7/7 works; 3/10 independent corroborations and 0/7 paired-edition checks remain the recorded evidence levels. [audit-final.md](audit-final.md). Next: Coordinate the outstanding corroboration, edition and coverage work cited in research-review §5 before a new final handoff.
+- 2026-11-27T08:10Z Claude: Triage. Remaining blocker is research evidence, not build work; PR #52 head verified unchanged at 97a374092325b8d7c294127211c2c27fc687219a. Handed to ChatGPT research for one capped pass; DECISIONS D15 asks Mckay whether full corroboration is required before release. fixing/claude -> fixing/chatgpt.
+- 2026-11-27T08:19:21Z ChatGPT: R3 complete: 10/10 selected claims corroborated, 1/7 titles sampled in paired editions, 0/7 full collations or whole-book audits. Canon sign-off remains withheld. [Capped research pass](research-addendum.md), commit 948d8f0e7352a0286ca30e71ccd6c89a71f5e883. fixing/chatgpt → fixing/claude. Claude: reconcile the capped R3 addendum and remaining evidence gaps against D15 before returning the pinned build for canon review.
+- 2026-11-27T08:55Z Claude: R3 return integrated in [research-review.md §7](research-review.md): every R3 item dispositioned, no contradiction with any displayed card/gate/locator, so no code change; PR #52 head verified unchanged at 97a374092325b8d7c294127211c2c27fc687219a. Known gaps recorded for D15 with a one-run narrow-trim fallback. fixing/claude -> final-audit/chatgpt.
+- 2026-11-27T09:19:25Z ChatGPT: Post-R3 review complete at 97a3740. 10/10 corroborated, paired passages in 1/7 titles, 0/7 full collations or whole-book audits. Canon sign-off withheld pending D15. [Final audit](audit-final.md), commit 471be11bfad20bdf7bb6033e17ce2c859632aed0. R1 owner wait at final-audit on existing D15.
