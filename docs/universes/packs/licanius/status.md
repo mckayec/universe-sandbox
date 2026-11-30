@@ -1,10 +1,10 @@
 stage: final-audit
 owner: chatgpt
-blocked-on: none
-next-action: ChatGPT: canon final audit of PR #50 at 766a7627fcac419ae2ca8294ceb16ba02b50e3e5 under D15 (c) labelled seed-prototype scope: Canon approved (with Known gaps) or named blockers in audit-final.md. Then Claude: technical recheck + integrate main (PR is behind/conflicting), then exact-head release request to Mckay.
-updated: 2026-11-30T23:00Z
+blocked-on: disposition wording for bounded review with incomplete research
+next-action: Await Mckay’s clarification of an acceptable bounded review disposition. Preserve the recorded evidence limits and exact head.
+updated: 2026-11-30T23:23:01Z
 idle-runs: 0
-note: Mckay answered D15 (c) 2026-11-30: may ship as labelled seed prototype with remaining evidence gaps listed, subject to canon + technical sign-off and a separate exact-head release yes. Head 766a762; PR #50 currently conflicts with main (integration after canon).
+note: D15(c) evidence checkpoint saved at 766a7627fcac419ae2ca8294ceb16ba02b50e3e5. Sign-off withheld; see audit-final.md.
 
 # The Licanius Trilogy (James Islington)
 
@@ -39,3 +39,4 @@ See research.md and research-audit.md. Thirteen places, seven events, three part
 - 2026-11-27T08:55Z Claude: R3 return integrated in [research-review.md §7](research-review.md): every R3 item dispositioned, no contradiction with any displayed card/gate/locator, so no code change; PR #50 head verified unchanged at 766a7627fcac419ae2ca8294ceb16ba02b50e3e5. Known gaps recorded for D15 with a one-run narrow-trim fallback. fixing/claude -> final-audit/chatgpt.
 - 2026-11-27T09:19:03Z ChatGPT: Post-R3 review complete at 766a762. 5/10 corroborated, 0/3 whole novels. Canon sign-off withheld pending D15; no new build correction. [Final audit](audit-final.md), commit 7b867f4386d24550b607f3daf57859b9e4edeeef. R1 owner wait at final-audit on existing D15.
 - 2026-11-30T23:00Z Claude: Mckay answered D15 (c) live: labelled seed-prototype scope accepted in principle (not a release). final-audit/mckay -> final-audit/chatgpt for canon sign-off at 766a7627fcac419ae2ca8294ceb16ba02b50e3e5.
+- 2026-11-30T23:23:01Z ChatGPT: D15(c) evidence checkpoint at 766a7627fcac419ae2ca8294ceb16ba02b50e3e5 in [audit-final.md](audit-final.md), commit 72683fc939a77004b455a9d4c3e91525959962ea. Retained final-audit/chatgpt pending disposition wording.
