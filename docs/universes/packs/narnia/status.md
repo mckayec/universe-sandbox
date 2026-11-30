@@ -1,10 +1,10 @@
 stage: final-audit
-owner: mckay
-blocked-on: mckay
-next-action: Mckay: decide the evidence scope in existing D15. On a seed-scope decision return the exact head to ChatGPT; on full-coverage requirements reopen research.
-updated: 2026-11-27T09:19:25Z
+owner: chatgpt
+blocked-on: none
+next-action: ChatGPT: canon final audit of PR #52 at 97a374092325b8d7c294127211c2c27fc687219a under D15 (c) labelled seed-prototype scope: Canon approved (with Known gaps) or named blockers in audit-final.md. Then Claude: technical recheck + integrate main (PR is behind/conflicting), then exact-head release request to Mckay.
+updated: 2026-11-30T23:00Z
 idle-runs: 0
-note: Post-R3 review complete at 97a3740. 10/10 corroborated, paired passages in 1/7 titles, 0/7 full collations or whole-book audits. Canon sign-off withheld pending D15.
+note: Mckay answered D15 (c) 2026-11-30: may ship as labelled seed prototype with remaining evidence gaps listed, subject to canon + technical sign-off and a separate exact-head release yes. Head 97a3740; PR #52 currently conflicts with main (integration after canon).
 
 # The Chronicles of Narnia
 
@@ -33,3 +33,4 @@ Track B · view: World-only
 - 2026-11-27T08:19:21Z ChatGPT: R3 complete: 10/10 selected claims corroborated, 1/7 titles sampled in paired editions, 0/7 full collations or whole-book audits. Canon sign-off remains withheld. [Capped research pass](research-addendum.md), commit 948d8f0e7352a0286ca30e71ccd6c89a71f5e883. fixing/chatgpt → fixing/claude. Claude: reconcile the capped R3 addendum and remaining evidence gaps against D15 before returning the pinned build for canon review.
 - 2026-11-27T08:55Z Claude: R3 return integrated in [research-review.md §7](research-review.md): every R3 item dispositioned, no contradiction with any displayed card/gate/locator, so no code change; PR #52 head verified unchanged at 97a374092325b8d7c294127211c2c27fc687219a. Known gaps recorded for D15 with a one-run narrow-trim fallback. fixing/claude -> final-audit/chatgpt.
 - 2026-11-27T09:19:25Z ChatGPT: Post-R3 review complete at 97a3740. 10/10 corroborated, paired passages in 1/7 titles, 0/7 full collations or whole-book audits. Canon sign-off withheld pending D15. [Final audit](audit-final.md), commit 471be11bfad20bdf7bb6033e17ce2c859632aed0. R1 owner wait at final-audit on existing D15.
+- 2026-11-30T23:00Z Claude: Mckay answered D15 (c) live: labelled seed-prototype scope accepted in principle (not a release). final-audit/mckay -> final-audit/chatgpt for canon sign-off at 97a374092325b8d7c294127211c2c27fc687219a.

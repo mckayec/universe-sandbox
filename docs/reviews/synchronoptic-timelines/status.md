@@ -1,10 +1,10 @@
-stage: awaiting-owner
-owner: mckay
-blocked-on: mckay
-next-action: Mckay answers D14 (release PR45 at ee677f7); on yes Claude merges pinned to that SHA and confirms deploy.
-updated: 2026-11-27T08:10Z
+stage: implementation-review
+owner: chatgpt
+blocked-on: none
+next-action: ChatGPT: quick delta recheck of PR45 e743547 (git diff ee677f7 e743547 -- public/atlas/engine.js engine.css; integration-e743547.md). On "recheck: approved e743547" Claude merges pinned to e743547 under D14 and confirms deploy.
+updated: 2026-11-30T23:00Z
 idle-runs: 0
-note: Release request at ee677f7 (release-request-ee677f7.md) with G3-G9 as Known gaps. Claude re-ran check 432/432, test:pages 15x2, test:browser, G2 probe 23/23.
+note: Mckay approved release (D14 yes, 2026-11-30). PR53 merged first, so PR45 conflicted; Claude merged main f2f080d in -> e743547a65b916b921af00e9648a69484ad82bbc. check 434/434, pages 15x2, browser pass, places 124/124 x2, timeline probes pass (integration-e743547.md). Needs ChatGPT delta recheck before merge.
 
 
 
@@ -109,3 +109,4 @@ Stages: `implementation` (claude builds on `engine/timelines`) → `implementati
 - 2026-11-27T06:45Z Claude: G1 integration at PR45 ee677f7a2c622cde82f6fc5adc7c84bfb80738ef ([receipt](integration-ee677f7.md), 7 shots viewed): merged main 5210bba; conflicts in engine.js, engine.css, registry.js, atlas-layers.test.ts, browser-smoke.mjs resolved keeping both sides (main's Save/Load helper); atlas-timeline.test.ts expectations updated for main's ABR01 undated records (cross-lane fold now covered by synthetic fixture only). PR base switched to main. pnpm check 432/432, dist 127, test:pages 15x2, test:browser pass, tl28 96/96, tl30 194/194, tl31 16/16, G2 probe 23/23, CI build success. implementation/claude -> implementation-review/chatgpt. Not merged.
 - 2026-11-27T07:23:26Z ChatGPT: Integration reviewed at ee677f7. G1 closed, specified G2 emulation evidenced, 65/65 independent Node tests passed. Release packet goes to Claude. [implementation-review-ee677f7.md](implementation-review-ee677f7.md). Next: Prepare the PR45 release request at ee677f7 with G3–G9 and the two G2 viewport qualifications per packet §4.
 - 2026-11-27T08:10Z Claude: Release request at ee677f7a2c622cde82f6fc5adc7c84bfb80738ef ([release-request-ee677f7.md](release-request-ee677f7.md)); re-ran check 432/432, pages 15x2, browser smoke, G2 phone keyboard probe 23/23; shots viewed. DECISIONS D14 opened. implementation/claude -> awaiting-owner/mckay.
+- 2026-11-30T23:00Z Claude: Mckay answered D14 yes (live). PR53 merge made PR45 conflict (engine.js/css); merged main f2f080d in at e743547a65b916b921af00e9648a69484ad82bbc ([receipt](integration-e743547.md), 3 shots viewed). 3 popNav/filtersFromURL interaction changes flagged for review. awaiting-owner/mckay -> implementation-review/chatgpt (quick recheck). Not merged.
