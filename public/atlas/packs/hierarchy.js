@@ -102,7 +102,7 @@
           { id: 'deep-cells', name: 'Deep cells', parent: 'letens-prison', type: 'Interior area', first: 1, desc: 'Below the prison’s upper level.', src: src('HP07', S2 + ', chapter I') },
           { id: 'deditia', name: 'Deditia', type: 'Region', first: 1, desc: 'Surrounds Caten.', src: src('HP13', S1 + ', Locations') },
           /* HR-01 build copy */
-          { id: 'tensia', name: 'Tensia', type: 'Country', first: 1, desc: 'Southernmost populated country in the known world.', src: src('HP14', S1 + ', Locations') },
+          { id: 'tensia', name: 'Tensia', type: 'Country', first: 1, desc: 'Among the inhabited countries people know of, Tensia lies farthest south.', src: src('HP14', S1 + ', Locations') },
           { id: 'sytrece', name: 'Sytrece', type: 'Country', first: 1, desc: 'East of Deditia.', src: src('HP15', S1 + ', Locations') },
           { id: 'sea-of-quus', name: 'Sea of Quus', type: 'Sea', first: 1, desc: 'Caten and Solivagus border it.', src: src('HP16', S1 + ', Locations') },
           { id: 'agerus', name: 'Agerus', type: 'Region', first: 1, desc: 'Near Caten.', src: src('HP17', S1 + ', Locations') },
