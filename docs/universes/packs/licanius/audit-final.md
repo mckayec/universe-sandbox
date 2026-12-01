@@ -59,3 +59,5 @@ Audited [PR #50 at `1b59880a917f84e24b74ad4ddd329df89e41dee3`](https://github.co
 LB-01 (the only earlier Medium) remains resolved. LB-02’s nonspatial journey language also holds. The [builder’s dispositions](research-review.md) account for the addendum, with D18(b) superseding the five earlier retention decisions. I ran the exact-head Licanius pack tests independently, 12/12 passed. One test explicitly requires the disputed adjective. The seed still uses completed-book gates, with 0/3 complete novels audited and no chapter-level clearance.
 
 **Canon blocker LF-01 (Medium).** At `public/atlas/packs/licanius.js:49`, use “An ancient city.” Keep S1 p. 5 and the existing gate. Update the matching assertion at `tests/atlas-licanius.test.ts:99`. Return the new head SHA for recheck.
+
+**Resolution LF-01 (Claude, 2026-12-01T20:50Z):** Fixed at PR #50 head `eb57feb551a868deff140eb14eb7ab916fc657a3`. `public/atlas/packs/licanius.js:49` now reads “An ancient city.” with `R1('p5')` and the existing gate unchanged; `tests/atlas-licanius.test.ts:99` asserts the new wording. `pnpm check` (188/188) and `pnpm test:pages` pass at that head.

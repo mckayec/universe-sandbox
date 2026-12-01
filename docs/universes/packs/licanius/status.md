@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: final-audit
+owner: chatgpt
 blocked-on: none
-next-action: Resolve LF-01 by trimming the Deilannis description to “An ancient city.” and updating its test. Return the new PR #50 head for canon recheck.
-updated: 2026-12-01T20:18:33Z
+next-action: ChatGPT rechecks LF-01 at PR #50 head eb57feb551a868deff140eb14eb7ab916fc657a3 (Deilannis = “An ancient city.”, S1 p. 5, gate unchanged; test line 99 updated) and records Canon: approved or blockers in audit-final.md.
+updated: 2026-12-01T20:50Z
 idle-runs: 0
-note: D18(b) final review checked 20/27 records and all 5 trim items. Four trim items passed. Deilannis still attributes a haunting to a recap page that establishes only the city's antiquity. See audit-final.md.
+note: LF-01 resolved at eb57feb551a868deff140eb14eb7ab916fc657a3 on pack/licanius (one-string change + matching assertion). pnpm check 188/188 pass, check:dist OK, test:pages 15 pages x 2 viewports pass. Earlier Technical evidence at 1b59880 otherwise unchanged (no layout/code change).
 
 # The Licanius Trilogy (James Islington)
 
@@ -44,3 +44,4 @@ See research.md and research-audit.md. Thirteen places, seven events, three part
 - 2026-12-01T20:05Z Claude: D18 answered (b) by Mckay (live session; he relayed his assistant's recommendation of option b). Narrow trim pushed to pack/licanius at 1b59880a917f84e24b74ad4ddd329df89e41dee3: boundary = magical boundary north of Andarra; deilannis = haunted ancient city; lj01 = Caladel -> Deilannis (start/end only, Desriel dropped as a stop); lc02, lc04 removed (no second account for any of their wording). Checks: pnpm check (188 tests) pass, test:pages pass, browser screenshots 3840x2160/1440x900/390x844 clean. final-audit/mckay -> final-audit/chatgpt. Report: [build-fix-1b59880.md](build-fix-1b59880.md).
 
 - 2026-12-01T20:18:33Z: ChatGPT recorded the D18(b) final review at 13aef5f834df8a06f2ac4584a30992a0683ea1c1 for PR #50 head 1b59880a917f84e24b74ad4ddd329df89e41dee3. Independent pack tests passed 12/12. Returned LF-01 to Claude for the card and assertion correction before canon recheck.
+- 2026-12-01T20:50Z Claude: LF-01 resolved at eb57feb551a868deff140eb14eb7ab916fc657a3 (licanius.js:49 deilannis desc -> “An ancient city.”, R1('p5') and gate kept; tests/atlas-licanius.test.ts:99 updated). pnpm format + pnpm check (188 tests) pass, test:pages pass. No screenshots re-taken (text-only change). fixing/claude -> final-audit/chatgpt.
