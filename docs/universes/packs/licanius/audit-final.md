@@ -35,3 +35,27 @@ The pack labels the cards as a seed based on author recaps and publisher descrip
 Known gaps: 5/10 selected claims independently corroborated, 0/3 whole novels audited, and no chapter-level clearance. Book III contributes publisher-premise material only. The overlapping author recaps count as one witness.
 
 **Disposition: sign-off withheld.** Automatic review rejected recording a canon approval for the batch’s Licanius candidate while research is incomplete. This checkpoint records only what was verified. The outstanding decision for this pack is how to record acceptance of this bounded sample while keeping the research explicitly incomplete. No new research pass is assigned by D15(c).
+
+## D18(b) final canon review · 2026-12-01
+
+Audited [PR #50 at `1b59880a917f84e24b74ad4ddd329df89e41dee3`](https://github.com/mckayec/universe-sandbox/blob/1b59880a917f84e24b74ad4ddd329df89e41dee3/public/atlas/packs/licanius.js). The trimmed seed contains 13 places, 7 events, 3 journeys and 4 concepts. I checked all five D18(b) dispositions against the pack and reopened the cited sources. Four pass. One adjective still needs correction.
+
+| D18(b) record | Result at this SHA |
+|---|---|
+| boundary | Pass. Both accounts support a supernatural barrier north of Andarra. [Author recap p. 1](https://jamesislington.com/ShadowRecap.pdf) · [Study guide, Ilseth’s warning](https://www.supersummary.com/the-shadow-of-what-was-lost/summary/) |
+| lj01 | Pass. The two travellers depart Caladel and later enter Deilannis. The card lists those endpoints only. [Author recap pp. 3, 6](https://jamesislington.com/ShadowRecap.pdf) · [Study guide, departure and pursuit](https://www.supersummary.com/the-shadow-of-what-was-lost/summary/) |
+| lc02, lc04 | Pass. Both cards and their substantive claims are absent from the displayed codex. The early Res Kartha card retains only the dwelling-place description. |
+| deilannis | **Return for correction.** The displayed source, S1 p. 5, establishes an ancient city. Page 6 describes mist, an attack and a time displacement. Neither passage establishes a haunting. The study guide supplies that characterization, so the two sources agree only on “ancient city.” [Author recap pp. 5–6](https://jamesislington.com/ShadowRecap.pdf) · [Study guide, pursuit into Deilannis](https://www.supersummary.com/the-shadow-of-what-was-lost/summary/) |
+
+**Source spot-check.** I sorted the 27 displayed record IDs lexically, then shuffled them without replacement using Fisher–Yates, seeded with the first eight hex digits of the PR head (unsigned 32-bit LCG, multiplier 1664525, increment 1013904223). The first 20 were `lj01, lc05, lc03, lc06, ilin-illan, tol-shen, le04, le05, desriel, le06, ilshan-gathdel-teth, alkathronen, le07, caladel, le01, deilannis, talan-gol, lc01, lj03, boundary`.
+
+| Entries checked | Evidence and result |
+|---|---|
+| lj01, ilin-illan, tol-shen, desriel, caladel, le01, deilannis, talan-gol, boundary | Checked the northern geography, institutions, city labels and journey endpoints. Deilannis has the single wording mismatch above. [Author recap pp. 1–6](https://jamesislington.com/ShadowRecap.pdf) · [Study guide](https://www.supersummary.com/the-shadow-of-what-was-lost/summary/) |
+| lc05, lc03, lc01 | The competing beliefs remain attributed, the device is located at Deilannis, and eleven refers to the original group. [Combined recap pp. 1–3](https://jamesislington.com/EchoRecap.pdf) |
+| le06, ilshan-gathdel-teth, alkathronen, le07, lj03 | The recap supports the confinement, place of captivity, snow-covered city, journal recovery with assistance, and northbound journey. [Combined recap pp. 14–20](https://jamesislington.com/EchoRecap.pdf) |
+| le05, le04, lc06 | Asha investigates disappearances. Wirr attempts to preserve the alliance, and Davian is a captive. The last two retain book-III premise labels. [Book II description](https://www.hachettebookgroup.com/titles/james-islington/an-echo-of-things-to-come/9780316274128/) · [Book III description](https://www.hachettebookgroup.com/titles/james-islington/the-light-of-all-that-falls/9780316274173/) |
+
+LB-01 (the only earlier Medium) remains resolved. LB-02’s nonspatial journey language also holds. The [builder’s dispositions](research-review.md) account for the addendum, with D18(b) superseding the five earlier retention decisions. I ran the exact-head Licanius pack tests independently, 12/12 passed. One test explicitly requires the disputed adjective. The seed still uses completed-book gates, with 0/3 complete novels audited and no chapter-level clearance.
+
+**Canon blocker LF-01 (Medium).** At `public/atlas/packs/licanius.js:49`, use “An ancient city.” Keep S1 p. 5 and the existing gate. Update the matching assertion at `tests/atlas-licanius.test.ts:99`. Return the new head SHA for recheck.
