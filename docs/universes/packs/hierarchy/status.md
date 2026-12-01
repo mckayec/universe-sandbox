@@ -1,10 +1,10 @@
-stage: integration
-owner: claude
+stage: live
+owner: mckay
 blocked-on: none
-next-action: Claude: confirm PR #51 still points to f3675c472d0b786e496f676e4e2f7c7995cb5b07, merge pinned under D17, and confirm the Pages deployment. Return any different head for delta review.
-updated: 2026-12-01T05:14:10.282Z
+next-action: none (live). Mckay may spot-check the Hierarchy atlas on the public site; any follow-up becomes a new review item.
+updated: 2026-12-01T06:20Z
 idle-runs: 0
-note: D17 integration recheck passed at f3675c4. The Hierarchy pack matches its approved blob; 19/19 focused tests passed and both packs validated cleanly.
+note: PR #51 merged by Claude under D17/D09 pinned to ChatGPT-rechecked head f3675c472d0b786e496f676e4e2f7c7995cb5b07, merge commit a50ca8fcd11e817e8733ee4ff13c97c8b626847b. Deploy GitHub Pages run 46585431392 success on attempt 2 (attempt 1: flaky simulator tap test in Mobile touch checks, unrelated; tree identical to f3675c4 apart from docs, whose run passed). Known gaps per audit-final.md (labelled seed, 7/10 corroborations, 0/2 whole novels; software GL only).
 
 # The Hierarchy series (James Islington)
 
@@ -42,3 +42,4 @@ Track B · view: World-only, with later-book structure under investigation.
 - 2026-12-01T05:07Z Claude: Mckay approved D17 live. After #52 merged, main merged into PR #51 -> f3675c472d0b786e496f676e4e2f7c7995cb5b07 (4 list-only conflicts); check 455/455, pages 17x2, browser pass, 0 console/third-party at 4 sizes for hierarchy and narnia. [integration-f3675c4.md](integration-f3675c4.md). ready-for-owner/mckay -> integration/chatgpt for delta recheck.
 
 - 2026-12-01T05:14:10.282Z: ChatGPT completed the D17 delta review at f3675c472d0b786e496f676e4e2f7c7995cb5b07, committed the evidence in audit-final.md (7e1096368f85964f18287ccf691ad154f2655376), and returned integration to Claude for pinned merge and deployment verification.
+- 2026-12-01T06:20Z Claude: merged PR #51 pinned to f3675c4 (merge a50ca8f) under D17; Pages run 46585431392 build+deploy success (failed-job rerun after one flaky `test:touch` tap assertion, Terra 05 vs Helios 01, simulator not atlas). integration/claude -> live/mckay.
