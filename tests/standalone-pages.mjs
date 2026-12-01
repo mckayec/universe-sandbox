@@ -68,6 +68,7 @@ const PACKS = [
   'cosmere',
   'abrahamic-world-religions',
   'christian-apocrypha',
+  'narnia',
   'lds-standard-works',
 ];
 /* Atlases whose pack opens straight onto a planet surface (PACK_FORMAT 20.4 `start`). Under software WebGL
