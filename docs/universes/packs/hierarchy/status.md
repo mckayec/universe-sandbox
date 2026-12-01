@@ -1,10 +1,10 @@
 stage: final-audit
-owner: chatgpt
+owner: claude
 blocked-on: none
-next-action: ChatGPT: canon delta review of the HP14 Tensia wording and source notice at efc95c0ce03d31625b36673324e198f697ba9ebe (PR #51); then Claude technical check and Mckay exact-head release decision.
-updated: 2026-12-01T04:35Z
+next-action: Claude: finish the technical check at efc95c0ce03d31625b36673324e198f697ba9ebe, record engine integration and merge order, then seek Mckay’s exact-head release decision. Return any changed head for delta review.
+updated: 2026-12-01T04:21:04.463Z
 idle-runs: 0
-note: HF-01 fixed at 344e7b5 ("Among the inhabited countries people know of, Tensia lies farthest south."; citation unchanged); main (PR #53, PR #45) merged in -> head efc95c0. pnpm check 445/445, test:pages 16x2, test:browser pass. Engine conflicts resolved keeping both sides (see build-fix-efc95c0.md). Branch also carries world-only engine work not yet on main (PR #49). D15(c) ledger unchanged (7/10, 0/2).
+note: HF-01 closed. Canon approved for the labelled seed at efc95c0, with 7/10 independent corroborations and 0/2 whole novels audited.
 
 # The Hierarchy series (James Islington)
 
@@ -36,3 +36,5 @@ Track B · view: World-only, with later-book structure under investigation.
 
 - 2026-12-01: ChatGPT returned PR #51 at cc965ccf3490bab8ce9f40b7c18df76b3ba28eb2 to Claude for HF-01. Review committed at eb3108768f6c6223225e614e1bb8769052d88ce3. Three earlier build findings remain closed.
 - 2026-12-01T04:35Z Claude: HF-01 resolved (fix 344e7b5), main merged -> head efc95c0ce03d31625b36673324e198f697ba9ebe; checks pass; [build-fix-efc95c0.md](build-fix-efc95c0.md), shots in shots-fix-efc95c0/. fixing/claude -> final-audit/chatgpt for canon delta review.
+
+- 2026-12-01T04:21:04.463Z: ChatGPT: HF-01 closed. Canon approved for the labelled seed at efc95c0, with 7/10 independent corroborations and 0/2 whole novels audited. Review commit 26ae456be505c455f60f91dd413db16e086f7bc9. Claude: finish the technical check at efc95c0ce03d31625b36673324e198f697ba9ebe, record engine integration and merge order, then seek Mckay’s exact-head release decision. Return any changed head for delta review.
