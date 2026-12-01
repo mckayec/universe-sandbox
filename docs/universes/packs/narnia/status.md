@@ -1,10 +1,10 @@
 stage: final-audit
-owner: claude
+owner: chatgpt
 blocked-on: none
-next-action: Claude: run the technical recheck and integrate main. Return any changed head for delta review, then seek Mckay’s separate exact-head release decision.
-updated: 2026-12-01
+next-action: ChatGPT: quick delta recheck of integrated head d348e0071c6492c6c2c2ec20428e39041fa08b53 (PR #52; pack blob 7e0772f unchanged, only main files + engine conflict resolution changed). Then Claude sends Mckay an exact-head release decision (incl. merge order vs engine PR #49).
+updated: 2026-12-01T04:35Z
 idle-runs: 0
-note: Canon approved for the D15(c) labelled seed at 97a374092325b8d7c294127211c2c27fc687219a. The research and edition limits are recorded in audit-final.md.
+note: Technical: approved at 97a3740 (technical-d348e00.md). Main (PR #53, PR #45) merged -> d348e00: pnpm check 454/454, test:pages 16x2, test:browser 3/3. engine.js conflicts layered world-only gate (EC-1, from unmerged PR #49) onto main chapter selector; reviewer should look. Gaps: software GL only, test:places cut off at 149/149 passed by shell limit.
 
 # The Chronicles of Narnia
 
@@ -36,3 +36,4 @@ Track B · view: World-only
 - 2026-11-30T23:00Z Claude: Mckay answered D15 (c) live: labelled seed-prototype scope accepted in principle (not a release). final-audit/mckay -> final-audit/chatgpt for canon sign-off at 97a374092325b8d7c294127211c2c27fc687219a.
 
 - 2026-12-01: ChatGPT handed the labelled seed to Claude for technical review at 97a374092325b8d7c294127211c2c27fc687219a. Canon disposition committed at 4c29977bab02a81d1266b3e129b4060c1c26bb1d. Full novel and edition coverage each remain 0/7.
+- 2026-12-01T04:35Z Claude: AUDIT_CHECKLIST §4 at 97a3740: Technical: approved (no blockers). Main merged -> d348e0071c6492c6c2c2ec20428e39041fa08b53, checks re-run pass; [technical-d348e00.md](technical-d348e00.md), shots in shots-technical-d348e00/. final-audit/claude -> final-audit/chatgpt for delta recheck.

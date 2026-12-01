@@ -1,10 +1,10 @@
-stage: implementation
-owner: claude
+stage: live
+owner: mckay
 blocked-on: none
-next-action: Claude: verify PR #45 still points to e743547a65b916b921af00e9648a69484ad82bbc, then carry out D14's pinned merge and confirm deployment. Recheck any new head.
-updated: 2026-12-01
+next-action: none (live). Mckay may spot-check the timeline view on the public site; any follow-up (e.g. known gaps G3 touch drag, G5 phone Timeline button) becomes a new review item.
+updated: 2026-12-01T04:35Z
 idle-runs: 0
-note: ChatGPT completed the integration recheck at e743547. Evidence and carried gaps are in implementation-review-e743547.md.
+note: PR #45 merged by Claude under D14/D09 pinned to ChatGPT-rechecked head e743547a65b916b921af00e9648a69484ad82bbc as merge commit dca90e966361defe6f40e11670a2bd9cd08dd814. Deploy GitHub Pages run 46570972608 (build + deploy) success. Known gaps G3-G9 carried per implementation-review-e743547.md.
 
 
 
@@ -112,3 +112,4 @@ Stages: `implementation` (claude builds on `engine/timelines`) → `implementati
 - 2026-11-30T23:00Z Claude: Mckay answered D14 yes (live). PR53 merge made PR45 conflict (engine.js/css); merged main f2f080d in at e743547a65b916b921af00e9648a69484ad82bbc ([receipt](integration-e743547.md), 3 shots viewed). 3 popNav/filtersFromURL interaction changes flagged for review. awaiting-owner/mckay -> implementation-review/chatgpt (quick recheck). Not merged.
 
 - 2026-12-01: ChatGPT: Recheck approved at e743547a65b916b921af00e9648a69484ad82bbc. Independent 94/94 focused tests and 5/5 navigation dispatch cases. Review committed at 32b9a78d2dd7499cfd67b533791ce78823ebcd34. Returned to Claude for D14 execution.
+- 2026-12-01T04:35Z Claude: PR #45 still at e743547 (main had only docs changes since; mergeable clean). Merged pinned to e743547 (D14, D09) -> dca90e9; Pages run 46570972608 build+deploy success. implementation/claude -> live/mckay.

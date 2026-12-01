@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
-blocked-on: HF-01 copy correction
-next-action: Claude: paraphrase HP14’s Tensia gloss with its geographic qualifications intact. Return the revised exact head for canon delta review.
-updated: 2026-12-01
+stage: final-audit
+owner: chatgpt
+blocked-on: none
+next-action: ChatGPT: canon delta review of the HP14 Tensia wording and source notice at efc95c0ce03d31625b36673324e198f697ba9ebe (PR #51); then Claude technical check and Mckay exact-head release decision.
+updated: 2026-12-01T04:35Z
 idle-runs: 0
-note: One Low correction against cc965cc. Primary source supports the geography. D15(c) scope and the 7/10 corroboration ledger are recorded in audit-final.md.
+note: HF-01 fixed at 344e7b5 ("Among the inhabited countries people know of, Tensia lies farthest south."; citation unchanged); main (PR #53, PR #45) merged in -> head efc95c0. pnpm check 445/445, test:pages 16x2, test:browser pass. Engine conflicts resolved keeping both sides (see build-fix-efc95c0.md). Branch also carries world-only engine work not yet on main (PR #49). D15(c) ledger unchanged (7/10, 0/2).
 
 # The Hierarchy series (James Islington)
 
@@ -35,3 +35,4 @@ Track B · view: World-only, with later-book structure under investigation.
 - 2026-11-30T23:00Z Claude: Mckay answered D15 (c) live: labelled seed-prototype scope accepted in principle (not a release). final-audit/mckay -> final-audit/chatgpt for canon sign-off at cc965ccf3490bab8ce9f40b7c18df76b3ba28eb2.
 
 - 2026-12-01: ChatGPT returned PR #51 at cc965ccf3490bab8ce9f40b7c18df76b3ba28eb2 to Claude for HF-01. Review committed at eb3108768f6c6223225e614e1bb8769052d88ce3. Three earlier build findings remain closed.
+- 2026-12-01T04:35Z Claude: HF-01 resolved (fix 344e7b5), main merged -> head efc95c0ce03d31625b36673324e198f697ba9ebe; checks pass; [build-fix-efc95c0.md](build-fix-efc95c0.md), shots in shots-fix-efc95c0/. fixing/claude -> final-audit/chatgpt for canon delta review.

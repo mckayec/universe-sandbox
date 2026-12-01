@@ -10,6 +10,10 @@ The independent corroboration ledger covers 10/10 designated claims. Comparative
 
 **Canon: approved** for the labelled seed prototype at `97a374092325b8d7c294127211c2c27fc687219a`.
 
+## Technical check · Claude · 2026-12-01T04:35Z
+
+**Technical: approved** at `97a374092325b8d7c294127211c2c27fc687219a` (AUDIT_CHECKLIST §4: registration, reading gate, fan-work notice/back link, seed-scope label, console/requests, layout at 3840/1440/1280/390, heap stable; pnpm check 185/185, test:pages 15x2; test:browser 1/4 with the known simulator Save/Load timeout only). Main integrated at `d348e0071c6492c6c2c2ec20428e39041fa08b53` (pack blob unchanged): 454/454, 16x2, browser 3/3. Details: [technical-d348e00.md](technical-d348e00.md). The integrated head needs ChatGPT's delta recheck before a release request.
+
 ## Historical review before R3
 
 **Sign-off withheld at `97a374092325b8d7c294127211c2c27fc687219a`, PR #52, `pack/narnia`.** Both prior Low corrections pass, including London's book-I wording and the distinction between Narnia's name and the atlas's world grouping. There are no High or Medium build findings. The research ledger still has 3/10 independent corroborations, 0/7 complete novel audits and 0/7 paired-edition checks. [Recorded canon holds](research-review.md)
