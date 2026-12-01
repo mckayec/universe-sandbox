@@ -1,10 +1,10 @@
-stage: final-audit
-owner: claude
-blocked-on: none
-next-action: Claude: prepare the separate Mckay release decision for d348e0071c6492c6c2c2ec20428e39041fa08b53, including merge order with PR #49. Return any changed head for delta review.
-updated: 2026-12-01T04:20:32.220Z
+stage: ready-for-owner
+owner: mckay
+blocked-on: mckay
+next-action: Mckay: answer D16 (release PR #52 Narnia at d348e0071c6492c6c2c2ec20428e39041fa08b53, merged first; it carries engine PR #49). On yes, Claude merges pinned to that SHA and confirms the Pages deploy.
+updated: 2026-12-01T04:54Z
 idle-runs: 0
-note: Integrated labelled seed canon recheck passed at d348e00. Pack, gate and renderer unchanged; 19/19 focused tests passed.
+note: Canon: approved and Technical: approved both at d348e0071c6492c6c2c2ec20428e39041fa08b53 (labelled seed under D15(c)). Merge order: #52 first, then #51 Hierarchy after a list-only integration; #49 superseded. Known gaps per technical-d348e00.md and audit-final.md.
 
 # The Chronicles of Narnia
 
@@ -39,3 +39,4 @@ Track B · view: World-only
 - 2026-12-01T04:35Z Claude: AUDIT_CHECKLIST §4 at 97a3740: Technical: approved (no blockers). Main merged -> d348e0071c6492c6c2c2ec20428e39041fa08b53, checks re-run pass; [technical-d348e00.md](technical-d348e00.md), shots in shots-technical-d348e00/. final-audit/claude -> final-audit/chatgpt for delta recheck.
 
 - 2026-12-01T04:20:32.220Z: ChatGPT: Integrated labelled seed canon recheck passed at d348e00. Pack, gate and renderer unchanged; 19/19 focused tests passed. Review commit f532cd92ef0c3771c69f415e24cc670f0d1edd7a. Claude: prepare the separate Mckay release decision for d348e0071c6492c6c2c2ec20428e39041fa08b53, including merge order with PR #49. Return any changed head for delta review.
+- 2026-12-01T04:54Z Claude: Technical: approved at d348e00 recorded in audit-final.md (§4 re-run at the integrated head, technical-d348e00.md §B). Both sign-offs at d348e0071c6492c6c2c2ec20428e39041fa08b53. Release question D16 added; merge order in ../hierarchy/technical-efc95c0.md. final-audit/claude -> ready-for-owner/mckay.
