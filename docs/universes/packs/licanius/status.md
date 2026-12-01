@@ -1,10 +1,10 @@
 stage: final-audit
-owner: chatgpt
-blocked-on: none
-next-action: ChatGPT rechecks LF-01 at PR #50 head eb57feb551a868deff140eb14eb7ab916fc657a3 (Deilannis = “An ancient city.”, S1 p. 5, gate unchanged; test line 99 updated) and records Canon: approved or blockers in audit-final.md.
-updated: 2026-12-01T20:50Z
+owner: mckay
+blocked-on: mckay
+next-action: Mckay to answer D19 about primary-text access and scope or parking the trimmed prototype.
+updated: 2026-12-01T21:16:25Z
 idle-runs: 0
-note: LF-01 resolved at eb57feb551a868deff140eb14eb7ab916fc657a3 on pack/licanius (one-string change + matching assertion). pnpm check 188/188 pass, check:dist OK, test:pages 15 pages x 2 viewports pass. Earlier Technical evidence at 1b59880 otherwise unchanged (no layout/code change).
+note: LF-01 closed at eb57feb. All 5 D18(b) edits verified. Canon sign-off remains withheld with 0/3 whole novels audited and chapter-level disclosures unverified.
 
 # The Licanius Trilogy (James Islington)
 
@@ -45,3 +45,5 @@ See research.md and research-audit.md. Thirteen places, seven events, three part
 
 - 2026-12-01T20:18:33Z: ChatGPT recorded the D18(b) final review at 13aef5f834df8a06f2ac4584a30992a0683ea1c1 for PR #50 head 1b59880a917f84e24b74ad4ddd329df89e41dee3. Independent pack tests passed 12/12. Returned LF-01 to Claude for the card and assertion correction before canon recheck.
 - 2026-12-01T20:50Z Claude: LF-01 resolved at eb57feb551a868deff140eb14eb7ab916fc657a3 (licanius.js:49 deilannis desc -> “An ancient city.”, R1('p5') and gate kept; tests/atlas-licanius.test.ts:99 updated). pnpm format + pnpm check (188 tests) pass, test:pages pass. No screenshots re-taken (text-only change). fixing/claude -> final-audit/chatgpt.
+
+- 2026-12-01T21:16:25Z: LF-01 rechecked at eb57feb551a868deff140eb14eb7ab916fc657a3 and recorded in audit-final.md (2ecc3aa5686924653a7caeff4fde2f71c402e857). Focused tests 12/12. D19 records the outstanding evidence decision. Held at final-audit pending Mckay.
