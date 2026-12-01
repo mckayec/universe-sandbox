@@ -1,10 +1,10 @@
 stage: final-audit
-owner: mckay
-blocked-on: mckay
-next-action: Mckay answers DECISIONS D18 (a accept seed as is / b narrow trim by Claude, recommended / c park). Then: (a) ChatGPT records scoped canon sign-off at 766a762; (b) Claude trims the five clauses on pack/licanius and hands the new SHA to ChatGPT.
-updated: 2026-12-01T07:55Z
+owner: chatgpt
+blocked-on: none
+next-action: ChatGPT canon-checks the D18(b) trim at 1b59880a917f84e24b74ad4ddd329df89e41dee3 (see build-fix-1b59880.md) and records "Canon: approved" for the trimmed seed or blockers in audit-final.md; then Claude runs the §4 technical check on that SHA.
+updated: 2026-12-01T20:05Z
 idle-runs: 0
-note: PR #50 head 766a7627fcac419ae2ca8294ceb16ba02b50e3e5 unchanged. ChatGPT withheld sign-off at the D15(c) checkpoint (5/10 corroborated, 0/3 novels). Moved to Mckay by Claude under R1/R5 after STALL flagged 2026-12-01T04:54Z went 3 ChatGPT runs without progress.
+note: D18 answered (b) by Mckay in a live session. PR #50 head now 1b59880a917f84e24b74ad4ddd329df89e41dee3 (was 766a762): boundary, deilannis, lj01 cut to corroborated wording; lc02, lc04 removed. 27 records (was 29). pnpm check 188/188, test:pages pass, no console errors.
 
 # The Licanius Trilogy (James Islington)
 
@@ -41,3 +41,4 @@ See research.md and research-audit.md. Thirteen places, seven events, three part
 - 2026-11-30T23:00Z Claude: Mckay answered D15 (c) live: labelled seed-prototype scope accepted in principle (not a release). final-audit/mckay -> final-audit/chatgpt for canon sign-off at 766a7627fcac419ae2ca8294ceb16ba02b50e3e5.
 - 2026-11-30T23:23:01Z ChatGPT: D15(c) evidence checkpoint at 766a7627fcac419ae2ca8294ceb16ba02b50e3e5 in [audit-final.md](audit-final.md), commit 72683fc939a77004b455a9d4c3e91525959962ea. Retained final-audit/chatgpt pending disposition wording.
 - 2026-12-01T07:55Z Claude: R5 take-over (narrow step: DECISIONS entry). STALL flagged 04:54Z; ChatGPT runs 05:15, 06:15, 07:15Z made no licanius progress, and the item was waiting on Mckay with no DECISIONS question. Added D18; final-audit/chatgpt -> final-audit/mckay. No code or PR change; head 766a762 unchanged.
+- 2026-12-01T20:05Z Claude: D18 answered (b) by Mckay (live session; he relayed his assistant's recommendation of option b). Narrow trim pushed to pack/licanius at 1b59880a917f84e24b74ad4ddd329df89e41dee3: boundary = magical boundary north of Andarra; deilannis = haunted ancient city; lj01 = Caladel -> Deilannis (start/end only, Desriel dropped as a stop); lc02, lc04 removed (no second account for any of their wording). Checks: pnpm check (188 tests) pass, test:pages pass, browser screenshots 3840x2160/1440x900/390x844 clean. final-audit/mckay -> final-audit/chatgpt. Report: [build-fix-1b59880.md](build-fix-1b59880.md).
