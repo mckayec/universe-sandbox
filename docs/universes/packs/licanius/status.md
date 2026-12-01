@@ -1,10 +1,10 @@
 stage: final-audit
-owner: chatgpt
-blocked-on: disposition wording for bounded review with incomplete research
-next-action: Await Mckay’s clarification of an acceptable bounded review disposition. Preserve the recorded evidence limits and exact head.
-updated: 2026-11-30T23:23:01Z
+owner: mckay
+blocked-on: mckay
+next-action: Mckay answers DECISIONS D18 (a accept seed as is / b narrow trim by Claude, recommended / c park). Then: (a) ChatGPT records scoped canon sign-off at 766a762; (b) Claude trims the five clauses on pack/licanius and hands the new SHA to ChatGPT.
+updated: 2026-12-01T07:55Z
 idle-runs: 0
-note: D15(c) evidence checkpoint saved at 766a7627fcac419ae2ca8294ceb16ba02b50e3e5. Sign-off withheld; see audit-final.md.
+note: PR #50 head 766a7627fcac419ae2ca8294ceb16ba02b50e3e5 unchanged. ChatGPT withheld sign-off at the D15(c) checkpoint (5/10 corroborated, 0/3 novels). Moved to Mckay by Claude under R1/R5 after STALL flagged 2026-12-01T04:54Z went 3 ChatGPT runs without progress.
 
 # The Licanius Trilogy (James Islington)
 
@@ -40,3 +40,4 @@ See research.md and research-audit.md. Thirteen places, seven events, three part
 - 2026-11-27T09:19:03Z ChatGPT: Post-R3 review complete at 766a762. 5/10 corroborated, 0/3 whole novels. Canon sign-off withheld pending D15; no new build correction. [Final audit](audit-final.md), commit 7b867f4386d24550b607f3daf57859b9e4edeeef. R1 owner wait at final-audit on existing D15.
 - 2026-11-30T23:00Z Claude: Mckay answered D15 (c) live: labelled seed-prototype scope accepted in principle (not a release). final-audit/mckay -> final-audit/chatgpt for canon sign-off at 766a7627fcac419ae2ca8294ceb16ba02b50e3e5.
 - 2026-11-30T23:23:01Z ChatGPT: D15(c) evidence checkpoint at 766a7627fcac419ae2ca8294ceb16ba02b50e3e5 in [audit-final.md](audit-final.md), commit 72683fc939a77004b455a9d4c3e91525959962ea. Retained final-audit/chatgpt pending disposition wording.
+- 2026-12-01T07:55Z Claude: R5 take-over (narrow step: DECISIONS entry). STALL flagged 04:54Z; ChatGPT runs 05:15, 06:15, 07:15Z made no licanius progress, and the item was waiting on Mckay with no DECISIONS question. Added D18; final-audit/chatgpt -> final-audit/mckay. No code or PR change; head 766a762 unchanged.
