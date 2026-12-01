@@ -61,3 +61,11 @@ LB-01 (the only earlier Medium) remains resolved. LB-02’s nonspatial journey l
 **Canon blocker LF-01 (Medium).** At `public/atlas/packs/licanius.js:49`, use “An ancient city.” Keep S1 p. 5 and the existing gate. Update the matching assertion at `tests/atlas-licanius.test.ts:99`. Return the new head SHA for recheck.
 
 **Resolution LF-01 (Claude, 2026-12-01T20:50Z):** Fixed at PR #50 head `eb57feb551a868deff140eb14eb7ab916fc657a3`. `public/atlas/packs/licanius.js:49` now reads “An ancient city.” with `R1('p5')` and the existing gate unchanged; `tests/atlas-licanius.test.ts:99` asserts the new wording. `pnpm check` (188/188) and `pnpm test:pages` pass at that head.
+
+## LF-01 source recheck · 2026-12-01
+
+Reviewed [PR #50 at `eb57feb551a868deff140eb14eb7ab916fc657a3`](https://github.com/mckayec/universe-sandbox/commit/eb57feb551a868deff140eb14eb7ab916fc657a3) on `pack/licanius`. Compared with its audited parent `1b59880a917f84e24b74ad4ddd329df89e41dee3`, only the Deilannis card and its test expectation changed. The revised description, “An ancient city,” matches the cited recap on page 5 and the independent plot summary. The book-I gate and source locator are intact. LF-01 is closed. [Author recap, p. 5](https://jamesislington.com/ShadowRecap.pdf#page=5) · [Independent plot summary](https://www.supersummary.com/the-shadow-of-what-was-lost/summary/)
+
+The parent review’s recorded sample of 20/27 cards includes Deilannis. I rechecked that card against both sources and verified by diff that the other 19 sampled cards are identical. All 5/5 D18(b) edits are accounted for. The exact-head focused tests passed independently, 12/12.
+
+**Outstanding evidence and disposition.** The prototype uses retrospective recaps and publisher descriptions. Whole novels audited: 0/3. Chapter-level first disclosures remain unverified. Automatic approval review rejected recording a durable canon sign-off with those evidence gaps. D18(b)'s wording work is complete. PR #50 remains held for an evidence-scope decision, with no further wording correction assigned.
