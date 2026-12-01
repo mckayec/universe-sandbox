@@ -10,5 +10,6 @@ window.ATLAS_REGISTRY = [
   {id: "lds-standard-works", title: "The Church of Jesus Christ of Latter-day Saints · Standard Works", blurb: "Places of the Bible, Book of Mormon, Doctrine and Covenants and Pearl of Great Price, by layer", accent: "#e4cf9a"},
   {id: "christian-apocrypha", title: "Biblical Apocrypha and Related Traditions", blurb: "Deuterocanonical books, expanded Old Testament collections and early Christian gospels, acts and apocalypses", accent: "#d9b45a"},
   {id: "abrahamic-world-religions", title: "Religious Traditions: Origins and Connections", blurb: "Judaism, Christianity and Islam: how communities developed, divided and met others", accent: "#dcc58e", parts: ["judaism", "christianity", "islam", "encounters", "relationship-sources"]},
-  {id: "narnia", title: "The Narnia Atlas", blurb: "C. S. Lewis · seven connected stories as linked place cards, gated by the books you have read", accent: "#9fcf8f"}
+  {id: "narnia", title: "The Narnia Atlas", blurb: "C. S. Lewis · seven connected stories as linked place cards, gated by the books you have read", accent: "#9fcf8f"},
+  {id: "hierarchy", title: "The Hierarchy Atlas", blurb: "James Islington · a spoiler-gated reference prototype of places, episodes and ideas", accent: "#c9a46a"}
 ];
