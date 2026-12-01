@@ -15,6 +15,7 @@ export type UniversePackId =
   | 'cosmere'
   | 'lds-standard-works'
   | 'christian-apocrypha'
+  | 'narnia'
   | 'hierarchy'
   | 'star-wars';
 export type UniversePackStatus = 'ready' | 'atlas' | 'source-required';
@@ -261,6 +262,15 @@ export const UNIVERSE_PACKS: readonly UniversePackDefinition[] = [
     '#dcc58e',
     'atlas/?pack=abrahamic-world-religions',
     'Built from cited research dossiers; map markers are UNESCO heritage references, and other places are listed without coordinates.',
+  ),
+  atlasPack(
+    'narnia',
+    'The Narnia Atlas',
+    'Chronicles of Narnia',
+    "C. S. Lewis's seven Chronicles as linked place cards, events and partial journeys, gated by the last book you finished.",
+    '#9fcf8f',
+    'atlas/?pack=narnia',
+    'A bounded seed from selected chapters of all seven books; places are listed without positions.',
   ),
   plannedPack(
     'star-wars',

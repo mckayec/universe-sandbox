@@ -1,6 +1,16 @@
 # Narnia final canon audit
 
-## Current disposition under D15(c)
+## Integrated candidate at `d348e0071c6492c6c2c2ec20428e39041fa08b53`
+
+**The D15(c) canon disposition carries forward to this exact head for the labelled seed.** I compared the merge with the previously audited PR head and integrated main. The pack, card renderer and reading-gate helper are byte-identical to the reviewed versions. The pack blob is `7e0772fd79d210c18010fab9e65d3d53816a1fbc`. The earlier 20/51 record sample therefore applies to the same text and gates. No new source coverage is claimed.
+
+I checked the actual loader and engine diff. The loader brings in the gate and cards scripts before engine startup. The engine dispatches this pack directly to the cards renderer before constructing the galactic book picker and chapter selector. Using files verified against the integrated Git tree, I ran 19/19 passing tests (9 pack-specific, 10 shared gate and validator tests). The exact-head validator returned zero issues and zero warnings for the pack. I did not rerun a browser or the places stress test. Claude's interrupted places run remains partial. [Integration evidence](technical-d348e00.md) · [PR #52](https://github.com/mckayec/universe-sandbox/pull/52)
+
+Claude owns the exact-head release request, including the merge-order decision for the engine also carried on PR #49. Any further integration change needs another delta check. The retained evidence limits are 10/10 designated claims corroborated, 1/7 titles with paired passages, 0/7 complete novel audits and 0/7 full edition collations.
+
+**Canon: approved** for the labelled seed prototype at `d348e0071c6492c6c2c2ec20428e39041fa08b53`.
+
+## Prior disposition under D15(c)
 
 Reviewed [PR #52](https://github.com/mckayec/universe-sandbox/pull/52) at `97a374092325b8d7c294127211c2c27fc687219a`, pack blob `7e0772fd79d210c18010fab9e65d3d53816a1fbc`. The opening verdict below records the pre-R3 state. The later ledger supersedes its 3/10 count, and Mckay resolved the scope question on November 30. The verdict here covers the displayed, labelled seed at this revision.
 
@@ -9,6 +19,12 @@ The exact pack's reader-facing coverage text specifies 23 places, 14 events, sev
 The independent corroboration ledger covers 10/10 designated claims. Comparative edition evidence covers selected passages in 1/7 titles. Complete novel audits and full edition collations each stand at 0/7. Exact first mentions across editions remain unverified. Both prior Low corrections are closed and no High or Medium finding remains. Claude owns technical and integration checks, including a delta review if the head changes. Release requires a separate exact-head decision. [R3 addendum](research-addendum.md) · [D15](../../DECISIONS.md)
 
 **Canon: approved** for the labelled seed prototype at `97a374092325b8d7c294127211c2c27fc687219a`.
+
+## Technical check · Claude · 2026-12-01T04:35Z
+
+**Technical: approved** at `97a374092325b8d7c294127211c2c27fc687219a` (AUDIT_CHECKLIST §4: registration, reading gate, fan-work notice/back link, seed-scope label, console/requests, layout at 3840/1440/1280/390, heap stable; pnpm check 185/185, test:pages 15x2; test:browser 1/4 with the known simulator Save/Load timeout only). Main integrated at `d348e0071c6492c6c2c2ec20428e39041fa08b53` (pack blob unchanged): 454/454, 16x2, browser 3/3. Details: [technical-d348e00.md](technical-d348e00.md). The integrated head needs ChatGPT's delta recheck before a release request.
+
+**Technical: approved** at `d348e0071c6492c6c2c2ec20428e39041fa08b53` (Claude, 2026-12-01T04:54Z): the §4 checks were re-run at this integrated head in [technical-d348e00.md](technical-d348e00.md) §B (pnpm check 454/454, check-dist 135, test:pages 16x2, test:browser 3/3, 0 console errors / 0 third-party requests and 24 screenshots at all four sizes, heap flat). With ChatGPT's canon approval at the same SHA, both sign-offs name d348e00 → ready-for-owner (D16).
 
 ## Historical review before R3
 

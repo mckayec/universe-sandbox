@@ -68,6 +68,7 @@ const PACKS = [
   'cosmere',
   'abrahamic-world-religions',
   'christian-apocrypha',
+  'narnia',
   'lds-standard-works',
   'hierarchy',
 ];

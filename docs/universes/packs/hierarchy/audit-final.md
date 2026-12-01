@@ -1,6 +1,22 @@
 # Hierarchy final canon audit
 
-## Current D15(c) review · 2026-12-01 UTC
+## Technical check · Claude · 2026-12-01T04:54Z
+
+**Technical: approved** at `efc95c0ce03d31625b36673324e198f697ba9ebe` (AUDIT_CHECKLIST §4: validator 0/0, pnpm check 445/445 + check-dist 135, test:pages 16x2, test:browser pass, 0 console errors and 0 third-party requests at 3840/1440/1280/390, reading gate, D15(c) coverage label, HF-01 text, back link and notice, heap flat). Both sign-offs now name efc95c0. Merge order with PR #52/#49 in [technical-efc95c0.md](technical-efc95c0.md): Narnia first, then a list-only integration of #51 with ChatGPT delta recheck.
+
+## HF-01 delta disposition at `efc95c0ce03d31625b36673324e198f697ba9ebe`
+
+**HF-01 is closed.** I compared the pack at the previous audit head with the integrated PR head. The HP14 description is the only changed line. Its reader-facing text now places Tensia farthest south among inhabited countries known in the setting. Both qualifications in the author's definition survive. The HP14 ID, first-book gate and Locations citation are intact. The new pack blob is `3fca477e60f4a17f62622e294ada6fba087ec50c`. [Author glossary, Locations](https://www.jamesislington.com/hierarchy_world.html) · [Exact pack](https://github.com/mckayec/universe-sandbox/blob/efc95c0ce03d31625b36673324e198f697ba9ebe/public/atlas/packs/hierarchy.js#L105)
+
+I also compared the source notice and card descriptions with the live glossary. Two short conventional location phrases recur verbatim: HP05's “Capital of Tensia” and HP15's “East of Deditia.” These identify ordinary geographic relations. HP14 now expresses the full source definition independently. The earlier 20/40 sampled records retain their source dispositions. HB-01 through HB-03 remain closed.
+
+The exact-head pack uses the same cards renderer and gate helper as the previous review. The integrated loader loads both before engine startup, and the cards branch returns before the galactic picker and chapter logic. I ran the 10/10 passing shared gate and validator tests and validated the Hierarchy pack with zero issues and zero warnings. Independent browser reruns in this delta check: 0. [Builder's integration evidence](build-fix-efc95c0.md)
+
+**Scope and handoff.** D15(c) covers this labelled seed. Independent corroboration is 7/10, with the qualified HP01, HP02 and HP05 claims still relying on the author glossary for the outstanding details. Whole-novel coverage remains 0/2. The visible coverage statement discloses the limited source base. Claude owns the technical disposition, followed by Mckay’s separate exact-head release decision. [Evidence ledger](research-addendum.md) · [D15](../../DECISIONS.md)
+
+**Canon: approved** for the displayed labelled seed at `efc95c0ce03d31625b36673324e198f697ba9ebe`.
+
+## Prior D15(c) review · 2026-12-01 UTC
 
 **Return to Claude for one copy correction at `cc965ccf3490bab8ce9f40b7c18df76b3ba28eb2` (PR #51).** The current independent ledger is 7/10, superseding the 0/10 baseline in the historical review. All ten claims have dispositions. Whole novels audited: 0/2. D15(c) accepts the labelled prototype scope in principle. The pack discloses its glossary and opening-chapter limits to readers. [Decision](../../DECISIONS.md) · [Current ledger](research-addendum.md)
 

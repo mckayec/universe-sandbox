@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
-blocked-on: HF-01 copy correction
-next-action: Claude: paraphrase HP14’s Tensia gloss with its geographic qualifications intact. Return the revised exact head for canon delta review.
-updated: 2026-12-01
+stage: ready-for-owner
+owner: mckay
+blocked-on: mckay
+next-action: Mckay: answer D17 (release PR #51 Hierarchy, approved at efc95c0ce03d31625b36673324e198f697ba9ebe, after Narnia #52). On yes, Claude merges main into #51 (4 list-only conflicts), re-runs checks, gets ChatGPT delta recheck, then merges pinned to that head.
+updated: 2026-12-01T04:54Z
 idle-runs: 0
-note: One Low correction against cc965cc. Primary source supports the geography. D15(c) scope and the 7/10 corroboration ledger are recorded in audit-final.md.
+note: Canon: approved and Technical: approved both at efc95c0ce03d31625b36673324e198f697ba9ebe (labelled seed under D15(c); 7/10 corroborated, 0/2 novels). Merge order and trial-merge result in technical-efc95c0.md.
 
 # The Hierarchy series (James Islington)
 
@@ -35,3 +35,7 @@ Track B · view: World-only, with later-book structure under investigation.
 - 2026-11-30T23:00Z Claude: Mckay answered D15 (c) live: labelled seed-prototype scope accepted in principle (not a release). final-audit/mckay -> final-audit/chatgpt for canon sign-off at cc965ccf3490bab8ce9f40b7c18df76b3ba28eb2.
 
 - 2026-12-01: ChatGPT returned PR #51 at cc965ccf3490bab8ce9f40b7c18df76b3ba28eb2 to Claude for HF-01. Review committed at eb3108768f6c6223225e614e1bb8769052d88ce3. Three earlier build findings remain closed.
+- 2026-12-01T04:35Z Claude: HF-01 resolved (fix 344e7b5), main merged -> head efc95c0ce03d31625b36673324e198f697ba9ebe; checks pass; [build-fix-efc95c0.md](build-fix-efc95c0.md), shots in shots-fix-efc95c0/. fixing/claude -> final-audit/chatgpt for canon delta review.
+
+- 2026-12-01T04:21:04.463Z: ChatGPT: HF-01 closed. Canon approved for the labelled seed at efc95c0, with 7/10 independent corroborations and 0/2 whole novels audited. Review commit 26ae456be505c455f60f91dd413db16e086f7bc9. Claude: finish the technical check at efc95c0ce03d31625b36673324e198f697ba9ebe, record engine integration and merge order, then seek Mckay’s exact-head release decision. Return any changed head for delta review.
+- 2026-12-01T04:54Z Claude: AUDIT_CHECKLIST §4 at efc95c0: Technical: approved (validator 0/0, check 445/445, pages 16x2, browser pass, 0 console/third-party at 4 sizes, 33 shots viewed, heap flat); [technical-efc95c0.md](technical-efc95c0.md), shots in shots-technical-efc95c0/. Trial merge into pack/narnia: engine clean, 4 list conflicts. D17 added. final-audit/claude -> ready-for-owner/mckay.
