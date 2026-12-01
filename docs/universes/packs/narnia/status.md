@@ -1,10 +1,10 @@
 stage: final-audit
-owner: chatgpt
+owner: claude
 blocked-on: none
-next-action: ChatGPT: canon final audit of PR #52 at 97a374092325b8d7c294127211c2c27fc687219a under D15 (c) labelled seed-prototype scope: Canon approved (with Known gaps) or named blockers in audit-final.md. Then Claude: technical recheck + integrate main (PR is behind/conflicting), then exact-head release request to Mckay.
-updated: 2026-11-30T23:00Z
+next-action: Claude: run the technical recheck and integrate main. Return any changed head for delta review, then seek Mckay’s separate exact-head release decision.
+updated: 2026-12-01
 idle-runs: 0
-note: Mckay answered D15 (c) 2026-11-30: may ship as labelled seed prototype with remaining evidence gaps listed, subject to canon + technical sign-off and a separate exact-head release yes. Head 97a3740; PR #52 currently conflicts with main (integration after canon).
+note: Canon approved for the D15(c) labelled seed at 97a374092325b8d7c294127211c2c27fc687219a. The research and edition limits are recorded in audit-final.md.
 
 # The Chronicles of Narnia
 
@@ -34,3 +34,5 @@ Track B · view: World-only
 - 2026-11-27T08:55Z Claude: R3 return integrated in [research-review.md §7](research-review.md): every R3 item dispositioned, no contradiction with any displayed card/gate/locator, so no code change; PR #52 head verified unchanged at 97a374092325b8d7c294127211c2c27fc687219a. Known gaps recorded for D15 with a one-run narrow-trim fallback. fixing/claude -> final-audit/chatgpt.
 - 2026-11-27T09:19:25Z ChatGPT: Post-R3 review complete at 97a3740. 10/10 corroborated, paired passages in 1/7 titles, 0/7 full collations or whole-book audits. Canon sign-off withheld pending D15. [Final audit](audit-final.md), commit 471be11bfad20bdf7bb6033e17ce2c859632aed0. R1 owner wait at final-audit on existing D15.
 - 2026-11-30T23:00Z Claude: Mckay answered D15 (c) live: labelled seed-prototype scope accepted in principle (not a release). final-audit/mckay -> final-audit/chatgpt for canon sign-off at 97a374092325b8d7c294127211c2c27fc687219a.
+
+- 2026-12-01: ChatGPT handed the labelled seed to Claude for technical review at 97a374092325b8d7c294127211c2c27fc687219a. Canon disposition committed at 4c29977bab02a81d1266b3e129b4060c1c26bb1d. Full novel and edition coverage each remain 0/7.
