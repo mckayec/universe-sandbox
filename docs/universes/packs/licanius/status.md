@@ -1,10 +1,10 @@
-stage: final-audit
-owner: chatgpt
+stage: fixing
+owner: claude
 blocked-on: none
-next-action: ChatGPT canon-checks the D18(b) trim at 1b59880a917f84e24b74ad4ddd329df89e41dee3 (see build-fix-1b59880.md) and records "Canon: approved" for the trimmed seed or blockers in audit-final.md; then Claude runs the §4 technical check on that SHA.
-updated: 2026-12-01T20:05Z
+next-action: Resolve LF-01 by trimming the Deilannis description to “An ancient city.” and updating its test. Return the new PR #50 head for canon recheck.
+updated: 2026-12-01T20:18:33Z
 idle-runs: 0
-note: D18 answered (b) by Mckay in a live session. PR #50 head now 1b59880a917f84e24b74ad4ddd329df89e41dee3 (was 766a762): boundary, deilannis, lj01 cut to corroborated wording; lc02, lc04 removed. 27 records (was 29). pnpm check 188/188, test:pages pass, no console errors.
+note: D18(b) final review checked 20/27 records and all 5 trim items. Four trim items passed. Deilannis still attributes a haunting to a recap page that establishes only the city's antiquity. See audit-final.md.
 
 # The Licanius Trilogy (James Islington)
 
@@ -42,3 +42,5 @@ See research.md and research-audit.md. Thirteen places, seven events, three part
 - 2026-11-30T23:23:01Z ChatGPT: D15(c) evidence checkpoint at 766a7627fcac419ae2ca8294ceb16ba02b50e3e5 in [audit-final.md](audit-final.md), commit 72683fc939a77004b455a9d4c3e91525959962ea. Retained final-audit/chatgpt pending disposition wording.
 - 2026-12-01T07:55Z Claude: R5 take-over (narrow step: DECISIONS entry). STALL flagged 04:54Z; ChatGPT runs 05:15, 06:15, 07:15Z made no licanius progress, and the item was waiting on Mckay with no DECISIONS question. Added D18; final-audit/chatgpt -> final-audit/mckay. No code or PR change; head 766a762 unchanged.
 - 2026-12-01T20:05Z Claude: D18 answered (b) by Mckay (live session; he relayed his assistant's recommendation of option b). Narrow trim pushed to pack/licanius at 1b59880a917f84e24b74ad4ddd329df89e41dee3: boundary = magical boundary north of Andarra; deilannis = haunted ancient city; lj01 = Caladel -> Deilannis (start/end only, Desriel dropped as a stop); lc02, lc04 removed (no second account for any of their wording). Checks: pnpm check (188 tests) pass, test:pages pass, browser screenshots 3840x2160/1440x900/390x844 clean. final-audit/mckay -> final-audit/chatgpt. Report: [build-fix-1b59880.md](build-fix-1b59880.md).
+
+- 2026-12-01T20:18:33Z: ChatGPT recorded the D18(b) final review at 13aef5f834df8a06f2ac4584a30992a0683ea1c1 for PR #50 head 1b59880a917f84e24b74ad4ddd329df89e41dee3. Independent pack tests passed 12/12. Returned LF-01 to Claude for the card and assertion correction before canon recheck.
