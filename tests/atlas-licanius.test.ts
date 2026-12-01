@@ -34,7 +34,7 @@ test('licanius is a world-only card pack that starts on the reading gate with no
   assert.equal(pack.ui.bookLabel, 'Completed through');
 });
 
-test('exactly the 29 seed records are built (13 places, 7 events, 3 journeys, 6 codex)', () => {
+test('exactly the 27 trimmed seed records are built (13 places, 7 events, 3 journeys, 4 codex; D18b)', () => {
   assert.equal(pack.worlds.length, 1);
   assert.equal(world.editorial, true, '"The setting" is an editorial container');
   assert.deepEqual(sites.map(s => s.id).sort(), [
@@ -57,7 +57,7 @@ test('exactly the 29 seed records are built (13 places, 7 events, 3 journeys, 6 
     pack.journeys.map((j: any) => j.id),
     ['lj01', 'lj02', 'lj03'],
   );
-  assert.deepEqual(codex.map(x => x.id).sort(), ['lc01', 'lc02', 'lc03', 'lc04', 'lc05', 'lc06']);
+  assert.deepEqual(codex.map(x => x.id).sort(), ['lc01', 'lc03', 'lc05', 'lc06']);
 });
 
 test('nothing carries a coordinate, map position or distance', () => {
@@ -90,10 +90,16 @@ test('correction overlay LR-01 and LR-02 copy is used verbatim', () => {
   assert.equal(le05.text, 'Investigates missing Shadows.');
   assert.equal(le05.site, 'ilin-illan');
   assert.equal(entry('lc01').desc, 'An original group of eleven immortals.');
-  assert.equal(entry('lc04').desc, 'Darecians transformed into the Lyth survived in Res Kartha.');
   const bg = pack.codex.find((t: any) => t.list.some((x: any) => x.id === 'lc01'));
   assert.equal(bg.title, 'Background (history)');
-  assert.ok(bg.list.some((x: any) => x.id === 'lc04'));
+});
+
+test('D18(b) trim keeps only independently corroborated wording', () => {
+  assert.equal(site('boundary').desc, 'A magical boundary to the north of Andarra.');
+  assert.equal(site('deilannis').desc, 'A haunted ancient city.');
+  const lj01 = pack.journeys.find((j: any) => j.id === 'lj01');
+  assert.deepEqual([...lj01.path], ['setting/caladel', 'setting/deilannis']);
+  assert.ok(!codex.some(x => x.id === 'lc02' || x.id === 'lc04'), 'lc02 and lc04 removed');
 });
 
 test('book 3 is only the three publisher-premise cards (L2-03)', () => {
@@ -112,7 +118,7 @@ test('le03 is listed on both its places; le02 is in no journey; Res Kartha stays
   assert.deepEqual([...le03.places], ['setting/andarra']);
   for (const j of pack.journeys) assert.ok(!j.path.includes('setting/deilannis') || j.id === 'lj01');
   assert.equal(site('res-kartha').desc, 'A dwelling place of the Lyth.');
-  assert.equal(site('res-kartha').more, undefined, 'no gated link from res-kartha to lc04');
+  assert.equal(site('res-kartha').more, undefined, 'no gated link from res-kartha');
   assert.equal(site('caladel').editorial, true, 'L2-01 editorial label');
 });
 

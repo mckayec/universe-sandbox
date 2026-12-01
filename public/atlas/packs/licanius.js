@@ -5,7 +5,7 @@
 
    Research (docs/universes/packs/licanius/): research.md at 9f6ea35f, sources.md at 9b3468eb, independent
    review at 6b0d6d58, builder review research-review.md (the build authority: LR-01, LR-02 and L2-01..L2-05
-   adopted). Exactly the 29 seed records are built: 13 places, 7 events, 3 partial journeys, 6 codex entries.
+   adopted). Exactly 27 records are built after the D18(b) trim: 13 places, 7 events, 3 partial journeys, 4 codex entries.
 
    Sources (sources.md): S1 = author's recap of book 1 (jamesislington.com/ShadowRecap.pdf); S2 = author's recap
    of books 1–2 (EchoRecap.pdf); S3 = Hachette page for book 3; S4 = Hachette page for book 2; S5 = Orbit UK page
@@ -21,8 +21,9 @@
      label (L2-01).
    * Book 3 has only three cards (le03, le04, lc06), each labelled "publisher premise" (L2-03). No ending, prison
      route or identity reveal.
-   * Res Kartha (gate 1) says only "Lyth dwelling place"; the Lyth background (lc04) is gate 2 and not linked from
-     it. lc01 and lc04 are history background, with no current-membership or residence claim (LR-02).
+   * Res Kartha (gate 1) says only "Lyth dwelling place". lc01 is history background, with no current-membership
+     claim (LR-02). D18(b) trim: lc02 and lc04 removed (no second account for any of their wording); boundary,
+     deilannis and lj01 cut to their independently corroborated wording (Desriel no longer a journey stop).
    * lc05 is two attributed views, not a narrator-certified cosmology.
    * le02 is displacement in time, not travel, and belongs to no journey.
    * No secret aliases anywhere (labels, search, ids, URLs). Descriptions are paraphrase; no quoted text or art.
@@ -40,12 +41,12 @@
   const PLACES = [
     ['andarra', 'Andarra', null, 'country', 1, 'A country south of the Boundary.', R1('p1')],
     ['talan-gol', 'Talan Gol', null, 'region', 1, 'Wastelands to the north of the Boundary.', R1('p1')],
-    ['boundary', 'The Boundary', null, 'barrier', 1, 'An energy barrier between Andarra and Talan Gol.', R1('p1')],
+    ['boundary', 'The Boundary', null, 'barrier', 1, 'A magical boundary to the north of Andarra.', R1('p1')],
     ['caladel', 'Caladel school site', 'andarra', 'school site', 1, 'The school at Caladel.', R1('p3'), true],
     ['ilin-illan', 'Ilin Illan', 'andarra', 'city', 1, 'The capital.', R1('p4')],
     ['prythe', 'Prythe', 'andarra', 'city', 2, 'A southern city near Tol Shen.', R2('p13')],
     ['desriel', 'Desriel', null, 'country', 1, 'A country governed by the Gil’shar.', R1('p4')],
-    ['deilannis', 'Deilannis', null, 'city', 1, 'An abandoned city on a border.', R1('p5')],
+    ['deilannis', 'Deilannis', null, 'city', 1, 'A haunted ancient city.', R1('p5')],
     ['tol-shen', 'Tol Shen', null, 'stronghold', 1, 'A stronghold of the Gifted.', R1('p2')],
     ['res-kartha', 'Res Kartha', null, 'location', 1, 'A dwelling place of the Lyth.', R1('p8')],
     ['daren-tel', 'Daren Tel', null, 'locality', 2, 'Where Wirr’s family estate lies.', R2('p15')],
@@ -144,9 +145,9 @@
       book: 1,
       title: 'From Caladel to Deilannis',
       who: ['Davian', 'Wirr'],
-      path: [at('caladel'), at('desriel'), at('deilannis')],
+      path: [at('caladel'), at('deilannis')],
       locator: 'Book 1 recap, pp. 3–6',
-      note: 'Stops named in the recap, in order. Not a complete route.',
+      note: 'Start and end only. No intervening stops are given.',
     },
     {
       id: 'lj02',
@@ -184,27 +185,12 @@
           note: 'History background only: says nothing about who belongs to the group now.',
           src: 'S2 pp1–2 (' + RECAP2 + ')',
         },
-        {
-          id: 'lc04',
-          name: 'The Lyth',
-          first: 2,
-          desc: 'Darecians transformed into the Lyth survived in Res Kartha.',
-          note: 'History background only: not a claim about where the Lyth live permanently.',
-          src: 'S2 pp3–4 (' + RECAP2 + ')',
-        },
       ],
     },
     {
       id: 'concepts',
       title: 'Objects and claims',
       list: [
-        {
-          id: 'lc02',
-          name: 'Licanius',
-          first: 2,
-          desc: 'Andrael’s blade, able to kill the Venerate.',
-          src: 'S2 p3 (' + RECAP2 + ')',
-        },
         {
           id: 'lc03',
           name: 'The Jha’vett',
@@ -303,7 +289,7 @@
     intro: {
       text:
         'A small reference atlas for James Islington’s Licanius Trilogy: thirteen places, seven events, three ' +
-        'journeys and six concepts. Pick the last book you have completed and only what is safe up to that book ' +
+        'journeys and four concepts. Pick the last book you have completed and only what is safe up to that book ' +
         'is shown.',
       coverage:
         'Seed prototype based on author recaps and publisher descriptions, not on the novels themselves. Book 3 ' +
