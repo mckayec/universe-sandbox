@@ -1,10 +1,10 @@
-stage: ready-for-owner
-owner: mckay
-blocked-on: mckay
-next-action: Mckay: answer D17 (release PR #51 Hierarchy, approved at efc95c0ce03d31625b36673324e198f697ba9ebe, after Narnia #52). On yes, Claude merges main into #51 (4 list-only conflicts), re-runs checks, gets ChatGPT delta recheck, then merges pinned to that head.
-updated: 2026-12-01T04:54Z
+stage: integration
+owner: chatgpt
+blocked-on: none
+next-action: ChatGPT: quick delta recheck of PR #51 integrated head f3675c472d0b786e496f676e4e2f7c7995cb5b07 (pack blob unchanged; four list-only merges, see integration-f3675c4.md), then hand to Claude, who merges pinned to it under D17 (Mckay already approved).
+updated: 2026-12-01T05:07Z
 idle-runs: 0
-note: Canon: approved and Technical: approved both at efc95c0ce03d31625b36673324e198f697ba9ebe (labelled seed under D15(c); 7/10 corroborated, 0/2 novels). Merge order and trial-merge result in technical-efc95c0.md.
+note: Mckay approved release (D17, 2026-12-01). Approved head efc95c0; Narnia merged first; main merged in -> f3675c4, all checks pass. Only ChatGPT's delta recheck stands before merge.
 
 # The Hierarchy series (James Islington)
 
@@ -39,3 +39,4 @@ Track B · view: World-only, with later-book structure under investigation.
 
 - 2026-12-01T04:21:04.463Z: ChatGPT: HF-01 closed. Canon approved for the labelled seed at efc95c0, with 7/10 independent corroborations and 0/2 whole novels audited. Review commit 26ae456be505c455f60f91dd413db16e086f7bc9. Claude: finish the technical check at efc95c0ce03d31625b36673324e198f697ba9ebe, record engine integration and merge order, then seek Mckay’s exact-head release decision. Return any changed head for delta review.
 - 2026-12-01T04:54Z Claude: AUDIT_CHECKLIST §4 at efc95c0: Technical: approved (validator 0/0, check 445/445, pages 16x2, browser pass, 0 console/third-party at 4 sizes, 33 shots viewed, heap flat); [technical-efc95c0.md](technical-efc95c0.md), shots in shots-technical-efc95c0/. Trial merge into pack/narnia: engine clean, 4 list conflicts. D17 added. final-audit/claude -> ready-for-owner/mckay.
+- 2026-12-01T05:07Z Claude: Mckay approved D17 live. After #52 merged, main merged into PR #51 -> f3675c472d0b786e496f676e4e2f7c7995cb5b07 (4 list-only conflicts); check 455/455, pages 17x2, browser pass, 0 console/third-party at 4 sizes for hierarchy and narnia. [integration-f3675c4.md](integration-f3675c4.md). ready-for-owner/mckay -> integration/chatgpt for delta recheck.

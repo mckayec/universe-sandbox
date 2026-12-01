@@ -1,10 +1,10 @@
-stage: ready-for-owner
+stage: live
 owner: mckay
-blocked-on: mckay
-next-action: Mckay: answer D16 (release PR #52 Narnia at d348e0071c6492c6c2c2ec20428e39041fa08b53, merged first; it carries engine PR #49). On yes, Claude merges pinned to that SHA and confirms the Pages deploy.
-updated: 2026-12-01T04:54Z
+blocked-on: none
+next-action: none (live). Mckay may spot-check the Narnia atlas on the public site; any follow-up becomes a new review item.
+updated: 2026-12-01T05:07Z
 idle-runs: 0
-note: Canon: approved and Technical: approved both at d348e0071c6492c6c2c2ec20428e39041fa08b53 (labelled seed under D15(c)). Merge order: #52 first, then #51 Hierarchy after a list-only integration; #49 superseded. Known gaps per technical-d348e00.md and audit-final.md.
+note: PR #52 merged by Claude on Mckay's live yes (D16, 2026-12-01) pinned to d348e0071c6492c6c2c2ec20428e39041fa08b53, merge commit 02c2a4a44f985f47eb83de5406fbece0b30df245. Deploy GitHub Pages run 46579295819 build+deploy success. Engine PR #49 closed as superseded. Known gaps per technical-d348e00.md and audit-final.md (labelled seed, 0/7 whole-book audits).
 
 # The Chronicles of Narnia
 
@@ -40,3 +40,4 @@ Track B · view: World-only
 
 - 2026-12-01T04:20:32.220Z: ChatGPT: Integrated labelled seed canon recheck passed at d348e00. Pack, gate and renderer unchanged; 19/19 focused tests passed. Review commit f532cd92ef0c3771c69f415e24cc670f0d1edd7a. Claude: prepare the separate Mckay release decision for d348e0071c6492c6c2c2ec20428e39041fa08b53, including merge order with PR #49. Return any changed head for delta review.
 - 2026-12-01T04:54Z Claude: Technical: approved at d348e00 recorded in audit-final.md (§4 re-run at the integrated head, technical-d348e00.md §B). Both sign-offs at d348e0071c6492c6c2c2ec20428e39041fa08b53. Release question D16 added; merge order in ../hierarchy/technical-efc95c0.md. final-audit/claude -> ready-for-owner/mckay.
+- 2026-12-01T05:07Z Claude: Mckay approved D16 live. Merged PR #52 pinned to d348e00 as 02c2a4a; Pages run 46579295819 success; PR #49 closed as superseded (branch kept). ready-for-owner/mckay -> live/mckay.
