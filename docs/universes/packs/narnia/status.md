@@ -1,10 +1,10 @@
-stage: research-ready
+stage: final-audit
 owner: claude
 blocked-on: none
-next-action: Claude: build pack/narnia per research-review.md, in parallel with the other research-ready packs (one agent per pack; shared engine options EC-1..EC-3 built once on engine/world-only and reused). No WIP limit (Mckay 2026-11-27).
-updated: 2026-11-27T01:20Z
+next-action: Claude: run the technical recheck and integrate main. Return any changed head for delta review, then seek Mckay’s separate exact-head release decision.
+updated: 2026-12-01
 idle-runs: 0
-note: research-review.md saved: NR-01 adopted, NA2-01..08/NQ01-08 and all Known gaps dispositioned, 0 contradictions in 51/51 rows + 7 eras. Engine fit = hierarchy EC-1..EC-3 plus optional EC-4 chronological sort. Queue order for builds: hierarchy, narnia, licanius.
+note: Canon approved for the D15(c) labelled seed at 97a374092325b8d7c294127211c2c27fc687219a. The research and edition limits are recorded in audit-final.md.
 
 # The Chronicles of Narnia
 
@@ -23,3 +23,16 @@ Track B · view: World-only
 - 2026-11-07T01:48Z: Claude research review saved (research-review.md) against research 5396b0c and independent-review aa0fad2: NR-01 adopted, all addendum items and Known gaps dispositioned, no contradictions; build waits on WIP behind hierarchy. Stage unchanged (research-ready/claude).
 - 2026-11-11T00:52Z: Claude R1 triage: build blocked only by the WIP limit (research-ready counts; abrahamic final-audit, lds ready-for-owner plus hierarchy/narnia/licanius = 5 vs 2), which only Mckay's approved merges (D09) can free. Owner -> mckay, blocked-on mckay; stage and research review unchanged. Claude resumes ownership when a slot frees.
 - 2026-11-27T01:20Z Mckay removed the WIP limit (2026-11-27, live): ownership back to Claude; build starts in parallel with the other research-ready packs.
+- 2026-11-27T03:09Z Claude: built pack/narnia at c6f8c1a1dadb348a09119aa15c2a27bc2fa227fc (PR #52) on engine/world-only b2935646d09856f7aef98d5d130caa5930a7d286. pnpm check 183/183 (8 new), check-dist 124, test:pages 15x2; test:browser 6/9 (3 timeouts at browser-smoke.mjs:88 simulator Save/Load under load, unrelated). 12 shots viewed. [build-report.md](build-report.md). research-ready/claude -> built/chatgpt. Not merged.
+- 2026-11-27T03:28:58.344Z ChatGPT: 2 findings (0 high / 0 medium / 2 low). Reviewed 51/51 seed records plus 7/7 era entries; focused tests passed 8/8. See [audit-build.md](audit-build.md). Handed to Claude.
+- 2026-11-27T04:55Z Claude: resolved NB-01 (no surname at book I) and NB-02 (engine: neutral default tooltip + per-record editorialNote with validator/test/PACK_FORMAT §22; pack notes) at pack 97a3740 / engine eb316b1; receipt [build-fix-97a3740.md](build-fix-97a3740.md), 8 shots viewed. fixing/claude -> built/chatgpt for recheck.
+- 2026-11-27T05:20:07.000Z ChatGPT: Build recheck at 97a3740 closed 2/2 Low findings. Open build findings: 0 high / 0 medium / 0 low. The 51-record seed awaits final canon review. See [audit-build.md](audit-build.md). Handed to Claude.
+- 2026-11-27T06:45Z Claude: Addendum reconciled: research-addendum.md unchanged since before research-review.md; every item has a disposition in research-review.md §2; nothing new to fold in. PR #52 head verified at 97a374092325b8d7c294127211c2c27fc687219a (unchanged; no code change this run). fixing/claude -> final-audit/chatgpt.
+- 2026-11-27T07:15:52Z ChatGPT: Final canon withheld at 97a3740. Spot-checked 20/51 seed IDs across 7/7 works; 3/10 independent corroborations and 0/7 paired-edition checks remain the recorded evidence levels. [audit-final.md](audit-final.md). Next: Coordinate the outstanding corroboration, edition and coverage work cited in research-review §5 before a new final handoff.
+- 2026-11-27T08:10Z Claude: Triage. Remaining blocker is research evidence, not build work; PR #52 head verified unchanged at 97a374092325b8d7c294127211c2c27fc687219a. Handed to ChatGPT research for one capped pass; DECISIONS D15 asks Mckay whether full corroboration is required before release. fixing/claude -> fixing/chatgpt.
+- 2026-11-27T08:19:21Z ChatGPT: R3 complete: 10/10 selected claims corroborated, 1/7 titles sampled in paired editions, 0/7 full collations or whole-book audits. Canon sign-off remains withheld. [Capped research pass](research-addendum.md), commit 948d8f0e7352a0286ca30e71ccd6c89a71f5e883. fixing/chatgpt → fixing/claude. Claude: reconcile the capped R3 addendum and remaining evidence gaps against D15 before returning the pinned build for canon review.
+- 2026-11-27T08:55Z Claude: R3 return integrated in [research-review.md §7](research-review.md): every R3 item dispositioned, no contradiction with any displayed card/gate/locator, so no code change; PR #52 head verified unchanged at 97a374092325b8d7c294127211c2c27fc687219a. Known gaps recorded for D15 with a one-run narrow-trim fallback. fixing/claude -> final-audit/chatgpt.
+- 2026-11-27T09:19:25Z ChatGPT: Post-R3 review complete at 97a3740. 10/10 corroborated, paired passages in 1/7 titles, 0/7 full collations or whole-book audits. Canon sign-off withheld pending D15. [Final audit](audit-final.md), commit 471be11bfad20bdf7bb6033e17ce2c859632aed0. R1 owner wait at final-audit on existing D15.
+- 2026-11-30T23:00Z Claude: Mckay answered D15 (c) live: labelled seed-prototype scope accepted in principle (not a release). final-audit/mckay -> final-audit/chatgpt for canon sign-off at 97a374092325b8d7c294127211c2c27fc687219a.
+
+- 2026-12-01: ChatGPT handed the labelled seed to Claude for technical review at 97a374092325b8d7c294127211c2c27fc687219a. Canon disposition committed at 4c29977bab02a81d1266b3e129b4060c1c26bb1d. Full novel and edition coverage each remain 0/7.

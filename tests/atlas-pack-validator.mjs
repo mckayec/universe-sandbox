@@ -37,11 +37,60 @@ export function validatePacks(dir = PACK_DIR) {
   const out = {};
   const TYPES = 'terran ocean archipelago desert forest ice gas city barren lava hive toxic dyson'.split(' ');
   const FK = 'continent range biome basin peak river'.split(' ');
+  const SCENE_KINDS =
+    'city capital town village palace fortress castle port spaceport station habitat underground sietch desert ruins battlefield wilds forest mountain ice sea temple monastery library arena camp crater tombs farm dome wreck industrial'.split(
+      ' ',
+    );
+  const ARCHS =
+    'classical gothic imperial modern brutal organic crystal rustic desert alien industrial eastern ancient'.split(' ');
+  const LM_KINDS =
+    'tower spire skyscraper palace citadel castle keep wall gate arch bridge dome temple cathedral pyramid ziggurat obelisk statue monolith arena library hall house market plaza garden tree grove cave mine well crater lake dock pad ship wreck station ring tomb ruin camp tent farm lighthouse mast reactor factory beacon portal stones peak cliff throne shrine'.split(
+      ' ',
+    );
+  const FX = 'battle fire bombard blast fleet storm quake crowd duel flood launch arrival eruption worm'.split(' ');
   const TOP =
-    'id meta theme books spoilers ui intro groups worlds events codex galaxy legend hooks realms layers timeline start tree layout journeys'.split(
+    'id meta theme books spoilers ui intro groups worlds events codex galaxy legend hooks realms layers timeline start tree places layout journeys'.split(
       ' ',
     );
   const finite = v => typeof v === 'number' && isFinite(v);
+  // PACK_FORMAT 22: enterable places
+  function checkSceneInto(s, st, issues, warn, okBook) {
+    const sc = s.scene;
+    if (sc == null) return;
+    if (typeof sc !== 'object') return issues.push(`${st}: scene must be an object`);
+    if (sc.kind != null && !SCENE_KINDS.includes(sc.kind)) issues.push(`${st}: unknown scene.kind "${sc.kind}"`);
+    if (sc.arch != null && !ARCHS.includes(sc.arch)) issues.push(`${st}: unknown scene.arch "${sc.arch}"`);
+    if (sc.size != null && !['small', 'medium', 'large', 'huge'].includes(sc.size))
+      issues.push(`${st}: unknown scene.size "${sc.size}"`);
+    if (sc.tod != null && !['day', 'dawn', 'dusk', 'night'].includes(sc.tod))
+      issues.push(`${st}: unknown scene.tod "${sc.tod}"`);
+    if (sc.weather != null && !'clear dust snow rain ash mist spores storm'.split(' ').includes(sc.weather))
+      issues.push(`${st}: unknown scene.weather "${sc.weather}"`);
+    if (sc.coast != null && !['n', 's', 'e', 'w'].includes(sc.coast)) issues.push(`${st}: scene.coast must be n|s|e|w`);
+    const ids = new Set();
+    (sc.landmarks || []).forEach((l, j) => {
+      const lt = `${st} landmark ${l && l.id != null ? l.id : '#' + j}`;
+      if (!l || l.id == null) return issues.push(`${lt}: no id`);
+      if (ids.has(l.id)) issues.push(`${lt}: duplicate landmark id`);
+      ids.add(l.id);
+      if (!l.name) issues.push(`${lt}: missing name`);
+      if (!l.desc) issues.push(`${lt}: missing desc`);
+      if (l.kind != null && !LM_KINDS.includes(l.kind)) issues.push(`${lt}: unknown kind "${l.kind}"`);
+      if (
+        l.at != null &&
+        !(Array.isArray(l.at) && l.at.length === 2 && l.at.every(v => finite(v) && Math.abs(v) <= 1.2))
+      )
+        issues.push(`${lt}: at must be [east, north] within -1..1`);
+      if (l.h != null && !(finite(l.h) && l.h > 0 && l.h <= 4)) issues.push(`${lt}: h out of range`);
+      (l.books || []).forEach(b => {
+        if (!okBook(b)) issues.push(`${lt}: unknown book ${b}`);
+      });
+      if (l.first != null && !okBook(l.first)) issues.push(`${lt}: first=${l.first} unknown book`);
+      const sf = s.books && s.books.length ? Math.min(...s.books) : null;
+      const lf = l.first || (l.books && l.books.length ? Math.min(...l.books) : null);
+      if (sf != null && lf != null && lf < sf) warn.push(`${lt}: first ${lf} earlier than its site's first ${sf}`);
+    });
+  }
   for (const f of files) {
     const issues = [],
       warn = [],
@@ -94,9 +143,16 @@ export function validatePacks(dir = PACK_DIR) {
     Object.keys(P).forEach(k => {
       if (!TOP.includes(k)) warn.push(`unknown top-level key "${k}" (ignored by engine)`);
     });
+    // PACK_FORMAT 22 opt-in: only a plain object turns places on (engine placesOn); anything else silently leaves the
+    // feature off, so it is an error here rather than a quiet no-op
+    if ('places' in P && !(P.places && typeof P.places === 'object' && !Array.isArray(P.places)))
+      issues.push(
+        `places must be an object ({} turns enterable places on); got ${Array.isArray(P.places) ? 'array' : P.places === null ? 'null' : typeof P.places}`,
+      );
     const books = P.books || {};
     const bookIds = Object.keys(books).map(Number);
     const okBook = b => books[b] != null;
+    const checkScene = (site, st) => checkSceneInto(site, st, issues, warn, okBook);
     const worlds = P.worlds || [];
     const CARDS = P.layout === 'cards';
     if (P.layout != null && !CARDS) issues.push(`layout "${P.layout}" unknown (only "cards")`);
@@ -244,6 +300,7 @@ export function validatePacks(dir = PACK_DIR) {
         });
         if (s.realm && !['physical', 'cognitive', 'spiritual'].includes(s.realm))
           issues.push(`${st}: bad realm ${s.realm}`);
+        checkScene(s, st);
       });
       siteTotal += (w.sites || []).length;
       if (!(w.sites || []).length) noSites.push(w.id);
@@ -328,6 +385,19 @@ export function validatePacks(dir = PACK_DIR) {
           issues.push(
             `${t}: book ${e.book} earlier than world ${w.id} first ${fo} (event on hidden world in cumulative mode)`,
           );
+      }
+      if (e.fx != null && !FX.includes(e.fx)) issues.push(`${t}: unknown fx "${e.fx}"`);
+      if (e.lm != null) {
+        const s0 = w && e.site ? (w.sites || []).find(x => x.id === e.site) : null;
+        if (!e.site) issues.push(`${t}: lm "${e.lm}" without site`);
+        else if (s0 && !((s0.scene && s0.scene.landmarks) || []).find(l => l.id === e.lm))
+          issues.push(`${t}: lm -> missing landmark "${e.lm}" in ${e.world}/${e.site}`);
+        else if (s0) {
+          const l = s0.scene.landmarks.find(x => x.id === e.lm);
+          const lf = l.first || (l.books && l.books.length ? Math.min(...l.books) : null);
+          if (lf != null && lf > e.book)
+            warn.push(`${t}: landmark ${e.lm} first book ${lf} > event book ${e.book} (pin hidden when event shown)`);
+        }
       }
       if (w && e.site) {
         const s = (w.sites || []).find(x => x.id === e.site);
@@ -471,6 +541,52 @@ export function validatePacks(dir = PACK_DIR) {
       });
       (P.events || []).forEach(e => items.push([`event ${e.id}`, e]));
       ((P.galaxy && P.galaxy.links) || []).forEach(l => items.push([`link ${l && l.id}`, l]));
+      // place notes and codex entries take the same layers / when (PACK_FORMAT 20.5)
+      worlds.forEach(w =>
+        (w.sites || []).forEach(s => {
+          if (!Array.isArray(s.notes)) return;
+          s.notes.forEach((n, i) => {
+            if (!n || typeof n !== 'object') return;
+            items.push([`world ${w.id} site ${s.id} note ${i}`, n]);
+            const g = n.first != null ? n.first : n.book;
+            if (g != null && !okBook(g)) issues.push(`world ${w.id} site ${s.id} note ${i}: unknown book ${g}`);
+          });
+        }),
+      );
+      // surface journeys (PACK_FORMAT 20.6)
+      worlds.forEach(w => {
+        if (w.routes == null) return;
+        if (!Array.isArray(w.routes)) return issues.push(`world ${w.id}: routes must be an array`);
+        const sids = new Set((w.sites || []).map(s => s.id));
+        const rids = new Set();
+        w.routes.forEach((r, i) => {
+          const tag = `world ${w.id} route ${(r && r.id) || i}`;
+          if (!r || !r.id) return issues.push(`world ${w.id} routes[${i}] needs an id`);
+          if (rids.has(r.id)) issues.push(`${tag}: duplicate route id`);
+          rids.add(r.id);
+          if (!r.name) warn.push(`${tag}: no name`);
+          const stops = Array.isArray(r.stops) ? r.stops : [];
+          if (stops.length < 2) issues.push(`${tag}: needs at least two stops`);
+          let placed = 0;
+          stops.forEach((st, j) => {
+            const id = typeof st === 'string' ? st : st && st.site;
+            if (id != null) {
+              if (!sids.has(id)) issues.push(`${tag}: stop ${j} -> missing site "${id}"`);
+              else placed++;
+            } else if (!st || !st.name) issues.push(`${tag}: stop ${j} needs a site id or a name`);
+          });
+          if (stops.length >= 2 && placed < 2) warn.push(`${tag}: fewer than two placed stops (nothing is drawn)`);
+          (r.books || []).forEach(b => {
+            if (!okBook(b)) issues.push(`${tag}: unknown book ${b}`);
+          });
+          items.push([tag, r]);
+        });
+      });
+      (P.codex || []).forEach(t =>
+        (t.list || []).forEach(x => {
+          if (x && (x.layers != null || x.layer != null || x.when != null)) items.push([`codex ${t.id}/${x.name}`, x]);
+        }),
+      );
       items.forEach(([tag, it]) => {
         if (!it) return;
         const ls = it.layers != null ? it.layers : it.layer;

@@ -1,10 +1,10 @@
-stage: awaiting-owner
-owner: mckay
-blocked-on: mckay
-next-action: Existing PR39/PR33 release disposition under D04/D05/D09 resolves G1; then Claude takes implementation ownership to integrate PR45 onto the authorized base and return exact-SHA validation per packet-review-420c1e7.md
-updated: 2026-11-09T09:52Z
+stage: implementation
+owner: claude
+blocked-on: none
+next-action: Claude: verify PR #45 still points to e743547a65b916b921af00e9648a69484ad82bbc, then carry out D14's pinned merge and confirm deployment. Recheck any new head.
+updated: 2026-12-01
 idle-runs: 0
-note: Integration packet accepted with qualifications at unchanged PR45 420c1e7. Dependency wait only, not PR45 release approval. G2 phone keyboard remains required after integration; touch/device checks unverified, R29-1 retained here; 0/12 real promotions.
+note: ChatGPT completed the integration recheck at e743547. Evidence and carried gaps are in implementation-review-e743547.md.
 
 
 
@@ -105,3 +105,10 @@ Stages: `implementation` (claude builds on `engine/timelines`) → `implementati
 - 2026-11-09T08:58Z Claude: [final-technical-packet-420c1e7.md](final-technical-packet-420c1e7.md) (docs only, PR45 unchanged at 420c1e77f50c9c34a433f00b4062911cc422c42b). Candidate, accepted evidence with limits, gaps G1–G9 dispositioned (G1 integration blocks release: trial merges conflict with PR39 813061f in 4 files and main in 5), integration/release steps. implementation/claude → implementation-review/chatgpt; idle-runs 0.
 
 - 2026-11-09T09:52Z ChatGPT: [packet-review-420c1e7.md](packet-review-420c1e7.md) saved at 270a5d7012af7f2b9eeb9f758bcb7ec6b7a113e0 and read back before status. Unchanged exact PR45 420c1e77f50c9c34a433f00b4062911cc422c42b: packet accepted as integration checkpoint with G1–G9 qualifications, not full technical acceptance. G2 remains required post-integration; G3/G4 device evidence unverified, G5 stays here. Prior 17/17 helper and 3/3 DOM-stub results are carried history, no fresh rendered tests; 0/12 real promotions. implementation-review/chatgpt → awaiting-owner/mckay solely for existing PR39/PR33 dependency disposition under D04/D05/D09, then Claude integrates and returns exact-head evidence. No PR45 release request or approval, application edit, merge or deployment.
+- 2026-11-27T04:55Z Claude: G1 dependency resolved (PR39 merged earlier; PR33 merged 0b5eaae this run). awaiting-owner/mckay -> implementation/claude per the recorded next-action; integration of PR45 starts next run.
+- 2026-11-27T06:45Z Claude: G1 integration at PR45 ee677f7a2c622cde82f6fc5adc7c84bfb80738ef ([receipt](integration-ee677f7.md), 7 shots viewed): merged main 5210bba; conflicts in engine.js, engine.css, registry.js, atlas-layers.test.ts, browser-smoke.mjs resolved keeping both sides (main's Save/Load helper); atlas-timeline.test.ts expectations updated for main's ABR01 undated records (cross-lane fold now covered by synthetic fixture only). PR base switched to main. pnpm check 432/432, dist 127, test:pages 15x2, test:browser pass, tl28 96/96, tl30 194/194, tl31 16/16, G2 probe 23/23, CI build success. implementation/claude -> implementation-review/chatgpt. Not merged.
+- 2026-11-27T07:23:26Z ChatGPT: Integration reviewed at ee677f7. G1 closed, specified G2 emulation evidenced, 65/65 independent Node tests passed. Release packet goes to Claude. [implementation-review-ee677f7.md](implementation-review-ee677f7.md). Next: Prepare the PR45 release request at ee677f7 with G3–G9 and the two G2 viewport qualifications per packet §4.
+- 2026-11-27T08:10Z Claude: Release request at ee677f7a2c622cde82f6fc5adc7c84bfb80738ef ([release-request-ee677f7.md](release-request-ee677f7.md)); re-ran check 432/432, pages 15x2, browser smoke, G2 phone keyboard probe 23/23; shots viewed. DECISIONS D14 opened. implementation/claude -> awaiting-owner/mckay.
+- 2026-11-30T23:00Z Claude: Mckay answered D14 yes (live). PR53 merge made PR45 conflict (engine.js/css); merged main f2f080d in at e743547a65b916b921af00e9648a69484ad82bbc ([receipt](integration-e743547.md), 3 shots viewed). 3 popNav/filtersFromURL interaction changes flagged for review. awaiting-owner/mckay -> implementation-review/chatgpt (quick recheck). Not merged.
+
+- 2026-12-01: ChatGPT: Recheck approved at e743547a65b916b921af00e9648a69484ad82bbc. Independent 94/94 focused tests and 5/5 navigation dispatch cases. Review committed at 32b9a78d2dd7499cfd67b533791ce78823ebcd34. Returned to Claude for D14 execution.
