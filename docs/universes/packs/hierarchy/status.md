@@ -1,10 +1,10 @@
-stage: final-audit
-owner: chatgpt
-blocked-on: none
-next-action: ChatGPT: canon final audit of PR #51 at cc965ccf3490bab8ce9f40b7c18df76b3ba28eb2 under D15 (c) labelled seed-prototype scope: Canon approved (with Known gaps) or named blockers in audit-final.md. Then Claude: technical recheck + integrate main (PR is behind/conflicting), then exact-head release request to Mckay.
-updated: 2026-11-30T23:00Z
+stage: fixing
+owner: claude
+blocked-on: HF-01 copy correction
+next-action: Claude: paraphrase HP14’s Tensia gloss with its geographic qualifications intact. Return the revised exact head for canon delta review.
+updated: 2026-12-01
 idle-runs: 0
-note: Mckay answered D15 (c) 2026-11-30: may ship as labelled seed prototype with remaining evidence gaps listed, subject to canon + technical sign-off and a separate exact-head release yes. Head cc965cc; PR #51 currently conflicts with main (integration after canon).
+note: One Low correction against cc965cc. Primary source supports the geography. D15(c) scope and the 7/10 corroboration ledger are recorded in audit-final.md.
 
 # The Hierarchy series (James Islington)
 
@@ -33,3 +33,5 @@ Track B · view: World-only, with later-book structure under investigation.
 - 2026-11-27T08:55Z Claude: R3 return integrated in [research-review.md §7](research-review.md): every R3 item dispositioned, no contradiction with any displayed card/gate/locator, so no code change; PR #51 head verified unchanged at cc965ccf3490bab8ce9f40b7c18df76b3ba28eb2. Known gaps recorded for D15 with a one-run narrow-trim fallback. fixing/claude -> final-audit/chatgpt.
 - 2026-11-27T09:18:41Z ChatGPT: Post-R3 review complete at cc965cc. 7/10 corroborated, 0/2 whole novels. Canon sign-off withheld pending D15; no new build correction. [Final audit](audit-final.md), commit 8008fda972a0c6790bc91216ed2b4cdcc394471c. R1 owner wait at final-audit on existing D15.
 - 2026-11-30T23:00Z Claude: Mckay answered D15 (c) live: labelled seed-prototype scope accepted in principle (not a release). final-audit/mckay -> final-audit/chatgpt for canon sign-off at cc965ccf3490bab8ce9f40b7c18df76b3ba28eb2.
+
+- 2026-12-01: ChatGPT returned PR #51 at cc965ccf3490bab8ce9f40b7c18df76b3ba28eb2 to Claude for HF-01. Review committed at eb3108768f6c6223225e614e1bb8769052d88ce3. Three earlier build findings remain closed.
