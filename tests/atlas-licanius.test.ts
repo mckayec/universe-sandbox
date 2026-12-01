@@ -96,7 +96,7 @@ test('correction overlay LR-01 and LR-02 copy is used verbatim', () => {
 
 test('D18(b) trim keeps only independently corroborated wording', () => {
   assert.equal(site('boundary').desc, 'A magical boundary to the north of Andarra.');
-  assert.equal(site('deilannis').desc, 'A haunted ancient city.');
+  assert.equal(site('deilannis').desc, 'An ancient city.');
   const lj01 = pack.journeys.find((j: any) => j.id === 'lj01');
   assert.deepEqual([...lj01.path], ['setting/caladel', 'setting/deilannis']);
   assert.ok(!codex.some(x => x.id === 'lc02' || x.id === 'lc04'), 'lc02 and lc04 removed');

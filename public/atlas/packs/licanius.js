@@ -46,7 +46,7 @@
     ['ilin-illan', 'Ilin Illan', 'andarra', 'city', 1, 'The capital.', R1('p4')],
     ['prythe', 'Prythe', 'andarra', 'city', 2, 'A southern city near Tol Shen.', R2('p13')],
     ['desriel', 'Desriel', null, 'country', 1, 'A country governed by the Gil’shar.', R1('p4')],
-    ['deilannis', 'Deilannis', null, 'city', 1, 'A haunted ancient city.', R1('p5')],
+    ['deilannis', 'Deilannis', null, 'city', 1, 'An ancient city.', R1('p5')],
     ['tol-shen', 'Tol Shen', null, 'stronghold', 1, 'A stronghold of the Gifted.', R1('p2')],
     ['res-kartha', 'Res Kartha', null, 'location', 1, 'A dwelling place of the Lyth.', R1('p8')],
     ['daren-tel', 'Daren Tel', null, 'locality', 2, 'Where Wirr’s family estate lies.', R2('p15')],
