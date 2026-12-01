@@ -1,6 +1,16 @@
 # Narnia final canon audit
 
-## Current disposition under D15(c)
+## Integrated candidate at `d348e0071c6492c6c2c2ec20428e39041fa08b53`
+
+**The D15(c) canon disposition carries forward to this exact head for the labelled seed.** I compared the merge with the previously audited PR head and integrated main. The pack, card renderer and reading-gate helper are byte-identical to the reviewed versions. The pack blob is `7e0772fd79d210c18010fab9e65d3d53816a1fbc`. The earlier 20/51 record sample therefore applies to the same text and gates. No new source coverage is claimed.
+
+I checked the actual loader and engine diff. The loader brings in the gate and cards scripts before engine startup. The engine dispatches this pack directly to the cards renderer before constructing the galactic book picker and chapter selector. Using files verified against the integrated Git tree, I ran 19/19 passing tests (9 pack-specific, 10 shared gate and validator tests). The exact-head validator returned zero issues and zero warnings for the pack. I did not rerun a browser or the places stress test. Claude's interrupted places run remains partial. [Integration evidence](technical-d348e00.md) · [PR #52](https://github.com/mckayec/universe-sandbox/pull/52)
+
+Claude owns the exact-head release request, including the merge-order decision for the engine also carried on PR #49. Any further integration change needs another delta check. The retained evidence limits are 10/10 designated claims corroborated, 1/7 titles with paired passages, 0/7 complete novel audits and 0/7 full edition collations.
+
+**Canon: approved** for the labelled seed prototype at `d348e0071c6492c6c2c2ec20428e39041fa08b53`.
+
+## Prior disposition under D15(c)
 
 Reviewed [PR #52](https://github.com/mckayec/universe-sandbox/pull/52) at `97a374092325b8d7c294127211c2c27fc687219a`, pack blob `7e0772fd79d210c18010fab9e65d3d53816a1fbc`. The opening verdict below records the pre-R3 state. The later ledger supersedes its 3/10 count, and Mckay resolved the scope question on November 30. The verdict here covers the displayed, labelled seed at this revision.
 
