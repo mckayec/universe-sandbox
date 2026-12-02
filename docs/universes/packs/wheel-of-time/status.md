@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: ChatGPT researches book 1 opening geography and spoiler gates and maps the ten intake requirements.
+next-action: ChatGPT checks book 1 chapters 8, 12 and 23 for the rider identification, One Power and wolf communication, then records gates or explicit evidence holds.
 updated: 2026-12-02T23:12Z
 idle-runs: 0
-note: Activated in queue order under the November 27 WIP decision.
+note: Research checkpoint 1 of 2. Seven opening place records, two events and one journey recorded. All ten intake IDs mapped. Book and series coverage incomplete.
 
 # The Wheel of Time
 
@@ -23,3 +23,5 @@ The initial review is selective, not a full-book or exhaustive-connection audit.
 - 2026-11-09: At Mckay's explicit direction to ensure the supplied-book review reaches the build, ChatGPT committed the required Eye of the World intake and linked it here. Preserved queued stage and queue order; replaced stale waiting-for-selection wording with the standing automatic activation rule. Next: incorporate the intake on research activation, then obtain Claude's per-ID implementation receipt.
 
 - 2026-12-02: ChatGPT activated the next queued pack for book-based research.
+
+- 2026-12-02: Confirmed sources cc392e4 and research 5ffe785 on main. Seven places, two events and one travel leg from chapter 1. Ten of ten intake IDs have research dispositions; no build handoff. Next unit and evidence holds are in research.md §7.
