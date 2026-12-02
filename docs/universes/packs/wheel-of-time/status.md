@@ -1,10 +1,10 @@
-stage: queued
-owner: mckay
+stage: research
+owner: chatgpt
 blocked-on: none
-next-action: ChatGPT activates this pack in automatic queue order when WIP permits and incorporates eye-of-the-world-intake.md into research.md and sources.md.
-updated: 2026-11-09T08:14Z
+next-action: ChatGPT researches book 1 opening geography and spoiler gates and maps the ten intake requirements.
+updated: 2026-12-02T23:12Z
 idle-runs: 0
-note: Eye of the World source intake committed; ten tracked build requirements await research and implementation. Queue activation is automatic, not waiting for a new owner decision.
+note: Activated in queue order under the November 27 WIP decision.
 
 # The Wheel of Time
 
@@ -21,3 +21,5 @@ The initial review is selective, not a full-book or exhaustive-connection audit.
 ## History
 - 2026-10-24: created by Claude (queued).
 - 2026-11-09: At Mckay's explicit direction to ensure the supplied-book review reaches the build, ChatGPT committed the required Eye of the World intake and linked it here. Preserved queued stage and queue order; replaced stale waiting-for-selection wording with the standing automatic activation rule. Next: incorporate the intake on research activation, then obtain Claude's per-ID implementation receipt.
+
+- 2026-12-02: ChatGPT activated the next queued pack for book-based research.
