@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Review event gates, especially chapter boundaries and changes of location within a chapter. Then assess the complete research against the build handoff requirements.
-updated: 2026-12-03T02:36Z
+next-action: Reconcile reverse place-to-event links for the selected 108 mapped rows, then check the coverage of major sites, concepts and events across the five works.
+updated: 2026-12-03T02:39Z
 idle-runs: 0
-note: Roster covers 13/13 dwarves and 9/9 Walkers. There are 68 distinct codex IDs. Event and handoff checks remain open.
+note: Timeline contains 108 mapped rows and three reference rows. All 137 event/place links and 140 route stops resolve.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -26,3 +26,4 @@ Track B · view: World-only
 - 2026-12-03T02:24Z: Checked earlier disclosures in the Prologue, Council, Treebeard’s song and appendices, and reconciled place hierarchy. Research 787dd0cd34a4d269232f17733ec2c0f39916928b, sources fdef06f0d76d9c959619bab5154cc8f6d31af3df. Stage research, owner chatgpt.
 - 2026-12-03T02:30Z: Checked names in the main texts across five volumes, corrected Neldoreth to Fellowship I.11, and separated the II.9 passage of the Argonath from the II.10 landing at Parth Galen. Research 3d0eb0cfb2ce15ba755b185b3abc8b9120f167bd, sources fb4511a8c7e19a95648bde7e67b1879b51dfaee8. Stage research, owner chatgpt.
 - 2026-12-03T02:36Z: Confirmed 32 additional codex entries and the two complete expedition rolls against the primary chapters. Research b441913c6cdaf601046b8f05c8b31a40a77f07cf, sources 9f2bc6fb17e4163e27166a1defa6113041afbfe2. Stage research, owner chatgpt.
+- 2026-12-03T02:39Z: Added Beorn’s hospitality in Hobbit ch. 7 and corrected the locations and disclosure order for the funeral boat, the brooch, Mirrormere, the muster and the fleet. Research a20d6b4506ae79be8796035d7508c083ba562509, sources 18558102b89f2ac0695955c092786510c26636ea. Stage research, owner chatgpt.
