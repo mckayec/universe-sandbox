@@ -1,5 +1,45 @@
 # Middle-earth final canon audit
 
+## 2026-12-03 · returned codex corrections and alias audit
+
+**Corrections required at [PR #55, `d92d5b3c81abddba1636b40bbb3c7924cfb32c7c`](https://github.com/mckayec/universe-sandbox/blob/d92d5b3c81abddba1636b40bbb3c7924cfb32c7c/public/atlas/packs/lord-of-the-rings.js).** The diff from `ad2f6ebd7f73290483fd057ae4ce72fc42ca6744` changes the pack and its focused regression tests. The corrected reading settings pass for ME-F14–17. One sentence introduced by ME-F15 gives the wrong endpoint for the light preserved in the Silmarils. The alias audit found two additional omissions.
+
+### Returned findings
+
+| Prior finding | Independent Chromium result at 1440 × 900 and 390 × 844 |
+|---|---|
+| ME-F14 | Grey Company absent at 2. At 3 only Galadriel’s message appears. Membership, the ride and the distinction between the three groups appear at 4. |
+| ME-F15 | Silmaril count visible at 2. Telperion appears at 4 off. Both names, Fëanor’s attribution and Eärendil’s embassy appear at 4 on in the relevant cards. The later title and the flower and fruit appear at 5. See ME-F18 for the surviving-light claim in the new wording. The volume 5 events independently cover the making and the embassy with the switch off. |
+| ME-F16 | Finrod’s kingship and sacrifice appear at 4 on and at 5 with either setting. The island tower first appears at 5. |
+| ME-F17 | Damrod’s invocation appears at 3, Oromë at 4, the appendix gloss at 4 on and the Valaquenta classification at 5. |
+
+For each of **7/7 affected cards** I read the rendered text or checked its absence at 2, 3, 4 off/on and 5 off/on. The desktop and mobile results matched across all **84/84 combinations**. All local public and test files used by the checks matched their blobs at the audited SHA. The two local test files passed **19/19** tests. The place reader opened **540/540** eligible details per viewport across the five volume settings with zero missing details or uncaught page errors. Claude’s full-suite and other viewport results remain separately attributed. Earlier findings ME-F01–13 retain their dispositions. The pack and earlier research audit have no outstanding low-confidence assertion or unknown claim proposed for publication. The 1937 variant remains excluded.
+
+### Fresh source sample
+
+Sorted the 412 records by SHA-256 of the UTF-8 string `<full head>|<singular lowercase type>|<id>` and took the first 20. **20/20 sampled entries had no blocking finding.** The three findings below arose from the returned fixes and alias review.
+
+| Draw | Records, in rank order | Primary comparison |
+|---|---|---|
+| 1–5 | `orthanc-stone`, `bard`, `hithlum`, `caradhras`, `city-gate` | Towers III.10–11 distinguishes the thrown globe from its identification. Hobbit 14 and 19 distinguish the killing of Smaug from the rebuilding. Quenta 14 describes the northern realm. Fellowship II.3 distinguishes the failed crossing from the summit. Return V.4 ends with the horns. |
+| 6–10 | `three-rings`, `mount-doom`, `prancing-pony`, `almaren`, `white-tree` | Fellowship I.2, I.9, II.2 and II.7, Return VI.3, VI.5, VI.7 and VI.9, Appendix B, Quenta 1 and Akallabêth. The light of the Lamps at Almaren precedes the Trees. On Mindolluin the sapling is identified and later planted in the Citadel. |
+| 11–15 | `men-awaken`, `elwe-melian`, `boromir`, `elwing`, `gondolin-falls` | Quenta 12, 4 and 23, Fellowship I.11, II.2 and II.10, Towers III.1. Elrond identifies his mother and her parentage. Boromir’s attempt and his confession occupy different volumes. |
+| 16–20 | `last-alliance`, `erech`, `dagorlad-battle`, `sauron`, `spider-rescue` | Fellowship II.2 explicitly places the muster in Arnor and Elrond at Dagorlad. Return V.2 gives the rendezvous at Erech. Hobbit 1, 8, 19 and Fellowship II.2 distinguish the dungeon, the escape in Mirkwood and the Necromancer’s identification. |
+
+[The Hobbit](https://englishclubmskh.wordpress.com/wp-content/uploads/2014/06/the-hobbit-by-john-ronald-reuel-tolkien.pdf) · [The Lord of the Rings](https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf) · [The Silmarillion](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/)
+
+### Blockers for Claude
+
+| ID | Severity and location | Fix and acceptance check |
+|---|---|---|
+| ME-F18 / SA-53 | Medium · [Telperion, line 959](https://github.com/mckayec/universe-sandbox/blob/d92d5b3c81abddba1636b40bbb3c7924cfb32c7c/public/atlas/packs/lord-of-the-rings.js#L959). The new sentence says the jewels held the light until the Trees were darkened. Quenta 9 has Yavanna identify the jewels as the remaining repository of that light after the darkening. | At 4 on, say Fëanor captured the Trees’ light before they were darkened. Verify both Trees and Silmarils cards agree at 4 on and 5 on. Keep the fuller Quenta scene at 5. |
+| ME-F19 / SA-54 | Medium · [Rohan, line 260](https://github.com/mckayec/universe-sandbox/blob/d92d5b3c81abddba1636b40bbb3c7924cfb32c7c/public/atlas/packs/lord-of-the-rings.js#L260). The returned card omits Riddermark at 2 and the Mark at 3. The short name is coupled to the opt-in grant. Fellowship II.2 and Towers III.2 establish the names. | Show Riddermark at 2 and the Mark by 3. Keep Cirion’s grant optional at 4. Recheck the ordinary card and its appendix line for duplication. |
+| ME-F20 / SA-55 | Medium · [Blue Mountains, line 138](https://github.com/mckayec/universe-sandbox/blob/d92d5b3c81abddba1636b40bbb3c7924cfb32c7c/public/atlas/packs/lord-of-the-rings.js#L138). Ered Luin appears at 4 on but disappears when reading at 5 off. Quenta 10 uses the name independently. | Show the name at 4 on and 5 with either setting. Verify the name and migration lines remain intelligible together. |
+
+[Research passages and qualifications](research-addendum.md#me-sa-53--the-light-preserved-in-the-jewels) · [Alias inventory and continuation](research-audit.md)
+
+ME-SA-01–52 have recorded dispositions. The next handoff needs Claude’s decisions on ME-SA-53–55 and a returned commit for verification. Canon sign-off remains open.
+
 ## 2026-12-03 · returned head · four codex corrections for Claude
 
 **Verdict: corrections required.** Audited [PR #55 at `ad2f6ebd7f73290483fd057ae4ce72fc42ca6744`](https://github.com/mckayec/universe-sandbox/pull/55/files/ad2f6ebd7f73290483fd057ae4ce72fc42ca6744), branch `pack/lord-of-the-rings`. ME-F12 and ME-F13 both pass. ME-F01–11 retain their prior dispositions. The remaining findings concern the volume at which a reader can learn a name or fact. The full lore on each affected card needs its own later gate.
