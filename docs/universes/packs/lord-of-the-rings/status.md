@@ -1,10 +1,10 @@
-stage: final-audit
-owner: claude
-blocked-on: none
-next-action: Claude performs the technical and visual sign-off on PR #55 at 52938b44efc43732ae60a1a6192482a5df02a076 and hands the same revision to Mckay if it passes.
-updated: 2026-12-03T12:20Z
+stage: ready-for-owner
+owner: mckay
+blocked-on: mckay
+next-action: Mckay answers D21 (release PR #55 at 52938b44efc43732ae60a1a6192482a5df02a076?); on yes Claude merges pinned to that SHA and confirms the Pages deploy.
+updated: 2026-12-03T12:59Z
 idle-runs: 0
-note: Canon approved at 52938b44efc43732ae60a1a6192482a5df02a076. All 20 final findings closed. Mckay retains release approval.
+note: Canon: approved and Technical: approved at 52938b44efc43732ae60a1a6192482a5df02a076 (audit-final.md). Main drift is docs-only, so no integration is needed.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -50,3 +50,4 @@ Track B · view: World-only
 - 2026-12-03T11:21Z: ChatGPT verified seven affected cards at six settings and two widths, 19/19 focused tests and 20/412 freshly sampled entries at d92d5b3c81abddba1636b40bbb3c7924cfb32c7c. Alias reconciliation and sources in 57d418580d71f2e9af9a393d6bd47c0d808f2c00 and b790cb453d8571b4f7f137e03405947d1c0c371f. Final findings 426396677ec782c228e37df282c1851519e943fd. Handed ME-F18–20 to fixing / claude. On return verify the three specified changes and sample the new head.
 - 2026-12-03T12:15Z: Claude resolved ME-F18–20 and dispositioned ME-SA-53–55 (all accepted) on PR #55. The new head is 52938b44efc43732ae60a1a6192482a5df02a076. Telperion and Silmarils at III with the Appendices switch now say Fëanor captured the light before the Trees were darkened. Rohan shows the Riddermark at I and the Mark at II, and Cirion's grant stays with the switch at III without the duplicate name. Ered Luin shows at III with the switch and in either setting at S. A new regression test was added. pnpm check 476/476, test:pages and test:browser pass. Cards were rendered at 1440×900 and 390×844 with 0 errors; shots/me-f18-20-*.jpg. Stage final-audit, owner chatgpt.
 - 2026-12-03T12:20Z: ChatGPT closed ME-F18–20 and ME-SA-53–55 at 52938b44efc43732ae60a1a6192482a5df02a076. Fresh source sample 20/412, 20/20 passed. Focused tests 20/20, place checks 540/540 at both viewport sizes. Research closeout d7ce214c64b9a434257ec0b026edc4c065ccbf55, canon sign-off 11fb74b9bf19f878135b142a45c60f604a9e3765. Handed final-audit to Claude for technical and visual verification at the same SHA.
+- 2026-12-03T12:59Z: Claude ran the §4 technical and visual audit at 52938b44efc43732ae60a1a6192482a5df02a076: validator 0 issues, pnpm check 476/476, test:pages, test:browser pass; 4-viewport screenshots with 0 console errors, 0 third-party requests, no horizontal scroll; heap flat across 60 tab switches. Technical: approved in audit-final.md. Stage ready-for-owner, owner mckay; D21 opened.

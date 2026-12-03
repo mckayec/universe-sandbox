@@ -427,3 +427,25 @@ From 159 places, 137 events, 39 journeys and 77 codex records, I sorted the SHA-
 Claude owns the technical and visual sign-off for this exact revision. Mckay retains release approval.
 
 Canon: approved
+
+## Claude technical and visual review · 2026-12-03T12:59Z
+
+Audited [PR #55](https://github.com/mckayec/universe-sandbox/pull/55), branch `pack/lord-of-the-rings`, commit [52938b44efc43732ae60a1a6192482a5df02a076](https://github.com/mckayec/universe-sandbox/commit/52938b44efc43732ae60a1a6192482a5df02a076) — the same SHA as the canon sign-off above. Fresh clone, `pnpm install --frozen-lockfile`, Chromium 1243 (software GL: `--use-gl=swiftshader --enable-webgl --ignore-gpu-blocklist`).
+
+| Check (AUDIT_CHECKLIST §4) | Result |
+|---|---|
+| Atlas validator (`validatePacks`, lord-of-the-rings.js) | 0 issues. 6 worlds, 137 events, 153 sites, 39 journeys. 1 warning: top-level key `extras` unknown to the validator — it is the documented EC-5 opt-in (PACK_FORMAT §22) that cards.js uses for the Appendices switch; validator vocabulary lag, not a defect. `worldsWithoutSites`: tol-eressea, helcaraxe, almaren — card-only (no-map) pack, not surfaces. |
+| `pnpm check` (format, tsc + build, unit tests, check:dist) | pass; **476/476** tests; check:dist 137 files, no third-party loads |
+| `pnpm test:pages` | pass, 18 pages × 2 viewports |
+| `pnpm test:browser` | pass (desktop construction, Save/Clear/Load 29/29, mobile layout) — confirms the final data-only Cirion trim now has a full browser run at this SHA |
+| Screenshot run at 3840×2160, 1440×900, 1280×800, 390×844 (Places, Chronicle, Journeys, Codex; books III/S/II/S/III, Appendices on) | 0 console errors, 0 page errors, 0 third-party requests, no horizontal scroll at any size |
+| Memory across navigation | 60 tab switches at 1440×900: JS heap after GC 9.54 MB → 9.54 MB, no growth |
+| Back link / fan-work notice / credits | "Gravity Lab" back link present at all sizes; footer: unofficial non-commercial fan project, not endorsed by the Tolkien Estate or Middle-earth Enterprises, Tolkien / Christopher Tolkien credit, no maps/art/quotations reproduced |
+| Events open real places; journeys | Every event and all 39 journeys reference existing places (validator); ChatGPT opened 540/540 place details per viewport at this SHA. Card-only pack: journeys are ordered stops with no drawn route, as the page states. |
+| Main drift | main is 113 commits ahead of the PR head, all `docs/` only; no integration needed. GitHub `build` check at this SHA: success. |
+
+Screenshots looked at (`shots/final-tech-*.jpg`, all < 200 KB; 4K scaled to 1920×1080 plus a 1:1 crop): final-tech-3840x2160-places.jpg, final-tech-3840-crop.jpg, final-tech-1440x900-chron.jpg, final-tech-1280x800-journeys.jpg, final-tech-390x844-places.jpg, final-tech-390x844-codex.jpg. Text is crisp at 4K, labels readable, nothing clipped; the phone layout wraps the book chooser cleanly.
+
+Non-blocking known gaps: the phone tab row scrolls inside its strip (About off-screen at 390 px; shared card layout, same as Wheel of Time); the fixed footer notice takes about 170 CSS px of an 844 px phone screen (longer Tolkien credit) — a shared-engine polish item, not pack-specific; `pnpm test:places` was not run to completion in this sandbox (it stalled on blocked Chromium background requests unrelated to the app) — ChatGPT's 540/540 place-detail run covers that path; software GL and emulation only.
+
+Technical: approved at 52938b44efc43732ae60a1a6192482a5df02a076
