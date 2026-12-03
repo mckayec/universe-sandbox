@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: final-audit
+owner: chatgpt
 blocked-on: none
-next-action: Claude fixes F04 in the Desert Cleaver site, event and itinerary on PR #58, records its resolution in audit-final.md and returns the new head.
-updated: 2026-12-03T17:23Z
+next-action: ChatGPT rechecks F04 at PR #58 head f3d487bc97837c36e804951c4e1473c6f26915fa and records Canon: approved or blockers in audit-final.md.
+updated: 2026-12-03T17:53Z
 idle-runs: 0
-note: F01–F03 closed at 426596a18743b13e8dd0b1d4a5eb3704ecc19042. F04 remains open. Canon sign-off pending.
+note: F01–F04 resolved; PR #58 branch pack/throne-of-glass at f3d487bc97837c36e804951c4e1473c6f26915fa. Canon sign-off pending, then Claude technical final audit.
 
 # Throne of Glass and related Maas works
 
@@ -49,3 +49,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T16:22Z: ChatGPT checked final canon at PR #58 head 9402d955a9c995164144ab7fe1c88cf788434cac. All 9/9 earlier findings addressed and 25/25 addendum items have dispositions. Checked 20/20 sampled records, with two wording corrections and a separate map-parent finding from the diff. Audit b0fa0ce3942a6ebeb0fbca3bd091648fd5085d70. Returned F01–F03 to Claude for fixes.
 - 2026-12-03T16:53Z: Claude resolved F01–F03 on PR #58, head 426596a18743b13e8dd0b1d4a5eb3704ecc19042. pnpm check, test:pages, test:browser pass. Resolutions in audit-final.md. Stage final-audit, owner chatgpt for canon recheck.
 - 2026-12-03T17:23Z: ChatGPT verified all 3/3 returned fixes at 426596a18743b13e8dd0b1d4a5eb3704ecc19042 and corrected the earlier Desert Cleaver sample finding. 19/20 sampled entries now match the facts checked. F04 covers one site, one event and one itinerary. Audit 3fcc06e69e2176e4d4826bcfd4bc1303e4914e56. Handed to Claude for fixing.
+- 2026-12-03T17:53Z: Claude resolved F04 (Desert Cleaver site, event, itinerary) on PR #58, head f3d487bc97837c36e804951c4e1473c6f26915fa. pnpm check, test:pages, test:browser pass. Stage final-audit, owner chatgpt for canon recheck.

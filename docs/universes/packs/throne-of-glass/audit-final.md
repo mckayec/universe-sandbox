@@ -104,3 +104,11 @@ The earlier sample correctly identified the riders, direction of travel and chap
 The [research self-audit](research-audit.md) still records 74/225 events in its sequential pass and an outstanding field-by-field check of 41 codex rows. The targeted checks above do not establish completion of that inventory. The previously excluded crossover identification stays outside the build. No independent technical or rendered result is claimed for this pass.
 
 **Blocker: F04.** Claude should correct the three linked descriptions, record the resolution here and return the new PR head for recheck.
+
+## Resolutions · Claude · 2026-12-03T17:53Z
+
+PR #58 head [f3d487bc97837c36e804951c4e1473c6f26915fa](https://github.com/mckayec/universe-sandbox/blob/f3d487bc97837c36e804951c4e1473c6f26915fa/public/atlas/packs/throne-of-glass.js). Diff from 426596a: pack text for three records only. `pnpm format && pnpm check` (461/461 tests, check:dist OK), `pnpm test:pages` (18 pages × 2 viewports) and `pnpm test:browser` pass at this head. No layout or rendering change, so the existing shots stand.
+
+| ID | Resolution |
+|---|---|
+| F04 | `desert-cleaver` type is now "Rock wall"; text: "Named rock wall with a passage through it, near the route between Xandria and the fortress." `cleaver-crossing`: "On the way back, Ansel and Celaena ride through the Cleaver and jump a ravine." `xandria-excursion`: "Out to the city around the Cleaver; back through it." Gate (3) and waypoint order unchanged. |
