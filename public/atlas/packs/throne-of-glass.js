@@ -303,14 +303,17 @@
     S('singing-sands', 1, 'Singing Sands', 'Desert', null, 'Desert north of the Red Desert.', {
       more: [[3, 'A guide leads Celaena across them from Yurpa.']], src: 'M4, A3',
     }),
-    S('silent-fortress', 1, "Silent Assassins' fortress", 'Desert stronghold', null,
-      'Home of the Silent Assassins in the Red Desert; Celaena remembers training with them.', {
+    S('silent-fortress', 1, 'Silent Assassins', 'Map location', null,
+      'Named on the map in the Red Desert. Celaena remembers training with the Silent Assassins.', {
         more: [[3, 'She reaches their oasis fortress.']], src: 'T6, T7, A3',
       }),
     S('xandria', 1, 'Xandria', 'City', null, 'Desert city.', {
       more: [[3, 'Lord Berick’s city, where Celaena explores the market.']], src: 'T7, A3',
     }),
-    S('desert-cleaver', 3, 'Desert Cleaver', 'Rock wall', null, 'Named rock wall with a passage through it, near the route between Xandria and the fortress.', { src: 'A3' }),
+    S('desert-cleaver', 1, 'The Cleaver', 'Map location', null, 'Named on the map near Xandria.', {
+      more: [[3, 'The Desert Cleaver: a rock wall with a passage through it, on the route between Xandria and the fortress.']],
+      src: 'T7, M4, A3',
+    }),
   ];
 
   const WENDLYN = [
