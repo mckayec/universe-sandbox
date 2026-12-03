@@ -321,11 +321,11 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `elide-in-oakwald` · 6/1, 9–10 | `oakwald` | Elide seeks both her queen and the recipient named by Kaltain. Lorcan encounters her along this route. She gives him her mother’s name. [E1, E2] (C) |
 | `morath-council-orders` · 6/3 | `morath` | Erawan appears to Manon at the keep and gives orders concerning Rifthold. The city is the target of the order. [E1] (C) |
 | `darrow-refuses` · 6/4–5 | `oakwald-crossroads` | Darrow invokes the opposition of four lords. Aelin’s border crossing did not settle who governs Terrasen. Rowan leaves to aid Dorian. [E1, E2] (C) |
-| `rifthold-attacked` · 6/6–8 | `rifthold-castle`, `rifthold` | Manon intervenes in the tower. Dorian escapes the city with Rowan. [E2] (C) |
-| `asterin-sentenced` · 6/11, 17–18 | `morath` | The judgment threatens Asterin. Manon turns on the Matron and learns her father’s Crochan identity. [E2, E3] (C) |
-| `ilium-vision` · 6/12, 14–16 | `ilium`, `ilium-temple` | Brannon directs Aelin toward the Stone Marshes. Her former overseer appears at the temple. The conversation about Endovier takes place in Ilium. [E3] (C) |
-| `return-to-sea-dragon` · 6/20–23 | `skulls-bay`, `sea-dragon-inn` | Rowan and Dorian meet Rolfe in his tavern. Gavriel and Fenrys are already in the islands. [E3] (C) |
-| `terrasen-party-sails` · 6/24, 26–27 | `ilium`, `sea-dragon-inn` | Aelin’s group sails separately from Ilium and reaches Rolfe’s office. Lysandra helps Aelin disclose her identity there. [E3, E4] (C) |
+| `rifthold-attacked` · 6/6–8 | `rifthold-castle`, `rifthold` | The attack reaches Dorian’s tower. Manon intervenes there in chapter 7. Rowan and Dorian reach the castle sewers in chapter 8 and escape by boat. [E9] (C) |
+| `asterin-sentenced` · 6/11, 17–18 | `morath` | The Matron sentences Asterin in chapter 11. Manon turns her sword against her grandmother in chapter 17. In chapter 18 the Matron identifies Manon’s father as a Crochan prince. [E9] (C) |
+| `ilium-vision` · 6/14–16 | `ilium`, `ilium-temple` | Aelin steps onto the sacred Rock at the end of chapter 14. Brannon directs her to the Stone Marshes in chapter 15. The former overseer appears at Ilium, where Erawan speaks through him. [E9] (C) |
+| `return-to-sea-dragon` · 6/20–23 | `skulls-bay`, `sea-dragon-inn` | Rowan and Dorian enter the dockside Sea Dragon in chapter 20 and speak with Rolfe. Their encounters with Fenrys and Gavriel follow. The tavern and Rolfe’s ship bear the same name. [E9] (C) |
+| `terrasen-party-sails` · 6/24, 26–27 | `ilium`, `sea-dragon-inn` | The Wind-Singer leaves Ilium at dawn in chapter 24. Dorian finds Aelin in Rolfe’s office in chapter 26. In chapter 27 Lysandra appears in Aelin’s shape and then resumes her own, revealing the ruse to Rolfe. [E9] (C) |
 | `gavriel-meets-aedion` · 6/32 | `skulls-bay` | Aedion meets his father in person. The reader and both men learned the relationship at earlier, different times. [Q4, E3, E4] (C) |
 | `battle-of-skulls-bay` · 6/33–38 | `skulls-bay` | Three distinct roles share a name here. Rolfe’s ship is the Sea Dragon, his tavern bears the same name, and Lysandra assumes a sea dragon’s form in the harbor. [A1, E4] (C) |
 | `elena-marsh-direction` · 6/39 | `skulls-bay` | Aelin asks Elena where in the Stone Marshes to look. Elena describes a temple inside a partly submerged city. The conversation occurs at Skull’s Bay before the party departs, and supplies a destination. [E4, E8] (C) |
@@ -335,7 +335,7 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `crochan-disclosure` · 6/48 | `southbound-ship` | Manon tells her shipmates of her Crochan heritage. Aelin acknowledges her as a queen. The reader learned her parentage earlier. [E3, E5, V2] (C) |
 | `fires-of-eyllwe` · 6/48, 51, 60 | `eyllwe-coast` | The travelers see the fires before they learn who set them. Record the attribution under the later gate. [E5, E6, E8] (C) |
 | `marsh-temple-found` · 6/51–54 | `stone-marshes`, `sandrian-temple` | The party reaches the temple and locates a marked chest. At this point its contents remain unknown. [E6, E8] (C) |
-| `elide-delivers` · 6/55–57 | `stone-marshes` | The search parties meet after the ilken attack. Elide gives Aelin the black stone and Kaltain’s message. [E6] (C) |
+| `elide-delivers` · 6/55–57, handover in 57 | `stone-marshes` | After the ilken attack, Elide meets Aelin in the marshes. In chapter 57 she produces Kaltain’s wrapped gift and passes on her message, linking it to the cloak Celaena gave Kaltain. [E9] (C) |
 | `mirror-uncovered` · 6/58 | `sandrian-temple` | Manon identifies the mirror inside the chest. The find revises the party’s expectation that the chest would contain the Lock it needs. [E6, E8] (C) |
 | `ansel-returns` · 6/58–60 | `eyllwe-coast` | Ansel of Briarcliff meets Aelin on the beach with ships taken from Melisande. Her earlier debt to Celaena explains the alliance. [A3, E6, E8] (C) |
 | `mirror-witness` · 6/62 activation, 6/64 experience | `eyllwe-coast` | At the fleet, Aelin and Manon touch the glass together. Their viewpoint shifts into the mirror. Its historical settings have independent entries below. [E7, E8, V6] (C) |
@@ -600,13 +600,13 @@ Waypoints · Aelin — `anielle` → `endovier` → `theralis-plain` → `orynth
 
 Both reader settings must permit the linked material before names appear in titles, previews, search results or reverse links. Where only whole-book gates are available, require completion of both cited books. The account of Bryce’s crossing in the TIME interview concerns Bryce’s journey. [X3] (C)
 
-**Next unit.** The four mixed accounts at the mines, forest pool, mirror and landing have been separated into reports, memories and present-day scenes. Next check the early *Empire of Storms* events against the novel, starting with `rifthold-attacked` (chs. 6–8), `asterin-sentenced` (chs. 11, 17–18) and `return-to-sea-dragon` (chs. 20–23). Verify chapter boundaries, who witnesses each event and the earliest site names. Then review the equivalent secondary-only passages in *Tower of Dawn* and *Kingdom of Ash*, remaining character and place coverage, and the withheld river-city attribution.
+**Next unit.** Verify the two remaining Tower of Dawn rows and the two Kingdom of Ash rows against the primary text, then examine mixed-source claims and omissions.
 
-**Primary-text verification queue.** Ten of 224 event rows cite only chapter-guide entries in the source register. The denominator below is the number of timeline rows for that book. Mixed-source rows may also contain details that need direct verification. These counts measure citation coverage, not canon approval.
+**Primary-text verification queue.** Four of 224 event rows cite only chapter-guide entries in the source register. The denominator below is the number of timeline rows for that book. Mixed-source rows may also contain details that need direct verification. These counts measure citation coverage, not canon approval.
 
 | Book | Guide-only rows / indexed events | Event IDs to revisit |
 |---|---:|---|
-| Empire of Storms | 6 / 26 | `rifthold-attacked`, `asterin-sentenced`, `ilium-vision`, `return-to-sea-dragon`, `terrasen-party-sails`, `elide-delivers` |
+| Empire of Storms | 0 / 26 | — |
 | Tower of Dawn | 2 / 20 | `tahome-feast`, `sartaq-leaves-capital` |
 | Kingdom of Ash | 2 / 22 | `passage-to-sea`, `witches-at-gap` |
 
