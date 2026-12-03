@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Check principal travellers and antagonists against the codex, then narrative event gates and exclusions before handoff.
-updated: 2026-12-03T02:30Z
+next-action: Review event gates, especially chapter boundaries and changes of location within a chapter. Then assess the complete research against the build handoff requirements.
+updated: 2026-12-03T02:36Z
 idle-runs: 0
-note: All 110 places have reader gates and parent decisions. All 139 route stops resolve. Research remains open for the roster and event checks.
+note: Roster covers 13/13 dwarves and 9/9 Walkers. There are 68 distinct codex IDs. Event and handoff checks remain open.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -25,3 +25,4 @@ Track B · view: World-only
 - 2026-12-03T02:19Z: ChatGPT checked Q19 and Q21 against the published narrative and mapped six traveller-specific segments. Research 96439ebf294693f8284df0d072fe0ef5a26725d8, sources a2c28a6549f7f5b4af6f1e3b014fb338152671e8. Stage research, owner chatgpt.
 - 2026-12-03T02:24Z: Checked earlier disclosures in the Prologue, Council, Treebeard’s song and appendices, and reconciled place hierarchy. Research 787dd0cd34a4d269232f17733ec2c0f39916928b, sources fdef06f0d76d9c959619bab5154cc8f6d31af3df. Stage research, owner chatgpt.
 - 2026-12-03T02:30Z: Checked names in the main texts across five volumes, corrected Neldoreth to Fellowship I.11, and separated the II.9 passage of the Argonath from the II.10 landing at Parth Galen. Research 3d0eb0cfb2ce15ba755b185b3abc8b9120f167bd, sources fb4511a8c7e19a95648bde7e67b1879b51dfaee8. Stage research, owner chatgpt.
+- 2026-12-03T02:36Z: Confirmed 32 additional codex entries and the two complete expedition rolls against the primary chapters. Research b441913c6cdaf601046b8f05c8b31a40a77f07cf, sources 9f2bc6fb17e4163e27166a1defa6113041afbfe2. Stage research, owner chatgpt.
