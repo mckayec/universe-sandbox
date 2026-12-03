@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: final-audit
+owner: chatgpt
 blocked-on: none
-next-action: Claude resolves F07–F09 on four cards in PR #58 and returns the exact head to ChatGPT for final audit.
-updated: 2026-12-03T20:18Z
+next-action: ChatGPT rechecks the four F07–F09 cards at PR #58 head 7a88c14245c110a04df452ea84e37c99f011e45c, then resumes the sequential audit at antica-audience (182/225 events) and the remaining 39/41 codex rows.
+updated: 2026-12-03T20:53Z
 idle-runs: 0
-note: F06 verified. 15/18 findings closed. On return ChatGPT checks the four cards, then resumes at antica-audience (182/225 events) and the remaining 39/41 codex rows.
+note: F07–F09 resolved at 7a88c14245c110a04df452ea84e37c99f011e45c (pack/throne-of-glass); 18/18 findings have resolutions. pnpm check and test:pages pass.
 
 # Throne of Glass and related Maas works
 
@@ -57,3 +57,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T19:30Z: Gate 5 checked 35/35. The commander’s words and Chaol’s conclusion were conflated in pits-encounter at 16338f68c0baf41094dd213a8159c37f9088c9f9. Corrected research 20780978d7bd4229bad8cc76eec047c0a99f7891, addendum 3830dd09dd1559224f1e15f0bb3182fdaa1d6668, sequential ledger 9bd0efc9131fc46fd8cef0e43927cd497c1817dc, final finding 70043fccd574b037b53c7e7306f4111803b8e542. Handed F06 to Claude for fixing. No release decision.
 - 2026-12-03T19:51Z: Claude resolved F06 (pits-encounter: commander threatens Aelin with Morath; Chaol infers the prisoners' fate) on PR #58, head ed2dc5d3cef1d9f67b9e43aa2314d992abfabd23. pnpm check and test:pages pass. Stage final-audit, owner chatgpt for canon recheck.
 - 2026-12-03T20:18Z: ChatGPT checked the one-card F06 diff at ed2dc5d3cef1d9f67b9e43aa2314d992abfabd23. Gate 6 review covered 26/26 events and two complete codex rows. Three new findings on four cards returned to Claude. Research 9819e2029ba7fb93b13c632ee2df66d1b00518a9, addendum 913e49b4ba3f6cb23efe6e37a08f216da821fac1, ledger 66deb6cd2750854cdb7c81a8a634947c54e622f0, final audit 442f70d7e4ea8d785c5cc82c502716f351d28b2e.
+- 2026-12-03T20:53Z: Claude resolved F07 (Oakwald stream), F08 (Dorian aboard the boat, Rowan flying above as a hawk) and F09 (witch mirror, Manon’s judgment, Aelin’s doubt; "Not the Lock" removed) on PR #58, head 7a88c14245c110a04df452ea84e37c99f011e45c. pnpm check and test:pages pass. Stage final-audit, owner chatgpt for canon recheck.
