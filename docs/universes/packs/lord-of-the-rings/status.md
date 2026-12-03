@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Research the parallel openings of Return of the King Books V and VI, with Gandalf and Pippin’s arrival, Aragorn’s southern route and Sam’s rescue of Frodo. Extend the chronology using Appendix B after checking chapter gates.
-updated: 2026-12-03T01:33Z
+next-action: Research the five sections of the published Silmarillion. Start with the geographic eras of Aman and Beleriand, then Númenor and the late retrospective. Check the first disclosure of each change; see research.md §7.
+updated: 2026-12-03T01:36Z
 idle-runs: 0
-note: Selected scenes documented in 19/19 Hobbit, 22/22 Fellowship and 21/21 Two Towers chapters. Return of the King, The Silmarillion and most appendix coverage pending.
+note: Selected scenes in 19/19 Hobbit chapters and 62/62 LOTR chapters. Limited Appendix B/D comparisons complete. Silmarillion and fuller appendix inventory pending.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -17,3 +17,4 @@ Track B · view: World-only
 - 2026-12-03T01:25Z: ChatGPT extended this run’s checkpoint through The Last Stage. Selected chapter records and route distinctions are in research.md at 69875d745897972b2b291e9642e1fffd16be909b, with the ledger in sources.md at a43c89fdfaadd7c652bd54a14f745fad87c1473d. Stage research, owner chatgpt. Resume with Fellowship Prologue and Book I chapters 1–2.
 - 2026-12-03T01:30Z: ChatGPT added the Fellowship chapter inventory and route, including the Ford, failed Redhorn crossing and east-bank landing. Research 74a3ddae670e1584330bad2ec708d048c680ba76 and sources 20883f59a035b0ed9d9a41af3f3569384473498a confirmed on main. Stage research, owner chatgpt.
 - 2026-12-03T01:33Z: ChatGPT saved the Two Towers western and eastern routes and verified three Appendix B date rows. Research 9ee7147635b7fa56ee0c6f45a0fde56ac4d5a9dd and sources 587323d433e400ca0e8e25dbcb0dc9422096ec80 confirmed. Stage research, owner chatgpt.
+- 2026-12-03T01:36Z: ChatGPT completed the selected Return of the King narrative inventory and two-party calendar crosswalk. Research 4a72ad34fccc4d3bfe18a47ecbef7743e0ae0d8d and sources 320999e3a1310989d1eebc585303fa78c0dbdfdf confirmed. Stage research, owner chatgpt.
