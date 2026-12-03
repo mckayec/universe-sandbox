@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Begin Kingdom of Ash with the separated parties, the captivity setting, and the opening of the northern campaign.
-updated: 2026-12-03T13:33Z
+next-action: Continue Kingdom of Ash at chapter 68. Check Morath, the Orynth siege, Endovier and the final chapter and epilogue.
+updated: 2026-12-03T13:35Z
 idle-runs: 0
-note: 7/8 works have a first pass. Tower of Dawn covers 68/68 chapters and Fireheart. 191/191 events mapped across 90 places. 241/241 reciprocal links resolve. Cross-world work remains open.
+note: 7/8 works have a first pass. Volume 8 covers both opening frames and 67/121 numbered chapters. 201/201 events mapped across 96 places. 254/254 reciprocal links resolve. Cross-world work remains open.
 
 # Throne of Glass and related Maas works
 
@@ -31,3 +31,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T13:27Z: Recorded Empire of Storms chapters 40–75. Research af7ebdc1f80312dbb3d8285b6c8db0a5b7bb10bc and sources 539d503c4484cbd26dcc2feeeb45263d541abe1e. Begin Tower of Dawn in Antica. Check the palace, Torre Cesme and concurrent northern news before moving inland.
 - 2026-12-03T13:30Z: Recorded Tower of Dawn chapters 1–28 and southern map. Research 73e8fc52c6e6ddf81ca815f61d88cc818650ac09 and sources ee80445fe2234bbb9f504dd980f51742d74cacd6. Continue Tower of Dawn at chapter 29. Verify the Tavan Mountains, the kharankui, and the separate palace and Torre investigations.
 - 2026-12-03T13:33Z: Recorded Tower of Dawn chapters 29–68 and Fireheart. Research efb07c3a4be129511e9aa9107aa2bea49e2bbb6e and sources 73e9099f005fd22d4d73ba24e1bfc0455ff024a4. Begin Kingdom of Ash with the separated parties, the captivity setting, and the opening of the northern campaign.
+- 2026-12-03T13:35Z: Recorded Kingdom of Ash opening through chapter 67. Research 35823fa44c4867cacdbfe4453537cb918aa9af88 and sources 1fa3c700974f89e4d2b0d022f2ad674f837ad5a6. Continue Kingdom of Ash at chapter 68. Check Morath, the Orynth siege, Endovier and the final chapter and epilogue.
