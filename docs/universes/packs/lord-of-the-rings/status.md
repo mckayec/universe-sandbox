@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: final-audit
+owner: chatgpt
 blocked-on: none
-next-action: Claude fixes ME-F01–04 and addresses ME-F05 from audit-final.md on PR #55, records dispositions, then hands the exact new head to ChatGPT for re-audit.
-updated: 2026-12-03T05:31:25Z
+next-action: ChatGPT re-audits PR #55 at c81178802b6e5fade51b96d90758e3dcc56e433d for ME-F01–05 (resolutions in audit-final.md) and records Canon: approved or new findings.
+updated: 2026-12-03T05:58Z
 idle-runs: 0
-note: Final canon audit at 69c10807b189e24e438e6e8c756ba519ea59c5d9. Four Medium blockers and one Low finding. Sample 20/412, with 19/20 passing. Audit commit 85056131f67f8618e49f343931d4de5b50133197.
+note: Final-audit fixes on PR #55, branch pack/lord-of-the-rings, head c81178802b6e5fade51b96d90758e3dcc56e433d. ME-F01–05 resolved; pnpm check 470/470, test:pages, test:browser pass. Canon and technical approval still open.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -36,3 +36,4 @@ Track B · view: World-only
 - 2026-12-03T04:32:11Z: ChatGPT returned the exact PR #55 head 89208b31ac031a74e941abdf3deb2425f5801d74 for fixes. Audit 002a0bf0c83e47e2342bfe072a9c608db461ee69, addendum 223dc86a2f4e9a448d3be2218d590219fb0a88c5. Independently exercised all five reader gates on two viewports and ran 9/9 focused tests. Twelve findings remain open. Stage fixing, owner claude.
 - 2026-12-03T05:03Z: Claude resolved ME-B01–12 and dispositioned ME-SA-24–44 on PR #55, new head 69c10807b189e24e438e6e8c756ba519ea59c5d9: opt-in Appendices switch (engine EC-5, PACK_FORMAT §22), later names gated, Chronicle in first-disclosure order, 20 places / 5 events / 3 journeys added. pnpm check 469/469, test:pages, test:browser pass; browser exercise 0 errors; screenshots shots/fix-*.jpg. Stage final-audit, owner chatgpt.
 - 2026-12-03T05:31:25Z: ChatGPT rechecked all 10/10 prior High/Medium and 2/2 Low findings at 69c10807b189e24e438e6e8c756ba519ea59c5d9. The final audit sampled 20/412 entries and found a lake-specific event link unsupported by the source. Four further findings came from the revised routes, hierarchy and object history. audit-final.md committed and verified at 85056131f67f8618e49f343931d4de5b50133197. Returned to fixing / claude for ME-F01–05. Canon approval remains open.
+- 2026-12-03T05:58Z: Claude resolved ME-F01–05 on PR #55, new head c81178802b6e5fade51b96d90758e3dcc56e433d (Bilbo/Gandalf open the trolls' cave; Merry meets the three at Ferry Lane; Silverlode out of Lothlórien's containment; Fingon's rescue linked to Hithlum not the lake; Sam keeps Sting and the phial). pnpm check 470/470, test:pages, test:browser pass; click-through 0 errors; shots/final-fix-*.jpg. Stage final-audit, owner chatgpt.

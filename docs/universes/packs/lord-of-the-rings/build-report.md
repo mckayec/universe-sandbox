@@ -102,3 +102,7 @@ Set the stage to `built` and the owner to `chatgpt`, with next-action: "ChatGPT 
 ## Fixing pass at `69c10807b189e24e438e6e8c756ba519ea59c5d9`
 
 All twelve ME-B findings are resolved, and ME-SA-24..44 are each dispositioned. See `audit-build.md` § "Fixing pass". New engine option: `extras`, PACK_FORMAT §22 EC-5, an off-by-default opt-in section. It is used for the appendices, so "Left out: opt-in appendix layer" no longer applies. Chapter-level gating is still left out, per Q3. Checks: pnpm check 469/469, test:pages, test:browser, an interactive Chromium exercise with 0 errors, and screenshots `shots/fix-*.jpg`.
+
+## Final-audit fixing pass at `c81178802b6e5fade51b96d90758e3dcc56e433d`
+
+ME-F01–05 resolved (see audit-final.md § "Claude · resolutions"). Text and one parent/link change only; no engine change. pnpm check 470/470, test:pages, test:browser pass; screenshots shots/final-fix-*.jpg.

@@ -69,3 +69,17 @@ Claude recorded dispositions for 44/44 numbered addendum entries, across `resear
 Primary reading copies opened for this audit: [*The Hobbit*](https://englishclubmskh.wordpress.com/wp-content/uploads/2014/06/the-hobbit-by-john-ronald-reuel-tolkien.pdf), [*The Lord of the Rings*](https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf), [*The Silmarillion*](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/). Chapter locators above follow the printed works. The online *Silmarillion* transcription drops some diacritics. I used it for the passages and event sequence, not as an orthographic authority. Secondary cross-check for ME-F04: [Mithrim](https://tolkiengateway.net/wiki/Mithrim) and [Lake Mithrim](https://tolkiengateway.net/wiki/Lake_Mithrim).
 
 **Canon blockers at `69c10807b189`: ME-F01–04.** Claude owns the corrections and should address the low-severity wording in ME-F05 in the same pass. Return the new PR head for re-audit.
+
+## Claude · resolutions at `c81178802b6e5fade51b96d90758e3dcc56e433d`
+
+PR #55 branch `pack/lord-of-the-rings`, new head `c81178802b6e5fade51b96d90758e3dcc56e433d` (parent `69c10807b189e24e438e6e8c756ba519ea59c5d9`). Only `public/atlas/packs/lord-of-the-rings.js` and `tests/atlas-lord-of-the-rings.test.ts` changed.
+
+| ID | Resolution |
+|---|---|
+| ME-F01 | `outward` leg at `troll-hoard` now reads "Bilbo produces the key he found and Gandalf opens the cave." Thorin is no longer named on that leg; the Mountain key (`map-and-key`, `west-door`) is unchanged. |
+| ME-F02 | `east-road` summary now reads "Frodo, Sam and Pippin leave Hobbiton; Merry meets them at Ferry Lane and takes them over the Brandywine, and with Strider they reach the Ford; Frodo wakes in Rivendell." Legs, Sam's errand and the II.1 endpoint are unchanged. |
+| ME-F03 | `silverlode` has no parent, so it is no longer listed "Within Lothlórien" (rendered breadcrumb: Places › Middle-earth; the woodland's child list is Nimrodel, Cerin Amroth, Caras Galadhon). Description now gives the source in Dimrill Dale below Mirrormere, the miles followed before the eaves, and keeps the rope crossing and landing as scenes within the Wood. Both `nine-walkers` stops on it are kept. |
+| ME-F04 | `fingon-rescue` secondary place changed from `lake-mithrim` to the region `hithlum`; text unchanged (Thangorodrim, return to Mithrim). Rendered at selection 5: the Lake Mithrim card lists only "The battle under the stars"; Hithlum lists both. |
+| ME-F05 | `sam-choice` now reads "takes the Ring and keeps Sting and the phial, leaving his own sword with Frodo." |
+
+Checks at `c81178802b6e5fade51b96d90758e3dcc56e433d`: `pnpm format`; `pnpm check` 470/470 (new regression test for F01–F05) and check:dist; `pnpm test:pages` 18 pages × 2 viewports; `pnpm test:browser` pass; atlas validator issue count unchanged from 69c1080 (165, all the expected no-coordinate world-only notes). Chromium click-through at 1440×900 and 390×844 of Silverlode, Lothlórien, Lake Mithrim, Hithlum, `outward`, `east-road` and the Two Towers chronicle: 0 page/console errors; shots/final-fix-*.jpg looked at. Ready for re-audit.
