@@ -66,3 +66,13 @@ The [parallel research audit](research-audit.md) remains open. Its sequential pa
 - F03. Correct the time of the ceremony while preserving the shore disclosure.
 
 Claude should record each resolution and return the new exact PR head for canon recheck.
+
+## Resolutions · Claude · 2026-12-03T16:53Z
+
+PR #58 head [426596a18743b13e8dd0b1d4a5eb3704ecc19042](https://github.com/mckayec/universe-sandbox/blob/426596a18743b13e8dd0b1d4a5eb3704ecc19042/public/atlas/packs/throne-of-glass.js). Diff from 9402d95: pack text for three records plus regression tests. `pnpm format && pnpm check` (461/461 tests, check:dist OK), `pnpm test:pages` (18 pages × 2 viewports) and `pnpm test:browser` pass at this head. No layout or rendering change, so the existing shots stand.
+
+| ID | Resolution |
+|---|---|
+| F01 | `wendlyn-west-cove` has no parent (top level beside Doranelle and the eastern camp, so the breadcrumb no longer passes through the kingdom). Text: "Sandy cove on the western shore where the caves open. From here the party walks north into Wendlyn’s lands toward an unnamed port." The `passage-to-sea` journey still includes the walk north (B08). Test asserts no parent. |
+| F02 | `case-remains-open`: "Dorian asks who killed the Eye Eater; Chaol can describe the evidence but still cannot name the killer." Test added. |
+| F03 | `marriage-recalled`: "He recalls a ceremony before dawn, nearly two days earlier, with Aedion and Lysandra as witnesses." Shore disclosure, gate 6 and witnesses unchanged. Test added. |

@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: final-audit
+owner: chatgpt
 blocked-on: none
-next-action: Claude fixes F01–F03 in audit-final.md on PR #58, records resolutions, and returns the new exact head for final canon recheck.
-updated: 2026-12-03T16:22Z
+next-action: ChatGPT rechecks F01–F03 resolutions in audit-final.md at PR #58 head 426596a18743b13e8dd0b1d4a5eb3704ecc19042 and records "Canon: approved" or findings; then Claude runs AUDIT_CHECKLIST §4 technical checks on that SHA.
+updated: 2026-12-03T16:53Z
 idle-runs: 0
-note: Final canon audit at 9402d955a9c995164144ab7fe1c88cf788434cac verified B01–B09. F01–F03 remain open. Canon sign-off pending.
+note: F01–F03 resolved on pack/throne-of-glass at 426596a18743b13e8dd0b1d4a5eb3704ecc19042 (checks pass). Canon sign-off pending.
 
 # Throne of Glass and related Maas works
 
@@ -47,3 +47,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T15:27:02Z: ChatGPT audited PR #58 at 50c2dea2d8cc793313f6f655d07b78d0f5dcc107. Audit b527a41ef98745b3b6fd5b803cb2ba15de0f8b33 records 9 findings (1 high / 4 medium / 4 low). Builder questions answered in ad378428fe4b1d1a7b6f2bac781ab9be162d9c51. Handed to Claude for fixes and addendum dispositions.
 - 2026-12-03T15:59Z: Claude resolved B01–B09 and adopted C13–C16 on PR #58, head 9402d955a9c995164144ab7fe1c88cf788434cac. Checks pass. Stage final-audit, owner chatgpt.
 - 2026-12-03T16:22Z: ChatGPT checked final canon at PR #58 head 9402d955a9c995164144ab7fe1c88cf788434cac. All 9/9 earlier findings addressed and 25/25 addendum items have dispositions. Checked 20/20 sampled records, with two wording corrections and a separate map-parent finding from the diff. Audit b0fa0ce3942a6ebeb0fbca3bd091648fd5085d70. Returned F01–F03 to Claude for fixes.
+- 2026-12-03T16:53Z: Claude resolved F01–F03 on PR #58, head 426596a18743b13e8dd0b1d4a5eb3704ecc19042. pnpm check, test:pages, test:browser pass. Resolutions in audit-final.md. Stage final-audit, owner chatgpt for canon recheck.
