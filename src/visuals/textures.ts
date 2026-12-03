@@ -24,8 +24,6 @@ export function sharedTextureStats() {
   }
   return { count: textureCache.size, megabytes: Math.round((bytes / 1048576) * 10) / 10 };
 }
-// Supernova remnants use a small fixed pool of seeds so the expensive per-pixel cloud bake is done ahead of time.
-export const SUPERNOVA_CLOUD_SEEDS = [3, 11, 19, 29];
 /**
  * Builds the textures an impact or supernova needs during idle time, so the first explosion does not stall a
  * frame generating canvases.
@@ -38,10 +36,7 @@ export function prewarmEffectTextures() {
     () => coronaTexture('#ffffff', 71),
     () => coronaTexture('#ffffff', 37),
     () => glowTexture('#ff6f32'),
-    ...SUPERNOVA_CLOUD_SEEDS.flatMap(seed => [
-      () => cloudTexture('#ff673d', seed),
-      () => cloudTexture('#8eb8ff', seed + 7),
-    ]),
+    () => glowTexture('#ffffff'),
   ];
   const idle =
     (window as Window & { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number })

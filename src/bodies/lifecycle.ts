@@ -80,8 +80,19 @@ export function removeMatterStream(stream: MatterStream) {
   matterStreams.delete(stream.key);
 }
 function removeMatterStreamsFor(id: number) {
-  for (const stream of [...matterStreams.values()])
+  for (const stream of [...matterStreams.values()]) {
+    // When the donor is gone (fully swallowed, or merged away) the disk it built stays with the receiver and
+    // drains on its own in updateMatterStreams; only the receiver's removal takes the disk with it.
+    if (stream.donorId === id && bodies.some(b => b.id === stream.receiverId && !b.removed)) {
+      // One disk per receiver: if another stream already feeds it, that disk takes over this one's gas.
+      const sibling = [...matterStreams.values()].find(
+        other => other !== stream && other.receiverId === stream.receiverId && other.donorId !== id,
+      );
+      if (!sibling) continue;
+      sibling.diskLevel = Math.max(sibling.diskLevel ?? sibling.intensity, stream.diskLevel ?? stream.intensity);
+    }
     if (stream.donorId === id || stream.receiverId === id) removeMatterStream(stream);
+  }
 }
 /**
  * Remove a body. When it was selected, the selection moves to `successor` (the survivor of a merger or

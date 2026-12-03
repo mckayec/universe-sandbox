@@ -41,8 +41,21 @@ function setTidalVisualScale(b: Body, base: number) {
   b.tidalVisualAngle = angle;
   frame.rotation.y = angle;
   frame.scale.set(shape.x, shape.y, shape.z);
-  surface.rotation.y = (b.artificial ? 0 : (b.spinAngle ?? 0)) - angle;
+  if (b.artificial) {
+    surface.rotation.set(0, -angle, 0);
+    return;
+  }
+  // Spin about a tilted axis that stays fixed in the scene: undo the tidal frame's turn, lean, then spin.
+  const tilt = b.mesh.userData.spinTilt as [number, number] | undefined;
+  surface.quaternion
+    .setFromAxisAngle(Y_AXIS, -angle)
+    .multiply(tiltQuat.setFromEuler(tiltEuler.set(tilt?.[0] ?? 0, 0, tilt?.[1] ?? 0)))
+    .multiply(spinQuat.setFromAxisAngle(Y_AXIS, b.spinAngle ?? 0));
 }
+const Y_AXIS = new THREE.Vector3(0, 1, 0),
+  tiltEuler = new THREE.Euler(),
+  tiltQuat = new THREE.Quaternion(),
+  spinQuat = new THREE.Quaternion();
 
 // Module-scope temporaries for per-frame work.
 const tmpAway = new THREE.Vector3(),
