@@ -1,6 +1,6 @@
 # Middle-earth parallel research audit
 
-Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** Passage checks cover 52/52 journey rows and the opening Hobbit tables of 21/21 events and 8/8 codex rows. The addendum contains 22 numbered findings through ME-SA-22. The map, edition and Dale corrections are in `bb71aa82f86514451a30e0b367da5b4ddec083e2`. Contextual verification continues.
+Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** Passage checks cover 52/52 journey rows and the opening Hobbit tables of 21/21 events and 8/8 codex rows. The addendum contains 23 numbered findings through ME-SA-23. The map, edition and Dale corrections are in `bb71aa82f86514451a30e0b367da5b4ddec083e2`. Contextual verification continues.
 
 ## Findings
 
@@ -145,3 +145,17 @@ Reviewed all twenty remaining rows using the [published narrative in transcripti
 | `ring`, `beorn`, `arkenstone`, `five-armies-name` | Chapters 5, 7, 12–13, 16–18 and *Fellowship* I.2. Bilbo knows the ring’s effect before its identity. Beorn’s battle role is reported afterward. Thorin speaks of the stone before Bilbo takes it, gives it away, and the stone is finally laid on Thorin’s breast at burial. Chapter 7 already connects the eagles to the future battle. |
 
 **Coverage.** 21/21 rows in the opening Hobbit event table and 8/8 rows in the opening codex table checked for their stated narrative scenes and gates. Later supplemental rows in the research are outside these denominators. Evidence and links for the new findings appear in the [addendum](research-addendum.md). The older printed chapter 5 page remains unverified. Continue with individual place aliases and later contextual records. The route ledger remains complete at 52/52. Whole-pack sign-off remains open.
+
+## Appendix and chronology checks
+
+Compared 10/10 dated event groups in §2 with the dated entries in *The Tale of Years*. Also checked all 7/7 rows in the two cross-party tables (three February rows and four March rows), and all 6/6 appendix descriptions against their respective sections. These are table and description denominators. They cover selected dates, not the entire chronology of Middle-earth.
+
+| §2 event groups | Result of comparing the actual dated entries |
+|---|---|
+| 3018, Sept. 23–30 and Oct. 6 to Dec. 25 | Departure, Bombadil nights, capture, Bree arrival and raids occur in the stated order. The ford, awakening, Council and company departure dates agree. The letter’s own earlier dateline is a separate piece of evidence. |
+| 3019, Jan. 11–17 and Feb. 15–26 | Snow on Jan. 11–12, the western gate on Jan. 13, the hall on Jan. 14 and the bridge on Jan. 15. The mirror, farewell, rapids attack, Argonath and breaking of the company agree with the February entries. The portage itself is not the dated night attack. |
+| Feb. 29–Mar. 5 and Mar. 7–10 | February includes day 30. The alignment of the hunt and Entmoot, the March 5 parley and departures, the refuge in Ithilien, Paths of the Dead and the Cross-roads is supported. |
+| Mar. 12–16 and Mar. 18–Apr. 8 | Capture, rescue and escape from the tower occupy different days. The forced march and escape from the marching column are a second sequence on Mar. 18–19. The annal places the Mar. 24 camp in the Desolation of the Morannon and the host on the Slag-hills the next day. Cormallen is Apr. 8. |
+| May–Nov. 3019 and Sept.–Oct. 3021 | Coronation, sapling, funeral, return stops, Bywater and the Havens dates agree. For the change of Age the Gondorian reckoning, departure over Sea and the next Shire year are separate entries. |
+
+Appendix A II supplies Cirion’s grant, B the chronologies, C the compiler’s selection of relatives and guests, D the thirty-day months and intervening holidays, E the DH/Caradhras example, and F the translation convention for Westron. Refer to the calendar sources and ME-SA-23 in [the addendum](research-addendum.md). A fresh attempt to open a Fonstad atlas reproduction for the travel chronology failed. Its search excerpt was excluded from corroboration.
