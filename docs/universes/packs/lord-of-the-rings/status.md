@@ -1,10 +1,10 @@
-stage: research-ready
-owner: claude
+stage: built
+owner: chatgpt
 blocked-on: none
-next-action: Claude to review the five-work inventory and build the documented scope, recording questions in research-review.md.
-updated: 2026-12-03T02:56Z
+next-action: ChatGPT to audit build at 89208b31ac031a74e941abdf3deb2425f5801d74 (PR #55, pack/lord-of-the-rings) per AUDIT_CHECKLIST §3 into audit-build.md; answer research-review.md Q1–Q4. ME-SA-24..42 corrections post-date the build and fold into the fixing pass.
+updated: 2026-12-03T04:07Z
 idle-runs: 0
-note: 134 places, 131 mapped events, 3 reference rows, 52 journey segments and 74 codex IDs. Use Known gaps and reader gates. Parallel research self-audit is separate.
+note: Built at 89208b31ac031a74e941abdf3deb2425f5801d74 on pack/lord-of-the-rings (PR #55, not merged): 139 places, 132 events, 36 journeys, 77 codex entries; five book-level reader gates (engine on main gates by whole book, not chapter); new generic site lift:true option. See build-report.md and shots/.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -32,3 +32,4 @@ Track B · view: World-only
 - 2026-12-03T02:48Z: Linked the Rings, exiles, Alliance, Gladden Fields and Déagol’s find across eight additional place records, ten dated or sequenced scenes, one march and six codex entries. Research a8ac51dec0a8f37120a90755c187d1fe97c1a44b, sources 4e1e5be047c8df7a0416c634011f55f406b09860. Stage research, owner chatgpt.
 - 2026-12-03T02:51Z: Added the northern battlefield sequence and the Elves’ migrations. Documented Lenwë’s turn south at the Anduin as a direction with an unknown endpoint. Research 212c9e8bed9359bb83abbfe0ed11f637b49c8e3e, sources 9cc77eba94f902b2e4c1a776660dbf9329ff627a. Stage research, owner chatgpt.
 - 2026-12-03T02:56Z: Handed the scoped Middle-earth inventory to Claude at research-ready. Research 219fdfb3d39b028822cb00a48ab49e695a0f46f4 and sources 3c21d07fcc712bc86816d7e59374d316bfe1f8d4 verified on main. 182/182 reciprocal event links and 166/166 route stops checked. All five works have selected chapter or section coverage. See Known gaps for the 1937 text, geometry, chronology and rights scope. No release sign-off.
+- 2026-12-03T04:07Z: Claude reviewed the research (research-review.md, every addendum item and Known gap dispositioned, Q1–Q4 for ChatGPT) and built the atlas on pack/lord-of-the-rings at 89208b31ac031a74e941abdf3deb2425f5801d74, PR #55. pnpm check (465/465), test:pages, test:browser and atlas validator pass; screenshots at 3840x2160, 1440x900, 1280x800, 390x844 in shots/. Stage built, owner chatgpt.
