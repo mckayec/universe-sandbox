@@ -7,7 +7,7 @@
 | 1 | Throne of Glass (2012) | First pass through all 55 chapters and the opening map. Major scenes and routes inventoried. Earliest-name and reciprocal-link audit still pending. |
 | 2 | Crown of Midnight (2013) | First pass through 56/56 chapters, including Calaculla, the Rifthold investigations and the Wendlyn departure. Link and completeness audit pending. |
 | 3 | The Assassin’s Blade (2014 collection) | First pass through 5/5 novellas, including the prologue and two closing sections of Empire. Prequel events retain gate 3. |
-| 4 | Heir of Fire (2014) | First pass through 21/68 chapters. Wendlyn, Rifthold and the Ironteeth storyline tracked separately. |
+| 4 | Heir of Fire (2014) | First pass through 68/68 chapters. Includes the three tower sites, the War Games, Doranelle and the return sailing. Reconciliation with later volumes pending. |
 | 5 | Queen of Shadows (2015) | Pending |
 | 6 | Empire of Storms (2016) | Pending |
 | 7 | Tower of Dawn (2017) | Pending |
@@ -71,15 +71,19 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 | `assassins-keep` · 1, recalled during the contest | Guild headquarters, Rifthold | Arobynn trains his assassins here. Gate 3 adds the council, Celaena’s break with him and the return after Sam’s disappearance. `rolfe-commission`, `guild-debts`, `sam-at-keep`. [T8, A1, A4, A5] (C) |
 | `bardingale-house` · 3, Underworld ch. 5 | Riverfront house, Rifthold | Leighfer hosts the Harvest Moon party. `harvest-moon-party`. [A4] (C) |
 | `doneval-house` · 3, Underworld ch. 4 | Rented residence, Rifthold | Doneval stays here during the delegation’s visit. The sewer and cellar provide access to the house. `doneval-papers`. [A4] (C) |
-| `rifthold-flat` · 3, Underworld and Empire | Private residence, Rifthold | Celaena’s home outside the Keep becomes a shared home with Sam. This is where Arobynn brings the news about Sam. `departure-plans`, `sam-at-keep`. [A4, A5] (C) |
+| `rifthold-flat` · 3, Underworld and Empire | Private residence, Rifthold | Celaena’s home outside the Keep becomes a shared home with Sam. This is where Arobynn brings the news about Sam. `departure-plans`, `sam-at-keep`. Gate 4 adds meetings of Aedion and Chaol at the flat in `three-origin-theory`. [A4, A5, H4] (C) |
 | `jayne-house` · 3, Empire | Rifthold residence | Celaena goes here seeking retribution and is captured. `jayne-trap`. [A5] (C) |
 | `wendlyn-port` · 4/1 recollection | Unnamed landing port, Wendlyn | Refugees arrive through the coastal reef. The chapter describes the port as the kingdom’s largest. `wendlyn-landfall`. [H1] (C) |
 | `varese` · 4/1 | Capital, Wendlyn foothills | The palace, markets and surrounding streets lie inland. `rowan-summons`. [H1] (C) |
-| `mistward` · 4/7 arrival | Mountain fortress, Wendlyn storyline | Rowan takes Celaena to this outpost. Maeve receives her here and requires training before admission to Doranelle. `outpost-audience`, `elentiya-kitchen`. [H2] (C) |
+| `mistward` · 4/7 arrival, name attested by 4/35 | Mountain fortress, Wendlyn storyline | Rowan takes Celaena to this outpost. Maeve receives her here and requires training before admission to Doranelle. `outpost-audience`, `elentiya-kitchen`, `mistward-siege`. [H2, H4, H5] (C) |
 | `wendlyn-barrows` · 4/13 | Burial field beyond the outpost’s wards | The grassy mounds have iron doors. `barrow-encounter`. [H3] (C) |
-| `ferian-gap` · 1, map, 4/9 rendezvous ordered | Mountain pass, Erilea | The Omega at the end of the Ruhnn Mountains and the Northern Fang at the end of the White Fangs face one another across the pass. `clans-assemble`, `first-wyvern-flight`. [T7, H2, H3] (C) |
+| `ferian-gap` · 1, map, 4/9 rendezvous ordered | Mountain pass, Erilea | The Omega at the end of the Ruhnn Mountains and the Northern Fang at the end of the White Fangs face one another across the pass. `clans-assemble`, `first-wyvern-flight`, `abraxos-crossing`, `gap-war-games`. [T7, H2, H3, H5, H6] (C) |
 | `omega` · 1, map, 4/12 occupied | Mountain at the Ferian Gap | The witches lodge in the carved halls of this peak. `clans-assemble`. [T7, H2] (C) |
 | `northern-fang` · 1, map, 4/12 facilities | Opposite peak, Ferian Gap | The king’s men house the wyverns here. The creatures can be heard from the Omega. `clans-assemble`, `first-wyvern-flight`. [T7, H2, H3] (C) |
+| `noll` · 1, map, 4/36 tower reported | Outpost at the end of the Deserted Peninsula | A former soldier who served here describes its tower. His account is heard in Rifthold. `tower-testimony`. [T7, H5] (C) |
+| `amaroth` · 1, map, 4/36 tower reported | Outpost north of Noll | The veteran reports contact between the two western towers. The investigators connect them with the one in Rifthold. `tower-testimony`. [T7, H5] (C) |
+| `frozen-cave` · 4/34 | Cavern on the Mistward training route | Rowan sets a test on a frozen lake inside. `cave-recovery`. [H4] (C) |
+| `doranelle` · 4/2 objective, 4/59 audience | Fae city, beyond the mountains from Mistward | Maeve’s seat is the destination after the battle. Her early outpost audience and later audience here are separate visits. `doranelle-oath`. [H1, H2, H6] (C) |
 
 ## 4. Events
 
@@ -173,6 +177,20 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 | `first-wyvern-flight` · 4/16 | At the Gap, Manon and the Thirteen make their training flight. This precedes selection of their personal mounts. [H3] (C) |
 | `aedion-ring` · 4/18–19 | Rifthold rebel meeting. After following Aedion, Chaol learns that the general wears a replica and hears from Ren and Murtaugh’s circle. His early assessment of the ring must stay in the earlier layer. [H1, H3] (C) |
 | `training-fire` · 4/20–21 | Wendlyn forest. Celaena shifts during training, releases fire, and Rowan contains it. She leaves the outpost. [H3] (C) |
+| `forest-ambush` · 4/22 | Forest outside Mistward. The encounter with the skinwalkers follows Celaena’s departure from the outpost. [H4] (C) |
+| `abraxos-chosen` · 4/23 | Wyvern pits at the Gap. Manon chooses the scarred bait wyvern Abraxos. Her training flight in chapter 16 predates this choice. [H3, H4] (C) |
+| `dorian-overhears` · 4/24 | Elena’s tomb. Dorian overhears Chaol and Aedion discussing the lost queen. Chaol made the identification at 2/56. [C9, H4] (C) |
+| `three-origin-theory`, `tower-testimony` · 4/26, 30, 36, 56 | Rifthold. Aedion and Chaol compare accounts. Murtaugh proposes multiple points of origin. The veteran’s account fills in Noll and Amaroth, which form a triangle with the capital. The later experiment tests the proposed mechanism on a small scale. [H4–H6] (C) |
+| `cave-recovery` · 4/34–35 | Frozen cavern. Celaena’s test becomes a rescue of Luca. She recovers a ruby-hilted sword and a ring. Gate the sword’s name and its owner’s history to the later evidence. [H4–H6] (C) |
+| `abraxos-crossing` · 4/32, 37–38, 44 | Ferian Gap and Ruhnn Mountains. Manon and Abraxos fly together before he can make the formal Crossing. The search for spidersilk to mend his wings precedes their success at the Gap. [A3, H4, H5] (C) |
+| `beltane-fires` · 4/41–43 | Mistward. The Beltane fires test Celaena’s control of her power. Rowan subsequently explains the sharing of power between carranam. [H5] (C) |
+| `mine-massacres` · 4/48–49 | Calaculla and Endovier. News reaches Mistward and Rifthold after the uprising. Record the two camps as the sites of the killings and the two cities or settlements as places where people hear about them. [H5] (C) |
+| `mistward-siege` · 4/46–55 | The outpost and its approaches. Narrok’s force threatens the defenders. The Valg princes name Goldryn. Aelin relives childhood events in Terrasen, then draws on Rowan’s power during the defence. The memories belong to an earlier time than the siege. [H5] (C) |
+| `orynth-amulet` · 4/54, 57 | Memories of Terrasen and their later interpretation. Aelin links her family’s lost amulet to a Wyrdkey and to Arobynn. Keep it distinct from the Eye of Elena left with Chaol. [C9, H5, H6] (C) |
+| `doranelle-oath` · 4/59–60 | Doranelle. Aelin disputes Maeve’s story of Brannon and Athril. She bargains with Athril’s ring for Rowan’s release. Rowan then makes a new oath to Aelin. [H6] (C) |
+| `gap-war-games` · 4/61–62 | Ferian Gap. Manon rescues Petrah during the competition. The Blackbeaks win and Manon receives command. Her earlier appointment within the Blackbeak clan had narrower scope. [H3, H6] (C) |
+| `court-arrests` · 4/63–65 | Rifthold castle. The king detains Aedion and orders Sorscha killed. Dorian helps Chaol escape and is collared. [H6] (C) |
+| `morath-summons`, `return-sailing` · 4/66, 68 | Separate endings. The witches receive orders for Morath. Across the sea, Aelin boards a ship in Wendlyn and sails for Adarlan. Neither the order nor the sailing establishes arrival at its destination. [H6] (C) |
 
 ## 5. Journeys
 
@@ -216,6 +234,8 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 
 **`ironteeth-summons` · 4/4, 9, 12.** Manon leaves Fenharrow, meets her grandmother in Adarlan and joins the gathering at the Ferian Gap. Treat these chapters as a separate path from the Wendlyn voyage. [H1, H2] (C)
 
+**`outpost-to-doranelle` · 4/57–60, 68.** After the battle, Aelin and Rowan travel to Doranelle. Later they trek for two weeks to the nearest Wendlyn port. Aelin boards the ship. Rowan flies out after it and turns back. This port is unnamed in the farewell scene. [H6] (C)
+
 ## 6. Codex
 
 - **`celaena` · 1/1.** Imprisoned assassin. She has spent a year at Endovier when Chaol arrives. [T1] (C)
@@ -252,6 +272,9 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 
 - **`rowan-whitethorn` · 4/2 encounter.** Fae warrior in Maeve’s service. The relationship with Celaena develops after the Varese summons. [H1, H2] (C)
 - **`manon-blackbeak` and `thirteen` · 4/4 and 4/9.** Manon is a Blackbeak heir and leads a coven of thirteen. The Blackbeak, Blueblood and Yellowlegs clans are separate groups. [H1, H2] (C)
+
+- **`goldryn` · 4/35 retrieval, 4/52 naming, 4/60 account.** Athril’s sword is different from Gavin’s Damaris. Brannon’s role in concealing it does not make the two swords interchangeable. [T11, H4–H6] (C)
+- **`abraxos` · 4/23 personal choice.** Manon’s mount. Gate his selection, first flight with her, successful Crossing, and the War Games separately. [H4–H6] (C)
 
 ## 7. Open questions
 
