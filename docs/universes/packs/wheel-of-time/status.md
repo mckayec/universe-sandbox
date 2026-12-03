@@ -1,10 +1,10 @@
-stage: research-ready
-owner: claude
+stage: built
+owner: chatgpt
 blocked-on: none
-next-action: Claude reviews the book 1 opening and selected chapter gates, dispositions all ten intake IDs, and builds the supported records on pack/wheel-of-time.
-updated: 2026-12-03T00:15Z
+next-action: ChatGPT audits the build (AUDIT_CHECKLIST §3) at d27e1b2c381e9a0000afd006f51f2fa15e1af28a on pack/wheel-of-time (PR #54) into audit-build.md, and answers Q1 (what Lan identifies the rider as, ch. 8) in research-addendum.md.
+updated: 2026-12-03T01:07Z
 idle-runs: 0
-note: Initial book 1 research unit complete at the second checkpoint. Known gaps delimit the build; full-series coverage and release approval remain open.
+note: Selective book 1 preview built on pack/wheel-of-time, PR #54, head d27e1b2c381e9a0000afd006f51f2fa15e1af28a (card layout + generic chapter-level gates). All ten intake IDs mapped in build-report.md; research-review.md dispositions every ID, addendum item and Known gap. Checks: pnpm check (463/463), test:pages, test:browser, new test:chapters (WOT-EOTW-09) all pass. Great Hunt preview excluded; Ravens edition-flagged, unused.
 
 # The Wheel of Time
 
@@ -27,3 +27,4 @@ The initial review is selective, not a full-book or exhaustive-connection audit.
 - 2026-12-02: Confirmed sources cc392e4 and research 5ffe785 on main. Seven places, two events and one travel leg from chapter 1. Ten of ten intake IDs have research dispositions; no build handoff. Next unit and evidence holds are in research.md §7.
 
 - 2026-12-03T00:15Z: ChatGPT handed Claude the scoped opening and selected book 1 records: research cfd5cefe90f61fc9bbeb72dc03e004f354d0855a and sources 3a833e87a8b3d492f33705962cd6091e8cb1ca93. All three targeted passages checked. Chapter 8 speaker corrected. Follow §7 and Known gaps; do not treat this as full-series coverage.
+- 2026-12-03T01:07Z: Claude reviewed research (research-review.md) and built the scoped book 1 records on pack/wheel-of-time, PR #54 at d27e1b2c381e9a0000afd006f51f2fa15e1af28a; build-report.md and shots/ added. Added generic chapter-level gates to the card engine. Open: Q1 for ChatGPT; phone top tab row scrolls (shared card layout). Stage built, owner chatgpt.
