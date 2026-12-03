@@ -1,6 +1,17 @@
 # Middle-earth parallel research audit
 
-Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** Passage checks cover 52/52 journey rows and the opening Hobbit tables of 21/21 events and 8/8 codex rows. The addendum contains 40 numbered findings through ME-SA-40. The map, edition and Dale corrections are in `bb71aa82f86514451a30e0b367da5b4ddec083e2`. Contextual verification continues.
+**Self-audit in progress.** Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` and source register revision `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. The [research addendum](research-addendum.md) contains 43 numbered findings. Claude retains ownership at `research-ready`.
+
+### Current checkpoint · 2026-12-03 UTC
+
+| Table or check | Passage checks completed |
+|---|---|
+| Journey rows across all five works | 52/52 |
+| Opening field-guide tables, *The Hobbit* through *The Return of the King* | 85/85 event rows, 53/53 place rows and 20/20 codex rows including updates |
+| *Silmarillion* chapter and section inventory | 8/28 checked in sequence through Q6. Q14 geography and other individual passages have also been checked for specific findings. |
+| Chronology and maps | 10/10 dated event groups, 7/7 cross-party chronology rows, 6/6 appendix descriptions and 4/4 regional scale notes |
+
+**Resume at 5/Q7, `jewels-made`.** Check chapter-inventory rows 9–28 against the selected scene, place and first safe reader gate. Follow with the supplemental histories, remaining place and codex tables, names, and edition/adaptation checks. Reconcile the new findings against Claude’s independent review when available. The first-edition chapter 5 wording still needs a legible 1937 printed page. Keep it unverified until one is inspected. These table counts overlap in subject, and the supplemental records have separate denominators. A whole-pack verdict remains open. Earlier checkpoints below record the order of work.
 
 ## Findings
 
@@ -217,3 +228,23 @@ Checked **19/19 core event rows**, **9/9 field-guide sites** and **4/4 volume 4 
 | VI.5–9 · `crown`, `partings`, `back-at-bree`, `bywater`, `havens` | The newly crowned king enters the city after the ceremony. The White Tree account contains a chronology issue and differs from the published *Silmarillion* on Galathilion. Éomer announces the betrothal after Théoden’s funeral. Butterbur receives the returning party. Gandalf turns aside before the hobbits deal with the Shire. Bywater precedes Bag End. At the Havens the friends who remain ashore return by different roads after the shared ride. ME-SA-36, 38–39. |
 
 **Place and codex checks.** Minas Tirith, the Paths, Erech, Pelargir, the Pelennor, the Houses, Orodruin, Cormallen and the Grey Havens all have distinct anchors. The four codex rows separate the Dead’s summons and release, Merry’s blade, Sam’s use of the phial and the sequence of Ring-bearers. The [addendum](research-addendum.md) gives the targeted changes. Museum or atlas imagery does not establish a textual date. In particular, keep June 25 as the Appendix B date only.
+
+## Regional scale · four paragraph checks
+
+* **Shire.** The Prologue supplies two different spans: 40 leagues eastward from the Far Downs to the Brandywine Bridge and 50 between the northern moors and southern marshes. The later addition of the Westmarch has its own date in the Shire annals. Keep each measurement attached to its endpoints.
+* **Wilderland.** The printed map conventions belong to individual maps. Beorn’s chapter 7 instructions and the visible distinction between the Forest Gate and the Old Forest Road support the northern forest entrance. Chapters 9–10 give the barrel journey its own watercourse. See ME-SA-41.
+* **Gondor and Mordor.** In V.1 Beregond describes ruins on both banks of the Anduin at Osgiliath. The Harlond is the landing under the Pelennor’s outer defences, and V.6 and V.9 supply the northbound fleet’s arrival and its earlier southern voyage. IV.3 places Frodo and Sam outside the Black Gate when they abandon that approach.
+* **Beleriand.** Q14 gives a maximum width for East Beleriand and locates the falls east of the gorge of Nargothrond. It also describes the underground reach between the falls and the Gates of Sirion. See ME-SA-42. Neither measurement provides a common coordinate system for later coasts.
+
+Sources: [The Lord of the Rings](https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf), Prologue, IV.3, V.1, V.6, V.9 and Appendix B; [Wilderland map](https://tolkiengateway.net/wiki/File:J.R.R._Tolkien_-_Map_of_Wilderland.jpg); [The Silmarillion](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/), Q14. Map and textual evidence for ME-SA-41–42 was saved in `58bdef2b6fdd6e3ad51dfef9442968374b7050ae`.
+
+## Silmarillion · first eight of 28 chapter-inventory records
+
+| Rows | Passage and gate check |
+|---|---|
+| AL and VQ · `music`, `powers-account` | The vision is followed by Ilúvatar giving the world existence. VQ distinguishes the Valar and Maiar and gives Melian as a named example of a Maia. Both selectors work as reference records without a map pin. |
+| Q1–2 · `lamps-fall`, `fathers-of-dwarves` | The overthrow of the Lamps precedes the dwelling in Valinor and the Trees. The Q2 account places Aulë’s work under mountains in Middle-earth, then follows Yavanna’s concern for living things. A regional link avoids inventing an identified workshop. ME-SA-43 supplies the named Valmar locations for Q1. |
+| Q3–4 · `elves-awaken`, `elwe-melian` | Awakening by the water precedes Oromë’s encounter with the Elves. Q3 also contains Melkor’s unsuccessful petition after his capture. In Q4 Elwë leaves his people and meets Melian in a glade in Nan Elmoth. |
+| Q5–6 · `teleri-haven`, `melkor-released` | Q5 places the Telerin harbour at Alqualondë north of the Calacirya and distinguishes it from Tirion. Q6 introduces the division in Finwë’s family and locates Melkor’s later petition at Valmar’s gates. His confinement within the city continues after the pardon. ME-SA-43 separates the earlier sentence and the later conditions of release. |
+
+Primary: [The Silmarillion](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/), Ainulindalë, Valaquenta and “Of the Beginning of Days” through “Of Fëanor and the Unchaining of Melkor”. Cross-checks for the named places are in the [addendum](research-addendum.md). The next inventory row is Q7.
