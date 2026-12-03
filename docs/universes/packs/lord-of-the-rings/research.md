@@ -69,6 +69,7 @@ Each place first enters this research as a record in volume 2 except Moria. The 
 | moria | 1 | Mines of Moria · mines mentioned by Elrond in *The Hobbit*. Gate the Fellowship’s entry and discoveries separately. [S3, F16, F17] (C) | Mention 1/3. Visit 2/II.4–5 · tomb, bridge |
 | golden-wood | 2 | Lothlórien · woodland refuge. The diminished company enters with Aragorn leading. [F18, F19] (C) | Visit II.6 · wood, mirror |
 | parth-galen | 2 | Parth Galen · landing beside the lake above Rauros. The boats come ashore here before the companions separate. [F21, F22] (C) | II.9–10 · landing, crossing |
+| east-bank | 2 | East bank of the Anduin opposite the final camp · landing. Frodo and Sam pull their boat ashore. Their onward route belongs to the next volume. [F22] (C) | II.10 · crossing |
 
 ## 4. Events
 
@@ -149,7 +150,7 @@ Rows follow narrative sequence. Reports delivered at the Council stay separate f
 | east-road · hobbits and Strider | I.11–II.1 · prancing-pony → weathertop → bruinen-ford → rivendell | Stated sequence. Glorfindel provides the horse, Frodo crosses on it, and the next chapter finds him in the house. [F11–F13] (C) |
 | nine-walkers · Fellowship | II.3–5 · rivendell → caradhras → moria | Stated. Show a retreat from the pass and a different way under the mountains. [F15–F17] (C) |
 | nine-walkers · surviving eight | II.6–9 · moria → golden-wood → parth-galen | Stated. Change from walking to river travel after Lórien. [F18–F21] (C) |
-| eastern-bank · Frodo and Sam | II.10 · parth-galen → eastern bank of the Anduin | Stated, by boat. End this volume on the east bank without drawing the other travellers’ later paths. [F22] (C) |
+| eastern-bank · Frodo and Sam | II.10 · parth-galen → east-bank | Stated, by boat. End this volume on the east bank without drawing the other travellers’ later paths. [F22] (C) |
 
 ## 6. Codex
 
@@ -179,7 +180,7 @@ Rows follow narrative sequence. Reports delivered at the Council stay separate f
 1. Next unit: *The Two Towers*, Book III chapters 1–3, then Book IV opening. Separate the hunters’ trail, the captives’ route and Frodo and Sam’s eastward route. Verify the death, pursuit and escape chapter by chapter before linking identities or using dates from the appendices.
 2. Continue the remaining LOTR volumes and the published *Silmarillion* as separate layers. Audit names against reader progress, particularly object identities and place names that enter earlier through a map, account or song. The first-edition Hobbit chapter 5 is a separate textual witness. The secondary comparison is open, but a first-edition primary passage has not been verified. [S9] (C)
 3. Keep exact dates, route lengths, map geometry and evolving place names out until a primary locator establishes each. Rights attribution and the suitability of the eventual public presentation remain open. See the Estate’s stated policy in S7. Nothing here establishes publication clearance.
-4. **Checkpoint only.** The Hobbit inventory comprises 18 places, 20 events, three journeys (11 segments) and eight codex entries. The Fellowship volume adds 13 place records (including Moria’s volume 1 mention), 22 events, six route segments, four new codex entries and one update to the existing ring record. Selected chapter evidence exists for 19/19 Hobbit chapters and 22/22 Fellowship chapters, plus the Prologue. Three publication volumes and the appendix chronology remain pending.
+4. **Checkpoint only.** The Hobbit inventory comprises 18 places, 20 events, three journeys (11 segments) and eight codex entries. The Fellowship volume adds 14 place records (including Moria’s volume 1 mention), 22 events, six route segments, four new codex entries and one update to the existing ring record. Selected chapter evidence exists for 19/19 Hobbit chapters and 22/22 Fellowship chapters, plus the Prologue. Three publication volumes and the appendix chronology remain pending.
 
 ## 8. Track A additions
 
