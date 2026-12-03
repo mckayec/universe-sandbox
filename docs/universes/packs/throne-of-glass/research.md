@@ -8,7 +8,7 @@
 | 2 | Crown of Midnight (2013) | First pass through 56/56 chapters, including Calaculla, the Rifthold investigations and the Wendlyn departure. Reciprocal scene links are indexed. Major-scene and gate review remains pending. |
 | 3 | The Assassin’s Blade (2014 collection) | First pass through 5/5 novellas, including the prologue and two closing sections of Empire. Prequel events retain gate 3. |
 | 4 | Heir of Fire (2014) | First pass through 68/68 chapters. Includes the three tower sites, the War Games, Doranelle and the return sailing. Reconciliation with later volumes pending. |
-| 5 | Queen of Shadows (2015) | Pending |
+| 5 | Queen of Shadows (2015) | Chapters 1–10 of 89. Rifthold and Morath viewpoints started. |
 | 6 | Empire of Storms (2016) | Pending |
 | 7 | Tower of Dawn (2017) | Pending |
 | 8 | Kingdom of Ash (2018) | Pending |
@@ -36,9 +36,9 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 |---|---|---|---|
 | `endovier` · 1, map and chapter 1 | Penal mining complex | Prisoners work rock salt. Officials occupy a separate building within the establishment. `wall-account`, `prison-escort`, `offer`. The sequel revisits the wall incident in `anniversary-memory`. [T1, T2, T3, C4] (C) | `wall-account`, `prison-escort`, `mine-massacres` |
 | `endovier-audience` · 1/1 | Audience room, Endovier | Chaol escorts Celaena here after work. The prince receives her here. `prison-escort`, `offer`. [T1, T3] (C) | `prison-escort`, `offer` |
-| `rifthold` · 1/1 | Capital, Adarlan | Celaena names the city while still in Endovier. It becomes the planned destination at the end of chapter 3. The party enters the city in chapter 7. [T1, T3] (C) | `arrive-rifthold`, `grave-inquiry`, `endovier-sentence`, `aedion-ring`, `three-origin-theory`, `tower-testimony` |
+| `rifthold` · 1/1 | Capital, Adarlan | Celaena names the city while still in Endovier. It becomes the planned destination at the end of chapter 3. The party enters the city in chapter 7. [T1, T3] (C) | `arrive-rifthold`, `grave-inquiry`, `endovier-sentence`, `aedion-ring`, `three-origin-theory`, `tower-testimony`, `sewer-reunion` |
 | `oakwald` · 1, map and chapter 4 journey | Forest around Endovier | The party rides into the forest and stops in a clearing. `forest-halt`. [T4] (C) | `forest-halt`, `stag-on-road` |
-| `rifthold-castle` · 1/3 mention, 1/6 sight, 1/7 arrival | Palace complex, Rifthold | Celaena sees the towers from outside the city. Her accommodation is in the stone wing. `arrive-rifthold`, `contest-briefing`. [T3–T5] (C) | `arrive-rifthold`, `contest-briefing`, `training-opens`, `eyllwe-greeting`, `case-remains-open`, `wall-test`, `xavier-report`, `verin-inquiry`, `pelor-test`, `eye-identified`, `yulemas-ball`, `nox-leaves`, `nehemia-explains`, `champion-contract`, `rena-sings`, `camp-debate`, `carnival-witch`, `warehouse-rescue`, `nehemia-found`, `dungeon-aftermath`, `witch-wagon`, `aedion-at-court`, `sorscha-heals`, `court-arrests` |
+| `rifthold-castle` · 1/3 mention, 1/6 sight, 1/7 arrival | Palace complex, Rifthold | Celaena sees the towers from outside the city. Her accommodation is in the stone wing. `arrive-rifthold`, `contest-briefing`. [T3–T5] (C) | `arrive-rifthold`, `contest-briefing`, `training-opens`, `eyllwe-greeting`, `case-remains-open`, `wall-test`, `xavier-report`, `verin-inquiry`, `pelor-test`, `eye-identified`, `yulemas-ball`, `nox-leaves`, `nehemia-explains`, `champion-contract`, `rena-sings`, `camp-debate`, `carnival-witch`, `warehouse-rescue`, `nehemia-found`, `dungeon-aftermath`, `witch-wagon`, `aedion-at-court`, `sorscha-heals`, `court-arrests`, `captivity-within` |
 | `clock-garden` · 1/8 | Castle garden | A black clock tower stands here. Celaena notices a marking on a paving tile. `garden-mark`. [T5] (C) | `garden-mark`, `name-wyrdmark`, `catacombs-to-tower` |
 | `castle-library` · 1/8 | Library, palace complex | Chaol takes Celaena here on her tour. He reports a legend about another library below. The visit establishes only the accessible library. `library-visit`, `gate-theories`, `library-threshold`, `lower-library-descent`, `dorian-genealogy`. [T5, T11, C2–C4] (C) | `library-visit`, `gate-theories`, `library-threshold`, `lower-library-descent`, `dorian-genealogy`, `mourning-song` |
 | `training-hall` · 1/11 | Palace training space | Candidates train here with weapons and instructors. `training-opens`. [T6] (C) | `training-opens`, `first-death-report`, `archery-test`, `sven-falls`, `princess-trains`, `verin-test` |
@@ -57,7 +57,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `lower-library` · 1/8 legend, 2/14 entered | Below `castle-library` | A concealed door and carved stairs lead to shelving, then to a locked iron door. `lower-library-descent`, `catacombs-to-tower`. [T5, C3, C7] (C) | `lower-library-descent`, `catacombs-to-tower` |
 | `apothecary-roof` · 2/22 | Rooftop greenhouse, Rifthold | The greenhouse overlooks the Avery. Its garden setting for one evening was arranged by Celaena. `birthday-dinner`. [C4] (C) | `birthday-dinner` |
 | `rebel-warehouse` · 2/27 captivity, 2/28 identified | Warehouse, Rifthold | Chaol is held here. The nearby roof provides a view into the building. `warehouse-rescue`. [C5] (C) | `warehouse-rescue` |
-| `the-vaults` · 2/35 scene | Underground establishment, Rifthold | Celaena asks the barkeep where to find Grave. She finds him elsewhere. `grave-inquiry`. [C6] (C) | `grave-inquiry` |
+| `the-vaults` · 2/35 scene | Underground establishment, Rifthold | Celaena asks the barkeep where to find Grave. She finds him elsewhere. `grave-inquiry`. [C6] (C) | `grave-inquiry`, `vaults-return` |
 | `mausoleum-graves` · 2/37 scene | Burial ground behind Rifthold’s royal mausoleum | Nehemia’s temporary grave is outside the building. Keep this surface cemetery and Elena’s underground tomb separate. `mourning-song`, `oath-at-grave`. [C6, C9] (C) | `mourning-song`, `oath-at-grave` |
 | `portal-hall` · 2/46 identified | Passage one level above Elena’s tomb | The hall offers Celaena room for a different working. `nehemia-farewell`, `archer-admission`, `otherworld-return`. [C7, C8] (C) | `nehemia-farewell`, `archer-admission`, `otherworld-return` |
 | `wendlyn` · 1, map points east | Land across the sea | At 2/53 its coastal reefs figure in the king’s proposed campaign. `wendlyn-orders`, `wendlyn-departure`, `wendlyn-landfall`. [T7, C9, H1] (C) | `orynth-amulet`, `return-sailing` |
@@ -73,7 +73,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `assassins-keep` · 1, recalled during the contest | Guild headquarters, Rifthold | Arobynn trains his assassins here. Gate 3 adds the council, Celaena’s break with him and the return after Sam’s disappearance. `rolfe-commission`, `guild-debts`, `sam-at-keep`. [T8, A1, A4, A5] (C) | `rolfe-commission`, `guild-debts`, `sam-at-keep` |
 | `bardingale-house` · 3, Underworld ch. 5 | Riverfront house, Rifthold | Leighfer hosts the Harvest Moon party. `harvest-moon-party`. [A4] (C) | `harvest-moon-party` |
 | `doneval-house` · 3, Underworld ch. 4 | Rented residence, Rifthold | Doneval stays here during the delegation’s visit. The sewer and cellar provide access to the house. `doneval-papers`. [A4] (C) | `doneval-papers` |
-| `rifthold-flat` · 3, Underworld and Empire | Private residence, Rifthold | Celaena’s home outside the Keep becomes a shared home with Sam. This is where Arobynn brings the news about Sam. `departure-plans`, `sam-at-keep`. Gate 4 adds meetings of Aedion and Chaol at the flat in `three-origin-theory`. [A4, A5, H4] (C) | `departure-plans`, `sam-at-keep`, `three-origin-theory` |
+| `rifthold-flat` · 3, Underworld and Empire | Private residence, Rifthold | Celaena’s home outside the Keep becomes a shared home with Sam. This is where Arobynn brings the news about Sam. `departure-plans`, `sam-at-keep`. Gate 4 adds meetings of Aedion and Chaol at the flat in `three-origin-theory`. [A4, A5, H4] (C) | `departure-plans`, `sam-at-keep`, `three-origin-theory`, `offer-to-arobynn`, `lysandra-visits` |
 | `jayne-house` · 3, Empire | Rifthold residence | Celaena goes here seeking retribution and is captured. `jayne-trap`. [A5] (C) | `jayne-trap` |
 | `wendlyn-port` · 4/1 recollection | Unnamed landing port, Wendlyn | Refugees arrive through the coastal reef. The chapter describes the port as the kingdom’s largest. `wendlyn-landfall`. [H1] (C) | `wendlyn-landfall` |
 | `varese` · 4/1 | Capital, Wendlyn foothills | The palace, markets and surrounding streets lie inland. `rowan-summons`. [H1] (C) | `wendlyn-landfall`, `rowan-summons` |
@@ -87,7 +87,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `frozen-cave` · 4/34 | Cavern on the Mistward training route | Rowan sets a test on a frozen lake inside. `cave-recovery`. [H4] (C) | `cave-recovery` |
 | `doranelle` · 4/2 objective, 4/59 audience | Fae city, beyond the mountains from Mistward | Maeve’s seat is the destination after the battle. Her early outpost audience and later audience here are separate visits. `doranelle-oath`. [H1, H2, H6] (C) | `doranelle-oath` |
 | `rifthold-docks` · 2/24 scene, before the Wendlyn departure | Docks, Rifthold | A midnight sailing carries away the men under surveillance. Later a ship carries Celaena to Wendlyn. [C4, C9] (C) | `docks-departure`, `wendlyn-departure` |
-| `rifthold-dungeon` · 1, aftermath of the final, 2/8 visit | Cells beneath Rifthold castle | Kaltain is detained after the competition. The second volume returns here during the investigation. [T14, C2, C6, C7] (C) | `kaltain-visited`, `dungeon-aftermath`, `morath-report` |
+| `rifthold-dungeon` · 1, aftermath of the final, 2/8 visit | Cells beneath Rifthold castle | Kaltain is detained after the competition. The second volume returns here during the investigation. [T14, C2, C6, C7] (C) | `kaltain-visited`, `dungeon-aftermath`, `morath-report`, `aedion-in-custody` |
 | `stone-suite` · 1/7 | Celaena’s rooms, stone castle at Rifthold | Philippa receives Celaena here on arrival. The hidden connection behind the tapestry unlocks at 1/24. [T4, T10] (C) | `arrive-rifthold`, `pianoforte`, `samhuinn-exploration`, `eyllwe-news`, `eye-identified`, `ridderak-pursuit`, `nirall-report`, `erilea-map-reading`, `dungeon-aftermath`, `terrasen-chronicle` |
 | `rifthold-council` · 2/2 scene | Council chamber, Rifthold castle | The king receives Celaena’s report here. The room also serves the council. [C1] (C) | `nirall-report`, `camp-debate`, `grave-inquiry`, `wendlyn-orders` |
 | `rifthold-sewer` · 2/2 scene | Sewer below the castle, Rifthold | Water flows toward the Avery. Later visits serve different investigations. [C1, C6, C9] (C) | `carlin-recalled`, `archer-dies` |
@@ -96,6 +96,8 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `white-pig` · 3, Healer ch. 1 | Inn, Innish | Yrene works at this inn before receiving the means to leave. [A2] (C) | `white-pig-meeting`, `healer-gift` |
 | `wendlyn-forest` · 4/5 journey | Woodland on the route to and around the outpost | Rowan and Celaena travel and train outside the settlement. Their exact paths are unspecified. [H2–H4] (C) | `training-fire`, `forest-ambush` |
 | `rifthold-foothills` · 2/21 scene | Wooded foothills above Rifthold | Celaena spends the anniversary away from the capital. Her memories take her back to the mines. [C4] (C) | `anniversary-memory` |
+| `morath` · 1, front map, 2/45 reported destination | Stronghold, Adarlan | Perrington’s keep. The guard reports Kaltain’s removal there in book 2. Book 4 orders the witches there. At 5/8 the Thirteen are already stationed there. [T7, C7, H6, Q2] (C) | `thirteen-at-morath` |
+| `rifthold-city-sewers` · 3, Underworld, and 5/5–6 | Tunnels below Rifthold’s streets | The city network runs beneath occupied buildings. Its continuity with every tunnel beneath the castle has not been established. [A4, Q1, Q2] (C) | `sewer-reunion` |
 
 ## 4. Events
 
@@ -218,6 +220,13 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `court-arrests` · 4/63–65 | `rifthold-castle` | Rifthold castle. The king detains Aedion and orders Sorscha killed. Dorian helps Chaol escape and is collared. [H6] (C) |
 | `morath-summons` · 4/66 | `ferian-gap` | The witches receive orders to report to Morath. The order supplies their destination. [H6] (C) |
 | `return-sailing` · 4/68 | `wendlyn` | Aelin sails from a Wendlyn port, accompanied for a short distance by Rowan in hawk form. He turns back after the reef. Arrival in Adarlan follows in a later volume. [H6] (C) |
+| `captivity-within` · 5/1 | `rifthold-castle` | The opening returns to Dorian’s experience of the black collar, which he received in the preceding volume. The narration presents an internal darkness. It supplies no room coordinates. [H6, Q1] (C) |
+| `vaults-return` · 5/2–3 | `the-vaults` | Back in Rifthold, Aelin sees Chaol in the Vaults and speaks to Arobynn. Her account of the return voyage places the loss of her magic offshore, at a boundary she could not see. [H6, Q1] (C) |
+| `aedion-in-custody` · 5/3–4, 10 | `rifthold-dungeon` | Arobynn reports Aedion’s detention. The next chapter enters Aedion’s cell. The collared Dorian visits later. The proposed execution remains a future event at these gates. [Q1, Q2] (C) |
+| `sewer-reunion` · 5/5–7 | `rifthold-city-sewers`, `rifthold` | Aelin loses her pursuers underground, meets Nesryn Faliq, and talks with Chaol about Dorian, Aedion and the disappearance of magic. Her memory of Sam’s earlier rescue is linked to the prequel. [A4, Q1, Q2] (C) |
+| `offer-to-arobynn` · 5/7 | `rifthold-flat` | Back at her old apartment, Aelin answers Arobynn’s proposed exchange involving Aedion. The written offer precedes any rescue. [Q2] (C) |
+| `thirteen-at-morath` · 5/8 | `morath` | The witches have been at Perrington’s mountain stronghold for weeks. Manon sees Kaltain there. The chapter confirms the destination of the book 4 orders. [C7, H6, Q2] (C) |
+| `lysandra-visits` · 5/9 | `rifthold-flat` | Lysandra and Evangeline visit Aelin’s home. Lysandra brings information from Arobynn and an account of Wesley’s intentions. Attribute that account to her. [A4, A5, Q2] (C) |
 
 ## 5. Journeys
 
@@ -263,6 +272,8 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 **`outpost-to-doranelle` · 4/57–60, 68.** After the battle, Aelin and Rowan travel to Doranelle. Later they trek for two weeks to the nearest Wendlyn port. Aelin boards the ship. Rowan flies out after it and turns back. This port is unnamed in the farewell scene. [H6] (C)
 
+**`return-to-rifthold` · 4/68, 5/2.** Aelin boards on the Wendlyn coast. In book 5 she recalls losing access to magic while approaching Adarlan. The opening city scene puts her in the Vaults. Leave both the offshore boundary and the intervening streets unplotted. [H6, Q1] (C)
+
 ## 6. Codex
 
 - **`celaena` · 1/1.** Imprisoned assassin. She has spent a year at Endovier when Chaol arrives. [T1] (C)
@@ -303,9 +314,11 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 - **`goldryn` · 4/35 retrieval, 4/52 naming, 4/60 account.** Athril’s sword is different from Gavin’s Damaris. Brannon’s role in concealing it does not make the two swords interchangeable. [T11, H4–H6] (C)
 - **`abraxos` · 4/23 personal choice.** Manon’s mount. Gate his selection, first flight with her, successful Crossing, and the War Games separately. [H4–H6] (C)
 
+- **`nesryn-faliq` · 5/2 sighting, 5/6 identification.** City guard and rebel. Aelin initially sees Chaol with a companion at the Vaults and identifies her later during the city pursuit. [Q1, Q2] (C)
+
 ## 7. Open questions
 
-Next unit: Queen of Shadows, chapter 1. Locate the Rifthold return and follow Aelin, Aedion, Dorian and Manon without presuming when travel to Morath ends. Four of eight books have a first pass. Revisit minor scenes, earliest name appearances in dialogue and front matter, and character-specific knowledge before build. A place’s event links must inherit the event’s reader gate. Cross-series links remain pending passage-level evidence and separate reader settings on both sides.
+Next unit: Queen of Shadows, chapter 11. Follow the preparations for Aedion’s rescue and record the actual location and outcome only when reached. Four of eight books have a first pass, and the fifth is in progress. Revisit minor scenes, earliest name appearances in dialogue and front matter, and character-specific knowledge before build. A place’s event links must inherit the event’s reader gate. Cross-series links remain pending passage-level evidence and separate reader settings on both sides.
 
 **Screen differences.** Unresearched. This inventory uses the books.
 
