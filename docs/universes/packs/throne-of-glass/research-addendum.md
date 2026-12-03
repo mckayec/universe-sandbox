@@ -38,6 +38,8 @@ On the 2023 eastern map leaf, the Avery approaches Rifthold, the Lanis runs besi
 
 ## 4. Events
 
+**F06 · `pits-encounter`, gate 5.** At the Rifthold Pits the commander threatens Aelin with removal to Morath. The connection to prisoners who have disappeared is Chaol’s realization as he listens. Keep both disclosures at the Pits. [Maas, *Queen of Shadows*, ch. 24, viewer pp. 175–176](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=175)
+
 | Audit ID | Event, gate and place | Evidence for implementation |
 |---|---|---|
 | A04 | `marriage-recalled`, 6/74 first disclosure, 6/75 account, `eyllwe-coast` | On the shore Rowan identifies Aelin as his wife. In the following chapter he recalls that a captain officiated before dawn about two days earlier, with Aedion and Lysandra as witnesses. Attach the *disclosure* to the shore. Leave the precise ceremony location unidentified and omit the outcome from earlier voyage labels. Add this event to the coastal place. [E8] (C) [Ch. 74](https://bookrenzo.com/chapter/empire-of-storms-chapter-no-74) · [Ch. 75](https://bookrenzo.com/chapter/empire-of-storms-chapter-no-75) |
