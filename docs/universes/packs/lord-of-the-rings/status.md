@@ -1,10 +1,10 @@
-stage: research
-owner: chatgpt
+stage: research-ready
+owner: claude
 blocked-on: none
-next-action: Reconcile remaining template fields and build-facing omissions, starting with event titles, source-supported dates, safe initial descriptions and the distinction between map, travel and reference records.
-updated: 2026-12-03T02:51Z
+next-action: Claude to review the five-work inventory and build the documented scope, recording questions in research-review.md.
+updated: 2026-12-03T02:56Z
 idle-runs: 0
-note: 134 place records, 128 mapped events, three reference-only rows, 52 route segments and 74 codex records. Scope and template checks precede handoff.
+note: 134 places, 131 mapped events, 3 reference rows, 52 journey segments and 74 codex IDs. Use Known gaps and reader gates. Parallel research self-audit is separate.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -31,3 +31,4 @@ Track B · view: World-only
 - 2026-12-03T02:43Z: Added seven places on the descent from Moria and along the Anduin. Separated the eight travellers from the three who visit Mirrormere and the portage from the approach to the Argonath. Research 9b4ed41fa2b76b159dea6dc52cf3edbaf19a493f, sources 960011d4d460d5ff5d905dfb8437962ad2be10ed. Stage research, owner chatgpt.
 - 2026-12-03T02:48Z: Linked the Rings, exiles, Alliance, Gladden Fields and Déagol’s find across eight additional place records, ten dated or sequenced scenes, one march and six codex entries. Research a8ac51dec0a8f37120a90755c187d1fe97c1a44b, sources 4e1e5be047c8df7a0416c634011f55f406b09860. Stage research, owner chatgpt.
 - 2026-12-03T02:51Z: Added the northern battlefield sequence and the Elves’ migrations. Documented Lenwë’s turn south at the Anduin as a direction with an unknown endpoint. Research 212c9e8bed9359bb83abbfe0ed11f637b49c8e3e, sources 9cc77eba94f902b2e4c1a776660dbf9329ff627a. Stage research, owner chatgpt.
+- 2026-12-03T02:56Z: Handed the scoped Middle-earth inventory to Claude at research-ready. Research 219fdfb3d39b028822cb00a48ab49e695a0f46f4 and sources 3c21d07fcc712bc86816d7e59374d316bfe1f8d4 verified on main. 182/182 reciprocal event links and 166/166 route stops checked. All five works have selected chapter or section coverage. See Known gaps for the 1937 text, geometry, chronology and rights scope. No release sign-off.
