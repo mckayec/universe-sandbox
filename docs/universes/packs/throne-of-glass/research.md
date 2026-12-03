@@ -154,7 +154,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `orynth-river-tunnels` · 8/81–84 | Passages beneath Orynth | Lysandra uses the connection to the Florine River. Store the Orynth route under Terrasen. Rifthold’s river and sewer routes belong to a different city. [K4] (C) | `florine-tunnel-sortie` |
 | `orynth-west-gate` · 8/108 decisive scene | Western gate, Orynth | Gavriel and Aedion meet here during the defense. [K5] (C) | `gavriel-west-gate` |
 | `orynth-south-gate` · 8/109–115 confrontation | Southern gate, Orynth | Aelin faces Maeve and Erawan outside this gate. The confrontation separates when Erawan leaves for the castle. [K5] (C) | `erawan-at-tower`, `maeve-at-gate` |
-| `orynth-high-tower` · 8/112–114 confrontation | Highest tower, Orynth castle | Yrene draws Erawan to its balcony. The fight against Maeve continues at the gate. [K5] (C) | `erawan-at-tower` |
+| `orynth-high-tower` · 8/112–114 confrontation | Highest tower, Orynth castle | Erawan approaches Dorian on the balcony believing him to be Yrene. Once the Wyrdmark holds him, Lysandra brings Yrene to the balcony and Yrene confronts him. The fight against Maeve continues at the gate. [K5] (C) | `erawan-at-tower` |
 
 ## 4. Events
 
