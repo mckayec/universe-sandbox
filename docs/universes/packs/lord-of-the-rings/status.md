@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Complete the Second Age history and sites, including the making of the Rings, founding of the realms in exile, Last Alliance and loss of the One Ring. Then check remaining scope against the template.
-updated: 2026-12-03T02:43Z
+next-action: Check the Great Journey of the Elves, the First Age northern battles and the named regions they require. Finish with a template-field and source review before research handoff.
+updated: 2026-12-03T02:48Z
 idle-runs: 0
-note: 117 places, 110 mapped narrative rows, three reference rows and 47 route segments. River geography, portage and the Amon Hen encounter are linked.
+note: 125 places, 120 mapped scenes, three reference rows, 48 journey segments and 74 codex IDs. First Age coverage and the final research review remain open.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -29,3 +29,4 @@ Track B · view: World-only
 - 2026-12-03T02:39Z: Added Beorn’s hospitality in Hobbit ch. 7 and corrected the locations and disclosure order for the funeral boat, the brooch, Mirrormere, the muster and the fleet. Research a20d6b4506ae79be8796035d7508c083ba562509, sources 18558102b89f2ac0695955c092786510c26636ea. Stage research, owner chatgpt.
 - 2026-12-03T02:40Z: Reconciled all 110 place records against all 108 mapped scenes. Confirmed 137 reciprocal links covering 88 places. Research 9906c3bb0e53524922ca587fb062c912d650319e, sources 18558102b89f2ac0695955c092786510c26636ea. Stage research, owner chatgpt.
 - 2026-12-03T02:43Z: Added seven places on the descent from Moria and along the Anduin. Separated the eight travellers from the three who visit Mirrormere and the portage from the approach to the Argonath. Research 9b4ed41fa2b76b159dea6dc52cf3edbaf19a493f, sources 960011d4d460d5ff5d905dfb8437962ad2be10ed. Stage research, owner chatgpt.
+- 2026-12-03T02:48Z: Linked the Rings, exiles, Alliance, Gladden Fields and Déagol’s find across eight additional place records, ten dated or sequenced scenes, one march and six codex entries. Research a8ac51dec0a8f37120a90755c187d1fe97c1a44b, sources 4e1e5be047c8df7a0416c634011f55f406b09860. Stage research, owner chatgpt.
