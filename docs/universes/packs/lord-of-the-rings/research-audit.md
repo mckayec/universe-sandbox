@@ -57,3 +57,27 @@ Compared the named travellers, direction, destination sequence and reader gates 
 For the chapter cross-checks see [the cave and capture](https://tolkiengateway.net/wiki/Over_Hill_and_Under_Hill), [the reunion](https://tolkiengateway.net/wiki/Out_of_the_Frying-Pan_into_the_Fire), [the Carrock](https://tolkiengateway.net/wiki/Queer_Lodgings), [the lake arrival](https://tolkiengateway.net/wiki/A_Warm_Welcome), and [the scouting and cliff parties](https://tolkiengateway.net/wiki/On_the_Doorstep). The primary text explicitly excludes Bombur when Bilbo calls the dwarves to see the keyhole. It also locates his later ascent by rope in the next chapter.
 
 **Checkpoint.** 11/52 journey rows examined, 41 remaining. Eight of the eleven retain their route as recorded. Three require traveller or gate qualifications (rows 6, 9 and 11). Resume with the six Fellowship rows starting at `east-road`. The audit remains in progress.
+
+## Journey ledger · Fellowship and Two Towers
+
+Reviewed the six Fellowship and seven Two Towers rows for party, sequence, direction and disclosure against the [combined text](https://manuals.plus/m/4e2fdba27a4dbc444e182bf10d25cfb6731294fd4215b449e38a190391ebf465). Row numbers continue the order of §5. Addendum commit `59968e48730e23fe27cf1efe687f08e871cd3dd3` supplies the build changes.
+
+| Row | Result and passage |
+|---|---|
+| 12 · `east-road` to Crickhollow | I.3–5. Three leave Bag End. Maggot drives them to the ferry lane. Merry meets them before the ferry crossing and leads them to the house. Retain. |
+| 13 · `east-road` to Bree | I.6–9. Fredegar escorts the four only as far as the Hedge. Bombadil helps them at the willow and the barrow. The four continue to the inn. ME-SA-10. |
+| 14 · `east-road` to Rivendell | I.11, I.12, II.1. Distinguish the Weathertop scouting trio from the whole party in the dell. Frodo crosses the ford ahead on Glorfindel’s horse and wakes at Rivendell. ME-SA-10. |
+| 15 · `nine-walkers` to Moria | II.3–5. The nine leave Rivendell, retreat from Caradhras, then choose the west entrance of Moria. The mountain pass remains an attempted crossing. |
+| 16 · `nine-walkers` to Parth Galen | II.5 ends with the escape. II.6 gives the dale and the three at Mirrormere. After the city the eight travel by boat and carry the boats past Sarn Gebir. II.9 ends under the hills. II.10 opens with the landing at the lawn. Retain the chapter split. |
+| 17 · `eastern-bank` | II.10. The island forces a bend, and the eastern landing is named. A straight line between opposite shores would misrepresent the passage. ME-SA-08. |
+| 18 · `three-hunters` | III.1–2. The hunters set out on foot, borrow mounts and reach the eaves of Fangorn. The funeral boat goes over Rauros. Keep the search inside the forest at III.5. ME-SA-10. |
+| 19 · `captives` | III.1, III.3–4. The captives leave from the woods. Pippin recalls Boromir against a tree. The hobbits escape before entering Fangorn and meeting Treebeard. ME-SA-09. |
+| 20 · `western-ride` | III.5–8. Gandalf rides to Edoras with the hunters, leaves the host before the fortress, returns with relief and accompanies the ride to Isengard. The three hunters make the journey through the siege. Retain the party changes. |
+| 21 · `ent-march` | III.4 gives the muster and departure. The hobbits’ account in III.9 distinguishes the destruction within the ring of Isengard from Orthanc, which resisted the Ents. |
+| 22 · `ring-east` to the Morannon | II.10 and IV.1–3. The two set out into the hills. After the descent they encounter Gollum and he guides them through the marshes. They observe the Black Gate from outside. |
+| 23 · `ring-east` to Henneth Annûn | IV.4–6. Gollum guides the approach into Ithilien. The Rangers take the hobbits to the refuge blindfolded. Gollum reaches the pool separately. |
+| 24 · `ring-east` to the gate | IV.7–10. The three leave the refuge, reach the crossroads and climb the stairs. Gollum parts from them at Shelob’s lair. Orcs carry Frodo, and the shut gate ends Sam’s pursuit. Retain the party split. |
+
+**Source disagreements.** The [Great River summary](https://tolkiengateway.net/wiki/The_Great_River) associates the scouts’ bypass with Rauros. In II.9 the portage is at Sarn Gebir, upstream of the Argonath. The [rapids entry](https://tolkiengateway.net/wiki/Sarn_Gebir) agrees with the chapter. The [Departure of Boromir summary](https://tolkiengateway.net/wiki/The_Departure_of_Boromir) describes the camp broadly as attacked. Aragorn’s explicit track inspection in III.1 rules out the lawn as the Orcs’ path. Neither summary overrides the primary scene.
+
+**Checkpoint.** 24/52 journey rows examined. Of the 13 newly reviewed, five receive a route or party qualification (13, 14, 17, 18, 19). Next are eight Return rows, beginning with `gondor-ride`, then twenty volume 5 rows. Contextual checks for the other inventory categories remain open.
