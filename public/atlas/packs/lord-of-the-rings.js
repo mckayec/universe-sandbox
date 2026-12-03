@@ -497,8 +497,10 @@
       blurb: 'Northern crossing of ice between Aman and Middle-earth.',
     },
     {
-      id: 'almaren', name: 'Almaren', group: 'west', type: 'Island dwelling', first: 5,
-      blurb: 'Island dwelling of the Valar before the Trees, lost when the Lamps fall.',
+      id: 'almaren', name: 'Almaren', group: 'lamps', type: 'Island dwelling', first: 5,
+      blurb:
+        'Isle in the Great Lake in the midst of the lands, where the light of the two Lamps met. ' +
+        'The Valar dwelt there before the Trees; it is lost when the Lamps fall.',
     },
   ];
 
@@ -1038,6 +1040,7 @@
     groups: [
       { id: 'me', name: 'The mainland' },
       { id: 'west', name: 'The West and the Sea' },
+      { id: 'lamps', name: 'Before the Trees' },
     ],
     worlds: WORLDS,
     events: EVENTS,

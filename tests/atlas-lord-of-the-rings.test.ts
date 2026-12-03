@@ -231,3 +231,16 @@ test('lotr: final canon audit corrections ME-F06..F08', () => {
   // ME-F08: the hill is not itself the watchtower.
   assert.match(byId.get('weathertop').item.desc, /ring of fallen stone on its crown marks the old watchtower/);
 });
+
+test('lotr: final canon audit correction ME-F09', () => {
+  // Almaren lay in the Great Lake in the midst of the lands, not in the West.
+  const almaren = pack.worlds.find((w: any) => w.id === 'almaren');
+  assert.equal(almaren.first, 5);
+  assert.notEqual(almaren.group, 'west');
+  assert.ok(pack.groups.some((g: any) => g.id === almaren.group));
+  assert.match(almaren.blurb, /Great Lake in the midst of the lands/);
+  // The loss of Almaren and the move west stay distinct in the event.
+  const lamps = pack.events.find((e: any) => e.id === 'lamps-fall');
+  assert.match(lamps.text, /Almaren is lost\. The Valar make their home in the West/);
+  assert.equal(lamps.world, 'almaren');
+});
