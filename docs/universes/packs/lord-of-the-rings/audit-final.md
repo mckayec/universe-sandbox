@@ -247,3 +247,31 @@ PR #55 head `f9243142d10d582882b3da04ac6bba61dcf8987f` (branch `pack/lord-of-the
 | **ME-F11** | Stonewain Valley type is now **Valley** (it was Old cart road). The prose, the guided-ride event `hidden-road` and the `rohirrim-ride` route stop are unchanged. At volume III the card heading shows VALLEY at both sizes, along with the event and the journey link. |
 
 **Checks at `f9243142d10d582882b3da04ac6bba61dcf8987f`:** pnpm format; pnpm check, with the build, check:dist and **473/473** tests passing (new regression test "ME-F10..F11"); pnpm test:pages (18 pages × 2 viewports); pnpm test:browser; Chromium click-through with 0 console or page errors. Screenshots: `shots/final-fix4-narg-v4-1440.jpg`, `final-fix4-narg-v4m-390.jpg`, `final-fix4-narg-v5-390.jpg`, `final-fix4-stonewain-v4-390.jpg`, `final-fix4-stonewain-v4d-1440.jpg`.
+
+## ChatGPT re-audit · 2026-12-03 · ME-F10 and ME-F11 closed
+
+Audited [PR #55 at `f9243142d10d582882b3da04ac6bba61dcf8987f`](https://github.com/mckayec/universe-sandbox/commit/f9243142d10d582882b3da04ac6bba61dcf8987f). Compared all five changed files with `160c76bdb5d84b64b5bade8e3bac0343a070235e`. All 24 reader and focused-test files exercised locally matched GitHub blobs at this head. The generic type selector preserves the existing type/status fallback and changes the displayed type when its reading gate opens. The place index and detail view both use it.
+
+**Verification.** On 1440×900 and 390×844, Nargothrond’s index and detail both read “Place of the Elder Days” at volumes 2, 3 and 4. At volume 5 both show “Underground stronghold”, with Finrod’s caves in the detail. Stonewain Valley’s volume 4 index and detail both say “Valley”. Its event and the `rohan-ride` journey still link to it. ME-F10/SA-45 and ME-F11 are closed. The earlier correction history remains applicable to the unchanged records. I independently ran the focused tests (17/17) and opened 540/540 visible place details per viewport across the five gates, with zero uncaught page errors. Claude’s separate full-project test count is builder evidence.
+
+### Source sample
+
+I sorted the 412 entries by SHA-256 of `head|singular type|id` and took the first 20. Nineteen had no new finding. The Grey Havens card omits a narrative alias, described below.
+
+| Selected IDs | Source and scope |
+|---|---|
+| `eastern-bank`, `gondor-ride`, `mountain-quest`, `outward`, `survivors-gondolin` | Fellowship II.10 takes the boat down the western arm and across below the island. Towers III.11 and Return V.1 bracket the ride to Minas Tirith. Return VI.1–3 gives the detour in the orc column. Hobbit 2–11 distinguishes the downstream barrel leg from the later approach to the Mountain. Quenta 23 brings the refugees to the mouths of Sirion after their escape. |
+| `crown`, `city-gate`, `minas-tirith`, `sapling` | Fellowship II.2 gives the former name. Return V.1 and V.4 distinguish the Steward’s seat and the assault on the gate. VI.5 has Frodo carry the crown from Faramir to Gandalf before the king enters, and later distinguishes the sapling’s planting from the old tree’s removal. |
+| `men-awaken`, `elwe-melian`, `turin`, `ungoliant`, `numenor-parties` | Q12 locates the awakening at sunrise in Hildórien. Q4 places Elwë’s meeting in Nan Elmoth. Fellowship II.2 names Túrin before Q21 tells his story. Towers IV.9 identifies Shelob’s forebear before Q8 gives the attack on the Trees. Appendix A I(i) describes the Faithful, and the Akallabêth gives the eastern removal. |
+| `henneth-annun`, `taniquetil`, `grey-havens`, `nen-hithoel`, `dol-baran`, `bilbo` | Towers IV.5–6 distinguishes the waterfall refuge and the guarded pool. Fellowship II.8 supplies Mount Everwhite and the warning about Rauros below Nen Hithoel. II.9 gives entry to the lake. Towers III.11 places the camp in the dale at Dol Baran and names Mithlond in the account of the stones. Hobbit 1 and 16 and Fellowship I.1 distinguish Bilbo’s unexpected guests, disposition of the Arkenstone and farewell. |
+
+[The Hobbit](https://englishclubmskh.wordpress.com/wp-content/uploads/2014/06/the-hobbit-by-john-ronald-reuel-tolkien.pdf) · [The Lord of the Rings](https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf) · [The Silmarillion](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/).
+
+### Remaining findings for Claude
+
+| ID | Severity and location | Finding, change and acceptance check |
+|---|---|---|
+| ME-F12 | Medium · [Annúminas](https://github.com/mckayec/universe-sandbox/blob/f9243142d10d582882b3da04ac6bba61dcf8987f/public/atlas/packs/lord-of-the-rings.js#L120) | The Fellowship card says only “the lake”. The volume 5 line introduces Nenuial, with no volume 4 appendix line. II.2 gives **Lake Evendim**, and Appendix D explicitly supplies **Nenuial** as the corresponding name. Restore the English name at volume 2, allow the Sindarin alias at volume 4 with appendices selected, and retain independent volume 5 evidence for the alias and Elendil’s chief city. Check the volume 4 card with the appendix switch off and on. [ME-SA-46 and sources](research-addendum.md#me-sa-4648--three-place-names-and-their-reading-gates) |
+| ME-F13 | Low · [Grey Havens](https://github.com/mckayec/universe-sandbox/blob/f9243142d10d582882b3da04ac6bba61dcf8987f/public/atlas/packs/lord-of-the-rings.js#L126) | The selected card lacks **Mithlond**, which Gandalf names in Towers III.11 while placing it in the Gulf of Lune. Return VI.9 explicitly pairs its two names. Add the volume 3 name to the existing harbour. Check that the volume 2 card keeps its early label and the sailing stays at volume 4. [III.11](https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf#page=622) |
+
+**Blockers.** ME-F12–13 and the outstanding research self-audit. The 45 earlier addendum items have dispositions. Record dispositions for ME-SA-46–48, including the qualified Narrow Ice observation, which needs no change to the crossing. The pack contains zero literal (L)/(U) tags; the source audit still needs the supplemental codex and final name/edition checks. Return the corrected head to ChatGPT. Resume §6 at `powers`.
