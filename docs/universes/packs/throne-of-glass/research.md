@@ -9,7 +9,7 @@
 | 3 | The Assassin’s Blade (2014 collection) | First pass through 5/5 novellas, including the prologue and two closing sections of Empire. Prequel events retain gate 3. |
 | 4 | Heir of Fire (2014) | First pass through 68/68 chapters. Includes the three tower sites, the War Games, Doranelle and the return sailing. Reconciliation with later volumes pending. |
 | 5 | Queen of Shadows (2015) | First pass through 89/89 chapters. The ballroom rescue, Morath and Oakwald strands, Rifthold’s underground sites and Terrasen border crossing are indexed. |
-| 6 | Empire of Storms (2016) | Pending |
+| 6 | Empire of Storms (2016) | Nightfall and chs. 1–39 of 75. Opening scenes checked in a Bloomsbury preview. After ch. 4, the first-pass entries use opened chapter guides. |
 | 7 | Tower of Dawn (2017) | Pending |
 | 8 | Kingdom of Ash (2018) | Pending |
 | Cross-world links | Related Maas works specified in PLAN.md | Pending passage-level evidence from each relevant work. |
@@ -36,9 +36,9 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 |---|---|---|---|
 | `endovier` · 1, map and chapter 1 | Penal mining complex | Prisoners work rock salt. Officials occupy a separate building within the establishment. `wall-account`, `prison-escort`, `offer`. The sequel revisits the wall incident in `anniversary-memory`. [T1, T2, T3, C4] (C) | `wall-account`, `prison-escort`, `mine-massacres` |
 | `endovier-audience` · 1/1 | Audience room, Endovier | Chaol escorts Celaena here after work. The prince receives her here. `prison-escort`, `offer`. [T1, T3] (C) | `prison-escort`, `offer` |
-| `rifthold` · 1/1 | Capital, Adarlan | Celaena names the city while still in Endovier. It becomes the planned destination at the end of chapter 3. The party enters the city in chapter 7. [T1, T3] (C) | `arrive-rifthold`, `grave-inquiry`, `endovier-sentence`, `aedion-ring`, `three-origin-theory`, `tower-testimony`, `sewer-reunion`, `rowan-arrives`, `manon-message`, `dorian-breaks-collar`, `southern-healers-proposed`, `terrasen-homecoming` |
-| `oakwald` · 1, map and chapter 4 journey | Forest around Endovier | The party rides into the forest and stops in a clearing. `forest-halt`. [T4] (C) | `forest-halt`, `stag-on-road`, `lysandra-in-oakwald`, `elide-heads-north` |
-| `rifthold-castle` · 1/3 mention, 1/6 sight, 1/7 arrival | Palace complex, Rifthold | Celaena sees the towers from outside the city. Her accommodation is in the stone wing. `arrive-rifthold`, `contest-briefing`. [T3–T5] (C) | `arrive-rifthold`, `contest-briefing`, `training-opens`, `eyllwe-greeting`, `case-remains-open`, `wall-test`, `xavier-report`, `verin-inquiry`, `pelor-test`, `eye-identified`, `yulemas-ball`, `nox-leaves`, `nehemia-explains`, `champion-contract`, `rena-sings`, `camp-debate`, `carnival-witch`, `warehouse-rescue`, `nehemia-found`, `dungeon-aftermath`, `witch-wagon`, `aedion-at-court`, `sorscha-heals`, `court-arrests`, `captivity-within`, `ballroom-rescue`, `escape-to-flat`, `dorian-breaks-collar`, `southern-healers-proposed`, `new-reign` |
+| `rifthold` · 1/1 | Capital, Adarlan | Celaena names the city while still in Endovier. It becomes the planned destination at the end of chapter 3. The party enters the city in chapter 7. [T1, T3] (C) | `arrive-rifthold`, `grave-inquiry`, `endovier-sentence`, `aedion-ring`, `three-origin-theory`, `tower-testimony`, `sewer-reunion`, `rowan-arrives`, `manon-message`, `dorian-breaks-collar`, `southern-healers-proposed`, `terrasen-homecoming`, `rifthold-attacked` |
+| `oakwald` · 1, map and chapter 4 journey | Forest around Endovier | The party rides into the forest and stops in a clearing. `forest-halt`. [T4] (C) | `forest-halt`, `stag-on-road`, `lysandra-in-oakwald`, `elide-heads-north`, `elide-in-oakwald` |
+| `rifthold-castle` · 1/3 mention, 1/6 sight, 1/7 arrival | Palace complex, Rifthold | Celaena sees the towers from outside the city. Her accommodation is in the stone wing. `arrive-rifthold`, `contest-briefing`. [T3–T5] (C) | `arrive-rifthold`, `contest-briefing`, `training-opens`, `eyllwe-greeting`, `case-remains-open`, `wall-test`, `xavier-report`, `verin-inquiry`, `pelor-test`, `eye-identified`, `yulemas-ball`, `nox-leaves`, `nehemia-explains`, `champion-contract`, `rena-sings`, `camp-debate`, `carnival-witch`, `warehouse-rescue`, `nehemia-found`, `dungeon-aftermath`, `witch-wagon`, `aedion-at-court`, `sorscha-heals`, `court-arrests`, `captivity-within`, `ballroom-rescue`, `escape-to-flat`, `dorian-breaks-collar`, `southern-healers-proposed`, `new-reign`, `rifthold-attacked` |
 | `clock-garden` · 1/8 | Castle garden | A black clock tower stands here. Celaena notices a marking on a paving tile. `garden-mark`. [T5] (C) | `garden-mark`, `name-wyrdmark`, `catacombs-to-tower`, `clock-tower-falls` |
 | `castle-library` · 1/8 | Library, palace complex | Chaol takes Celaena here on her tour. He reports a legend about another library below. The visit establishes only the accessible library. `library-visit`, `gate-theories`, `library-threshold`, `lower-library-descent`, `dorian-genealogy`. [T5, T11, C2–C4] (C) | `library-visit`, `gate-theories`, `library-threshold`, `lower-library-descent`, `dorian-genealogy`, `mourning-song` |
 | `training-hall` · 1/11 | Palace training space | Candidates train here with weapons and instructors. `training-opens`. [T6] (C) | `training-opens`, `first-death-report`, `archery-test`, `sven-falls`, `princess-trains`, `verin-test` |
@@ -63,8 +63,8 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `wendlyn` · 1, map points east | Land across the sea | At 2/53 its coastal reefs figure in the king’s proposed campaign. `wendlyn-orders`, `wendlyn-departure`, `wendlyn-landfall`. [T7, C9, H1] (C) | `orynth-amulet`, `return-sailing` |
 | `florine-estate` · 2/56 recorded location | Country estate on the River Florine, Terrasen | The chronicle places Rhoe and Evalin here on the night it places Orlon in Orynth. `terrasen-chronicle`. [C9] (C) | — |
 | `dead-islands` · 1, front map | Archipelago off Eyllwe | Skull’s Bay is an island port within this group. `rolfe-commission`. [T7, A1] (C) | — |
-| `skulls-bay` · 1, front map and finals reference | Port, Dead Islands | Renault is identified as coming from here in the first book. The gate 3 story visits the harbour. `rolfe-commission`, `bay-liberation`. [T7, T14, A1] (C) | `bay-liberation` |
-| `sea-dragon-inn` · 3, Pirate Lord | Tavern, Skull’s Bay | Rolfe uses the upper floor. His ship also bears the name Sea Dragon. Keep the building and vessel distinct. `rolfe-commission`. [A1] (C) | `rolfe-commission` |
+| `skulls-bay` · 1, front map and finals reference | Port, Dead Islands | Renault is identified as coming from here in the first book. The gate 3 story visits the harbour. `rolfe-commission`, `bay-liberation`. [T7, T14, A1] (C) | `bay-liberation`, `return-to-sea-dragon`, `gavriel-meets-aedion`, `battle-of-skulls-bay`, `elena-marsh-direction` |
+| `sea-dragon-inn` · 3, Pirate Lord | Tavern, Skull’s Bay | Rolfe uses the upper floor. His ship also bears the name Sea Dragon. Keep the building and vessel distinct. `rolfe-commission`. [A1] (C) | `rolfe-commission`, `return-to-sea-dragon`, `terrasen-party-sails` |
 | `innish` · 1, front map | Port town, Melisande | The White Pig is the inn where Yrene works. The prequel shows two travellers with different destinations. `white-pig-meeting`, `healer-gift`. [T7, A2] (C) | — |
 | `antica` · 3, Healer destination | City, southern continent | Yrene hopes to study at the Torre Cesme. Her route pauses in Innish. `healer-gift` takes place there. [A2] (C) | — |
 | `silent-fortress` · 1, map label for Silent Assassins, 1/12 training recalled, 3, Desert ch. 1 site described | Stronghold at a Red Desert oasis | The Silent Assassins train here. Ansel accompanies Celaena to a separate oasis during training. `desert-admission`, `fortress-defense`. [T6, T7, A3] (C) | `desert-admission`, `fortress-defense` |
@@ -96,7 +96,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `white-pig` · 3, Healer ch. 1 | Inn, Innish | Yrene works at this inn before receiving the means to leave. [A2] (C) | `white-pig-meeting`, `healer-gift` |
 | `wendlyn-forest` · 4/5 journey | Woodland on the route to and around the outpost | Rowan and Celaena travel and train outside the settlement. Their exact paths are unspecified. [H2–H4] (C) | `training-fire`, `forest-ambush` |
 | `rifthold-foothills` · 2/21 scene | Wooded foothills above Rifthold | Celaena spends the anniversary away from the capital. Her memories take her back to the mines. [C4] (C) | `anniversary-memory` |
-| `morath` · 1, front map, 2/45 reported destination | Stronghold, Adarlan | Perrington’s keep. The guard reports Kaltain’s removal there in book 2. Book 4 orders the witches there. At 5/8 the Thirteen are already stationed there. [T7, C7, H6, Q2] (C) | `thirteen-at-morath`, `elide-at-morath`, `yellowlegs-at-morath`, `morath-aerie`, `elide-investigates`, `kaltain-entrusts-shard` |
+| `morath` · 1, front map, 2/45 reported destination | Stronghold, Adarlan | Perrington’s keep. The guard reports Kaltain’s removal there in book 2. Book 4 orders the witches there. At 5/8 the Thirteen are already stationed there. [T7, C7, H6, Q2] (C) | `thirteen-at-morath`, `elide-at-morath`, `yellowlegs-at-morath`, `morath-aerie`, `elide-investigates`, `kaltain-entrusts-shard`, `morath-council-orders`, `asterin-sentenced` |
 | `rifthold-city-sewers` · 3, Underworld, and 5/5–6 | Tunnels below Rifthold’s streets | The city network runs beneath occupied buildings. At 5/68 Rowan and Aedion pass through old gates into the castle catacombs. The text identifies this crossing without tracing every earlier sewer scene to it. [A4, Q1, Q2, Q7] (C) | `sewer-reunion`, `wyrdhound-sighting`, `clock-tower-falls` |
 | `shadow-market` · 5/11 mapped scene | Underground market, Rifthold | Its passages connect to the city sewers at an unspecified point. Chaol’s suspicions about individual vendors’ exits are conjecture. [Q3] (C) | `market-meeting`, `market-fire-report`, `market-survivors` |
 | `rifthold-pits` · 5/23 | Underground fighting venue, Rifthold | A successor to the Vaults with new owners. Give it a separate site. [Q4] (C) | `pits-encounter` |
@@ -106,6 +106,10 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `temis-temple` · 5/56 map, 5/59–60 crossing | Ravine shrine, Oakwald | Two footbridges link the rocky central platform to opposite sides. The planned meeting site lies about half a mile away. [Q6] (C) | `temis-crossing` |
 | `faliq-farm` · 5/61 visit | Country property of Nesryn’s father | The household includes a midwife. Fleetfoot is here when the party arrives. [Q6] (C) | `temis-crossing` |
 | `terrasen-border-stone` · 5/89 crossing | Boundary marker, Terrasen | Aedion identifies the carved granite boulder at the end of the northward ride. [Q8] (C) | `terrasen-homecoming` |
+| `black-mountains` · 5/50 identification, 6/Nightfall scene | Mountain range associated with Morath | The ancient prologue places Elena and Gavin above the valley facing Erawan’s forces. The present-day keep is a separate site. [Q6, E1] (C) | `nightfall-council` |
+| `oakwald-crossroads` · 6/2 change of venue, 6/4 meeting | Tavern at a crossroads in Oakwald | The surviving lords receive Aelin outside the capital. [E1] (C) | `darrow-refuses` |
+| `ilium` · 6/12 visit | Coastal settlement, Terrasen | Aelin’s party stops here on its way to Skull’s Bay. [E3] (C) | `ilium-vision`, `terrasen-party-sails` |
+| `ilium-temple` · 6/12 proposed visit, 6/14–15 scene | Temple, Ilium | The sacred Rock is inside the temple. Brannon appears to Aelin here. [E3] (C) | `ilium-vision` |
 
 ## 4. Events
 
@@ -263,6 +267,18 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `elide-heads-north` · 5/85 | `oakwald` | Elide leaves Manon with the wrapped object and directions to travel north. [Q8] (C) |
 | `new-reign` · 5/84, 86 | `rifthold-castle` | Dorian names Chaol his Hand and identifies Nesryn as acting Captain. His decree releases conquered kingdoms. [Q8] (C) |
 | `terrasen-homecoming` · 5/88–89 | `rifthold`, `terrasen-border-stone` | Aelin’s party takes leave of its friends. After three weeks riding north she crosses the marked border on foot. No arrival in Orynth is shown here. [Q8] (C) |
+| `nightfall-council` · 6/Nightfall | `black-mountains` | Historical scene. Elena and Gavin discuss delaying Erawan as his forces gather. The passage gives their decision before the reader learns its cost. [E1] (C) |
+| `elide-in-oakwald` · 6/1, 9–10 | `oakwald` | Elide seeks both her queen and the recipient named by Kaltain. Lorcan encounters her along this route. She gives him her mother’s name. [E1, E2] (C) |
+| `morath-council-orders` · 6/3 | `morath` | Erawan appears to Manon at the keep and gives orders concerning Rifthold. The city is the target of the order. [E1] (C) |
+| `darrow-refuses` · 6/4–5 | `oakwald-crossroads` | Darrow invokes the opposition of four lords. Aelin’s border crossing did not settle who governs Terrasen. Rowan leaves to aid Dorian. [E1, E2] (C) |
+| `rifthold-attacked` · 6/6–8 | `rifthold-castle`, `rifthold` | Manon intervenes in the tower. Dorian escapes the city with Rowan. [E2] (C) |
+| `asterin-sentenced` · 6/11, 17–18 | `morath` | The judgment threatens Asterin. Manon turns on the Matron and learns her father’s Crochan identity. [E2, E3] (C) |
+| `ilium-vision` · 6/12, 14–16 | `ilium`, `ilium-temple` | Brannon directs Aelin toward the Stone Marshes. Her former overseer appears at the temple. The conversation about Endovier takes place in Ilium. [E3] (C) |
+| `return-to-sea-dragon` · 6/20–23 | `skulls-bay`, `sea-dragon-inn` | Rowan and Dorian meet Rolfe in his tavern. Gavriel and Fenrys are already in the islands. [E3] (C) |
+| `terrasen-party-sails` · 6/24, 26–27 | `ilium`, `sea-dragon-inn` | Aelin’s group sails separately from Ilium and reaches Rolfe’s office. Lysandra helps Aelin disclose her identity there. [E3, E4] (C) |
+| `gavriel-meets-aedion` · 6/32 | `skulls-bay` | Aedion meets his father in person. The reader and both men learned the relationship at earlier, different times. [Q4, E3, E4] (C) |
+| `battle-of-skulls-bay` · 6/33–38 | `skulls-bay` | Three distinct roles share a name here. Rolfe’s ship is the Sea Dragon, his tavern bears the same name, and Lysandra assumes a sea dragon’s form in the harbor. [A1, E4] (C) |
+| `elena-marsh-direction` · 6/39 | `skulls-bay` | Elena tells the group to seek a submerged city. This is a direction given in the islands. The marsh expedition follows. [E4] (C) |
 
 ## 5. Journeys
 
@@ -316,6 +332,8 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 **`roads-north` · 5/82, 85, 88–89.** Elide leaves Morath with the witches and goes on separately from Oakwald. Aelin’s companions ride north from Rifthold and reach the boundary of Terrasen. Their paths have separate travelers and evidence. [Q8] (C)
 
+**`separate-routes-to-skulls-bay` · 6/5–27.** Rowan goes to Rifthold for Dorian, then travels with him to Skull’s Bay. Aelin, Aedion and Lysandra reach the same port via Ilium. Show the two routes converging at Rolfe’s tavern. [E2–E4] (C)
+
 ## 6. Codex
 
 - **`celaena` · 1/1.** Imprisoned assassin. She has spent a year at Endovier when Chaol arrives. [T1] (C)
@@ -362,9 +380,11 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 - **`erawan` · 5/50 historical inscription, 5/78 identity.** The group’s deduction in the Sin-Eater’s temple concerns an ancient burial. The king’s later testimony identifies the present host. Gate those claims separately. [Q6, Q7] (C)
 
+- **`lord-darrow` · 6/2, 4.** Aedion recalls Darrow’s relationship with King Orlon. Darrow speaks for the surviving majority when he refuses recognition. The Allsbrooks’ presence at the meeting does not make them signatories to his position. [E1] (C)
+
 ## 7. Open questions
 
-Next unit: Empire of Storms, opening chapters. Follow the separated routes into Terrasen and distinguish a journey to the border from admission to Orynth. Five of eight works have a first pass. Revisit minor scenes, earliest name appearances in dialogue and front matter, and character-specific knowledge before build. A place’s event links must inherit the event’s reader gate. Cross-series links remain pending passage-level evidence and separate reader settings on both sides.
+Next unit: Empire of Storms, chapters 40–75. Follow the voyage along Eyllwe, find where the separate search parties meet, and distinguish what the marsh search seeks from what it uncovers. Five of eight works have a first pass. Revisit minor scenes, earliest name appearances in dialogue and front matter, and character-specific knowledge before build. A place’s event links must inherit the event’s reader gate. Cross-series links remain pending passage-level evidence and separate reader settings on both sides.
 
 **Screen differences.** Unresearched. This inventory uses the books.
 
