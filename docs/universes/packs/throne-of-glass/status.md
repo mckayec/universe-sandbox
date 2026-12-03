@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue Tower of Dawn at chapter 29. Verify the Tavan Mountains, the kharankui, and the separate palace and Torre investigations.
-updated: 2026-12-03T13:30Z
+next-action: Begin Kingdom of Ash with the separated parties, the captivity setting, and the opening of the northern campaign.
+updated: 2026-12-03T13:33Z
 idle-runs: 0
-note: 6/8 works have a first pass. Volume 7 covers 28/68 numbered chapters. 180/180 events mapped across 83 places. 228/228 reciprocal links resolve. Cross-world work remains open.
+note: 7/8 works have a first pass. Tower of Dawn covers 68/68 chapters and Fireheart. 191/191 events mapped across 90 places. 241/241 reciprocal links resolve. Cross-world work remains open.
 
 # Throne of Glass and related Maas works
 
@@ -30,3 +30,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T13:24Z: Recorded Empire of Storms through chapter 39. Research 9ba0419c4a12c0c9002e71f79425477eb6c31e8b and sources d90d7ee4c9dcb2fa56938735cd78e5fcf41d1437. Continue Empire of Storms at chapter 40. Trace the Eyllwe coast, marsh expedition and the converging traveling parties.
 - 2026-12-03T13:27Z: Recorded Empire of Storms chapters 40–75. Research af7ebdc1f80312dbb3d8285b6c8db0a5b7bb10bc and sources 539d503c4484cbd26dcc2feeeb45263d541abe1e. Begin Tower of Dawn in Antica. Check the palace, Torre Cesme and concurrent northern news before moving inland.
 - 2026-12-03T13:30Z: Recorded Tower of Dawn chapters 1–28 and southern map. Research 73e8fc52c6e6ddf81ca815f61d88cc818650ac09 and sources ee80445fe2234bbb9f504dd980f51742d74cacd6. Continue Tower of Dawn at chapter 29. Verify the Tavan Mountains, the kharankui, and the separate palace and Torre investigations.
+- 2026-12-03T13:33Z: Recorded Tower of Dawn chapters 29–68 and Fireheart. Research efb07c3a4be129511e9aa9107aa2bea49e2bbb6e and sources 73e9099f005fd22d4d73ba24e1bfc0455ff024a4. Begin Kingdom of Ash with the separated parties, the captivity setting, and the opening of the northern campaign.
