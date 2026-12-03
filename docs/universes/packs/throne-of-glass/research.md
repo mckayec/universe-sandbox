@@ -11,7 +11,7 @@
 | 5 | Queen of Shadows (2015) | First pass through 89/89 chapters. The ballroom rescue, Morath and Oakwald strands, Rifthold’s underground sites and Terrasen border crossing are indexed. |
 | 6 | Empire of Storms (2016) | First pass through Nightfall and 75/75 numbered chapters. Later passages checked directly for the marsh shrine, the mirror, custody of the keys and the separate departures. Other chapter-guide claims await a primary-text audit. |
 | 7 | Tower of Dawn (2017) | First pass through 68/68 numbered chapters and Fireheart. Includes the southern map, both inland journeys, the separate necropolises, the family’s decision and the departure. Earlier-name and minor-scene review remains. |
-| 8 | Kingdom of Ash (2018) | Both opening frames and chs. 1–67 of 121. The search for Aelin, the Terrasen retreat, the Crochan search and the Anielle campaign have distinct routes. |
+| 8 | Kingdom of Ash (2018) | First pass through both opening frames, 121/121 numbered chapters and A Better World. The last campaign, Endovier return, distinct Orynth sites and the final seasonal change are indexed. Named crossover identifications are under review. |
 | Cross-world links | Related Maas works specified in PLAN.md | Pending passage-level evidence from each relevant work. |
 
 ## 1. Meta
@@ -36,7 +36,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 
 | ID · first | Type and parent | Description and later developments | Scene links (§4) |
 |---|---|---|---|
-| `endovier` · 1, map and chapter 1 | Penal mining complex | Prisoners work rock salt. Officials occupy a separate building within the establishment. `wall-account`, `prison-escort`, `offer`. The sequel revisits the wall incident in `anniversary-memory`. [T1, T2, T3, C4] (C) | `wall-account`, `prison-escort`, `mine-massacres` |
+| `endovier` · 1, map and chapter 1 | Penal mining complex | Prisoners work rock salt. Officials occupy a separate building within the establishment. `wall-account`, `prison-escort`, `offer`. The sequel revisits the wall incident in `anniversary-memory`. [T1, T2, T3, C4] (C) | `wall-account`, `prison-escort`, `mine-massacres`, `lock-at-endovier` |
 | `endovier-audience` · 1/1 | Audience room, Endovier | Chaol escorts Celaena here after work. The prince receives her here. `prison-escort`, `offer`. [T1, T3] (C) | `prison-escort`, `offer` |
 | `rifthold` · 1/1 | Capital, Adarlan | Celaena names the city while still in Endovier. It becomes the planned destination at the end of chapter 3. The party enters the city in chapter 7. [T1, T3] (C) | `arrive-rifthold`, `grave-inquiry`, `endovier-sentence`, `aedion-ring`, `three-origin-theory`, `tower-testimony`, `sewer-reunion`, `rowan-arrives`, `manon-message`, `dorian-breaks-collar`, `southern-healers-proposed`, `terrasen-homecoming`, `rifthold-attacked` |
 | `oakwald` · 1, map and chapter 4 journey | Forest around Endovier | The party rides into the forest and stops in a clearing. `forest-halt`. [T4] (C) | `forest-halt`, `stag-on-road`, `lysandra-in-oakwald`, `elide-heads-north`, `elide-in-oakwald` |
@@ -49,7 +49,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `royal-tomb` · 1/25 | Tomb beneath Rifthold castle | The effigies identify Elena and Gavin. Their tomb holds Gavin’s sword Damaris. See `elena-warning`, `ridderak-pursuit`, `tomb-knocker-speaks`, `tomb-eye`, `sword-eye`, `missing-key`. [T11, T13, C2–C4, C6, C7] (C) | `elena-warning`, `ridderak-pursuit`, `tomb-knocker-speaks`, `tomb-eye`, `sword-eye`, `missing-key`, `dorian-overhears` |
 | `summoning-chamber` · 1/41–42 | Underground chamber, palace | Celaena encounters Cain above the tomb level. Treat the chamber and the tomb as two sites connected by stairs. `ridderak-pursuit`. [T13] (C) | `ridderak-pursuit` |
 | `duel-veranda` · 1/47, finals | Open-air palace venue | Finalists compete in a marked ring here. It is distinct from the indoor training hall and the room where the contract is signed. `champion-duel`. [T14] (C) | `champion-duel` |
-| `orynth` · 1, front map | City, Terrasen | The printed map locates Orynth in the north. Chapter 30 identifies it as the capital and Celaena’s birthplace while she is reading in Rifthold. See `terrasen-chronicle` at 2/56. [T7, T12, C9] (C) | — |
+| `orynth` · 1, front map | City, Terrasen | The printed map locates Orynth in the north. Chapter 30 identifies it as the capital and Celaena’s birthplace while she is reading in Rifthold. See `terrasen-chronicle` at 2/56. [T7, T12, C9] (C) | `orynth-invested`, `florine-tunnel-sortie`, `thirteen-yield`, `army-reaches-orynth`, `terrasen-coronation`, `spring-kingsflame` |
 | `calaculla` · 1, front map | Labour camp, Eyllwe | Chapter 12 calls it Endovier’s southern counterpart. Celaena speculates about competitors having worked there. That inference supplies no route for those competitors. At 2/18 the council debates expansion in `camp-debate`. The viewpoint enters the mine at 2/33 in `calaculla-news`. [T6, T7, C3, C6] (C) | `calaculla-news`, `mine-massacres` |
 | `bellhaven` · 1, front map | Coastal city | Named in Lillian’s cover story at 1/10. The Nirall estate lies outside the city. `nirall-mission`. [T5, T7, C1] (C) | — |
 | `nirall-manor` · 2/1 | Estate outside Bellhaven | The opening scene takes place in the manor. `nirall-mission`. [C1] (C) | `nirall-mission` |
@@ -98,7 +98,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `white-pig` · 3, Healer ch. 1 | Inn, Innish | Yrene works at this inn before receiving the means to leave. [A2] (C) | `white-pig-meeting`, `healer-gift` |
 | `wendlyn-forest` · 4/5 journey | Woodland on the route to and around the outpost | Rowan and Celaena travel and train outside the settlement. Their exact paths are unspecified. [H2–H4] (C) | `training-fire`, `forest-ambush` |
 | `rifthold-foothills` · 2/21 scene | Wooded foothills above Rifthold | Celaena spends the anniversary away from the capital. Her memories take her back to the mines. [C4] (C) | `anniversary-memory` |
-| `morath` · 1, front map, 2/45 reported destination | Stronghold, Adarlan | Perrington’s keep. The guard reports Kaltain’s removal there in book 2. Book 4 orders the witches there. At 5/8 the Thirteen are already stationed there. [T7, C7, H6, Q2] (C) | `thirteen-at-morath`, `elide-at-morath`, `yellowlegs-at-morath`, `morath-aerie`, `elide-investigates`, `kaltain-entrusts-shard`, `morath-council-orders`, `asterin-sentenced` |
+| `morath` · 1, front map, 2/45 reported destination | Stronghold, Adarlan | Perrington’s keep. The guard reports Kaltain’s removal there in book 2. Book 4 orders the witches there. At 5/8 the Thirteen are already stationed there. [T7, C7, H6, Q2] (C) | `thirteen-at-morath`, `elide-at-morath`, `yellowlegs-at-morath`, `morath-aerie`, `elide-investigates`, `kaltain-entrusts-shard`, `morath-council-orders`, `asterin-sentenced`, `dorian-third-key` |
 | `rifthold-city-sewers` · 3, Underworld, and 5/5–6 | Tunnels below Rifthold’s streets | The city network runs beneath occupied buildings. At 5/68 Rowan and Aedion pass through old gates into the castle catacombs. The text identifies this crossing without tracing every earlier sewer scene to it. [A4, Q1, Q2, Q7] (C) | `sewer-reunion`, `wyrdhound-sighting`, `clock-tower-falls` |
 | `shadow-market` · 5/11 mapped scene | Underground market, Rifthold | Its passages connect to the city sewers at an unspecified point. Chaol’s suspicions about individual vendors’ exits are conjecture. [Q3] (C) | `market-meeting`, `market-fire-report`, `market-survivors` |
 | `rifthold-pits` · 5/23 | Underground fighting venue, Rifthold | A successor to the Vaults with new owners. Give it a separate site. [Q4] (C) | `pits-encounter` |
@@ -132,6 +132,11 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `anielle` · 6/Nightfall report, 8/11–19 threatened city | Chaol’s home city, Adarlan | Westfall Keep overlooks the plain. The lake and its dam become decisive during the siege. [E1, K1–K3] (C) | `diplomats-turn-inland`, `anielle-relief`, `anielle-flood` |
 | `perranth` · 5/12 Elide’s account, 8/34–53 campaign | City, Terrasen | Elide grew up here. The Lanis River runs beside the city between a lake and the sea. The retreat is a later event than Elide’s recollections at Morath. [Q3, K2, K3] (C) | `lanis-retreat` |
 | `wendlyn-cave-route` · 8/35–41 | Underground waterways, Wendlyn | The Little Folk guide the escaped party through caves toward the sea. Exact distances and a named exit port are unverified. [K2] (C) | `passage-to-sea` |
+| `theralis-plain` · 6/24 recalled battle, 8/1 camp | Plain outside Orynth, Terrasen | The Bane camps here. The final siege gives the plain a later battlefield layer. [E3, K1, K4] (C) | `orynth-invested`, `thirteen-yield`, `army-reaches-orynth` |
+| `orynth-river-tunnels` · 8/81–84 | Passages beneath Orynth | Lysandra uses the connection to the Florine River. Store the Orynth route under Terrasen. Rifthold’s river and sewer routes belong to a different city. [K4] (C) | `florine-tunnel-sortie` |
+| `orynth-west-gate` · 8/108 decisive scene | Western gate, Orynth | Gavriel and Aedion meet here during the defense. [K5] (C) | `gavriel-west-gate` |
+| `orynth-south-gate` · 8/109–115 confrontation | Southern gate, Orynth | Aelin faces Maeve and Erawan outside this gate. The confrontation separates when Erawan leaves for the castle. [K5] (C) | `erawan-at-tower`, `maeve-at-gate` |
+| `orynth-high-tower` · 8/112–114 confrontation | Highest tower, Orynth castle | Yrene draws Erawan to its balcony. The fight against Maeve continues at the gate. [K5] (C) | `erawan-at-tower` |
 
 ## 4. Events
 
@@ -340,6 +345,17 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `lanis-retreat` · 8/34, 46–47, 53 | `perranth` | Aedion’s forces reach the frozen Lanis. Lysandra’s public transformation exposes the impersonation. The withdrawal from Perranth leaves Orynth as the next defense. [K2, K3] (C) |
 | `anielle-relief` · 8/39, 45, 48–50 | `anielle` | The southern allies and Aelin’s returning party meet at the siege. Yrene and Aelin recognize the connection they first made in Innish. [A2, D6, K2, K3] (C) |
 | `anielle-flood` · 8/58–61 | `anielle` | The dam gives way. Elide rides out for Lorcan, and Aelin’s fire stops the flood from overwhelming those on the plain. [K3] (C) |
+| `dorian-third-key` · 8/68–78 | `morath` | Dorian enters Morath alone. He obtains the third Wyrdkey in Erawan’s tower and escapes after turning Maeve’s deception against her. [K4] (C) |
+| `orynth-invested` · 8/69, 75, 81–82 | `orynth`, `theralis-plain` | The northern army reaches Orynth. Manon arrives with the Crochans as Morath’s forces gather outside. [K4] (C) |
+| `florine-tunnel-sortie` · 8/84–89 | `orynth-river-tunnels`, `orynth` | Lysandra reaches the river from below the castle. The struggle for the river entrances is separate from the later defense of the city gates. [K4] (C) |
+| `thirteen-yield` · 8/89–90 | `theralis-plain`, `orynth` | The other twelve of the Thirteen sacrifice themselves at the witch tower. Manon survives. The defenders leave flowers in remembrance. [K4] (C) |
+| `lock-at-endovier` · 8/93–99 | `endovier` | Aelin and Dorian enter the abandoned camp and stop in its open yard. The crossing starts there. Dorian returns before Aelin, whose fall through other worlds is narrated in chapter 99. [K4, K5] (C) |
+| `army-reaches-orynth` · 8/103–106 | `orynth`, `theralis-plain` | The Lord of the North and the Little Folk guide the relief force. Aelin reaches the capital during the siege. [K5] (C) |
+| `gavriel-west-gate` · 8/108 | `orynth-west-gate` | Gavriel goes through the gate and holds the attackers back at the cost of his life. [K5] (C) |
+| `erawan-at-tower` · 8/109–114 | `orynth-south-gate`, `orynth-high-tower` | Erawan leaves the confrontation at the gate. Yrene faces him at the tower with help from her allies. [K5] (C) |
+| `maeve-at-gate` · 8/109–115 | `orynth-south-gate` | Aelin and her companions confront Maeve at the southern gate. Erawan’s defeat and Maeve’s death have separate locations. [K5] (C) |
+| `terrasen-coronation` · 8/119–120 | `orynth` | Darrow crowns Aelin in Terrasen. The Little Folk bring Mab’s crown in a separate act. Gate both after the victory. [K5] (C) |
+| `spring-kingsflame` · 8/A Better World | `orynth` | The closing scene moves forward to spring. The returning bloom belongs to this rebuilding era, beyond the winter coronation. [K5] (C) |
 
 ## 5. Journeys
 
@@ -405,6 +421,8 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 **`rescue-to-anielle` · 8/21–50.** Doranelle and the nearby camp → cave waters → coast and port → northern continent → Anielle. The group’s intended journey to Terrasen changes when they hear of the siege. Keep this path independent of Chaol and Yrene’s crossing from Antica. [K1–K3] (C)
 
+**`last-march` · 8/64–106.** The southern allies head north after Anielle. Dorian’s separate journey from Morath brings the keys to Aelin. The Endovier detour and the final approach to Orynth follow. The narrative returns to a site from the opening novel before it reaches the royal capital. [K3–K5] (C)
+
 ## 6. Codex
 
 - **`celaena` · 1/1.** Imprisoned assassin. She has spent a year at Endovier when Chaol arrives. [T1] (C)
@@ -461,9 +479,11 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 - **`crochans` · 4/4 early encounter, 6/18 Manon’s parentage, 8/13–15 family meeting.** Gate the Crochan identity and Glennis’s kinship separately from Manon’s original introduction as a Blackbeak. [H1, E3, K1] (C)
 
+- **`the-yielding` · 6/44 explanation, 8/89–90 use and aftermath.** Manon and Dorian discuss the witches’ last expenditure of power well before the siege. Gate the identities of those who use it and the surviving witness at the later book. [E5, K4] (C)
+
 ## 7. Open questions
 
-Next unit: Kingdom of Ash, chapter 68. Check Dorian’s return to Morath, the Orynth siege, the Endovier crossing and the closing frame. Seven of eight works have a first pass. Revisit minor scenes, earliest name appearances in dialogue and front matter, and character-specific knowledge before build. A place’s event links must inherit the event’s reader gate. Cross-series links remain pending passage-level evidence and separate reader settings on both sides.
+Next unit: Check the passage-level evidence for the cross-world sightings in Kingdom of Ash 99 against the counterpart series and any attributable author commentary. All eight Throne of Glass works have a first pass. The research is still open. Revisit minor scenes, earliest name appearances in dialogue and front matter, and character-specific knowledge before build. A place’s event links must inherit the event’s reader gate. Cross-series links remain pending passage-level evidence and separate reader settings on both sides.
 
 **Screen differences.** Unresearched. This inventory uses the books.
 
