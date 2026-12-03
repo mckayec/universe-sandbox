@@ -619,7 +619,7 @@
       'Nesryn intervenes when Aelin faces Dorian; Aedion is brought to Aelin’s home.'),
     E('yellowlegs-at-morath', 5, 'Chs. 20, 25', 'The Yellowlegs coven', ['morath'],
       'A Yellowlegs coven volunteers and is taken below the keep. Manon offers Elide her protection.'),
-    E('pits-encounter', 5, 'Chs. 23–24', 'At the Pits', ['rifthold-pits'], 'A commander talks of prisoners taken to Morath.'),
+    E('pits-encounter', 5, 'Chs. 23–24', 'At the Pits', ['rifthold-pits'], 'A commander threatens to take Aelin to Morath; listening, Chaol realises where the missing prisoners have gone.'),
     E('market-fire-report', 5, 'Ch. 26', 'Market fire', ['rifthold-flat', 'shadow-market'], 'Chaol brings news that the market has burned.'),
     E('wyrdhound-sighting', 5, 'Chs. 26–27', 'Below the city', ['rifthold-city-sewers'], 'Aelin sees a creature rise from the water.'),
     E('rowan-arrives', 5, 'Chs. 27–28', 'Rowan arrives', ['rifthold', 'rifthold-flat'], 'Rowan reaches Rifthold and tells Aedion that Gavriel is his father.'),
