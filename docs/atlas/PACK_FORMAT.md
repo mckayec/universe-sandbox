@@ -936,6 +936,7 @@ ignored. Fields:
 | `blurb` / `desc` | world / site | the card text |
 | `type` or `status` | both | short kind shown on the card and in the list ("city", "world") |
 | `parent` | site | another site of the same world: nests it (any depth); the card shows the breadcrumb chain |
+| `lift` | site | `true` = the site may open before its `parent` (its own `first` applies). Until the parent opens, the list, breadcrumbs and "Within" chips show it under its nearest open ancestor; afterwards it nests normally. Use it when a source names a place before the region that contains it |
 | `first` / `books` | both | gate. A site never shows before its parent: its effective gate is the largest gate on its chain |
 | `editorial` | both, codex | `true` = the label or grouping is the atlas's choice. Shown as an "Editorial label" badge (`ui.editorialLabel`); its tooltip is the record's own `editorialNote`, else `ui.editorialNote`, else the neutral default "This atlas supplies this grouping or display label." The default never says the source gives no name, so use `editorialNote` to explain a specific case (e.g. a named world shown as an atlas grouping) |
 | `more`, `facts`, `note`, `src`, `aka` | both | gated additions `[[book,text]]`, fact pairs, a visible caveat, a short source line, alternative names (not displayed) |

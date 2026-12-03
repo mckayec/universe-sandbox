@@ -318,8 +318,16 @@
     }
 
     /* ---------- places (EC-2) ---------- */
+    /* children as displayed at the current gate: a `lift` site whose parent is still closed hangs under its nearest
+       open ancestor (gate.js shownParent) */
+    const shownKids = key =>
+      key == null
+        ? Gt.children(IDX, null).filter(e => placeSeen(e.key))
+        : IDX.list.filter(
+            e => e.kind === 'site' && placeSeen(e.key) && Gt.shownParent(IDX, e.key, p => placeSeen(p.key)) === key,
+          );
     function treeHtml(key, depth) {
-      const kids = Gt.children(IDX, key).filter(e => placeSeen(e.key));
+      const kids = shownKids(key);
       if (!kids.length) return '';
       return (
         '<ul class="ca-tree' +
@@ -388,7 +396,7 @@
     function placeDetail(key) {
       const e = IDX.by[key];
       const x = e.item;
-      const crumbs = Gt.chain(IDX, key);
+      const crumbs = Gt.chain(IDX, key).filter(c => placeSeen(c.key));
       let h =
         '<nav class="ca-crumbs" aria-label="Where this is"><button class="ca-link ca-back" data-place="">' +
         ESC(UI.placesTitle) +
@@ -408,7 +416,7 @@
         badges(x);
       h += '<p class="ca-desc">' + ESC(x.desc || x.blurb || '') + '</p>' + more(x) + facts(x) + src(x);
       if (x.note) h += '<p class="ca-note">' + ESC(x.note) + '</p>';
-      const kids = Gt.children(IDX, key).filter(c => placeSeen(c.key));
+      const kids = shownKids(key);
       if (kids.length)
         h +=
           '<h3 class="ca-sub">Within ' +

@@ -75,7 +75,8 @@
   /* Flatten worlds and their sites into one place index: key "world" or "world/site".
      Each entry: {key, kind:"world"|"site", world, site, item, parentKey, gate, depth}.
      A site's parent is another site (`parent`) or its world. The effective gate is the largest gate on the chain, so
-     a child never shows before its parent. */
+     a child never shows before its parent, unless the site sets `lift:true`: then its own gate applies (never earlier
+     than its world) and, until the parent opens, views list it under its nearest open ancestor (see shownParent). */
   function placeIndex(worlds) {
     const by = {};
     const list = [];
@@ -101,7 +102,7 @@
           site: s,
           item: s,
           parentKey: pe.key,
-          gate: Math.max(pe.gate, firstOf(s, pe.gate)),
+          gate: s.lift ? Math.max(we.gate, firstOf(s, pe.gate)) : Math.max(pe.gate, firstOf(s, pe.gate)),
           depth: pe.depth + 1,
         };
         by[k] = e;
@@ -129,6 +130,15 @@
       e = e.parentKey ? idx.by[e.parentKey] : null;
     }
     return out;
+  }
+
+  /* the nearest ancestor of a place that is open (isOpen(entry)); null for a world. Only `lift` sites can be open
+     while an ancestor is still closed, so for every other place this is simply its parent. */
+  function shownParent(idx, key, isOpen) {
+    const e = idx.by[key];
+    let p = e && e.parentKey ? idx.by[e.parentKey] : null;
+    while (p && !isOpen(p)) p = p.parentKey ? idx.by[p.parentKey] : null;
+    return p ? p.key : null;
   }
 
   /* direct children of a place (or the worlds, for null), in pack order */
@@ -173,6 +183,7 @@
     placeIndex,
     open,
     chain,
+    shownParent,
     children,
     placeKey,
     eventPlaces,
