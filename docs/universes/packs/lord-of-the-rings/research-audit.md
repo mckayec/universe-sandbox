@@ -1,6 +1,6 @@
 # Middle-earth parallel research audit
 
-Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** All 52/52 research journey rows now have a passage check in the ledgers below. The addendum contains 18 numbered findings through ME-SA-18. The latest journey corrections are in `9c0dcc05ab35f07758378ca6b0fb311926cb5871`. Contextual verification of places, events and codex claims continues.
+Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** Passage checks cover 52/52 journey rows and the opening Hobbit tables of 21/21 events and 8/8 codex rows. The addendum contains 22 numbered findings through ME-SA-22. The map, edition and Dale corrections are in `bb71aa82f86514451a30e0b367da5b4ddec083e2`. Contextual verification continues.
 
 ## Findings
 
@@ -127,3 +127,21 @@ Reviewed all twenty remaining rows using the [published narrative in transcripti
 | 52 · `last-alliance` | Fellowship II.2, Return Appendix B, then RP. The Appendix supplies the intervening march before the final volume gives its multiple passes and river course. ME-SA-18. |
 
 **Route checkpoint.** 52/52 rows examined (11 Hobbit, 6 Fellowship, 7 Two Towers, 8 Return, 20 Silmarillion/cross-volume). This is full coverage of the research route list. It establishes neither a complete list of all journeys in the books nor a canon sign-off. Resume the contextual sweep with the opening Hobbit place/event records and the edition-specific gate for the ring story. Carry forward all 18 findings into Claude’s reconciliation. Keep the whole-pack confirmation percentage open.
+
+## The Hobbit event and codex passage checks
+
+| Events checked | Passage evidence and result |
+|---|---|
+| `party`, `meet-at-inn`, `recover-blades`, `read-finds` | Chapters 1–3 distinguish Gandalf’s transfer of the key, the eleven o’clock appointment, discovery of the still-unnamed blades and Elrond’s later identifications. He reads the other writing on midsummer’s eve. See ME-SA-19 for the printed map. |
+| `captured`, `riddles`, `escape` | Chapters 4–5 separate the goblin hall, the earlier find on the passage floor, the lake, the decision to spare Gollum, and the guarded exit. The last two events use the revised telling. See the addendum’s edition note. |
+| `eagle-rescue`, `beorn-aids`, `spider-rescue`, `barrel-escape` | Chapters 6–9. Initial eagle landing and Great Shelf need separate wording. Beorn warns about the stream before the crossing. Thorin’s capture is separate from the spiders. Bilbo rides outside the cargo. ME-SA-20–21. |
+| `lake-welcome`, `open-door`, `find-weakness`, `take-stone` | Chapters 10–13. The town provisions the party. Bilbo recognizes the signal and Thorin uses the key. The second conversation reveals Smaug’s exposed patch. Bilbo takes the gem while the dragon is away. |
+| `dragon-falls`, `claims`, `give-stone` | Chapters 14–16. The townspeople have already destroyed the bridge before the dragon’s attack. Bard shoots after hearing the thrush. His later claim involves Dale and the surviving lake people. Bilbo gives the stone to Bard in camp and returns. A builder expanding the attack should preserve who destroyed the bridge. |
+| `five-armies`, `farewell`, `auction` | Chapters 17–19. Bilbo sees the eagles before the blow that renders him unconscious. Thorin and Bilbo speak before Thorin’s death, and the account completes what Bilbo missed. Separate the auction on his return from the rebuilding news on the later visit. |
+
+| Codex rows checked | Passage evidence and result |
+|---|---|
+| `map-and-key`, `blades`, `moon-letters`, `sting` | Chapters 1–3, 8. The opening map, key handoff, discovery and later naming of swords, conditions for moon-writing, and Bilbo naming his blade are distinct disclosures. |
+| `ring`, `beorn`, `arkenstone`, `five-armies-name` | Chapters 5, 7, 12–13, 16–18 and *Fellowship* I.2. Bilbo knows the ring’s effect before its identity. Beorn’s battle role is reported afterward. Thorin speaks of the stone before Bilbo takes it, gives it away, and the stone is finally laid on Thorin’s breast at burial. Chapter 7 already connects the eagles to the future battle. |
+
+**Coverage.** 21/21 rows in the opening Hobbit event table and 8/8 rows in the opening codex table checked for their stated narrative scenes and gates. Later supplemental rows in the research are outside these denominators. Evidence and links for the new findings appear in the [addendum](research-addendum.md). The older printed chapter 5 page remains unverified. Continue with individual place aliases and later contextual records. The route ledger remains complete at 52/52. Whole-pack sign-off remains open.
