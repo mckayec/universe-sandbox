@@ -44,6 +44,10 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `melisande` · 1, front map | Kingdom on the southern coast | The coast includes Innish. **Book 3.** Yrene recalls crossing Melisande on her way to the port. [M4, A2] (C) | — |
 | `yurpa` · 1, 2023 front map, 3, Desert ch. 1 recalled landfall | Port on the Gulf of Oro | The map marks Yurpa on the western landmass. **Book 3.** Celaena recalls landing here before crossing the sands. [M4, A3] (C) | — |
 | `singing-sands` · 1, front map, 3, Desert ch. 1 journey recalled | Desert region, western landmass | The sands stretch north of the Red Desert. **Book 3.** A guide accompanies Celaena on the approach from Yurpa. [M4, A3] (C) | — |
+| `palace-barracks` · 1/11 | Barracks, Rifthold castle | The route to training passes the guards’ mess hall. **Book 2.** A side entrance gives Celaena access to the hall leading to Chaol’s office. [T6, V1] (C) | `barracks-return` |
+| `chaol-office` · 2/12 scene | Office, palace barracks | Chaol is seated at his desk when Celaena reaches him. The healers later treat her in her own rooms. [V1] (C) | `barracks-return` |
+| `southbound-ship` · 6/39 departure | Ship under way, Dead Islands toward Eyllwe | Rolfe supplies a ship for Aelin’s expedition. At the helm, Dorian meets its captain. The vessel’s position changes during the voyage. Ch. 39 does not name the vessel. [V2] (C) | `wyvern-at-sea`, `manon-aboard`, `bloodhound-in-cabin`, `crochan-disclosure` |
+| `doranelle-east-camp` · 8/23 identified | Army camp outside Doranelle | Essar gives Elide the camp’s location. The war tent, the city tavern where Elide learns of it and the place where the fugitives reunite are separate scenes. The exact coordinates are unknown. [K2] (C) | `escape-from-camp` |
 | `endovier` · 1, map and chapter 1 | Penal mining complex | Prisoners work rock salt. Officials occupy a separate building within the establishment. `wall-account`, `prison-escort`, `offer`. The sequel revisits the wall incident in `anniversary-memory`. [T1, T2, T3, C4] (C) | `wall-account`, `prison-escort`, `mine-massacres`, `lock-at-endovier` |
 | `endovier-audience` · 1/1 | Audience room, Endovier | Chaol escorts Celaena here after work. The prince receives her here. `prison-escort`, `offer`. [T1, T3] (C) | `prison-escort`, `offer` |
 | `rifthold` · 1/1 | Capital, Adarlan | Celaena names the city while still in Endovier. It becomes the planned destination at the end of chapter 3. The party enters the city in chapter 7. [T1, T3] (C) | `arrive-rifthold`, `grave-inquiry`, `endovier-sentence`, `aedion-ring`, `three-origin-theory`, `tower-testimony`, `sewer-reunion`, `rowan-arrives`, `manon-message`, `dorian-breaks-collar`, `southern-healers-proposed`, `terrasen-homecoming`, `rifthold-attacked` |
@@ -98,7 +102,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `doranelle` · 4/2 objective, 4/59 audience | Fae city, beyond the mountains from Mistward | Maeve’s seat is the destination after the battle. Her early outpost audience and later audience here are separate visits. `doranelle-oath`. [H1, H2, H6] (C) | `doranelle-oath`, `captivity-located`, `escape-from-camp` |
 | `rifthold-docks` · 2/24 scene, before the Wendlyn departure | Docks, Rifthold | A midnight sailing carries away the men under surveillance. Later a ship carries Celaena to Wendlyn. [C4, C9] (C) | `docks-departure`, `wendlyn-departure` |
 | `rifthold-dungeon` · 1, aftermath of the final, 2/8 visit | Cells beneath Rifthold castle | Kaltain is detained after the competition. The second volume returns here during the investigation. [T14, C2, C6, C7] (C) | `kaltain-visited`, `dungeon-aftermath`, `morath-report`, `aedion-in-custody`, `ballroom-rescue` |
-| `stone-suite` · 1/7 | Celaena’s rooms, stone castle at Rifthold | Philippa receives Celaena here on arrival. The hidden connection behind the tapestry unlocks at 1/24. [T4, T10] (C) | `arrive-rifthold`, `pianoforte`, `samhuinn-exploration`, `eyllwe-news`, `eye-identified`, `ridderak-pursuit`, `nirall-report`, `erilea-map-reading`, `dungeon-aftermath`, `terrasen-chronicle` |
+| `stone-suite` · 1/7 | Celaena’s rooms, stone castle at Rifthold | Philippa receives Celaena here on arrival. The hidden connection behind the tapestry unlocks at 1/24. [T4, T10] (C) | `barracks-return`, `arrive-rifthold`, `pianoforte`, `samhuinn-exploration`, `eyllwe-news`, `eye-identified`, `ridderak-pursuit`, `nirall-report`, `erilea-map-reading`, `dungeon-aftermath`, `terrasen-chronicle` |
 | `rifthold-council` · 2/2 scene | Council chamber, Rifthold castle | The king receives Celaena’s report here. The room also serves the council. [C1] (C) | `nirall-report`, `camp-debate`, `grave-inquiry`, `wendlyn-orders` |
 | `rifthold-sewer` · 2/2 scene | Sewer below the castle, Rifthold | Water flows toward the Avery. Later visits serve different investigations. [C1, C6, C9] (C) | `carlin-recalled`, `archer-dies` |
 | `archer-townhouse` · 2/10 scene | Townhouse, Rifthold | Archer’s carriage stops outside the house. The interior appears in subsequent visits. [C2, C3] (C) | `archer-warned` |
@@ -120,7 +124,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `oakwald-crossroads` · 6/2 change of venue, 6/4 meeting | Tavern at a crossroads in Oakwald | The surviving lords receive Aelin outside the capital. [E1] (C) | `darrow-refuses` |
 | `ilium` · 1, 2023 map label, 6/12 visit | Coastal settlement, Terrasen | The eastern shore of Terrasen carries the name Ilium. [M4] (C) **Book 6.** Aelin’s party stops here en route to Skull’s Bay. [E3] (C) | `ilium-vision`, `terrasen-party-sails` |
 | `ilium-temple` · 6/12 proposed visit, 6/14–15 scene | Temple, Ilium | The sacred Rock is inside the temple. Brannon appears to Aelin here. [E3] (C) | `ilium-vision` |
-| `eyllwe-coast` · 6/48–51 fire, 6/58–75 shore and fleet | Coastal region, Eyllwe | Regional anchor for the voyagers’ observations, return from the marshes and offshore fleet. The coast has multiple settlements. [E5–E8] (C) | `manon-aboard`, `fires-of-eyllwe`, `ansel-returns`, `mirror-witness`, `maeve-at-shore`, `parties-divide` |
+| `eyllwe-coast` · 6/48–51 fire, 6/58–75 shore and fleet | Coastal region, Eyllwe | Regional anchor for the voyagers’ observations, return from the marshes and offshore fleet. The coast has multiple settlements. [E5–E8] (C) | `fires-of-eyllwe`, `ansel-returns`, `mirror-witness`, `maeve-at-shore`, `parties-divide` |
 | `stone-marshes` · 1, 2023 map and ch. 33 report, 6/51–54 expedition | Wetlands, Eyllwe | The marshes lie in southern Eyllwe. Nehemia places the rebels’ capture at the border with Oakwald. She reports the killings during their subsequent journey, whose precise site remains unknown. [M4, T12] (C) **Book 6.** Two groups converge in this region. The temple expedition leads into the drowned city. [E6, E8] (C) | `marsh-temple-found`, `elide-delivers` |
 | `sandrian-temple` · 6/54 ruins, 6/65 name in memory | Temple in the Stone Marshes | The group finds a chest among the ruins. A later memory places Nehemia at the Temple of Sandrian. Gate the proper name with that memory pending any earlier explicit naming. [E6–E8] (C) | `marsh-temple-found`, `mirror-uncovered`, `mirror-witness` |
 | `antica-palace` · 7/1–2 | Khagan’s residence, Antica | The delegation’s audience, guest suite and court dinners belong to the palace. The Torre stands separately on the city’s southern high ground. [D1] (C) | `antica-audience`, `rifthold-news-in-antica`, `hafiza-assigns-yrene`, `torre-lesson`, `tahome-feast`, `skulls-bay-news` |
@@ -210,7 +214,8 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `willows-meeting` · 2/7 | `the-willows` | Steps of the Willows. Celaena arranges to see Archer again. [C2] (C) |
 | `kaltain-visited` · 2/8–9 | `rifthold-dungeon` | Castle dungeon. Celaena visits Kaltain after the state dinner and asks what she knows about Roland. [C2] (C) |
 | `archer-warned` · 2/10 | `archer-townhouse` | Archer’s carriage outside his townhouse. After dinner, Celaena discloses the king’s commission. [C2] (C) |
-| `davis-riddle` · 2/11–13 | `davis-house` | Rifthold. Archer reports a faction interested in Terrasen’s heir. At the ball Celaena finds a riddle in Davis’s office. After their confrontation, she reaches the palace barracks. The riddle’s meaning is unresolved. [C3] (C) |
+| `davis-riddle` · 2/11–13 | `davis-house` | Rifthold. Archer reports a faction interested in Terrasen’s heir. At the ball Celaena finds a riddle in Davis’s office. The riddle’s meaning is unresolved. [C3] (C) |
+| `barracks-return` · 2/12–13 | `palace-barracks`, `chaol-office`, `stone-suite` | Celaena reaches Chaol at his desk. He arranges help and carries her back to her own suite, where the healers attend her. [V1] (C) |
 | `lower-library-descent` · 2/14 | `castle-library`, `lower-library` | Castle library. Celaena descends to a locked iron door. The eyes she sees beyond it supply no identification at this gate. [C3] (C) |
 | `rena-sings` · 2/15 | `rifthold-castle` | Great Hall. Rena Goldsmith performs before the court. The king later has her killed. Keep the execution separate from the public performance. [C3] (C) |
 | `tomb-eye` · 2/16, 20 | `royal-tomb` | Royal tomb. Celaena examines the carved face and later tests the Eye of Elena against it. The wall appears blank. [C3, C4] (C) |
@@ -314,7 +319,10 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `gavriel-meets-aedion` · 6/32 | `skulls-bay` | Aedion meets his father in person. The reader and both men learned the relationship at earlier, different times. [Q4, E3, E4] (C) |
 | `battle-of-skulls-bay` · 6/33–38 | `skulls-bay` | Three distinct roles share a name here. Rolfe’s ship is the Sea Dragon, his tavern bears the same name, and Lysandra assumes a sea dragon’s form in the harbor. [A1, E4] (C) |
 | `elena-marsh-direction` · 6/39 | `skulls-bay` | Elena tells the group to seek a submerged city. This is a direction given in the islands. The marsh expedition follows. [E4] (C) |
-| `manon-aboard` · 6/42–48 | `eyllwe-coast` | On the southbound voyage Manon sends word of Elide through Dorian. Her disclosure of her Crochan lineage to the others occurs aboard ship. The coast is a route anchor, with no fixed offshore point. [E5] (C) |
+| `wyvern-at-sea` · 6/39 | `southbound-ship` | Three days after departure, Dorian sees Abraxos and Manon approach the ship near the outer islands. Aelin tells the crew to hold fire. Manon falls into the water. [V2] (C) |
+| `manon-aboard` · 6/42 | `southbound-ship` | In her cabin at sea, Manon asks Dorian to tell Aelin that Elide is alive and looking for her. [V2] (C) |
+| `bloodhound-in-cabin` · 6/45–46 | `southbound-ship` | Manon recognizes an impostor wearing Fenrys’s shape. Dorian ends the confrontation in the cabin. [E5, V2] (C) |
+| `crochan-disclosure` · 6/48 | `southbound-ship` | Manon tells her shipmates of her Crochan heritage. Aelin acknowledges her as a queen. The reader learned her parentage earlier. [E3, E5, V2] (C) |
 | `fires-of-eyllwe` · 6/48, 51, 60 | `eyllwe-coast` | The travelers see the fires before they learn who set them. Record the attribution under the later gate. [E5, E6, E8] (C) |
 | `marsh-temple-found` · 6/51–54 | `stone-marshes`, `sandrian-temple` | The party reaches the temple and locates a marked chest. At this point its contents remain unknown. [E6, E8] (C) |
 | `elide-delivers` · 6/55–57 | `stone-marshes` | The search parties meet after the ilken attack. Elide gives Aelin the black stone and Kaltain’s message. [E6] (C) |
@@ -347,7 +355,7 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `crochan-search` · 8/4, 7, 13–15 | `white-fangs` | Dorian accompanies Manon and the Thirteen. Their search begins along the mountains facing the Wastes and later brings Manon to Glennis. [K1] (C) |
 | `diplomats-turn-inland` · 8/6, 11, 18–19 | `narrow-sea`, `anielle` | The khaganate expedition sails north. After news of the threat, Chaol and Yrene reach Anielle ahead of much of the ground force. [D6, K1] (C) |
 | `captivity-located` · 8/The Princess, 8/8 | `iron-coffin`, `doranelle` | The opening gives Aelin’s enclosure a river-island setting. The later audience places her in Doranelle. Akkadia is a competing lead considered by Rowan’s party in chapter 5. [K1] (C) |
-| `escape-from-camp` · 8/21–31 | `doranelle` | Elide follows the trail in Doranelle. Aelin gets free in the army camp with Fenrys’s help. Her companions reunite with her outside the city. Use the city as a regional anchor and the camp as the escape scene. [K1, K2] (C) |
+| `escape-from-camp` · 8/21–31 | `doranelle`, `doranelle-east-camp` | Elide follows the trail in Doranelle. Aelin gets free in the army camp with Fenrys’s help. Her companions reunite with her outside the city. Essar gives Elide the eastern camp as the new destination in chapter 23. [K1, K2] (C) |
 | `passage-to-sea` · 8/35–41 | `wendlyn-cave-route` | A boat carried by the cave waters brings the party to the coast. They then travel on foot to a port to seek a ship. [K2] (C) |
 | `witches-at-gap` · 8/40, 43 | `ferian-gap` | Manon appeals to the witches at the Gap. The audience does not itself establish that Petrah will fight beside her. [K2] (C) |
 | `lanis-retreat` · 8/34, 46–47, 53 | `perranth` | Aedion’s forces reach the frozen Lanis. Lysandra’s public transformation exposes the impersonation. The withdrawal from Perranth leaves Orynth as the next defense. [K2, K3] (C) |
@@ -385,7 +393,7 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 **`willows-walk` · 2/7.** Celaena and Chaol walk through Rifthold to the Willows. Place their encounter with Archer on the steps. His meal inside and her memories of dining there are distinct. [C2] (C)
 
-**`davis-return` · 2/12–13.** Davis’s house → side entry to the castle barracks → Chaol’s room. The place Celaena reaches for help is distinct from the suite where she recovers. [C3] (C)
+**`davis-return` · 2/12–13.** Davis’s house → side entrance of the barracks → Chaol’s office. Chaol carries Celaena onward to her own rooms for treatment. [C3, V1] (C)
 
 **`warehouse-return` · 2/28–29.** Celaena returns across Rifthold from the warehouse to the castle gardens and Nehemia’s rooms. Route endpoints are known. Leave street geometry unspecified. [C5] (C)
 
@@ -503,7 +511,7 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 Both reader settings must permit the linked material before names appear in titles, previews, search results or reverse links. Where only whole-book gates are available, require completion of both cited books. The account of Bryce’s crossing in the TIME interview concerns Bryce’s journey. [X3] (C)
 
-**Next unit.** Reconcile journey waypoints with §3, isolate moving ships from coastal locations, and check earliest map labels against the front matter. Then audit short descriptions, later eras and significant omissions before declaring research ready.
+**Next unit.** Give each documented journey an ordered list of place IDs, including separate paths where parties diverge. Then check early place names beyond the first-volume map pass and separate later events from base descriptions.
 
 **Screen differences.** The 2016 development announcement concerned a proposed pilot. No released adaptation was verified for scene comparison. The atlas uses the books for geography and events. [M3] (C)
 
