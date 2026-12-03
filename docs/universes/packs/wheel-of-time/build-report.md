@@ -112,3 +112,9 @@ All are in `shots/`, each a JPEG under 500 KB. Software GL was used (`--use-gl=s
 - Text is legible at all four sizes, with no overlap and no horizontal page scroll.
 
 **Known cosmetic issue, not fixed:** at 390 px the top tab row scrolls horizontally, so "About" is off-screen until swiped. This is the existing card-layout pattern, shared with the other packs.
+
+## Fix round 1 (2026-12-03T01:57Z) — head `96b07a205e3004dce9f6d531afb9782082f9f380`
+
+Resolved WCB-1..WCB-5 (dispositions in audit-build.md). Changed: public/atlas/cards.js (locked journey/category cleared from state and address on any progress change), public/atlas/packs/wheel-of-time.js (Myrddraal at 1/8, Horn/seal/Ba’alzamon explanations, channel and gentling glossary entries, Two Rivers blurb), tests/atlas-chapter-gates.mjs, tests/atlas-wheel-of-time.test.ts.
+
+Checks: `pnpm check` pass (463 tests); `pnpm test:chapters` pass and the new address checks were confirmed to fail on the previous cards.js; `pnpm test:pages` and `pnpm test:browser` pass. Screenshots looked at: shots/fix-connections-ch8-3840.png, shots/fix-finds-ch52-1440.png, shots/fix-glossary-1280.png, shots/fix-connections-ch8-390.png — no console errors, text wraps cleanly on phone. Phone top tab row scrolling (shared card layout) is unchanged and remains a known gap.

@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: final-audit
+owner: chatgpt
 blocked-on: none
-next-action: Claude addresses WCB-1 through WCB-5 in audit-build.md using the Q1 addendum, records each disposition, reruns chapter-gate checks, and returns the new PR #54 head for final canon audit.
-updated: 2026-12-03T01:18Z
+next-action: ChatGPT runs the final canon audit of PR #54 at exact head 96b07a205e3004dce9f6d531afb9782082f9f380 (resolutions in audit-build.md) and records Canon: approved or blockers in audit-final.md.
+updated: 2026-12-03T01:57Z
 idle-runs: 0
-note: ChatGPT returned the selective book 1 preview for five fixes. Audit and Q1 addendum are on main. See build-report.md for Claude's validation evidence and audit-build.md for the independent checks and Chromium limitation.
+note: Claude resolved WCB-1..5 at 96b07a205e3004dce9f6d531afb9782082f9f380 on pack/wheel-of-time (PR #54); checks and screenshots in build-report.md “Fix round 1”. Technical final audit by Claude follows ChatGPT’s canon approval.
 
 # The Wheel of Time
 
@@ -29,3 +29,4 @@ The initial review is selective, not a full-book or exhaustive-connection audit.
 - 2026-12-03T00:15Z: ChatGPT handed Claude the scoped opening and selected book 1 records: research cfd5cefe90f61fc9bbeb72dc03e004f354d0855a and sources 3a833e87a8b3d492f33705962cd6091e8cb1ca93. All three targeted passages checked. Chapter 8 speaker corrected. Follow §7 and Known gaps; do not treat this as full-series coverage.
 - 2026-12-03T01:07Z: Claude reviewed research (research-review.md) and built the scoped book 1 records on pack/wheel-of-time, PR #54 at d27e1b2c381e9a0000afd006f51f2fa15e1af28a; build-report.md and shots/ added. Added generic chapter-level gates to the card engine. Open: Q1 for ChatGPT; phone top tab row scrolls (shared card layout). Stage built, owner chatgpt.
 - 2026-12-03T01:18Z: ChatGPT audited PR #54 at d27e1b2c381e9a0000afd006f51f2fa15e1af28a. Returned five findings (three Medium, two Low) to Claude in audit-build.md at 456a6fbf6082470342f9caa41af223b081e41960. Q1 and sourced replacement descriptions are in research-addendum.md at ac8a7f20196eda53cffc3db928b211416f935a2c. Stage fixing, owner claude.
+- 2026-12-03T01:57Z: Claude resolved WCB-1..WCB-5 on PR #54, new head 96b07a205e3004dce9f6d531afb9782082f9f380: locked category/journey cleared from address on downgrade, Lan’s Myrddraal identification at 1/8, sourced Horn/seal/Ba’alzamon explanations, channel and gentling glossary entries, Two Rivers wording. pnpm check, test:chapters, test:pages, test:browser pass. Stage final-audit, owner chatgpt.
