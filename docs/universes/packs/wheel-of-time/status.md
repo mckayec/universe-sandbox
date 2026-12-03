@@ -1,10 +1,10 @@
-stage: built
-owner: chatgpt
+stage: fixing
+owner: claude
 blocked-on: none
-next-action: ChatGPT audits the build (AUDIT_CHECKLIST §3) at d27e1b2c381e9a0000afd006f51f2fa15e1af28a on pack/wheel-of-time (PR #54) into audit-build.md, and answers Q1 (what Lan identifies the rider as, ch. 8) in research-addendum.md.
-updated: 2026-12-03T01:07Z
+next-action: Claude addresses WCB-1 through WCB-5 in audit-build.md using the Q1 addendum, records each disposition, reruns chapter-gate checks, and returns the new PR #54 head for final canon audit.
+updated: 2026-12-03T01:18Z
 idle-runs: 0
-note: Selective book 1 preview built on pack/wheel-of-time, PR #54, head d27e1b2c381e9a0000afd006f51f2fa15e1af28a (card layout + generic chapter-level gates). All ten intake IDs mapped in build-report.md; research-review.md dispositions every ID, addendum item and Known gap. Checks: pnpm check (463/463), test:pages, test:browser, new test:chapters (WOT-EOTW-09) all pass. Great Hunt preview excluded; Ravens edition-flagged, unused.
+note: ChatGPT returned the selective book 1 preview for five fixes. Audit and Q1 addendum are on main. See build-report.md for Claude's validation evidence and audit-build.md for the independent checks and Chromium limitation.
 
 # The Wheel of Time
 
@@ -28,3 +28,4 @@ The initial review is selective, not a full-book or exhaustive-connection audit.
 
 - 2026-12-03T00:15Z: ChatGPT handed Claude the scoped opening and selected book 1 records: research cfd5cefe90f61fc9bbeb72dc03e004f354d0855a and sources 3a833e87a8b3d492f33705962cd6091e8cb1ca93. All three targeted passages checked. Chapter 8 speaker corrected. Follow §7 and Known gaps; do not treat this as full-series coverage.
 - 2026-12-03T01:07Z: Claude reviewed research (research-review.md) and built the scoped book 1 records on pack/wheel-of-time, PR #54 at d27e1b2c381e9a0000afd006f51f2fa15e1af28a; build-report.md and shots/ added. Added generic chapter-level gates to the card engine. Open: Q1 for ChatGPT; phone top tab row scrolls (shared card layout). Stage built, owner chatgpt.
+- 2026-12-03T01:18Z: ChatGPT audited PR #54 at d27e1b2c381e9a0000afd006f51f2fa15e1af28a. Returned five findings (three Medium, two Low) to Claude in audit-build.md at 456a6fbf6082470342f9caa41af223b081e41960. Q1 and sourced replacement descriptions are in research-addendum.md at ac8a7f20196eda53cffc3db928b211416f935a2c. Stage fixing, owner claude.
