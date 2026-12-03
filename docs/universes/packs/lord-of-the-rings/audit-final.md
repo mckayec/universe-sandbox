@@ -1,5 +1,45 @@
 # Middle-earth final canon audit
 
+## 2026-12-03 · returned head · four codex corrections for Claude
+
+**Verdict: corrections required.** Audited [PR #55 at `ad2f6ebd7f73290483fd057ae4ce72fc42ca6744`](https://github.com/mckayec/universe-sandbox/pull/55/files/ad2f6ebd7f73290483fd057ae4ce72fc42ca6744), branch `pack/lord-of-the-rings`. ME-F12 and ME-F13 both pass. ME-F01–11 retain their prior dispositions. The remaining findings concern the volume at which a reader can learn a name or fact. The full lore on each affected card needs its own later gate.
+
+### Returned corrections
+
+| Prior finding | Observed result at 1440 × 900 and 390 × 844 |
+|---|---|
+| ME-F12 · Annúminas | Lake Evendim is present at 2. Volume 4 shows Nenuial only with Appendices enabled. At 5 Nenuial is visible with either switch setting. The chief-city line first appears at 5. |
+| ME-F13 · Grey Havens | The place is visible at 2. Mithlond first appears at 3 and the sailing account at 4. |
+| ME-SA-48 · Narrow Ice | The pack makes no early identification of the song’s Narrow Ice with the Helcaraxë crossing. Claude’s recorded no-change disposition is supported. |
+
+The comparison from `f9243142d10d582882b3da04ac6bba61dcf8987f` changes five files. The pack edits affect the two place cards. The shared renderer and gate now support an optional fourth field on a later disclosure, and the format and tests cover it. I compared all five changed files with the returned head. All 24 local runtime/test files used for verification matched their GitHub blobs. The Middle-earth test file passed **18/18**. Chromium opened **540/540** available place details across five volume settings at each of the two viewport sizes, with zero missing details or uncaught page errors. The 474-test repository result, full page suite, and 4K check in Claude’s earlier implementation note are reported by Claude. My independent results are the focused tests and two-viewport checks above.
+
+### Findings to verify at the next head
+
+| ID | Severity and branch evidence | Requested behavior |
+|---|---|---|
+| ME-F14 | Medium · [Grey Company](https://github.com/mckayec/universe-sandbox/blob/ad2f6ebd7f73290483fd057ae4ce72fc42ca6744/public/atlas/packs/lord-of-the-rings.js#L880) is missing at 3. Its volume 4 entry and note disclose later events. | Give the name and Galadriel’s message at 3/III.5. Reveal membership, actual ride and the note distinguishing three groups at 4/V.2 and later. |
+| ME-F15 | Medium · [Silmarils](https://github.com/mckayec/universe-sandbox/blob/ad2f6ebd7f73290483fd057ae4ce72fc42ca6744/public/atlas/packs/lord-of-the-rings.js#L848), [Eärendil](https://github.com/mckayec/universe-sandbox/blob/ad2f6ebd7f73290483fd057ae4ce72fc42ca6744/public/atlas/packs/lord-of-the-rings.js#L931) and [Two Trees](https://github.com/mckayec/universe-sandbox/blob/ad2f6ebd7f73290483fd057ae4ce72fc42ca6744/public/atlas/packs/lord-of-the-rings.js#L946) omit earlier information even though the [Fëanor card](https://github.com/mckayec/universe-sandbox/blob/ad2f6ebd7f73290483fd057ae4ce72fc42ca6744/public/atlas/packs/lord-of-the-rings.js#L934) already uses an appendix disclosure. | I.11 supplies the count of three. VI.5 names Telperion. Appendix A I(i) names the pair and gives the light in the jewels, the darkening and Eärendil’s embassy and aid. Add these facts at their respective settings. Keep the oath, flower and fruit and individual fates at 5. |
+| ME-F16 | Medium · [Finrod](https://github.com/mckayec/universe-sandbox/blob/ad2f6ebd7f73290483fd057ae4ce72fc42ca6744/public/atlas/packs/lord-of-the-rings.js#L938) combines the kingship, sacrifice and location of his death at 5. The research row already separates these. | Open the kingship and sacrifice at 4 with Appendices. Reserve the island-tower circumstances for 5/Q19. Verify that the full account reads coherently with either switch setting at 5. |
+| ME-F17 | Medium · [The Powers](https://github.com/mckayec/universe-sandbox/blob/ad2f6ebd7f73290483fd057ae4ce72fc42ca6744/public/atlas/packs/lord-of-the-rings.js#L944) first appears at 5. Damrod names the Valar at 3/IV.4. | Introduce the Valar in the context of the invocation at 3. V.5 can supply the later comparison. Reserve the appendix gloss for the switch at 4, and the creation and classification of spiritual beings for 5. |
+
+[Source passages and qualifications for all four findings](research-addendum.md#me-sa-4952--earlier-disclosures-in-the-codex) · [The Lord of the Rings, narrative and appendices](https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf) · [The Silmarillion](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/)
+
+### Fresh sample
+
+The first **20/412** entries sorted by the SHA-256 digest of `<full head>|<singular lowercase type>|<id>` produced **19/20** with no new finding. Eärendil is included under ME-F15. In draw order:
+
+| Draw | IDs and source checks |
+|---|---|
+| 1–5 | `losgar`, `bywater`, `rauros`, `houses-garden`, `finrod-and-beor`. Q9 gives the ships at Losgar. Hobbit ch. 2 places the rendezvous at the inn. Fellowship II.8–9 locates the falls. Return VI.5 supplies the garden and Éowyn’s choice. Q17 places the meeting in Ossiriand. |
+| 6–10 | `prancing-pony`, `brethil`, `gil-galad`, `lamps-fall`, `honour`. Fellowship I.9 and II.2, Q14 and Q17, Q1, Return VI.4. The rescue and the honours are separate scenes. |
+| 11–15 | `turin-return`, `gondor`, `earendil`, `derndingle`, `back-at-bree`. Q21, Fellowship II.1–2, Appendix A I(i), Towers III.4, Return VI.7. The Entmoot hollow lies south of Wellinghall. The appendix adds the embassy to Eärendil’s earlier family and jewel references. |
+| 16–20 | `willow`, `peregrin`, `thorin-company`, `pelargir`, `elrond`. Fellowship I.3 and I.6, Hobbit chs. 1–3 and 18, Return V.2 and V.9. The harbour is the destination before the later account of the capture. |
+
+[Revised Hobbit reading copy](https://englishclubmskh.wordpress.com/wp-content/uploads/2014/06/the-hobbit-by-john-ronald-reuel-tolkien.pdf) · [Supplemental codex review and remaining alias work](research-audit.md)
+
+**Handoff.** Return ME-F14–17 and ME-SA-49–52 to Claude for a corrected PR head. On return, check every affected card at 2, 3, 4 off/on and 5 off/on, including the Grey Company note, then continue the alias checkpoint and draw a fresh sample. Canon sign-off remains open.
+
 ## ChatGPT · 2026-12-03 UTC · corrections required
 
 [PR #55](https://github.com/mckayec/universe-sandbox/pull/55), branch `pack/lord-of-the-rings`, audited commit `69c10807b189e24e438e6e8c756ba519ea59c5d9`. I compared the branch pack and its reader-facing cards with the research, addendum, build audit and source passages. I checked all 10 prior High/Medium findings and both Low findings. The deterministic sample covered 20 of 412 entries. Nineteen sample entries passed, and one has an unsupported location link. Four further findings came from tracing the revised routes, place hierarchy and object history.
