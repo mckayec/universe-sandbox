@@ -1,6 +1,6 @@
 # Middle-earth parallel research audit
 
-Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** Passage checks cover 52/52 journey rows and the opening Hobbit tables of 21/21 events and 8/8 codex rows. The addendum contains 35 numbered findings through ME-SA-35. The map, edition and Dale corrections are in `bb71aa82f86514451a30e0b367da5b4ddec083e2`. Contextual verification continues.
+Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** Passage checks cover 52/52 journey rows and the opening Hobbit tables of 21/21 events and 8/8 codex rows. The addendum contains 40 numbered findings through ME-SA-40. The map, edition and Dale corrections are in `bb71aa82f86514451a30e0b367da5b4ddec083e2`. Contextual verification continues.
 
 ## Findings
 
@@ -156,7 +156,7 @@ Compared 10/10 dated event groups in §2 with the dated entries in *The Tale of 
 | 3019, Jan. 11–17 and Feb. 15–26 | Snow on Jan. 11–12, the western gate on Jan. 13, the hall on Jan. 14 and the bridge on Jan. 15. The mirror, farewell, rapids attack, Argonath and breaking of the company agree with the February entries. The portage itself is not the dated night attack. |
 | Feb. 29–Mar. 5 and Mar. 7–10 | February includes day 30. The alignment of the hunt and Entmoot, the March 5 parley and departures, the refuge in Ithilien, Paths of the Dead and the Cross-roads is supported. |
 | Mar. 12–16 and Mar. 18–Apr. 8 | Capture, rescue and escape from the tower occupy different days. The forced march and escape from the marching column are a second sequence on Mar. 18–19. The annal places the Mar. 24 camp in the Desolation of the Morannon and the host on the Slag-hills the next day. Cormallen is Apr. 8. |
-| May–Nov. 3019 and Sept.–Oct. 3021 | Coronation, sapling, funeral, return stops, Bywater and the Havens dates agree. For the change of Age the Gondorian reckoning, departure over Sea and the next Shire year are separate entries. |
+| May–Nov. 3019 and Sept.–Oct. 3021 | Coronation, sapling, funeral, return stops, Bywater and the Havens dates agree with the annals. For the sapling’s differing narrative chronology, see ME-SA-39. For the change of Age the Gondorian reckoning, departure over Sea and the next Shire year are separate entries. |
 
 Appendix A II supplies Cirion’s grant, B the chronologies, C the compiler’s selection of relatives and guests, D the thirty-day months and intervening holidays, E the DH/Caradhras example, and F the translation convention for Westron. Refer to the calendar sources and ME-SA-23 in [the addendum](research-addendum.md). A fresh attempt to open a Fonstad atlas reproduction for the travel chronology failed. Its search excerpt was excluded from corroboration.
 
@@ -203,3 +203,17 @@ Compared **21/21 event rows**, **12/12 volume 3 field-guide places** and **3/3 v
 | `lair`, `sam-choice` | IV.9–10. Distinguish Frodo’s use of light and blade from Sam’s fight after Gollum’s attack. Sam’s conclusion about Frodo changes when he hears the Orcs. The altered equipment matters at the later Black Gate parley. ME-SA-35. |
 
 **Places and codex.** Western rows cover Fangorn, Meduseld, Hornburg and Orthanc. Eastern rows cover the Emyn Muil, Dead Marshes, Morannon, Henneth Annûn, Cross-roads, stairs, lair and gated approach to the tower. The two different gates at Cirith Ungol remain qualified in the Return journey ledger. The entries for Ents, the Orthanc stone and Shelob have different gates for introduction, interpretation and outcome. The relevant primary and secondary passages are linked in the [addendum](research-addendum.md).
+
+## Return of the King chapter tables
+
+Checked **19/19 core event rows**, **9/9 field-guide sites** and **4/4 volume 4 codex rows**, including two updates. Supplemental history and reference tables are outside these counts.
+
+| Chapter events | Passage evidence and findings |
+|---|---|
+| V.1–3 · `steward-service`, `oath-call`, `muster` | Pippin offers his service to Denethor. The stone stands beyond the Paths of the Dead. Merry’s offer of a ride comes at Edoras under the name Dernhelm. The identity disclosure belongs later. |
+| V.4–6 · `city-gate`, `hidden-road`, `field` | The besieged city and the riders have separate viewpoints. The guide identifies the Stonewain route. Merry’s stroke precedes Éowyn’s, and the reinforcements from the ships land at the Harlond. The later account places the release of the Dead at Pelargir. ME-SA-40. |
+| V.7–10 · `pyre`, `healing`, `fleet`, `terms` | The tomb-house, healing houses and city gates are separate. Aragorn tends the three wounded. Legolas and Gimli relate the southern expedition before the captains’ decision. The Messenger’s evidence at the Black Gate includes Sam’s sword. ME-SA-35–36. |
+| VI.1–4 · `tower-rescue`, `forced-march`, `ring-ends`, `honour` | Sam has retained the Ring, Sting and the phial. The Ring returns to Frodo at the tower. The marching column is escaped before the ascent. Frodo claims the Ring inside the mountain, Gollum takes it, then falls while exulting. The eagle rescue and honours in Ithilien take place at different sites. ME-SA-37. |
+| VI.5–9 · `crown`, `partings`, `back-at-bree`, `bywater`, `havens` | The newly crowned king enters the city after the ceremony. The White Tree account contains a chronology issue and differs from the published *Silmarillion* on Galathilion. Éomer announces the betrothal after Théoden’s funeral. Butterbur receives the returning party. Gandalf turns aside before the hobbits deal with the Shire. Bywater precedes Bag End. At the Havens the friends who remain ashore return by different roads after the shared ride. ME-SA-36, 38–39. |
+
+**Place and codex checks.** Minas Tirith, the Paths, Erech, Pelargir, the Pelennor, the Houses, Orodruin, Cormallen and the Grey Havens all have distinct anchors. The four codex rows separate the Dead’s summons and release, Merry’s blade, Sam’s use of the phial and the sequence of Ring-bearers. The [addendum](research-addendum.md) gives the targeted changes. Museum or atlas imagery does not establish a textual date. In particular, keep June 25 as the Appendix B date only.
