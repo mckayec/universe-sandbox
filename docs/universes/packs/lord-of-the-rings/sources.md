@@ -86,3 +86,31 @@ All chapter numbers below preserve the two internal books of the single publicat
 | T20 | IV.9, Shelob's Lair | Shelob, the phial, Sting and the attack. [Chapter cross-check](https://tolkiengateway.net/wiki/Shelob%27s_Lair_%28chapter%29) |
 | T21 | IV.10, The Choices of Master Samwise | Sam chooses to carry the Ring, then learns Frodo lives. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Choices_of_Master_Samwise) |
 | A1 | Tolkien, Appendix B, “The Great Years”, T.A. 3019, February 26, 29 and 30 | Primary entries align separated parties on the same in-world day. [Secondary calendar](https://tolkiengateway.net/wiki/Third_Age_3019). The illustrated alternative-story table in *Anor* 30 was inspected but is excluded as a chronology source. |
+
+### The Return of the King
+
+Use the same primary reading copy as T1–T21, now Books V and VI. The dates are drawn independently from the appendices. The chapter index records the scene checked; it does not claim line-by-line coverage of every event or editorial variant.
+
+| ID | Primary locator | Scene checked |
+|---|---|---|
+| R1 | V.1, Minas Tirith | Gandalf and Pippin reach the city; the Steward receives them. [Chapter cross-check](https://tolkiengateway.net/wiki/Minas_Tirith_%28chapter%29) |
+| R2 | V.2, The Passing of the Grey Company | Grey Company, Paths of the Dead and Erech. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Passing_of_the_Grey_Company) |
+| R3 | V.3, The Muster of Rohan | Rohan’s muster and Merry’s journey with Dernhelm. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Muster_of_Rohan) |
+| R4 | V.4, The Siege of Gondor | Faramir, the siege and breach of the city gate. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Siege_of_Gondor) |
+| R5 | V.5, The Ride of the Rohirrim | Ghân-buri-Ghân’s guidance and the Riders’ arrival. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Ride_of_the_Rohirrim) |
+| R6 | V.6, The Battle of the Pelennor Fields | Merry and Éowyn confront the Witch-king; arrival of the black ships. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Battle_of_the_Pelennor_Fields) |
+| R7 | V.7, The Pyre of Denethor | Beregond at the door, Faramir saved and Denethor’s death. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Pyre_of_Denethor) |
+| R8 | V.8, The Houses of Healing | Aragorn tends Faramir, Éowyn and Merry. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Houses_of_Healing) |
+| R9 | V.9, The Last Debate | Legolas and Gimli recount Pelargir; the captains plan the diversion. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Last_Debate) |
+| R10 | V.10, The Black Gate Opens | tokens and demands of the Mouth of Sauron. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Black_Gate_Opens) |
+| R11 | VI.1, The Tower of Cirith Ungol | Sam reaches Frodo and gives back the Ring. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Tower_of_Cirith_Ungol) |
+| R12 | VI.2, The Land of Shadow | the circuitous road in Mordor and the forced march. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Land_of_Shadow) |
+| R13 | VI.3, Mount Doom | claiming of the Ring, Gollum’s fall and destruction. [Chapter cross-check](https://tolkiengateway.net/wiki/Mount_Doom_%28chapter%29) |
+| R14 | VI.4, The Field of Cormallen | rescue, recognition in Ithilien and the two reckonings of the date. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Field_of_Cormallen) |
+| R15 | VI.5, The Steward and the King | crowning of Aragorn and renewal of the White Tree. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Steward_and_the_King) |
+| R16 | VI.6, Many Partings | funeral honours and the westward return to Rivendell. [Chapter cross-check](https://tolkiengateway.net/wiki/Many_Partings) |
+| R17 | VI.7, Homeward Bound | Bree revisited and Gandalf’s parting. [Chapter cross-check](https://tolkiengateway.net/wiki/Homeward_Bound) |
+| R18 | VI.8, The Scouring of the Shire | Bywater and Bag End, Saruman’s end. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Scouring_of_the_Shire) |
+| R19 | VI.9, The Grey Havens | restoration, departure and Sam’s homecoming. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Grey_Havens_%28chapter%29) |
+| A2 | Appendix B, “The Great Years”, T.A. 3019, March 8–15 and March 25 | Selected western and eastern synchronisms. Use explicit event/disclosure gates in addition to the date. [Secondary 3019 chronology](https://tolkiengateway.net/wiki/Third_Age_3019) |
+| A3 | Appendix D, “Calendars”, Shire calendar and the New Reckoning; also Book VI.4, Gandalf to Sam at Cormallen | February’s length and a worked comparison of two in-world dates. [Appendix guide](https://tolkiengateway.net/wiki/Appendix_D) |
