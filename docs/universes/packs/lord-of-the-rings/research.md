@@ -3,7 +3,8 @@
 | Work or layer | Coverage at this checkpoint |
 |---|---|
 | The Hobbit | Selected passage or scene checks in 19/19 chapters. The route, four object histories and the late shift in viewpoint have chapter gates. Chapter 5 follows the revised story. Minor sites and a complete character roster remain outside this inventory. [S1–S3, S6, S8–S23] (C) |
-| The Lord of the Rings, three volumes | Publication sequence verified. Narrative and appendix research pending. [S4] (C) |
+| The Fellowship of the Ring | Selected material from the Prologue and 22/22 narrative chapters. Book I follows the journey to the Ford. Book II follows the company to its division at the Anduin. [F0–F22] (C) |
+| The Two Towers and The Return of the King | Publication sequence verified. Narrative and appendix research pending. [S4] (C) |
 | The Silmarillion | Published edition identified. Narrative and changes to geography across ages pending. [S4] (C) |
 | Exclusions | Screen adaptations, later editorial reconstructions, screen locations and copied map artwork. |
 
@@ -19,6 +20,10 @@
 Thorin describes an eastern destination during the meeting at Bilbo’s home. In chapter 3 Bilbo sees a mountain and mistakes it for that goal. Balin explains that they still face the Misty Mountains, with Wilderland and the distant Lonely Mountain beyond. Make these two mountain features distinguishable even in a text-only view. [S1, S3] (C)
 
 Tolkien’s Wilderland map and the Shire maps for the later work have different coverage. The opening supports a sequence of stops and a few explicit relative positions. No numerical coordinates, border polygons or measured track accompany this checkpoint. [S2, S3, S5] (C)
+
+**Shire and time layers.** The Prologue divides the Shire into four Farthings and places the marches outside them. It dates the addition of the Westmarch to Shire-reckoning 1452. Use a dated later boundary if depicting it. The same Prologue places the start of Bilbo’s expedition in April, S.R. 1341. Keep this retrospective date at volume 2. [F0] (C)
+
+**Chapter keys.** Volume 2 contains two internally numbered books. For a single numeric chapter selector, use 1–12 for Book I and 13–22 for Book II. Display both internal book and chapter, e.g. chapter key 13 is “Book II, chapter 1”. Keep the Prologue separately selectable. Its archival note looks ahead to later outcomes, so reserve those details for an explicit end-of-story reference. [F0–F22] (C)
 
 ## 3. Places
 
@@ -45,6 +50,26 @@ The gate is volume/chapter. The parent column groups nested sites where the evid
 | lake-town | 1/9 | Lake-town · settlement on Long Lake | Bilbo learns about the town through the barrel trade. At 1/10 he sees its buildings on piles and the bridge linking them to land. At 1/14 the settlement burns, and at 1/19 visitors report its renewal. [S13, S14, S18, S23] (C) | lake-welcome, dragon-falls |
 | west-door | 1/1 | Hidden entrance · west side of the Mountain | The map indicates a way into the halls. At 1/3 Elrond reads the directions. At 1/11 Bilbo recognizes the moment to try the key. [S1, S3, S15] (C) | open-door |
 
+### Additional places in The Fellowship of the Ring
+
+Each place first enters this research as a record in volume 2 except Moria. The chapter given below gates the description or visit. This allows a name to appear earlier on a source map or in a reported account without prematurely revealing what takes place there.
+
+| ID | First volume | Site and scoped description | Narrative gate and events |
+|---|---|---|---|
+| shire | 2 | The Shire · region. The four Farthings provide the Prologue’s geographic framework. [F0] (C) | Prologue · — |
+| ivy-bush | 2 | Ivy Bush · inn on the Bywater road. The Gaffer discusses the Baggins family here. The Green Dragon is a separate inn. [F1, S2] (C) | I.1 · — |
+| crickhollow | 2 | Crickhollow · house in Buckland. An apparent permanent move gives Frodo cover for leaving Bag End. [F3, F5] (C) | I.3, arrival I.5 · friends |
+| old-forest | 2 | Old Forest · woodland beyond Buckland. The hobbits’ chosen way carries them into the Withywindle valley. [F5, F6] (C) | Visit I.6 · willow |
+| tom-house | 2 | Tom Bombadil’s house · refuge after the forest. Goldberry welcomes the hobbits. [F6, F7] (C) | Arrival I.6, stay I.7 · tom-ring |
+| barrow | 2 | Barrow on the Downs · burial mound. A wight traps the travellers here. [F8] (C) | I.8 · barrow-rescue |
+| prancing-pony | 2 | The Prancing Pony · inn in Bree. Butterbur receives Frodo under an assumed surname. [F8, F9] (C) | Visit I.9 · underhill, letter |
+| weathertop | 2 | Weathertop · hill. Strider names it as a destination in Bree. The attack takes place in a hollow below the summit. [F10, F11] (C) | Plan I.10, attack I.11 · wound |
+| bruinen-ford | 2 | Ford of Bruinen · river crossing on the approach to Rivendell. Floodwater cuts off the pursuing Riders. [F12, F13] (C) | I.12 · ford |
+| caradhras | 2 | Caradhras · mountain on the Redhorn route. Snow forces the travellers back before they complete the crossing. [F15] (C) | Visit II.3 · turn-back |
+| moria | 1 | Mines of Moria · mines mentioned by Elrond in *The Hobbit*. Gate the Fellowship’s entry and discoveries separately. [S3, F16, F17] (C) | Mention 1/3. Visit 2/II.4–5 · tomb, bridge |
+| golden-wood | 2 | Lothlórien · woodland refuge. The diminished company enters with Aragorn leading. [F18, F19] (C) | Visit II.6 · wood, mirror |
+| parth-galen | 2 | Parth Galen · landing beside the lake above Rauros. The boats come ashore here before the companions separate. [F21, F22] (C) | II.9–10 · landing, crossing |
+
 ## 4. Events
 
 | ID and gate | Place · people | Account and timing |
@@ -70,6 +95,35 @@ The gate is volume/chapter. The parent column groups nested sites where the evid
 | farewell · 1/18 | camp near dale · Bilbo and Thorin | After the battle Bilbo and the mortally wounded Thorin reconcile. Bilbo learns how the fighting ended after he fell. [S22] (C) |
 | auction · 1/19 | bag-end · Bilbo, prospective buyers | Bilbo returns during an auction of his belongings. The later visit from Gandalf and Balin provides the news of rebuilding at Dale and the lake. [S23] (C) |
 
+### The Fellowship of the Ring
+
+Rows follow narrative sequence. Reports delivered at the Council stay separate from journeys the assembled company actually makes.
+
+| ID | Book and chapter | People, place and action |
+|---|---|---|
+| birthday | I.1 | Bilbo disappears at his 111th birthday celebration. Back at Bag End he leaves his ring for Frodo, who turns 33 the same day. Gandalf sets the dropped packet on the mantelpiece. Frodo takes it after Bilbo leaves. [F1] (C) |
+| fire-test | I.2 | At Bag End, Gandalf heats the ring. The inscription confirms to him that Frodo holds Sauron’s One Ring. The wizard explains the danger to Frodo. [F2] (C) |
+| leave-home | I.3 | Frodo, Sam and Pippin leave Bag End. The announced move to Crickhollow accounts for the departure in the eyes of their neighbours. [F3] (C) |
+| farmer | I.4 | Farmer Maggot shelters the three hobbits and helps them toward the ferry. Merry meets them before the crossing. [F4, F5] (C) |
+| friends | I.5 | At Crickhollow, Frodo learns how much his friends already know. Merry, Pippin and Sam intend to go with him. [F5] (C) |
+| willow | I.6 | In the Old Forest, Bombadil intervenes when Old Man Willow traps Merry and Pippin. [F6] (C) |
+| tom-ring | I.7 | In his house Tom puts the Ring on his finger and stays visible. The scene establishes the observation without explaining what kind of being he is. [F7] (C) |
+| barrow-rescue | I.8 | Tom answers Frodo’s call from the barrow and frees the captives. The hobbits receive blades from its hoard. [F8] (C) |
+| underhill | I.9 | Frodo gives his name as Underhill at the Prancing Pony. His disappearance in the common room undermines the party’s attempt to pass unnoticed. [F9] (C) |
+| letter | I.10 | Butterbur delivers Gandalf’s delayed letter at the inn. The hobbits gain grounds to trust the Ranger called Strider, whose name is Aragorn. [F10] (C) |
+| wound | I.11 | Below Weathertop a Rider wounds Frodo in the left shoulder. [F11] (C) |
+| ford | I.12 | The wounded Frodo rides Glorfindel’s horse across the Ford. He sees the flood overtake his pursuers before losing consciousness. [F12] (C) |
+| recovery | II.1 | Frodo awakes in Rivendell. Gandalf credits Elrond with raising the flood and describes his own additions to its appearance. [F13] (C) |
+| council | II.2 | In Rivendell the Council hears witnesses. Frodo volunteers to take the Ring. The complete travelling party is chosen later. [F14, F15] (C) |
+| turn-back | II.3 | The nine depart Rivendell. Deep snow stops the attempt on the Redhorn route and they descend again. [F15] (C) |
+| tomb | II.4 | The company enters Moria through its western doors. A tomb inscription identifies Balin. The group learns fuller details from a written record in the following chapter. [F16, F17] (C) |
+| bridge | II.5 | A Balrog falls from the bridge and drags Gandalf down. The surviving companions escape to the east. [F17] (C) |
+| wood | II.6 | Aragorn leads the survivors toward Lothlórien. Gimli pauses at Mirrormere with Frodo and Sam. [F18] (C) |
+| mirror | II.7 | Sam and Frodo look into Galadriel’s Mirror. Galadriel refuses Frodo’s offer of the Ring. [F19] (C) |
+| gifts | II.8 | At the farewell Galadriel gives Frodo a phial bearing the light of Eärendil’s star. The company takes boats downriver. [F20] (C) |
+| landing | II.9 | The travellers pass the Argonath by boat and land at Parth Galen. Rauros lies ahead. [F21] (C) |
+| crossing | II.10 | Boromir tries to take the Ring. Frodo intends to leave alone, but Sam joins him and the two cross the river together. [F22] (C) |
+
 ## 5. Journeys
 
 | ID and traveller | Gate and leg | Evidence |
@@ -86,6 +140,17 @@ The gate is volume/chapter. The parent column groups nested sites where the evid
 | homeward · Bilbo and Gandalf | 1/18 · mountain → beorn-house | Stated. With Beorn they go around the northern end of Mirkwood, between forest and mountains. Avoid routing this leg back through the king’s halls or over the Grey Mountains. [S22] (C) |
 | homeward · Bilbo and Gandalf | 1/19 · beorn-house → rivendell → bag-end | Stated sequence with intervening travel. They reach Rivendell on May 1; they recover buried troll gold later on the road home. The cache was outside the cave. [S2, S22, S23] (C) |
 
+### Volume 2 route segments
+
+| ID and traveller | Gate and leg | Evidence |
+|---|---|---|
+| east-road · Frodo, Sam, Pippin, joined by Merry | I.3–5 · bag-end → crickhollow | Stated sequence via Maggot’s farm and the Bucklebury Ferry. Merry joins toward the end. [F3–F5] (C) |
+| east-road · four hobbits | I.6–9 · crickhollow → old-forest → tom-house → barrow → prancing-pony | Stated stops. Bombadil aids them at the willow and again at the barrow. [F6–F9] (C) |
+| east-road · hobbits and Strider | I.11–II.1 · prancing-pony → weathertop → bruinen-ford → rivendell | Stated sequence. Glorfindel provides the horse, Frodo crosses on it, and the next chapter finds him in the house. [F11–F13] (C) |
+| nine-walkers · Fellowship | II.3–5 · rivendell → caradhras → moria | Stated. Show a retreat from the pass and a different way under the mountains. [F15–F17] (C) |
+| nine-walkers · surviving eight | II.6–9 · moria → golden-wood → parth-galen | Stated. Change from walking to river travel after Lórien. [F18–F21] (C) |
+| eastern-bank · Frodo and Sam | II.10 · parth-galen → eastern bank of the Anduin | Stated, by boat. End this volume on the east bank without drawing the other travellers’ later paths. [F22] (C) |
+
 ## 6. Codex
 
 | ID | Reader-facing information by gate |
@@ -99,12 +164,22 @@ The gate is volume/chapter. The parent column groups nested sites where the evid
 | arkenstone | 1/12 · Thorin recalls the gem found beneath the Mountain. 1/13 · Bilbo takes it. 1/16 · He gives it to Bard. 1/18 · It is placed on Thorin’s breast at burial. [S16, S17, S20, S22] (C) |
 | five-armies-name | 1/7 · A brief flash-forward names a battle. At 1/17 the narrator identifies the five armies as goblins and wolves against elves, men and dwarves. The eagles arrive in that chapter; Beorn’s intervention is reported at 1/18. Use the later gates for the participants and outcome. [S11, S21, S22] (C) |
 
+### Volume 2 codex additions and updates
+
+| ID | Reader-facing information by gate |
+|---|---|
+| ring (existing) | 2/I.1 · Bilbo relinquishes the ring and Frodo inherits it. At 2/I.2 Gandalf identifies it as Sauron’s ruling Ring. Cross-link the earlier tunnel find without revealing this identity in volume 1. [F1, F2, S9] (C) |
+| strider | 2/I.9 · Use the name Strider in Bree. At I.10 attach Aragorn’s name and Gandalf’s recommendation. [F9, F10] (C) |
+| fellowship | 2/II.3 · Frodo, Sam, Merry, Pippin, Gandalf, Aragorn, Boromir, Legolas and Gimli form the nine. Record the Council decision one chapter earlier without prematurely listing all nine. [F14–F16] (C) |
+| galadriel-mirror | 2/II.7 · Galadriel explains that an image can concern the past, the present or a possible future. Record each viewer’s vision as such. [F19] (C) |
+| phial | 2/II.8 · Galadriel’s gift to Frodo carries starlight. Later uses remain locked to the chapters where they occur. [F20] (C) |
+
 ## 7. Open questions and continuation
 
-1. Next unit: *The Fellowship of the Ring*, Prologue and Book I chapters 1–2. Record the Shire setting, Bilbo’s departure, the handoff to Frodo and the separate point at which Gandalf identifies the Ring. Assign the sequel’s disclosures to volume 2. Verify each in an opened primary passage or label the evidence level explicitly.
+1. Next unit: *The Two Towers*, Book III chapters 1–3, then Book IV opening. Separate the hunters’ trail, the captives’ route and Frodo and Sam’s eastward route. Verify the death, pursuit and escape chapter by chapter before linking identities or using dates from the appendices.
 2. Continue the remaining LOTR volumes and the published *Silmarillion* as separate layers. Audit names against reader progress, particularly object identities and place names that enter earlier through a map, account or song. The first-edition Hobbit chapter 5 is a separate textual witness. The secondary comparison is open, but a first-edition primary passage has not been verified. [S9] (C)
 3. Keep exact dates, route lengths, map geometry and evolving place names out until a primary locator establishes each. Rights attribution and the suitability of the eventual public presentation remain open. See the Estate’s stated policy in S7. Nothing here establishes publication clearance.
-4. **Checkpoint only.** Eighteen places, twenty events, three journeys containing eleven route segments, and eight codex entries. Selected material from 19/19 Hobbit chapters has evidence. Narrative record inventories for the remaining four publication volumes are pending.
+4. **Checkpoint only.** The Hobbit inventory comprises 18 places, 20 events, three journeys (11 segments) and eight codex entries. The Fellowship volume adds 13 place records (including Moria’s volume 1 mention), 22 events, six route segments, four new codex entries and one update to the existing ring record. Selected chapter evidence exists for 19/19 Hobbit chapters and 22/22 Fellowship chapters, plus the Prologue. Three publication volumes and the appendix chronology remain pending.
 
 ## 8. Track A additions
 
