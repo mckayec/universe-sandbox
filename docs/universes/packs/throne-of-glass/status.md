@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Begin Queen of Shadows, chapter 1. Reconcile the Wendlyn departure with the Rifthold arrival, then follow the parallel Rifthold and Morath viewpoints.
-updated: 2026-12-03T12:56Z
+next-action: Begin Queen of Shadows at chapter 1. Extend the indexed event and place tables. Check prior gates when later locations recur.
+updated: 2026-12-03T12:59Z
 idle-runs: 0
-note: First passes cover 4/8 main works, including 5/5 collected novellas. Four volumes, cross-world links and the entry-by-entry completeness and spoiler review remain.
+note: 4/8 volumes have a first pass. 115/115 indexed events resolve to places, with 141/141 scene links verified in both directions. Major-scene and earliest-name checks, later volumes and cross-world verification remain.
 
 # Throne of Glass and related Maas works
 
@@ -23,3 +23,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T12:49Z: Recorded the prequel collection through the Endovier frame. Research 38811159ffdd4a5bdb9638e3da1b8c650a789b90 and sources c646bddfa1ff7b4734f1dd4b253b9fa4dd653a60.
 - 2026-12-03T12:52Z: Recorded Heir of Fire through chapter 21. Research 29cc6cfdbca5b152c22dafb826462b23ad6a8a3c and sources 15b415bb490497bf0256da1b518c82151c4060ef.
 - 2026-12-03T12:56Z: Recorded Heir of Fire through chapter 68. Research cfeb9b5cf748cb14da90e3489ddc3d8098c14ceb and sources 2b606c649e4302ef86702a699e9a98458ec7935a.
+- 2026-12-03T12:59Z: Verified 141 reciprocal scene links across 115 events and 62 places. Research 26f292d243aba13be7f073442bd33e5f3cbfc940 and sources 2b606c649e4302ef86702a699e9a98458ec7935a.
