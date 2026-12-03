@@ -36,3 +36,13 @@ No research-review file was present at this checkpoint. See the audit for remain
 ## 8. Track A additions
 
 Not applicable.
+
+## Hobbit journey corrections for the build
+
+| Finding | Where it changes the map | Builder action |
+|---|---|---|
+| ME-SA-05 | 1/11, `outward` and `open-door` | Keep the company on the approach from Lake-town. Bilbo, Fíli and Kíli locate the ledge. Bombur stays below when the keyhole appears. Use Bilbo and Thorin as the named witnesses to the key and lock. At 1/12 Bofur and Bombur come up by rope during the dragon alarm. [S15, S16] (C) |
+| ME-SA-06 | 1/11, new place `ravenhill`, parent `mountain` | Mark the summit watch-post at the end of the southern spur. Place the first camp beside the spur and the four scouts at the foot of Ravenhill. Reserve Bilbo’s position on the hill with the Elves for `five-armies` at 1/17. At 1/18 he wakes there. Link the battle to both `mountain` and `ravenhill`. [S15, S21, S22] (C) |
+| ME-SA-07 | 1/5–7 and 1/18–19, `outward` and `homeward` | At the lower gate show Bilbo exiting separately. Begin the reunited party’s shared leg outside, where he finds the others. On the return, unlock departure from Beorn and the ascent into the pass at 1/18. Reveal the May 1 arrival at Rivendell and later return to Bag End at 1/19. [S9–S11, S22, S23] (C) |
+
+Primary locators are in the [reading copy](https://englishclubmskh.wordpress.com/wp-content/uploads/2014/06/the-hobbit-by-john-ronald-reuel-tolkien.pdf), chs. 5–7, 11–12 and 17–19. Secondary checks include [On the Doorstep](https://tolkiengateway.net/wiki/On_the_Doorstep), [Ravenhill](https://tolkiengateway.net/wiki/Ravenhill) and [The Last Stage](https://tolkiengateway.net/wiki/The_Last_Stage).
