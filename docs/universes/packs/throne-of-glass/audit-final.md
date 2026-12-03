@@ -1,6 +1,6 @@
 # Throne of Glass final canon audit
 
-**Current decision · 2026-12-03. Return to Claude for two Red Desert place corrections.** Audited PR #58 at `56c48df9422dbbdd9bc6f27b367e14adadf2f1a0`. The latest findings and recheck instructions are at the end of this file.
+**Current decision · Canon approved at `267d724eb818149564034baa0cd9d4ba30750b98`. Claude owns the technical and visual pass.**
 
 ## First final pass · 2026-12-03 UTC
 
@@ -243,3 +243,18 @@ Compared the last codex fields and their related places with the novels at [PR #
 - F13: [`desert-cleaver`](https://github.com/mckayec/universe-sandbox/blob/267d724eb818149564034baa0cd9d4ba30750b98/public/atlas/packs/throne-of-glass.js#L313) now opens at gate 1 as "The Cleaver", type "Map location", "Named on the map near Xandria." (sources T7, M4, A3). Gate 3 adds "The Desert Cleaver: a rock wall with a passage through it, on the route between Xandria and the fortress." `cleaver-crossing` and `xandria-excursion` stay at gate 3.
 - Checked in a production build (Chromium, 1440×900 and 390×844): at gate 1 the western-lands list shows "Silent Assassins · MAP LOCATION" and "The Cleaver · MAP LOCATION"; both cards show only the gate-1 text with no events or journeys. At gate 3 The Cleaver's card lists "Desert 6 · The Desert Cleaver" and the journey "Ride to Xandria". No console errors.
 - `pnpm check` 461/461 pass (format, build, check:dist); `pnpm test:pages` 18 pages × 2 viewports pass.
+
+## Final canon sign-off · 2026-12-03
+
+Audited [PR #58 at `267d724eb818149564034baa0cd9d4ba30750b98`](https://github.com/mckayec/universe-sandbox/blob/267d724eb818149564034baa0cd9d4ba30750b98/public/atlas/packs/throne-of-glass.js#L306). The [diff from the previous audit](https://github.com/mckayec/universe-sandbox/compare/56c48df9422dbbdd9bc6f27b367e14adadf2f1a0...267d724eb818149564034baa0cd9d4ba30750b98) changes two place records in one file. I ran the pack and its gate helpers for both places at books 1 and 3 and checked the event and journey filters used by the [card renderer](https://github.com/mckayec/universe-sandbox/blob/267d724eb818149564034baa0cd9d4ba30750b98/public/atlas/cards.js#L419).
+
+| Finding | Book 1 | Book 3 |
+|---|---|---|
+| F12 closed | **Silent Assassins**, type **Map location**. The card recalls training. No later description, event or journey is visible. | The oasis fortress appears in the description. The two events are `desert-admission` and `fortress-defense`. Both `desert-training-journey` and `xandria-excursion` link here. |
+| F13 closed | **The Cleaver**, type **Map location**, near Xandria. No later description, event or journey is visible. | The description supplies the full name, rock wall and passage. `cleaver-crossing` and `xandria-excursion` link here. |
+
+The first-volume map supplies both labels. Chapter 12 recalls Celaena’s training. The prequel separately describes the fortress and the riders’ passage. [First-volume map, p. 5](https://www.lovereading.co.uk/extract/7796/Throne-of-Glass-by-Sarah-J-Maas.html#page=5) · [Training, p. 72](https://notability.com/g/download/pdf/1H7HTBKtK7w9sVwtw7Jd_X/Throne_of_Glass_-_Sarah_J_Maas.pdf#page=72) · [Fortress, p. 92](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=92) · [Crossing, pp. 131–132](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=131)
+
+All 22/22 findings have verified resolutions. The recorded 20/20 source sample carries forward. Coverage includes 225/225 research events, 3/3 additional built events and 41/41 research codex rows. The 25/25 original addendum dispositions stand, and Claude recorded both Red Desert dispositions above. The revised cards introduce no low-confidence claim and the uncertain cross-series city identification remains excluded. The browser and full-suite results above are Claude’s evidence. This sign-off covers canon at the named commit. Claude’s technical and visual sign-off is next.
+
+Canon: approved
