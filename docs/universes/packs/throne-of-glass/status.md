@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue Queen of Shadows at chapter 31 with the Morath restrictions and the next Rifthold encounters.
-updated: 2026-12-03T13:19Z
+next-action: Begin Empire of Storms with Elide’s route, the Terrasen court and the separate Rifthold storyline.
+updated: 2026-12-03T13:22Z
 idle-runs: 0
-note: 4/8 works have a first pass. Volume 5 is at 30/89 chapters. 132/132 events mapped across 66 places. 163/163 reciprocal links resolve. Cross-world work remains open.
+note: 5/8 works have a first pass. Queen of Shadows covers 89/89 chapters. 150/150 events mapped across 72 places. 188/188 reciprocal links resolve. Cross-world work remains open.
 
 # Throne of Glass and related Maas works
 
@@ -26,3 +26,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T12:59Z: Verified 141 reciprocal scene links across 115 events and 62 places. Research 26f292d243aba13be7f073442bd33e5f3cbfc940 and sources 2b606c649e4302ef86702a699e9a98458ec7935a.
 - 2026-12-03T13:03Z: Checkpointed Queen of Shadows chapters 1–10 and verified all scene links. Research 42044d27fe21f070ddadee44aeaeee7977daa21f and sources 188ee226636bb695c3a1cf558f4eb7431df1b036.
 - 2026-12-03T13:19Z: Recorded Queen of Shadows chapters 11–30. Research 5ac67c0455e5cc430824ad7a39aa0e6ad5801866 and sources ce1881540b617466c473403d26b2318be0f103a8. Continue Queen of Shadows at chapter 31 with the Morath restrictions and the next Rifthold encounters.
+- 2026-12-03T13:22Z: Recorded Queen of Shadows chapters 31–89. Research b14306d19ceef161786990f09ee1ee1d7b50a7ae and sources 18ac358389f1747319eadffbe2187aaf4fa74fe1. Begin Empire of Storms with Elide’s route, the Terrasen court and the separate Rifthold storyline.
