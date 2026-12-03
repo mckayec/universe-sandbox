@@ -1,5 +1,8 @@
 # Throne of Glass parallel research audit
 
+**Current research revision for this continuation:** `20780978d7bd4229bad8cc76eec047c0a99f7891` (2026-12-03). The single changed research row, `pits-encounter`, was rechecked below. Previous dated audit entries identify the earlier research revisions they tested. Sequential event coverage is 156/225. The full codex disclosure review is outstanding.
+
+
 Audited research commit `c8106fd8b749e440b19f6dbcff6ad3e9fdda4ad8` · 2026-12-03 UTC  
 **In progress. Latest research revision checked: `609aa97898dfb870e9cfe003df9e6d70e2196173` (gate 3 and the F04–F05 corrections).** Sixteen corrections and nine additions are ready in [the addendum](research-addendum.md). No Claude question file existed at the input check. This audit belongs to the research handoff and does not approve a build.
 
@@ -221,3 +224,49 @@ Reopened the primary text for all 31 event rows. Each locator below identifies t
 | `return-sailing` | Hawk turns back | [472](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=472) |
 
 **Checkpoint.** 31/31 gate-4 rows received a passage check. Sequential coverage is 121/225 events. The next of the 104 remaining rows is gate 5, `captivity-within`. The 41-row codex disclosure review remains open. For `morath-summons`, the order divides the host between Manon and Iskra. The existing card describes the order without specifying troop strength. Preserve the split if that card is expanded. [Chapter 66](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=467)
+
+### Gate 5 · Queen of Shadows
+
+35/35 rows received a passage check. Locators are one-based PDF viewer pages. These entries identify the facts tested within each row. The [publisher’s extract](https://media.bloomsbury.com/rep/files/queen-of-shadows-extract.pdf#page=4) independently provides access to the opening viewpoint of the same novel.
+
+| Research event | Disclosure tested | Viewer page |
+|---|---|---|
+| `captivity-within` | Internal viewpoint | [15](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=15) |
+| `vaults-return` | Offshore recollection | [20](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=20) |
+| `aedion-in-custody` | Prince visits cell | [83](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=83) |
+| `sewer-reunion` | Nesryn named | [45–46](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=45) |
+| `offer-to-arobynn` | Acceptance by letter | [63](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=63) |
+| `thirteen-at-morath` | Four-week wait | [67](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=67) |
+| `lysandra-visits` | Lysandra attributes plan | [80](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=80) |
+| `market-meeting` | Guard rendezvous | [87–89](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=87) |
+| `elide-at-morath` | Origin and title | [99](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=99), [147–148](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=147) |
+| `guild-summons` | Summons explained | [105](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=105) |
+| `ballroom-rescue` | Garden restraints removed | [135](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=135) |
+| `escape-to-flat` | Guest-room treatment | [142–143](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=142) |
+| `yellowlegs-at-morath` | Selection and chamber | [156](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=156), [183](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=183) |
+| `pits-encounter` | Threat versus Chaol’s inference (F06) | [175–176](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=175) |
+| `market-fire-report` | Chaol’s market report | [193](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=193) |
+| `wyrdhound-sighting` | Creature surfaces | [198–199](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=198) |
+| `rowan-arrives` | Father named | [215](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=215) |
+| `morath-aerie` | Aerie shelter | [238–239](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=238) |
+| `theater-music` | Theater performance | [258](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=258) |
+| `wagon-prisoners` | Two wagons reported | [250](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=250) |
+| `lysandra-disclosure` | Rowan identifies Lysandra | [271](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=271) |
+| `sam-memorial` | Gravestone | [283–285](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=283) |
+| `elide-investigates` | Elide reports observation | [290](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=290) |
+| `guild-inheritance` | Will read | [331](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=331) |
+| `market-survivors` | Escape account and mountain identification | [348](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=348), [356](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=356) |
+| `lysandra-in-oakwald` | Lysandra in wagon | [397](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=397) |
+| `temis-crossing` | Shrine duel | [410](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=410) |
+| `manon-message` | Message read | [450–451](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=450) |
+| `clock-tower-falls` | Ruined tower | [491–492](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=491) |
+| `dorian-breaks-collar` | City shield | [497](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=497) |
+| `kaltain-entrusts-shard` | Shard and intended recipient | [510](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=510) |
+| `southern-healers-proposed` | Healers proposed | [527](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=527) |
+| `elide-heads-north` | North into Oakwald | [531](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=531) |
+| `new-reign` | Temporary captain | [527](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=527) |
+| `terrasen-homecoming` | Three weeks and boundary marker | [546](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=546), [548](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=548) |
+
+**F06 · Medium, viewpoint attribution.** The commander addresses Aelin. Chaol makes the deduction about the missing prisoners. Corrected in the [research](https://github.com/mckayec/universe-sandbox/commit/20780978d7bd4229bad8cc76eec047c0a99f7891) and [addendum](https://github.com/mckayec/universe-sandbox/commit/3830dd09dd1559224f1e15f0bb3182fdaa1d6668). Claude owns the corresponding event-card correction on PR #58. [Chapter 24](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=175)
+
+**Continuation.** 156/225 event rows checked in sequence. The 69 remaining start at `nightfall-council` in *Empire of Storms*. Preserve the separate 41-row codex task. The source correction above changes one row. No other research claims were changed in that revision.
