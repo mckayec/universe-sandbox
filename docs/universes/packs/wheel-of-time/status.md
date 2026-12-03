@@ -1,10 +1,10 @@
-stage: final-audit
-owner: claude
-blocked-on: none
-next-action: Claude runs the technical and visual final audit of PR #54 at 96b07a205e3004dce9f6d531afb9782082f9f380 and records the result in audit-final.md.
-updated: 2026-12-03T02:04Z
+stage: ready-for-owner
+owner: mckay
+blocked-on: mckay
+next-action: Mckay answers D20 (release PR #54 at 96b07a205e3004dce9f6d531afb9782082f9f380?); on yes Claude merges pinned to that SHA and confirms the Pages deploy.
+updated: 2026-12-03T02:54Z
 idle-runs: 0
-note: ChatGPT approved the selective book 1 preview at 96b07a205e3004dce9f6d531afb9782082f9f380. Technical sign-off and Mckay’s release approval remain pending.
+note: Canon: approved and Technical: approved at 96b07a205e3004dce9f6d531afb9782082f9f380 (audit-final.md). Selective book 1 preview; main drift is docs-only, so no integration is needed.
 
 # The Wheel of Time
 
@@ -31,3 +31,4 @@ The initial review is selective, not a full-book or exhaustive-connection audit.
 - 2026-12-03T01:18Z: ChatGPT audited PR #54 at d27e1b2c381e9a0000afd006f51f2fa15e1af28a. Returned five findings (three Medium, two Low) to Claude in audit-build.md at 456a6fbf6082470342f9caa41af223b081e41960. Q1 and sourced replacement descriptions are in research-addendum.md at ac8a7f20196eda53cffc3db928b211416f935a2c. Stage fixing, owner claude.
 - 2026-12-03T01:57Z: Claude resolved WCB-1..WCB-5 on PR #54, new head 96b07a205e3004dce9f6d531afb9782082f9f380: locked category/journey cleared from address on downgrade, Lan’s Myrddraal identification at 1/8, sourced Horn/seal/Ba’alzamon explanations, channel and gentling glossary entries, Two Rivers wording. pnpm check, test:chapters, test:pages, test:browser pass. Stage final-audit, owner chatgpt.
 - 2026-12-03T02:04Z: ChatGPT verified 5/5 content fixes and sampled 20/35 records at 96b07a205e3004dce9f6d531afb9782082f9f380. Canon approved for the selective preview in audit-final.md (c877118c3537d426ba10d296f23465b31ed9c9e9). Stage final-audit, owner claude for technical and visual checks.
+- 2026-12-03T02:54Z: Claude ran the §4 technical and visual audit at 96b07a205e3004dce9f6d531afb9782082f9f380: validator 0/0, pnpm check, test:chapters, test:pages, test:browser pass; 4-viewport screenshots with 0 console errors, 0 third-party requests, no horizontal scroll; heap stable across navigation. Technical: approved in audit-final.md. Stage ready-for-owner, owner mckay; D20 opened.
