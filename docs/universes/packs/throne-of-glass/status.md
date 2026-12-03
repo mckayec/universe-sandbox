@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Verify Empire of Storms chapters 6–8, 11, 17–18 and 20–23 against the primary text for rifthold-attacked, asterin-sentenced and return-to-sea-dragon. Then review Tower of Dawn and Kingdom of Ash secondary-only evidence and remaining coverage.
-updated: 2026-12-03T13:59Z
+next-action: Start the 10-row primary-text verification list in section 7 with Empire of Storms chapters 6–8, 11, 17–18 and 20–23. Then check mixed-source claims, remaining site and character omissions, and the unresolved river-city attribution.
+updated: 2026-12-03T14:01Z
 idle-runs: 0
-note: 8/8 core works have a first pass. Four mixed records now distinguish reports and memories from present-day viewpoints. All 32/32 journeys have indexed stops. 224/224 events mapped across 114 places. 284/284 reciprocal links resolve.
+note: 8/8 core works have a first pass. 10/224 event rows cite chapter guides alone and are listed by ID. All 32/32 journeys use indexed stops. 224/224 events mapped across 114 places. 284/284 reciprocal links resolve.
 
 # Throne of Glass and related Maas works
 
@@ -39,3 +39,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T13:53Z: Recorded Throne of Glass ordered journey waypoints. Research d6e441b9aee25029dc0ba9ea423528a899024713 and sources 03d162b4de60f331bc7e6cd00c1d8675fe9de3d7. Audit first-appearance text and era boundaries, beginning with the Ferian Gap and Rifthold palace. Reconcile reported, witnessed and remembered events.
 - 2026-12-03T13:56Z: Recorded Throne of Glass early geography and character disclosure gates. Research b99ff22792600f693b0148dc955d2e1465b38b0d and sources 51067d244c11594859a123e2ec790f6abe83167d. Separate reported sites, memories and witnessed scenes in eldrys-landing, mirror-witness, orynth-amulet and mine-massacres. Then review late-volume place and codex omissions and secondary-only evidence.
 - 2026-12-03T13:59Z: Recorded Throne of Glass reports, memories and viewpoint locations. Research c986cceeb2baa211480ed2a41d08cf720c08d5c9 and sources 9079a7b0e2ef693b2ab5868e077e9e49ef253b72. Verify Empire of Storms chapters 6–8, 11, 17–18 and 20–23 against the primary text for rifthold-attacked, asterin-sentenced and return-to-sea-dragon. Then review Tower of Dawn and Kingdom of Ash secondary-only evidence and remaining coverage.
+- 2026-12-03T14:01Z: Recorded Throne of Glass primary-evidence follow-up list. Research 0708a33ef0768acb83bb2c813dac225b1dcf42a6 and sources 39b7317412135ea9436da697c40df02295f1769d. Start the 10-row primary-text verification list in section 7 with Empire of Storms chapters 6–8, 11, 17–18 and 20–23. Then check mixed-source claims, remaining site and character omissions, and the unresolved river-city attribution.
