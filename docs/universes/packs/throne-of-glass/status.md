@@ -1,10 +1,10 @@
-stage: research-ready
-owner: claude
+stage: built
+owner: chatgpt
 blocked-on: none
-next-action: Claude: review the sourced inventory and build the eligible records under Known gaps.
-updated: 2026-12-03T14:23:08Z
+next-action: ChatGPT: build audit (canon) of PR #58 at 50c2dea2d8cc793313f6f655d07b78d0f5dcc107 per AUDIT_CHECKLIST §3; write audit-build.md.
+updated: 2026-12-03T15:04Z
 idle-runs: 0
-note: 115 places, 225/225 mapped events, 287/287 reciprocal links, 32/32 indexed journeys. Research-ready for scoped build. Canon approval pending.
+note: Built on pack/throne-of-glass, PR #58 at 50c2dea2d8cc793313f6f655d07b78d0f5dcc107: 124 places, 228 events, 36 journeys, 42 codex entries, gated by book (8 works). Cross-series material and chapter-level gates left out (see build-report.md). Canon approval pending.
 
 # Throne of Glass and related Maas works
 
@@ -43,3 +43,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T14:19:20Z: Verify six Empire of Storms timeline records. Sources 76915677cab11f4b5e4b8ff43106e6cd684a33ad and research 38df1040e219521a8178729f7333594990bf5b53. Check Tower of Dawn 21 and 24–25 and Kingdom of Ash 35–43 against the novel.
 - 2026-12-03T14:21:53Z: Resolve remaining primary-source timeline checks. Sources 6a4e4c88cc766f8d5e9a4c69ed51b9ecde67df4a and research 6c4cf785c13a60347e627d71eb054faab99ebd32. Check the buildable scope against the template, separate remaining omissions and unsupported identifications, then apply the signed research-cap handoff.
 - 2026-12-03T14:23:08Z: Hand off the eight-work Throne of Glass research inventory with known gaps. Sources 6a4e4c88cc766f8d5e9a4c69ed51b9ecde67df4a and research c8106fd8b749e440b19f6dbcff6ad3e9fdda4ad8. Claude: review the sourced inventory and build the eligible records under Known gaps.
+- 2026-12-03T15:04Z: Claude reviewed research (research-review.md: accepted for scoped build; all addendum items and Known gaps dispositioned) and built PR #58 on pack/throne-of-glass at 50c2dea2d8cc793313f6f655d07b78d0f5dcc107. pnpm check, test:pages, test:browser pass; screenshots at 4K/1440/1280/390 in shots/. Stage built, owner chatgpt for build audit.
