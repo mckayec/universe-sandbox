@@ -10,7 +10,7 @@
 | 4 | Heir of Fire (2014) | First pass through 68/68 chapters. Includes the three tower sites, the War Games, Doranelle and the return sailing. Reconciliation with later volumes pending. |
 | 5 | Queen of Shadows (2015) | First pass through 89/89 chapters. The ballroom rescue, Morath and Oakwald strands, Rifthold’s underground sites and Terrasen border crossing are indexed. |
 | 6 | Empire of Storms (2016) | First pass through Nightfall and 75/75 numbered chapters. Later passages checked directly for the marsh shrine, the mirror, custody of the keys and the separate departures. Other chapter-guide claims await a primary-text audit. |
-| 7 | Tower of Dawn (2017) | Pending |
+| 7 | Tower of Dawn (2017) | Chapters 1–28 of 68, plus opening map. The palace, Torre and first ruk flights are mapped. Fireheart follows the numbered chapters. |
 | 8 | Kingdom of Ash (2018) | Pending |
 | Cross-world links | Related Maas works specified in PLAN.md | Pending passage-level evidence from each relevant work. |
 
@@ -27,6 +27,8 @@ Endovier is the opening location. Rifthold, the capital, is introduced at a dist
 Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold before entering the capital. The Avery River lies by the city. The glass palace rises above the earlier stone castle. [T4] (C)
 
 **Opening map.** North is up. Endovier is inland in Oakwald, northwest of Rifthold. The Avery passes Rifthold on the east side of the continent. Terrasen lies north of Adarlan. Fenharrow and Eyllwe lie to the south, with Bellhaven on the east coast and Calaculla farther inland in Eyllwe. The arrow for Wendlyn points east across the sea. Treat it as a direction, with no plotted endpoint or distance. A map label establishes a name before any on-page visit. The Dead Islands lie off southern Eyllwe. Across the Gulf of Oro to the west, the Singing Sands lie north of the Red Desert and Black Dunes. The prequels supply named ports and overland legs. [T7, A1–A3] (C)
+
+**Southern continent, gate 7.** The opening map puts Antica on the northern coast. Aksara Oasis lies inland, the Ruby Isles offshore to the west, and the Eridun Aerie within the Tavan Mountains. The Watchtower of Eidolon lies east of the aerie, with the Dagul Fells farther southeast. These are relative placements from the drawn map. [D1] (C)
 
 ## 3. Places
 
@@ -66,7 +68,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `skulls-bay` · 1, front map and finals reference | Port, Dead Islands | Renault is identified as coming from here in the first book. The gate 3 story visits the harbour. `rolfe-commission`, `bay-liberation`. [T7, T14, A1] (C) | `bay-liberation`, `return-to-sea-dragon`, `gavriel-meets-aedion`, `battle-of-skulls-bay`, `elena-marsh-direction` |
 | `sea-dragon-inn` · 3, Pirate Lord | Tavern, Skull’s Bay | Rolfe uses the upper floor. His ship also bears the name Sea Dragon. Keep the building and vessel distinct. `rolfe-commission`. [A1] (C) | `rolfe-commission`, `return-to-sea-dragon`, `terrasen-party-sails` |
 | `innish` · 1, front map | Port town, Melisande | The White Pig is the inn where Yrene works. The prequel shows two travellers with different destinations. `white-pig-meeting`, `healer-gift`. [T7, A2] (C) | — |
-| `antica` · 3, Healer destination | City, southern continent | Yrene hopes to study at the Torre Cesme. Her route pauses in Innish. `healer-gift` takes place there. [A2] (C) | — |
+| `antica` · 3, Healer destination | City, southern continent | Yrene hopes to study at the Torre Cesme. Her route pauses in Innish. `healer-gift` takes place there. [A2] (C) | `antica-audience`, `faliq-family-news`, `first-kadara-flight` |
 | `silent-fortress` · 1, map label for Silent Assassins, 1/12 training recalled, 3, Desert ch. 1 site described | Stronghold at a Red Desert oasis | The Silent Assassins train here. Ansel accompanies Celaena to a separate oasis during training. `desert-admission`, `fortress-defense`. [T6, T7, A3] (C) | `desert-admission`, `fortress-defense` |
 | `xandria` · 1, front map, 3, Desert visit | City under Lord Berick | Ansel visits Berick while Celaena explores the market. Berick’s territorial claim over the assassins’ desert is disputed in dialogue. `xandria-market`. [T7, A3] (C) | `xandria-market` |
 | `desert-cleaver` · 3, Desert ch. 6 route | Rock formation, Deserted Land | A fissure divides the rock wall which the riders reach after leaving Xandria. `cleaver-crossing`. [A3] (C) | `cleaver-crossing` |
@@ -113,6 +115,10 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `eyllwe-coast` · 6/48–51 fire, 6/58–75 shore and fleet | Coastal region, Eyllwe | Regional anchor for the voyagers’ observations, return from the marshes and offshore fleet. The coast has multiple settlements. [E5–E8] (C) | `manon-aboard`, `fires-of-eyllwe`, `ansel-returns`, `mirror-witness`, `maeve-at-shore`, `parties-divide` |
 | `stone-marshes` · 6/15 direction, 6/51–54 expedition | Wetlands, Eyllwe | The expedition goes inland to a drowned city. Elide and Lorcan reach the region by a separate route. [E3, E6, E8] (C) | `marsh-temple-found`, `elide-delivers` |
 | `sandrian-temple` · 6/54 ruins, 6/65 name in memory | Temple in the Stone Marshes | The group finds a chest among the ruins. A later memory places Nehemia at the Temple of Sandrian. Gate the proper name with that memory pending any earlier explicit naming. [E6–E8] (C) | `marsh-temple-found`, `mirror-uncovered`, `mirror-witness` |
+| `antica-palace` · 7/1–2 | Khagan’s residence, Antica | The delegation’s audience, guest suite and court dinners belong to the palace. The Torre stands separately on the city’s southern high ground. [D1] (C) | `antica-audience`, `rifthold-news-in-antica`, `hafiza-assigns-yrene`, `torre-lesson`, `tahome-feast` |
+| `torre-cesme` · 3, Healer destination, 7/4 scene | Healing institution, Antica | Yrene trains under Hafiza, the Healer on High. The prequel’s funding of her voyage precedes her appearance as a trained healer. [A2, D1] (C) | `hafiza-assigns-yrene`, `torre-lesson` |
+| `torre-library` · 7/10 scene | Library, Torre Cesme | Yrene looks for texts relating to Chaol’s injury. The Parvani Library near Balruhn is a different institution. [D2] (C) | `torre-library-attack` |
+| `antica-aerie` · 7/12 flight | Ruk roost, Antica | Nesryn meets Sartaq and his ruk Kadara here before their longer journey to the mountains. [D2, D3] (C) | `first-kadara-flight`, `sartaq-leaves-capital` |
 
 ## 4. Events
 
@@ -291,6 +297,15 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `mirror-witness` · 6/62, 64–65, 68 | `eyllwe-coast`, `sandrian-temple` | Aelin and Manon enter the traveling mirror at the fleet. They witness Elena’s earlier use of the Lock and Nehemia’s visit to Sandrian. Give the remembered scenes their own time layer. [E7, E8] (C) |
 | `maeve-at-shore` · 6/66–74 | `eyllwe-coast` | The Whitethorn ships change allegiance offshore. Maeve takes Aelin on the shore. Afterward Manon hands the two keys to Dorian. [E7, E8] (C) |
 | `parties-divide` · 6/75 | `eyllwe-coast` | Galan and Ilias arrive. Aedion and Lysandra turn toward Terrasen, Dorian joins the witches, and Rowan sets out with Gavriel, Lorcan and Elide to find Aelin. Their goals are known before their destinations are reached. [E7, E8] (C) |
+| `antica-audience` · 7/1–2 | `antica`, `antica-palace` | Khagan Urus receives Chaol and Nesryn during the mourning for Tumelun. The audience establishes access to the healers. Military aid is undecided. [D1] (C) |
+| `rifthold-news-in-antica` · 7/2 | `antica-palace` | The court hears that Rifthold has fallen. Synchronize this report with the earlier reader gate for the attack in Empire of Storms. News arriving in the south is a separate event. [D1, E2] (C) |
+| `hafiza-assigns-yrene` · 7/4–5 | `torre-cesme`, `antica-palace` | Hafiza asks Yrene to treat the visitor. Yrene’s first assessment takes place in Chaol’s guest suite. [D1, D2] (C) |
+| `faliq-family-news` · 7/6–7, 17 | `antica` | Nesryn seeks her aunt and uncle and news of her family from Rifthold. Their safety in the north and their later arrival in the south require separate gates. [D2] (C) |
+| `torre-library-attack` · 7/10–11 | `torre-library` | Yrene’s search in the stacks ends with a healer dead. At this stage she can describe the attack without identifying its perpetrator. [D2] (C) |
+| `first-kadara-flight` · 7/12 | `antica-aerie`, `antica` | Sartaq takes Nesryn aloft on Kadara. This local flight precedes the expedition to his mountain hearth. [D2] (C) |
+| `torre-lesson` · 7/14–15 | `torre-cesme`, `antica-palace` | Chaol rides to the Torre for the healers’ lesson. On their return he explains how it felt to be discussed in front of the class. [D2] (C) |
+| `tahome-feast` · 7/21 | `antica-palace` | Chaol offers Skull’s Bay as a guess about Aelin’s whereabouts. His intended misdirection does not give him firsthand knowledge of her movements. [D3, E3, E4] (C) |
+| `sartaq-leaves-capital` · 7/24–25 | `antica-aerie` | Nesryn goes south with Sartaq to seek answers from the rukhin. Yrene and Chaol stay in Antica and consult the Torre library. [D3] (C) |
 
 ## 5. Journeys
 
@@ -348,6 +363,8 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 **`marsh-expedition` · 6/39–60.** The sea party leaves Skull’s Bay, approaches the Eyllwe coast and turns inland. Elide and Lorcan travel separately, leaving their troupe by boat. Their stories join in the Stone Marshes. The return to shore leads to Ansel’s fleet. Exact intermediate anchorages and river junctions remain unplaced. [E4–E6, E8] (C)
 
+**`to-antica` · 5/84, 88 and 7/1–2.** The mission proposed in Rifthold reaches the southern capital after a sea crossing. Open the palace audience at gate 7. Display the fall of Rifthold as court news here even when the reader has witnessed it in book 6. [Q8, E2, D1] (C)
+
 ## 6. Codex
 
 - **`celaena` · 1/1.** Imprisoned assassin. She has spent a year at Endovier when Chaol arrives. [T1] (C)
@@ -398,9 +415,11 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 - **`traveling-mirror` · 6/58 object, 6/62 use, 6/64–68 visions.** Track the mirror recovered at Sandrian separately from the ancient Lock in Elena’s account and from the Wyrdkeys Manon later gives Dorian. [E6–E8] (C)
 
+- **`rukhin` · 7/2, 12.** Sartaq commands the ruk riders. Kadara is his individual mount. Keep the palace roost, the people who ride and the distant mountain hearth as distinct records. [D1, D2] (C)
+
 ## 7. Open questions
 
-Next unit: Tower of Dawn. Begin with the palace audience in Antica and distinguish events concurrent with Empire of Storms from the reader’s order of discovery. Six of eight works have a first pass. Revisit minor scenes, earliest name appearances in dialogue and front matter, and character-specific knowledge before build. A place’s event links must inherit the event’s reader gate. Cross-series links remain pending passage-level evidence and separate reader settings on both sides.
+Next unit: Tower of Dawn, chapter 29. Track Nesryn and Sartaq through the Eridun aerie while Yrene and Chaol continue in Antica. Six of eight works have a first pass. Revisit minor scenes, earliest name appearances in dialogue and front matter, and character-specific knowledge before build. A place’s event links must inherit the event’s reader gate. Cross-series links remain pending passage-level evidence and separate reader settings on both sides.
 
 **Screen differences.** Unresearched. This inventory uses the books.
 
