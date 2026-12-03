@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resolve journey stops against the place register and verify the scene aboard the southbound ship. Continue era and event coverage review.
-updated: 2026-12-03T13:47Z
+next-action: Index all documented journeys by traveler and ordered place IDs, then review base descriptions and later eras.
+updated: 2026-12-03T13:50Z
 idle-runs: 0
-note: 8/8 core works have a first pass. Eight existing place records distinguish map or dialogue evidence from later events. 212/212 events mapped across 107 places. 270/270 reciprocal links resolve.
+note: 8/8 core works have a first pass. The ship, camp and barracks are distinct map or route locations. 216/216 events mapped across 111 places. 277/277 reciprocal links resolve.
 
 # Throne of Glass and related Maas works
 
@@ -35,3 +35,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T13:37Z: Recorded Kingdom of Ash chapters 68–121 and A Better World. Research 78721e55ba353d4f6ccc0329e62cbdda056d8efa and sources 3057044384cd6196ebec0da54e80a0f7e5989a5b. Verify Kingdom of Ash 99 against the counterpart texts. Separate direct observations, author identifications, and held cross-world labels.
 - 2026-12-03T13:43Z: Recorded Throne of Glass cross-series passage comparisons. Research 0e3b0ebd60b29e06a5c67aa3845b4d396b41b017 and sources 858440573aa92367c91fa1d83fdc2013626c4c56. Reconcile journey waypoint IDs and mobile scene anchors, then audit first appearances, eras and missing major sites.
 - 2026-12-03T13:47Z: Recorded Throne of Glass first-volume map and dialogue gates. Research 84ae3d8bf13951c87354f072b192014963abbab6 and sources e0d3882357011e38e6800c83209a680ed21228af. Resolve journey stops against the place register and verify the scene aboard the southbound ship. Continue era and event coverage review.
+- 2026-12-03T13:50Z: Recorded Throne of Glass ship, camp and barracks scene locations. Research 7682ed8da2c3569916fcd93699628fc3206b5b40 and sources ab028e415a44b4ee8adc4fc78938e7f17ff1ede6. Index all documented journeys by traveler and ordered place IDs, then review base descriptions and later eras.
