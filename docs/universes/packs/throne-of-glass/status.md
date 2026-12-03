@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Begin Queen of Shadows at chapter 1. Extend the indexed event and place tables. Check prior gates when later locations recur.
-updated: 2026-12-03T12:59Z
+next-action: Resume Queen of Shadows at chapter 11. Verify the rescue plan against what actually happens, extend the Morath viewpoint and preserve the city/castle sewer distinction.
+updated: 2026-12-03T13:03Z
 idle-runs: 0
-note: 4/8 volumes have a first pass. 115/115 indexed events resolve to places, with 141/141 scene links verified in both directions. Major-scene and earliest-name checks, later volumes and cross-world verification remain.
+note: 4/8 works have a first pass. Volume 5 is at 10/89 chapters. All 122/122 event IDs have scene links to the 64-place inventory. All 149/149 links resolve in both directions. Later works and cross-world evidence remain open.
 
 # Throne of Glass and related Maas works
 
@@ -24,3 +24,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T12:52Z: Recorded Heir of Fire through chapter 21. Research 29cc6cfdbca5b152c22dafb826462b23ad6a8a3c and sources 15b415bb490497bf0256da1b518c82151c4060ef.
 - 2026-12-03T12:56Z: Recorded Heir of Fire through chapter 68. Research cfeb9b5cf748cb14da90e3489ddc3d8098c14ceb and sources 2b606c649e4302ef86702a699e9a98458ec7935a.
 - 2026-12-03T12:59Z: Verified 141 reciprocal scene links across 115 events and 62 places. Research 26f292d243aba13be7f073442bd33e5f3cbfc940 and sources 2b606c649e4302ef86702a699e9a98458ec7935a.
+- 2026-12-03T13:03Z: Checkpointed Queen of Shadows chapters 1–10 and verified all scene links. Research 42044d27fe21f070ddadee44aeaeee7977daa21f and sources 188ee226636bb695c3a1cf558f4eb7431df1b036.
