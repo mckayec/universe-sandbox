@@ -1,6 +1,6 @@
 # Middle-earth parallel research audit
 
-Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** Passage checks cover 52/52 journey rows and the opening Hobbit tables of 21/21 events and 8/8 codex rows. The addendum contains 28 numbered findings through ME-SA-28. The map, edition and Dale corrections are in `bb71aa82f86514451a30e0b367da5b4ddec083e2`. Contextual verification continues.
+Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** Passage checks cover 52/52 journey rows and the opening Hobbit tables of 21/21 events and 8/8 codex rows. The addendum contains 32 numbered findings through ME-SA-32. The map, edition and Dale corrections are in `bb71aa82f86514451a30e0b367da5b4ddec083e2`. Contextual verification continues.
 
 ## Findings
 
@@ -172,3 +172,19 @@ Checked the identifying scene, setting, and reader-facing distinctions for **18/
 | `mirkwood`, `elf-halls`, `long-lake`, `lake-town` | Chapters 1, 7–10, 14 and 19 distinguish the forest approach, water crossing, separate captures, barrel trade, arrival at the lake and rebuilding. The *Fellowship* Prologue uses Greenwood the Great. II.2 explicitly names Legolas’s father Thranduil. Appendix B gives the later woodland settlement and name. ME-SA-19, 20 and 24. |
 
 **Fellowship cross-checks.** The birthday field and Bag End have different scenes. Maggot drops the party at Ferry lane and Merry handles the crossing. Strider and Merry enter the old troll-hole on the approach to Rivendell. Glorfindel leaves a token at the Hoarwell bridge and lends Frodo his horse for the later crossing of the Bruinen. See ME-SA-25–28 in the [addendum](research-addendum.md). Continue the remaining Fellowship chapter checks and inherited codex claims before counting their coverage.
+
+## Fellowship chapter tables
+
+**Checked 24/24 event rows**, comprising 12 in Book I and 12 in Book II. The historical count in §7 describes the initial inventory. The current table also includes `river-portage` and `hill-vision`. Checked all **14/14 places** in the first Fellowship place table and the **5/5 volume 2 codex rows** (four new entries and the update to `ring`). The later supplemental tables have separate scope.
+
+| Source and event rows | Evidence or correction |
+|---|---|
+| I.1–5 · `birthday`, `fire-test`, `leave-home`, `farmer`, `friends` | The field, envelope at Bag End, later fire test, key errand, Maggot’s wagon, ferry and Crickhollow are successive sites or scenes. ME-SA-25–26 qualify who is present at each. |
+| I.6–10 · `willow`, `tom-ring`, `barrow-rescue`, `underhill`, `letter` | Bombadil frees the captives from the willow and remains visible while wearing the Ring. At the barrow Frodo summons him and he chooses a blade for each hobbit. Frodo uses Underhill at the inn. The letter supplies Strider’s identity after the disappearance. |
+| I.11–II.2 · `wound`, `ford`, `recovery`, `council` | The wound is to Frodo’s left shoulder. He rides Glorfindel’s horse at the ford. Gandalf credits Elrond for the flood and himself for embellishing its appearance. Frodo volunteers at the Council, before all nine travellers are chosen. ME-SA-27–29. |
+| II.3–6 · `turn-back`, `tomb`, `bridge`, `wood` | The snow blocks the pass. The inscription identifies Balin before the damaged record explains his death. The Balrog’s whip catches Gandalf as the bridge breaks. Gimli, Frodo and Sam go to the lake. The eight encounter two different streams in Lórien. ME-SA-30–32. |
+| II.7–10 · `mirror`, `gifts`, `river-portage`, `argonath-passage`, `hill-vision`, `crossing` | Sam and Frodo look in turn. Frodo offers Galadriel the Ring. She gives him the phial later near the rivers’ meeting. Aragorn and Legolas scout the portage. Aragorn and Boromir carry the boats. Chapter 9 closes on the lake. The landing, confrontation, vision at Amon Hen and crossing occur in chapter 10. ME-SA-08 and ME-SA-31. |
+
+**Places.** The early Shire/Bree section distinguishes the four Farthings, Ivy Bush, Crickhollow, Old Forest, Bombadil’s house, barrow, Prancing Pony, Weathertop and Bruinen ford. Later rows distinguish Caradhras from its pass, Khazad-dûm from the later visit, and Lórien’s earlier mention in the account of Arwen from the company’s entry. Parth Galen and the far-side landing have different banks. The routed tributaries and sites inside Moria and Lórien are documented above.
+
+**Codex.** The Prologue’s archival note names the tale of Aragorn and Arwen. The letter in I.10 identifies Strider. I.1–2 distinguish inheritance from Gandalf’s identification of the Ring. II.3 names the nine, II.7 separates possible futures from observed history in the Mirror, and II.8 identifies the phial’s light. For the inherited `three-rings` record see ME-SA-29. Primary chapter text and secondary locations are linked in the [addendum](research-addendum.md).
