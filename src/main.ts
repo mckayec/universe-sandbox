@@ -24,7 +24,14 @@ import { installTestProbe } from './ui/test-probe.ts';
 import { prewarmEffectTextures } from './visuals/textures.ts';
 
 if (import.meta.env.PROD && 'serviceWorker' in navigator)
-  addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => undefined));
+  addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => undefined);
+    // After start-up, let the worker fill in the atlases and other pages for offline use, one file at a time.
+    setTimeout(
+      () => navigator.serviceWorker.ready.then(registration => registration.active?.postMessage('precache-extra')),
+      8000,
+    );
+  });
 
 bindPointerEvents();
 bindToolbar();

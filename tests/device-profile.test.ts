@@ -58,9 +58,9 @@ test('a Fire tablet asking for the desktop site is still touch hardware and gets
   assert.equal(wantsLiteRendering(docked), true);
 });
 
-test('any touch-only tablet in desktop mode stays compact', () => {
+test('other browsers in desktop-site mode keep the desktop path', () => {
   const androidTablet = tablet(CHROME_ANDROID_DESKTOP_MODE, { deviceMemory: 8 });
-  assert.equal(isTouchHardware(androidTablet), true);
+  assert.equal(isTouchHardware(androidTablet), false);
   assert.equal(wantsLiteRendering(androidTablet), false);
   assert.equal(detectDeviceTier(true, false), 'mobile');
 });

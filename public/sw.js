@@ -5,8 +5,9 @@ const BUILD_ID = '__BUILD_ID__';
 const CACHE = `gravity-lab-${BUILD_ID}`;
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 // Filled in by scripts/stamp-sw.mjs from dist/, so one online visit is enough to play offline (airplane mode).
-// CORE is the simulator itself and must all arrive for the install to finish; EXTRA (atlases, Universes, Powers of
-// Ten, Nearby Worlds) is cached one file at a time in the background and a failure there never blocks the install.
+// CORE is the simulator itself and must all arrive for the install to finish. EXTRA (atlases, Universes, Powers of
+// Ten, Nearby Worlds) is fetched one file at a time when the page asks (a few seconds after it starts), skipping files
+// already cached, so it never competes with the app's start-up and a failure there costs nothing.
 const CORE = /*__PRECACHE_CORE__*/ [];
 const EXTRA = /*__PRECACHE_EXTRA__*/ [];
 // How long a navigation waits for the network before falling back to the cached page.
@@ -17,11 +18,7 @@ self.addEventListener('install', event => {
   event.waitUntil(
     caches
       .open(CACHE)
-      .then(cache => cache.addAll([...new Set([...SHELL, ...CORE])]).then(() => cache))
-      .then(cache => {
-        // Not awaited: the simulator works offline as soon as CORE is in; the rest follows on its own.
-        for (const path of EXTRA) cache.add(path).catch(() => undefined);
-      })
+      .then(cache => cache.addAll([...new Set([...SHELL, ...CORE])]))
       .then(() => self.skipWaiting()),
   );
 });
@@ -33,6 +30,18 @@ self.addEventListener('activate', event => {
       .then(keys => Promise.all(keys.filter(key => key.startsWith('gravity-lab-') && key !== CACHE).map(key => caches.delete(key))))
       .then(() => self.clients.claim()),
   );
+});
+
+// The page posts 'precache-extra' once it is running; waitUntil keeps the worker alive until the list is done.
+async function precacheExtra() {
+  const cache = await caches.open(CACHE);
+  for (const path of EXTRA) {
+    if (await cache.match(path, { ignoreVary: true })) continue;
+    await cache.add(path).catch(() => undefined);
+  }
+}
+self.addEventListener('message', event => {
+  if (event.data === 'precache-extra') event.waitUntil(precacheExtra());
 });
 
 function remember(request, response) {

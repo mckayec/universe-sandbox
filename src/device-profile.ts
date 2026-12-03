@@ -27,17 +27,15 @@ export function isFireTablet(signals: Pick<DeviceSignals, 'userAgent'>) {
 }
 
 /**
- * A phone or tablet, including one whose browser is asking for the desktop site. Touch-first hardware (finger as the
- * primary pointer, touch points, no mouse or trackpad anywhere) counts even when the user agent pretends to be a
- * desktop; a touchscreen laptop still has a fine pointer, so it stays a desktop.
+ * A phone or tablet. Amazon Fire tablets count even when Silk is asking for the desktop site (its desktop user agent
+ * drops "Android" but keeps "Silk/"). Other browsers' desktop-site views are left to the desktop path, as before.
  */
 export function isTouchHardware(signals: DeviceSignals) {
   const touch = (signals.maxTouchPoints ?? 0) > 0,
     coarse = signals.coarsePointer ?? false;
   const iPadDesktopMode = signals.platform === 'MacIntel' && (signals.maxTouchPoints ?? 0) > 1;
   if ((MOBILE_UA.test(signals.userAgent) || iPadDesktopMode) && coarse) return true;
-  if (isFireTablet(signals) && (touch || coarse)) return true;
-  return coarse && touch && !(signals.anyFinePointer ?? false);
+  return isFireTablet(signals) && (touch || coarse);
 }
 
 /** Reads `?lite=1` / `?lite=0` (also `true`/`false`/`on`/`off`); null when the URL does not say. */
