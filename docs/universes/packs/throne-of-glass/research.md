@@ -296,7 +296,7 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `ballroom-rescue` · 5/15–18 | `rifthold-dungeon`, `rifthold-castle` | Aedion is brought upstairs from the dungeon to a platform in the ballroom. Aelin reaches him there. They clear the manacles in the garden hedges. [Q3] (C) |
 | `escape-to-flat` · 5/19 | `rifthold-castle`, `rifthold-flat` | Nesryn intervenes when Aelin confronts Dorian in the garden. Aedion reaches the guest room of Aelin’s warehouse home. Lysandra helps care for him. [Q3] (C) |
 | `yellowlegs-at-morath` · 5/20, 25 | `morath` | A Yellowlegs coven volunteers. The later account locates the chamber below the keep. Manon subsequently offers Elide her protection. [Q4] (C) |
-| `pits-encounter` · 5/23–24 | `rifthold-pits` | The commander speaks about prisoners taken to Morath. The conversation takes place in Rifthold. [Q4] (C) |
+| `pits-encounter` · 5/23–24 | `rifthold-pits` | At the Pits the commander threatens to take Aelin to Morath. Hearing him, Chaol realizes where the missing prisoners have gone. [Q4] (C) |
 | `market-fire-report` · 5/26 | `shadow-market`, `rifthold-flat` | Chaol brings news of the market fire at the warehouse. The market is the reported site. [Q4] (C) |
 | `wyrdhound-sighting` · 5/26–27 | `rifthold-city-sewers` | Aelin follows a commander below the city and observes a creature emerge from the water. [Q4] (C) |
 | `rowan-arrives` · 5/27–28 | `rifthold`, `rifthold-flat` | Aelin recognizes Rowan in the city. At the apartment he identifies Gavriel as Aedion’s father. [Q4] (C) |
