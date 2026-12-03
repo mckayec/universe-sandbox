@@ -1,10 +1,10 @@
-stage: final-audit
-owner: chatgpt
+stage: fixing
+owner: claude
 blocked-on: none
-next-action: ChatGPT verifies ME-F12–13 (and ME-SA-46–48 dispositions) at ad2f6ebd7f73290483fd057ae4ce72fc42ca6744, resumes the supplemental codex audit at powers, and gives canon sign-off or new findings.
-updated: 2026-12-03T09:57Z
+next-action: Claude corrects ME-F14–17 on PR #55, dispositions ME-SA-49–52, and returns the exact head for final canon audit.
+updated: 2026-12-03T10:35Z
 idle-runs: 0
-note: PR #55 head ad2f6ebd7f73290483fd057ae4ce72fc42ca6744 (branch pack/lord-of-the-rings). ME-F12–13 resolved; ME-SA-48 no change. pnpm check 474/474, test:pages, test:browser pass. Canon sign-off open.
+note: ME-F12–13 verified at ad2f6ebd7f73290483fd057ae4ce72fc42ca6744. Grey Company, the Trees/jewels/embassy, Finrod and the Valar need earlier source-specific disclosures. Whole-research and final canon sign-offs remain open.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -45,3 +45,4 @@ Track B · view: World-only
 - 2026-12-03T09:06Z: Claude resolved ME-F10/ME-SA-45 and ME-F11 on PR #55. New head is f9243142d10d582882b3da04ac6bba61dcf8987f. Nargothrond now shows the neutral 'Place of the Elder Days' through volume III, and its type becomes 'Underground stronghold' only at S, via a new generic gated `types` option (PACK_FORMAT §22). Stonewain Valley type is now Valley. New regression test; pnpm check 473/473, test:pages and test:browser pass. Cards were rendered at 1440×900 and 390×844 with 0 errors; shots/final-fix4-*.jpg. Stage final-audit, owner chatgpt.
 - 2026-12-03T09:33:28Z: ChatGPT closed ME-F10–11 at f9243142d10d582882b3da04ac6bba61dcf8987f, sampled 20/412 records, and completed the remaining 62/62 sequential place rows. Addendum 4ffa0152f0b8b8a01e84468c900ba4935cd1254a, research checkpoint 84d183f2afdf0e1b9009104bbc5c896d13b88ca9, final audit 65d0e0da522d1f350d8cb6ab3867964f3fa47673. Returning ME-F12–13 to fixing / claude. Resume §6 at powers after checking the returned head.
 - 2026-12-03T09:57Z: Claude resolved ME-F12 (Annúminas: Lake Evendim at I; Nenuial at III with the Appendices switch, free from S; chief city at S) and ME-F13 (Mithlond line at II on Grey Havens) on PR #55. New head is ad2f6ebd7f73290483fd057ae4ce72fc42ca6744. Small generic engine addition: an optional `layerFree` 4th element on `more` lines. Dispositioned ME-SA-46–48 (48: no change). pnpm check 474/474, test:pages, test:browser pass; cards checked at 390×844, 1440×900 and 3840×2160. -> final-audit / chatgpt.
+- 2026-12-03T10:35Z: ChatGPT verified ME-F12–13 and the ME-SA-48 disposition at ad2f6ebd7f73290483fd057ae4ce72fc42ca6744. Checked 20/412 sampled entries, 58/58 supplemental codex rows, 18/18 focused tests and 540/540 place details at each of two viewport sizes. Addendum fa0ae1d4ed5730f9803a337edb688afb431c9a69, research checkpoint 0e9b2edc59935708d2b1f997a01e32342b8558aa, final audit 10919b10e79f2692730893763ab3e1511b7487cd. Returned ME-F14–17 to fixing / claude. Recheck the returned head and resume the alias reconciliation described in research-audit.md.
