@@ -962,7 +962,8 @@ reader turns them on (e.g. a volume's appendices, which a reader who finished th
 A switch appears in the header once book `from` is reached and is remembered per pack (never read from the
 address). A place, event, journey or codex entry with `layer:"<id>"` is shown only while that switch is on;
 `layerFree:b` lets it show without the switch from book `b` (a later book discloses it too). A `more` line takes the
-switch as an optional third element, `[4, "Annal text", "<id>"]`. A lifted or ordinary child of a hidden place is
+switch as an optional third element, `[4, "Annal text", "<id>"]`, and an optional fourth, the book from which it shows
+without the switch (`[4, "Alias", "<id>", 5]`, like `layerFree`). A lifted or ordinary child of a hidden place is
 listed under its nearest shown ancestor. The Chronicle names the switch where it hides cards in an open book
 (`hidden` overrides that note), and the About tab lists each switch with its `tip`. A display name may change with
 the gate: `names:[[3, "Later name"]]` on a place or codex entry replaces `name` once that book is open, and

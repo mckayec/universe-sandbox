@@ -200,9 +200,13 @@
     return !!on && on.has(String(x.layer));
   }
 
-  /* a `more` line [book, text, layer?] */
+  /* a `more` line [book, text, layer?, layerFree?]: like `layerFree` on an item, the fourth element is the book
+     from which the line no longer needs its layer */
   function moreOk(m, on, isOpen) {
-    return !!m && isOpen(m[0]) && (m[2] == null || (!!on && on.has(String(m[2]))));
+    if (!m || !isOpen(m[0])) return false;
+    if (m[2] == null) return true;
+    if (m[3] != null && isOpen(m[3])) return true;
+    return !!on && on.has(String(m[2]));
   }
 
   /* the display name at a gate: `names:[[book, name], ...]` replaces `name` once that book is open */

@@ -117,15 +117,21 @@
     S('ost-in-edhil', 5, 'Ost-in-Edhil', 'City', 'eregion', 'Elvish city of Eregion, with a road to the western gate of Khazad-dûm.'),
     S('arnor', 2, 'Arnor', 'Kingdom', 'eriador',
       'Northern kingdom of the exiles. Elrond explains the northern and southern realms and the decline of the northern line.'),
-    S('annuminas', 2, 'Annúminas', 'City', 'arnor', 'City beside the lake, whose ruin Elrond speaks of.', {
-      more: [[5, "Elendil's chief city; the lake is called Nenuial."]],
+    S('annuminas', 2, 'Annúminas', 'City', 'arnor', 'City beside Lake Evendim, whose ruin Elrond speaks of.', {
+      more: [
+        [4, 'The lake is also called Nenuial.', 'app', 5],
+        [5, "Elendil's chief city."],
+      ],
     }),
     S('lindon', 4, 'Lindon', 'Region', null,
       'Named in the northern annals of Appendix A. Appendix B places it west of the Blue Mountains, on both sides of the Lune.',
       { more: [[5, 'Elendil comes ashore here after the Downfall.']], layer: 'app', layerFree: 5 }),
     S('grey-havens', 2, 'Grey Havens', 'Harbour', 'lindon',
       'Western harbour beyond the Shire where High Elves dwell. Galdor comes to the Council from the Havens.', Object.assign({
-        more: [[4, 'Frodo and Bilbo sail from here; Sam, Merry and Pippin watch from the quay until the ship is lost to sight.']],
+        more: [
+          [3, 'Gandalf names it Mithlond, in the Gulf of Lune.'],
+          [4, 'Frodo and Bilbo sail from here; Sam, Merry and Pippin watch from the quay until the ship is lost to sight.'],
+        ],
       }, lift)),
     S('blue-mountains', 2, 'Blue Mountains', 'Mountains', null, 'Range on the west side of Eriador; dwarves travel to their mines there.', {
       more: [

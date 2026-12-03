@@ -259,3 +259,26 @@ test('lotr: final canon audit corrections ME-F10..F11', () => {
   assert.equal(G.typeAt(valley, at(4)), 'Valley');
   assert.match(valley.desc, /old cart road/);
 });
+
+test('lotr: final canon audit corrections ME-F12..F13', () => {
+  const at = (k: number) => (g: number) => G.open(g, k);
+  const on = new Set(['app']);
+  const lines = (id: string, k: number, sw: Set<string> | null) =>
+    (byId.get(id).item.more || []).filter((m: unknown[]) => G.moreOk(m, sw, at(k))).map((m: string[]) => m[1]);
+  // ME-F12 / ME-SA-46: Lake Evendim at volume 2; Nenuial with the appendices at 4, and on its own at 5.
+  const ann = byId.get('annuminas').item;
+  assert.match(ann.desc, /Lake Evendim/);
+  assert.doesNotMatch(ann.desc, /Nenuial/);
+  assert.equal(lines('annuminas', 4, null).join(' ').includes('Nenuial'), false);
+  assert.equal(lines('annuminas', 4, on).join(' ').includes('Nenuial'), true);
+  assert.equal(lines('annuminas', 5, null).join(' ').includes('Nenuial'), true);
+  assert.equal(lines('annuminas', 5, on).filter((t: string) => t.includes('Nenuial')).length, 1);
+  assert.equal(lines('annuminas', 4, on).join(' ').includes('chief city'), false);
+  // ME-F13 / ME-SA-47: Mithlond at volume 3; the label and the sailing keep their gates.
+  const gh = byId.get('grey-havens').item;
+  assert.equal(G.nameAt(gh, at(3)), 'Grey Havens');
+  assert.equal(lines('grey-havens', 2, null).length, 0);
+  assert.match(lines('grey-havens', 3, null).join(' '), /Mithlond.*Gulf of Lune/);
+  assert.doesNotMatch(lines('grey-havens', 3, null).join(' '), /sail/);
+  assert.match(lines('grey-havens', 4, null).join(' '), /sail/);
+});

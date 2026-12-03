@@ -210,11 +210,15 @@
         '</span>'
       );
     };
-    const more = x =>
-      ARR(x.more)
-        .filter(m => Gt.moreOk(m, xOn(), openGate))
-        .map(m => '<p>' + badge(m[0]) + ' ' + ESC(m[1]) + '</p>')
+    /* a line shown only through its free book (switch off) carries that book's badge */
+    const moreBook = (m, on) => (m[2] != null && m[3] != null && !on.has(String(m[2])) ? m[3] : m[0]);
+    const more = x => {
+      const on = xOn();
+      return ARR(x.more)
+        .filter(m => Gt.moreOk(m, on, openGate))
+        .map(m => '<p>' + badge(moreBook(m, on)) + ' ' + ESC(m[1]) + '</p>')
         .join('');
+    };
     const editorial = x =>
       x.editorial
         ? ' <span class="ca-ed" title="' + ESC(editorialNote(x, UI)) + '">' + ESC(UI.editorialLabel) + '</span>'
