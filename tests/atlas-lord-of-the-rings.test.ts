@@ -15,18 +15,27 @@ const entries: any[] = idx.list;
 const byId = new Map(entries.map((e: any) => [e.item.id, e]));
 const codex = pack.codex.flatMap((t: any) => t.list);
 
-/* base text visible at book k: names, descriptions, event and journey text, codex base entries (never `more`) */
-function baseText(k: number): string {
+/* base text visible at book k: names, descriptions, event and journey text, codex base entries and `more` lines.
+   app: the opt-in Appendices switch (extras, EC-5) is on. */
+function baseText(k: number, app = false): string {
+  const isOpen = (g: number) => G.open(g, k);
+  const on = new Set(app && k >= 4 ? ['app'] : []);
+  const ok = (x: any) => G.extraOk(x, on, isOpen);
   const out: string[] = [];
   for (const e of entries)
-    if (G.open(e.gate, k))
-      out.push(e.item.name, e.item.desc || e.item.blurb || '', e.item.note || '', JSON.stringify(e.item.facts || []));
-  for (const e of pack.events) if (e.book <= k) out.push(e.title, e.text, (e.who || []).join(' '));
+    if (G.open(e.gate, k) && ok(e.item))
+      out.push(
+        G.nameAt(e.item, isOpen),
+        e.item.desc || e.item.blurb || '',
+        e.item.note || '',
+        JSON.stringify(e.item.facts || []),
+      );
+  for (const e of pack.events) if (e.book <= k && ok(e)) out.push(e.title, e.text, (e.who || []).join(' '));
   for (const j of pack.journeys)
-    if (j.book <= k) out.push(j.title, j.text, (j.legs || []).join(' '), (j.who || []).join(' '));
-  for (const c of codex) if (c.first <= k) out.push(c.name, c.desc, c.note || '');
+    if (j.book <= k && ok(j)) out.push(j.title, j.text, (j.legs || []).join(' '), (j.who || []).join(' '));
+  for (const c of codex) if (c.first <= k && ok(c)) out.push(G.nameAt(c, isOpen), c.desc, c.note || '');
   for (const e of [...entries.map((x: any) => x.item), ...codex])
-    for (const [b, t] of e.more || []) if (b <= k) out.push(t);
+    if (ok(e)) for (const m of e.more || []) if (G.moreOk(m, on, isOpen)) out.push(m[1]);
   return out.join('\n');
 }
 
@@ -42,7 +51,7 @@ test('lotr: every research place record is built, plus the addendum places', () 
   for (const id of ids) assert.ok(byId.has(alias[id] || id), id);
   for (const id of ['iron-hills', 'withered-heath', 'ravenhill', 'enchanted-stream', 'ivrin'])
     assert.ok(byId.has(id), id);
-  assert.equal(pack.events.length, 132);
+  assert.equal(pack.events.length, 137);
   assert.ok(pack.journeys.length >= 30);
   assert.ok(codex.length >= 70);
 });
@@ -73,10 +82,10 @@ test('lotr: sample gates follow the reader-gate table', () => {
 
 test('lotr: later names stay hidden until their own book', () => {
   const later: [number, RegExp][] = [
-    [1, /Erebor|Aragorn|Frodo|Sauron|Thranduil|Legolas|Dol Guldur|Anduin|Khazad/],
-    [2, /Morannon|Taniquetil|Aman\b|Treebeard|Éowyn|Dernhelm|Faramir/],
-    [3, /Aman\b|Taniquetil|Ered Luin|Eryn Lasgalen|Dernhelm/],
-    [4, /Taniquetil|Nenuial|Turambar|Melkor/],
+    [1, /Erebor|Aragorn|Frodo|Sauron|Thranduil|Legolas|Dol Guldur|Anduin|Khazad|Caradhras|Gondor/],
+    [2, /Morannon|Taniquetil|Aman\b|Treebeard|Éowyn|Dernhelm|Faramir|Théoden|Harrowdale|Paths of the Dead/],
+    [3, /Aman\b|Taniquetil|Ered Luin|Eryn Lasgalen|Dernhelm|Harrowdale|Paths of the Dead/],
+    [4, /Taniquetil|Nenuial|Turambar|Melkor|Appendix|Brand and Dáin|Eryn Lasgalen|Ered Luin|1697|Aman\b/],
   ];
   for (const [k, re] of later) assert.doesNotMatch(baseText(k), re, `book ${k}`);
 });
@@ -102,4 +111,90 @@ test('lotr: fan-work notice, credits and the 1937 edition note', () => {
   assert.match(pack.meta.notice, /Middle-earth Enterprises/);
   assert.match(pack.meta.notice, /Christopher Tolkien/);
   assert.match(pack.meta.srcnote, /1937/);
+});
+
+test('lotr: the appendices are an opt-in switch, never implied by finishing the last chapter (ME-B03)', () => {
+  assert.deepEqual(
+    pack.extras.map((x: any) => [x.id, x.from]),
+    [['app', 4]],
+  );
+  for (const id of ['northern-dale', 'northern-woods', 'sack-eregion'])
+    assert.equal(pack.events.find((e: any) => e.id === id).layer, 'app', id);
+  const off = baseText(4);
+  const on = baseText(4, true);
+  for (const re of [/Brand and Dáin/, /Dol Guldur is thrown down/, /S\.A\. 1697/, /Eryn Lasgalen/, /Ered Luin/])
+    assert.ok(!re.test(off) && re.test(on), String(re));
+  // narrative facts stay available without the switch
+  for (const re of [/Vilya/, /Narya/, /Cormallen/, /Sammath Naur/]) assert.match(off, re);
+  // at the Silmarillion, facts it discloses itself open without the switch; appendix-only lines still need it
+  const s5 = baseText(5);
+  for (const re of [/Lindon/, /Meneltarma/, /Andúnië/, /Tuor/]) assert.match(s5, re);
+  assert.doesNotMatch(s5, /Brand and Dáin|Eryn Lasgalen/);
+  const isOpen = (g: number) => G.open(g, 4);
+  assert.equal(G.extraOk({ layer: 'app' }, new Set(), isOpen), false);
+  assert.equal(G.extraOk({ layer: 'app', layerFree: 4 }, new Set(), isOpen), true);
+  assert.equal(G.moreOk([4, 'x', 'app'], new Set(), isOpen), false);
+  assert.equal(G.moreOk([4, 'x', 'app'], new Set(['app']), isOpen), true);
+});
+
+test('lotr: nothing before a book is chosen tells what happens to the company (ME-B01)', () => {
+  const pre = [
+    pack.intro.text,
+    pack.intro.coverage,
+    JSON.stringify(pack.intro.legend),
+    pack.ui.gateText,
+    pack.meta.srcnote,
+    pack.meta.notice,
+    pack.extras[0].tip,
+  ].join(' ');
+  assert.doesNotMatch(pre, /divid|breaks|broken|falls|dies|death|fate|crown|destroy/i);
+});
+
+test('lotr: each Chronicle volume follows first-disclosure order (ME-B04)', () => {
+  const rank = (loc: string) => {
+    const m = /Book ([IVX]+), ch\. (\d+)/.exec(loc);
+    if (!m) return null;
+    const R: Record<string, number> = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6 };
+    return R[m[1]] * 100 + Number(m[2]);
+  };
+  for (const b of [2, 3, 4]) {
+    const rs = pack.events
+      .filter((e: any) => e.book === b && !e.layer)
+      .map((e: any) => rank(e.locator))
+      .filter((r: any) => r != null);
+    for (let i = 1; i < rs.length; i++) assert.ok(rs[i] >= rs[i - 1], `book ${b} at ${i}`);
+  }
+});
+
+test('lotr: build-audit corrections ME-B05..B12 hold', () => {
+  const ev = (id: string) => pack.events.find((e: any) => e.id === id);
+  const jr = (id: string) => pack.journeys.find((j: any) => j.id === id);
+  const cx = (id: string) => codex.find((c: any) => c.id === id);
+  const pl = (id: string) => byId.get(id).item;
+  const road = jr('east-road');
+  assert.equal(road.path.at(-1), 'me/rivendell');
+  assert.match(road.locator, /Book II, ch\. 1/);
+  assert.match(road.legs[0], /Sam takes the key home/);
+  assert.match(pl('lake-town').desc, /farther north/);
+  assert.equal(ev('birthday').site, 'party-field');
+  assert.equal(jr('western-march').path.at(-1), 'me/beleriand-western-shore');
+  assert.deepEqual(jr('sea-exile').path, ['west/alqualonde', 'west/araman-coast', 'me/losgar']);
+  assert.doesNotMatch(jr('embassy').legs.join(' '), /lands? on Eress/);
+  assert.match(cx('three-rings').desc, /Sauron never touched them/);
+  assert.equal(cx('three-rings').first, 2);
+  assert.match(pl('argonath').desc, /both facing north/);
+  assert.ok(jr('escape-route') && jr('teleri-west'));
+  assert.deepEqual(jr('escape-route').who, ['Bilbo']);
+  assert.equal(ev('crown').site, 'city-gate');
+  assert.doesNotMatch(
+    pl('minas-tirith')
+      .more.map((m: any) => m[1])
+      .join(' '),
+    /crowned here/,
+  );
+  assert.equal(ev('sapling').site, 'mindolluin-hallow');
+  for (const t of [ev('last-bloom').text, cx('two-trees').desc]) {
+    assert.match(t, /Telperion’s last silver flower becomes the Moon/);
+    assert.match(t, /Laurelin’s last golden fruit (becomes )?the Sun/);
+  }
 });

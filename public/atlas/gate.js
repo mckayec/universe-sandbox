@@ -173,7 +173,52 @@
     });
   }
 
+  /* ---------- EC-5: opt-in reference layers (`extras`, card packs) ---------- */
+
+  /* pack.extras → [{id, name, from, tip}]: switches that are off until the reader turns them on and are offered only
+     once book `from` is reached (e.g. a volume's appendices). Unknown or duplicate ids are dropped. */
+  function normExtras(list, bookIds) {
+    const ids = ARR(bookIds).map(Number);
+    const seen = new Set();
+    return ARR(list)
+      .filter(x => x && /^[a-z0-9_-]+$/.test(String(x.id)) && !seen.has(String(x.id)) && seen.add(String(x.id)))
+      .map(x => ({
+        id: String(x.id),
+        name: x.name || String(x.id),
+        from: ids.includes(Number(x.from)) ? Number(x.from) : ids.length ? Math.min(...ids) : 1,
+        tip: x.tip || '',
+        hidden: x.hidden || '',
+      }));
+  }
+
+  /* may an item with `layer` (and optional `layerFree`) show? on: Set of switched-on extra ids whose `from` is open;
+     isOpen(gate): the reading gate. `layerFree:b` = from book b the item no longer needs its layer (a later book
+     discloses it too). Items without `layer` always pass. */
+  function extraOk(x, on, isOpen) {
+    if (!x || x.layer == null) return true;
+    if (x.layerFree != null && isOpen(x.layerFree)) return true;
+    return !!on && on.has(String(x.layer));
+  }
+
+  /* a `more` line [book, text, layer?] */
+  function moreOk(m, on, isOpen) {
+    return !!m && isOpen(m[0]) && (m[2] == null || (!!on && on.has(String(m[2]))));
+  }
+
+  /* the display name at a gate: `names:[[book, name], ...]` replaces `name` once that book is open */
+  function nameAt(x, isOpen) {
+    let n = x && x.name;
+    ARR(x && x.names).forEach(r => {
+      if (r && isOpen(r[0])) n = r[1];
+    });
+    return n;
+  }
+
   const api = {
+    normExtras,
+    extraOk,
+    moreOk,
+    nameAt,
     normSpoilers,
     validBook,
     resolveBook,
