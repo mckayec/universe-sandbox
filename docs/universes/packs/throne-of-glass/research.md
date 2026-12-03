@@ -6,7 +6,7 @@
 |---|---|---|
 | 1 | Throne of Glass (2012) | First pass through all 55 chapters and the opening map. Major scenes and routes inventoried. Earliest-name and reciprocal-link audit still pending. |
 | 2 | Crown of Midnight (2013) | First pass through 56/56 chapters, including Calaculla, the Rifthold investigations and the Wendlyn departure. Link and completeness audit pending. |
-| 3 | The Assassin’s Blade (2014 collection) | Pending. Keep novella chronology separate from the reader’s gate. |
+| 3 | The Assassin’s Blade (2014 collection) | 3/5 novellas checked (Pirate Lord, Healer, Desert). Underworld and Empire pending. |
 | 4 | Heir of Fire (2014) | Pending |
 | 5 | Queen of Shadows (2015) | Pending |
 | 6 | Empire of Storms (2016) | Pending |
@@ -26,7 +26,7 @@ Endovier is the opening location. Rifthold, the capital, is introduced at a dist
 
 Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold before entering the capital. The Avery River lies by the city. The glass palace rises above the earlier stone castle. [T4] (C)
 
-**Opening map.** North is up. Endovier is inland in Oakwald, northwest of Rifthold. The Avery passes Rifthold on the east side of the continent. Terrasen lies north of Adarlan. Fenharrow and Eyllwe lie to the south, with Bellhaven on the east coast and Calaculla farther inland in Eyllwe. The arrow for Wendlyn points east across the sea. Treat it as a direction, with no plotted endpoint or distance. A map label establishes a name before any on-page visit. [T7] (C)
+**Opening map.** North is up. Endovier is inland in Oakwald, northwest of Rifthold. The Avery passes Rifthold on the east side of the continent. Terrasen lies north of Adarlan. Fenharrow and Eyllwe lie to the south, with Bellhaven on the east coast and Calaculla farther inland in Eyllwe. The arrow for Wendlyn points east across the sea. Treat it as a direction, with no plotted endpoint or distance. A map label establishes a name before any on-page visit. The Dead Islands lie off southern Eyllwe. Across the Gulf of Oro to the west, the Singing Sands lie north of the Red Desert and Black Dunes. The prequels supply named ports and overland legs. [T7, A1–A3] (C)
 
 ## 3. Places
 
@@ -60,6 +60,14 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 | `portal-hall` · 2/46 identified | Passage one level above Elena’s tomb | The hall offers Celaena room for a different working. `nehemia-farewell`, `archer-admission`, `otherworld-return`. [C7, C8] (C) |
 | `wendlyn` · 1, map points east | Land across the sea | At 2/53 its coastal reefs figure in the king’s proposed campaign. `wendlyn-orders`, `wendlyn-departure`. [T7, C9] (C) |
 | `florine-estate` · 2/56 recorded location | Country estate on the River Florine, Terrasen | The chronicle places Rhoe and Evalin here on the night it places Orlon in Orynth. `terrasen-chronicle`. [C9] (C) |
+| `dead-islands` · 1, front map | Archipelago off Eyllwe | Skull’s Bay is an island port within this group. `rolfe-commission`. [T7, A1] (C) |
+| `skulls-bay` · 1, front map and finals reference | Port, Dead Islands | Renault is identified as coming from here in the first book. The gate 3 story visits the harbour. `rolfe-commission`, `bay-liberation`. [T7, T14, A1] (C) |
+| `sea-dragon-inn` · 3, Pirate Lord | Tavern, Skull’s Bay | Rolfe uses the upper floor. His ship also bears the name Sea Dragon. Keep the building and vessel distinct. `rolfe-commission`. [A1] (C) |
+| `innish` · 1, front map | Port town, Melisande | The White Pig is the inn where Yrene works. The prequel shows two travellers with different destinations. `white-pig-meeting`, `healer-gift`. [T7, A2] (C) |
+| `antica` · 3, Healer destination | City, southern continent | Yrene hopes to study at the Torre Cesme. Her route pauses in Innish. `healer-gift` takes place there. [A2] (C) |
+| `silent-fortress` · 1/12 training recalled, 3, Desert ch. 1 site described | Stronghold at a Red Desert oasis | The Silent Assassins train here. Ansel accompanies Celaena to a separate oasis during training. `desert-admission`, `fortress-defense`. [T6, A3] (C) |
+| `xandria` · 3, Desert visit | City under Lord Berick | Ansel visits Berick while Celaena explores the market. Berick’s territorial claim over the assassins’ desert is disputed in dialogue. `xandria-market`. [A3] (C) |
+| `desert-cleaver` · 3, Desert ch. 6 route | Rock formation, Deserted Land | A fissure divides the rock wall which the riders reach after leaving Xandria. `cleaver-crossing`. [A3] (C) |
 
 ## 4. Events
 
@@ -130,6 +138,12 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 | `archer-dies` · 2/51–52 | Palace sewer. Celaena catches Archer. Chaol witnesses his death. [C9] (C) |
 | `wendlyn-orders`, `oath-at-grave` · 2/52–54 | Rifthold. Chaol bargains with his father. Separately the king orders the Wendlyn mission. At Nehemia’s grave Celaena makes her own commitment to Eyllwe. [C9] (C) |
 | `wendlyn-departure`, `terrasen-chronicle` · 2/55–56 | Rifthold docks, then Celaena’s vacated rooms. While she sails, Chaol reads the chronicle and Wendlyn’s maternal genealogy. Orlon died in Orynth. His nephew and heir Rhoe and Rhoe’s wife Evalin died at the Florine estate. [C9] (C) |
+| `rolfe-commission` · 3, Pirate Lord chs. 1–3 | From the Assassins’ Keep in Rifthold to Rolfe’s office in Skull’s Bay. The letter reveals a commercial agreement concerning enslaved people. Celaena and Sam had understood their assignment differently. [A1] (C) |
+| `bay-liberation` · 3, Pirate Lord chs. 5–10 | Skull’s Bay. Celaena and Sam work with captives aboard two ships. Once the harbour barrier falls the ships escape. Rolfe signs terms recognizing the bay as a haven. This is a promise, with no later enforcement established in this scene. [A1] (C) |
+| `white-pig-meeting`, `healer-gift` · 3, Healer chs. 1–6 | Innish. Yrene treats Celaena at the White Pig. Funds and an unsigned note make onward travel possible. The reader knows the donor’s identity before Yrene can name her. [A2] (C) |
+| `desert-admission` · 3, Desert chs. 1–3 | Silent Assassins’ fortress. Celaena seeks training and the Master’s written approval. The first book already remembers this period of training. [T6, A3] (C) |
+| `xandria-market`, `cleaver-crossing` · 3, Desert chs. 4–6 | Xandria and the desert. A spidersilk merchant entrusts Celaena with a sample. Ansel and Celaena leave on Hisli and Kasida, respectively, and cross the fissure. [A3] (C) |
+| `fortress-defense` · 3, Desert chs. 10–12 | Near Xandria, Celaena discovers the letter sending her away is blank. She turns back, intervenes in Ansel’s betrayal and lets her leave. The Master gives Celaena a genuine letter and gold. [A3] (C) |
 
 ## 5. Journeys
 
@@ -161,6 +175,12 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 
 **`sailing-to-wendlyn` · 2/55–56.** Celaena sails from Rifthold toward Wendlyn. The farewell at the dock and progress at sea close this book. Gate arrival, port and inland route to evidence in the next work that depicts them. [C9] (C)
 
+**`yrene-to-innish` · 3, Healer ch. 2.** Yrene recalls walking from Fenharrow across the mountains into Melisande, through Oakwald, then to Innish. Antica across the sea is her goal. The novella closes her inn chapter before showing her arrival at the academy. [A2] (C)
+
+**`desert-training-journey` · 3, Healer ch. 6 and Desert chs. 1, 10.** Celaena leaves Innish by sea. She later identifies Yurpa as her landing port and recalls crossing the Singing Sands with a guide. He leaves her to approach the fortress on foot. Later she heads toward Xandria to avoid retracing that northern approach and turns back to the fortress. [A2, A3] (C)
+
+**`xandria-excursion` · 3, Desert chs. 4–7.** Ansel and Celaena leave the fortress, reach Xandria, ride out on Berick’s mares and cross the Desert Cleaver on their return. [A3] (C)
+
 ## 6. Codex
 
 - **`celaena` · 1/1.** Imprisoned assassin. She has spent a year at Endovier when Chaol arrives. [T1] (C)
@@ -188,9 +208,13 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 - **`wyrdkeys` · 2/37 riddle, 2/40 named explanation, 2/46 specific evidence.** Mort’s three hidden objects, Yellowlegs’s naming of the keys and the empty hiding place are successive disclosures. [C6, C7] (C)
 - **`celaena` · 2/49 form, 2/56 identity.** The crossing reveals her Fae form. Only later does Chaol establish that Celaena is Aelin Ashryver Galathynius. Evalin’s grandmother is Mab, the youngest of the three sisters named in the genealogy. Keep aliases on one character record and gate searchable names and family links alike. [C8, C9] (C)
 
+- **`rolfe` · 3, Pirate Lord ch. 2.** Pirate lord at Skull’s Bay. Treat his obligations under the later signed agreement as a distinct update. [A1] (C)
+- **`yrene-towers` · 3, Healer ch. 1.** A healer from Fenharrow, working at the White Pig while her travel plans are stalled. [A2] (C)
+- **`silent-assassins` · 1/12, 3, Desert.** The first novel mentions their training. The prequel introduces the Master, Ilias and Ansel at the oasis fortress. Ansel’s account of the fall of Briarcliff does not establish a present-day visit there. [T6, A3] (C)
+
 ## 7. Open questions
 
-Next unit: The Assassin’s Blade. Inventory all five novellas in collection order. Distinguish prequel story dates from gate 3 and reconcile returning characters and locations with books 1–2. Check the series’ earliest names against the first volume’s dialogue and map before introducing later revelations. The first-volume scene inventory is selective. A subsequent audit should check coverage of omitted secondary scenes and reconcile links before build. Track each character’s knowledge separately from later reveals. Confirm geography against the relevant edition’s map before assigning parents beyond those established above. Cross-world links need independent reader settings when their two source works differ. Screen differences have not been researched. Research remains in progress.
+Next unit: The Assassin and the Underworld, followed by The Assassin and the Empire. Distinguish prequel story dates from gate 3 and reconcile returning characters and locations with books 1–2. Check the series’ earliest names against the first volume’s dialogue and map before introducing later revelations. The first-volume scene inventory is selective. A subsequent audit should check coverage of omitted secondary scenes and reconcile links before build. Track each character’s knowledge separately from later reveals. Confirm geography against the relevant edition’s map before assigning parents beyond those established above. Cross-world links need independent reader settings when their two source works differ. Screen differences have not been researched. Research remains in progress.
 
 ## 8. Track A additions
 
