@@ -11,8 +11,8 @@
 | 5 | Queen of Shadows (2015) | First pass through 89/89 chapters. The ballroom rescue, Morath and Oakwald strands, Rifthold’s underground sites and Terrasen border crossing are indexed. |
 | 6 | Empire of Storms (2016) | First pass through Nightfall and 75/75 numbered chapters. Later passages checked directly for the marsh shrine, the mirror, custody of the keys and the separate departures. Other chapter-guide claims await a primary-text audit. |
 | 7 | Tower of Dawn (2017) | First pass through 68/68 numbered chapters and Fireheart. Includes the southern map, both inland journeys, the separate necropolises, the family’s decision and the departure. Earlier-name and minor-scene review remains. |
-| 8 | Kingdom of Ash (2018) | First pass through both opening frames, 121/121 numbered chapters and A Better World. The last campaign, Endovier return, distinct Orynth sites and the final seasonal change are indexed. Named crossover identifications are under review. |
-| Cross-world links | Related Maas works specified in PLAN.md | Pending passage-level evidence from each relevant work. |
+| 8 | Kingdom of Ash (2018) | First pass through both opening frames, 121/121 numbered chapters and A Better World. The last campaign, Endovier return, distinct Orynth sites and the final seasonal change are indexed. The chapter 99 viewpoints and proposed names are distinguished in §7. |
+| Cross-world links | Related Maas works specified in PLAN.md | Two sightings checked against counterpart passages. One family legend is separately documented. Attribution for the river-city identification remains open. |
 
 ## 1. Meta
 
@@ -481,11 +481,23 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 - **`the-yielding` · 6/44 explanation, 8/89–90 use and aftermath.** Manon and Dorian discuss the witches’ last expenditure of power well before the siege. Gate the identities of those who use it and the surviving witness at the later book. [E5, K4] (C)
 
+- **`brannon-galathynius` · 1/25 family connection, 4/57 royal tradition.** The first book identifies Elena’s father. Aelin later recalls the royal amulet and the stags Brannon brought from Wendlyn to Oakwald. The amulet’s contents belong to the later gate. [T11, H6] (C)
+
 ## 7. Open questions
 
-Next unit: Check the passage-level evidence for the cross-world sightings in Kingdom of Ash 99 against the counterpart series and any attributable author commentary. All eight Throne of Glass works have a first pass. The research is still open. Revisit minor scenes, earliest name appearances in dialogue and front matter, and character-specific knowledge before build. A place’s event links must inherit the event’s reader gate. Cross-series links remain pending passage-level evidence and separate reader settings on both sides.
+### Cross-world evidence and reader gates
 
-**Screen differences.** Unresearched. This inventory uses the books.
+| Connection | What the reader can learn | Atlas treatment |
+|---|---|---|
+| The fall over the mountains | In *Kingdom of Ash* 99, Aelin sees a winged Fae standing with a pregnant companion. His magic slows her fall. In *A Court of Silver Flames* 62, Nesta recounts a red star, Cassian reports Rhys’s reaction to it, and Feyre is pregnant. The latter chapter gives no name to the traveler. [K5, X1] (C) | A ToG-only reader may see Aelin’s account at 8/99. After the reader has also reached *Silver Flames* 62, offer the two passages as a parallel. Identifying the pair as Rhys and Feyre is an inference from the texts. Exact mountain unknown. |
+| The earlier city on the river | Aelin separately passes a city of tall, lit buildings along a river. Other worlds intervene before the snowy mountains. *House of Earth and Blood* 1 identifies Lunathion, its other name Crescent City, and the Istros. [K5, X2] (C) | The proposed identification of the city as Lunathion lacks a verified naming passage or author answer in the evidence opened. [X4] (U) Keep it off the map and out of travel edges and search aliases. |
+| Lidia’s naming tradition | In *House of Flame and Shadow* 94, Lidia recalls the family legend behind the name she gave her son Brannon. It concerns a fire-wielding Fae king of another world and his stags. In *Heir of Fire* 57, Aelin recalls Brannon’s association with Mala’s stags and Terrasen’s royal line. [X3, H6] (C) | A lore comparison can unlock when both passages are available. Attribute each account to its viewpoint. The degree of kinship, a migration date and any meeting between the women are unknown. |
+
+Both reader settings must permit the linked material before names appear in titles, previews, search results or reverse links. Where only whole-book gates are available, require completion of both cited books. The account of Bryce’s crossing in the TIME interview concerns Bryce’s journey. [X3] (C)
+
+**Next unit.** Reconcile journey waypoints with §3, isolate moving ships from coastal locations, and check earliest map labels against the front matter. Then audit short descriptions, later eras and significant omissions before declaring research ready.
+
+**Screen differences.** The 2016 development announcement concerned a proposed pilot. No released adaptation was verified for scene comparison. The atlas uses the books for geography and events. [M3] (C)
 
 ## 8. Track A additions
 
