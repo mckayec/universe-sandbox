@@ -5,7 +5,7 @@
 | The Hobbit | Selected passage or scene checks in 19/19 chapters. The route, four object histories and the late shift in viewpoint have chapter gates. Chapter 5 follows the revised story. Minor sites and a complete character roster remain outside this inventory. [S1–S3, S6, S8–S23] (C) |
 | The Fellowship of the Ring | Selected material from the Prologue and 22/22 narrative chapters. Book I follows the journey to the Ford. Book II follows the company to its division at the Anduin. [F0–F22] (C) |
 | The Two Towers | Selected scenes in 21/21 chapters. The western and eastern routes have independent chapter gates. Three Appendix B dates checked. [T1–T21, A1] (C) |
-| The Return of the King | Narrative pending. Three February entries in Appendix B checked for the parallel routes in volume 3. [A1] (C) |
+| The Return of the King | Selected scenes in 19/19 chapters. The siege and rescue have distinct tracks, with a limited date crosswalk from Appendices B and D. Other appendix topics pending. [R1–R19, A1–A3] (C) |
 | The Silmarillion | Published edition identified. Narrative and changes to geography across ages pending. [S4] (C) |
 | Exclusions | Screen adaptations, later editorial reconstructions, screen locations and copied map artwork. |
 
@@ -33,6 +33,17 @@ Tolkien’s Wilderland map and the Shire maps for the later work have different 
 | February 26 | Boromir dies; Aragorn begins the pursuit in the evening. [A1, T1] (C) | Frodo and Sam enter the eastern Emyn Muil. [A1, F22] (C) |
 | February 29 | The captives escape and meet Treebeard. [A1, T3, T4] (C) | Frodo meets Gollum below the hills. A separate appendix entry places Faramir’s sight of the funeral boat on this date; its narrative disclosure comes later. [A1, T12, T16] (C) |
 | February 30 | The Entmoot begins and Éomer encounters Aragorn. [A1, T2, T4] (C) | Leave this cell empty: the cited entry supplies no new eastern event for that day. [A1] (C) |
+
+**Volume 4 time and viewpoint.** Keys 1–10 correspond to Book V; keys 11–19 correspond to Book VI. The end of V.10 leaves the western company facing an army while the next chapter resumes Sam’s earlier search. The display should preserve what each party could know at the selected chapter. [R10, R11, A2] (C)
+
+| T.A. 3019, Shire month/day labels | Western party | Ring-bearers |
+|---|---|---|
+| March 8 | Aragorn enters the Paths of the Dead, reaching Erech at midnight. | Frodo leaves Henneth Annûn. [A2] (C) |
+| March 13 | Aragorn takes the ships at Pelargir. Faramir is wounded and the Pelennor is overrun. | Orcs take Frodo at Cirith Ungol. [A2] (C) |
+| March 14 | Minas Tirith is under siege. | Sam finds Frodo in the tower. [A2] (C) |
+| March 25 | The western force faces the enemy at the Morannon. | The Ring is destroyed at Mount Doom. [R10, R13, R14, A2] (C) |
+
+At Cormallen, Gandalf calls the same day the fourteenth of Gondor’s new year and April 8 by Shire reckoning. Appendix D explains the book’s usual month/day convention. Use dated labels with their reckonings; a date alone cannot establish which events a reader has learned. [R14, A3] (C)
 
 ## 3. Places
 
@@ -98,6 +109,22 @@ These are the settings for the two narrative routes. The gate applies to the sit
 | stairs-cirith-ungol | Stairs of Cirith Ungol · ascent above the Morgul valley. The travellers watch an army leave Minas Morgul from outside the city. [T19] (C) | IV.8 |
 | shelob-lair | Shelob’s lair · tunnel on the pass. The phial and Sting help the travellers through its darkness and webs. [T20] (C) | IV.9 |
 | cirith-gate | Gate on the approach to the tower of Cirith Ungol · threshold. Sam ends the volume separated from the captive Frodo. Defer the actual rescue to the next volume. [T21] (C) | IV.10 |
+
+### Volume 4 field guide
+
+First visit, outcome and later reconstruction have separate gates. Reuse earlier entries for the Morannon, Cirith Ungol, Rivendell and Bag End.
+
+| ID | Site and relative location | Gate for this description and subsequent changes |
+|---|---|---|
+| minas-tirith | Minas Tirith · city of Gondor. Gandalf and Pippin advance through successive levels to the Citadel. The Steward receives them below the vacant royal throne. [R1] (C) | V.1 · steward-service. Renewal and coronation at VI.5. [R15] (C) |
+| paths-dead | Paths of the Dead · passage under the mountains from the Dunharrow side. Aragorn’s southern companions take this road. [R2] (C) | V.2 · oath-call |
+| erech | Stone of Erech · meeting place beyond the passage. Aragorn summons the oathbreakers to follow him south. [R2] (C) | V.2 · oath-call |
+| pelargir | Pelargir · harbour on the Anduin. Aragorn secures the fleet and releases the Dead here. Distinguish the earlier event from the later account. [R9, A2] (C) | Full account V.9 · fleet |
+| pelennor | Pelennor Fields · land outside Minas Tirith. Armies reach the field by land and river. [R4–R6] (C) | Siege V.4, battle outcome V.6 · field |
+| healing-houses | Houses of Healing · Minas Tirith. The wounded are tended here after the battle. [R8] (C) | V.8 · healing |
+| mount-doom | Mount Doom · volcanic mountain in Mordor, destination identified in the Council’s deliberations. Distinguish the mountain, the road up and the chamber at the end of the quest. [F14, R13] (C) | Destination 2/II.2; outcome 4/VI.3 · ring-ends |
+| cormallen | Field of Cormallen · Ithilien, near Henneth Annûn. The recovered hobbits are honoured here. [R14] (C) | VI.4 · honour |
+| grey-havens | Grey Havens · western harbour. The last chapter follows both the people who sail and the friends who remain ashore. [R19] (C) | Departure 4/VI.9 · havens |
 
 ## 4. Events
 
@@ -179,6 +206,30 @@ Rows follow narrative sequence. Reports delivered at the Council stay separate f
 | lair | IV.9 | Frodo uses the phial and his blade in the tunnels. Gollum attacks Sam as Shelob closes on Frodo. [T20] (C) |
 | sam-choice | IV.10 | Sam wounds Shelob. Believing Frodo dead, he takes the Ring to continue the quest. Overheard orc conversation tells him Frodo is alive and captive. [T21] (C) |
 
+### The Return of the King
+
+| ID | Gate | Scene and participants |
+|---|---|---|
+| steward-service | V.1 | In Minas Tirith Pippin offers service to Denethor after the death of Boromir. [R1] (C) |
+| oath-call | V.2 | Aragorn takes the mountain passage with the Grey Company, Legolas and Gimli. At Erech he calls on the Dead to fulfil their oath. [R2] (C) |
+| muster | V.3 | Rohan musters at Dunharrow. Merry rides with Dernhelm after the king orders him to stay behind. Gate the rider’s revealed identity at V.6. [R3, R6] (C) |
+| city-gate | V.4 | Minas Tirith comes under siege. The gate breaks and Gandalf confronts the Lord of the Nazgûl as horns announce Rohan. [R4] (C) |
+| hidden-road | V.5 | Ghân-buri-Ghân helps the Rohirrim bypass the blocked approach. Théoden’s arrival resumes the moment heard in the city. [R4, R5] (C) |
+| field | V.6 | On the Pelennor Merry strikes the Witch-king from behind and Éowyn deals the finishing blow. Aragorn arrives with reinforcements aboard the captured ships. [R6, R9] (C) |
+| pyre | V.7 | Pippin and Beregond help bring Gandalf to the threatened Faramir. Faramir survives; Denethor dies on the pyre. [R7] (C) |
+| healing | V.8 | Aragorn treats Faramir, Éowyn and Merry at the Houses of Healing. The report of his work spreads in the city. [R8] (C) |
+| fleet | V.9 | Legolas and Gimli recount the seizure of the ships at Pelargir and the release of the Dead. The captains then decide to draw Sauron’s attention to the Black Gate. [R9] (C) |
+| terms | V.10 | At the Morannon the Mouth of Sauron produces captured possessions to pressure the captains. They cannot establish Frodo’s fate from the objects. [R10, R11] (C) |
+| tower-rescue | VI.1 | Sam finds Frodo in the tower and restores the Ring to him. [R11] (C) |
+| forced-march | VI.2 | In Mordor the hobbits use orc gear and are forced into a marching column before escaping it. [R12] (C) |
+| ring-ends | VI.3 | At the Cracks of Doom Frodo claims the Ring. Gollum bites it free and loses his footing while celebrating. He falls with it. [R13] (C) |
+| honour | VI.4 | Eagles carry Frodo and Sam away from the mountain. Recovered in Ithilien, the two are honoured at Cormallen. [R14] (C) |
+| crown | VI.5 | At Minas Tirith Frodo brings the crown to Gandalf, who crowns Aragorn. The new White Tree follows as a separate sign of renewal. [R15] (C) |
+| partings | VI.6 | The travellers honour Théoden in Rohan. Members of the returning company part along the way; the hobbits visit Bilbo in Rivendell. [R16] (C) |
+| back-at-bree | VI.7 | The returning hobbits visit Butterbur in Bree. Gandalf leaves them before they address conditions at home. [R17] (C) |
+| bywater | VI.8 | The returning hobbits help the Shire resist its occupiers. A battle at Bywater precedes the final encounter with Saruman at Bag End. [R18] (C) |
+| havens | VI.9 | Frodo and Bilbo sail west with Gandalf and the others aboard. Merry, Pippin and Sam ride home. The narrative follows Sam back to Rose and Elanor. [R19] (C) |
+
 ## 5. Journeys
 
 | ID and traveller | Gate and leg | Evidence |
@@ -218,6 +269,19 @@ Rows follow narrative sequence. Reports delivered at the Council stay separate f
 | ring-east · Frodo and Sam with the Rangers | IV.4–6 · morannon → henneth-annun | Via Ithilien. The hobbits are led to the refuge blindfolded; Gollum is encountered separately at the pool. [T15–T17] (C) |
 | ring-east · Frodo, Sam, Gollum | IV.7–10 · henneth-annun → crossroads → stairs-cirith-ungol → shelob-lair → cirith-gate | Party splits at the end. The orcs carry Frodo away; Sam follows until the gate closes. [T18–T21] (C) |
 
+### Volume 4 route segments
+
+| ID and traveller | Gate and ordered stops | Evidence |
+|---|---|---|
+| gondor-ride · Gandalf, Pippin | 3/III.11 → 4/V.1 · Isengard district → minas-tirith | Stated ride on Shadowfax. The city appearance is gated to the arrival. [T11, R1] (C) |
+| southern-host · Aragorn and companions | V.2, V.6, V.9 · paths-dead → erech → pelargir → pelennor | The Dead accompany the southern expedition to Pelargir. The living reinforcements sail north. Keep the Dead off the Pelennor battle roster. [R2, R6, R9] (C) |
+| rohan-ride · Théoden’s riders and Merry | V.3–6 · Dunharrow → Drúadan Forest → pelennor | Stated overland journey with local guidance. Distinct from Aragorn’s approach by ship. [R3, R5, R6] (C) |
+| west-host · captains | V.9–10 · minas-tirith → morannon | Stated diversion. Pippin goes and the wounded Merry remains behind. [R9, R10] (C) |
+| mountain-quest · Frodo, Sam | VI.1–3 · cirith-gate → mount-doom | Depart from the tower and take a winding route through Mordor, including an involuntary detour. A straight line would misstate the journey. [R11–R13] (C) |
+| return-company · four hobbits, changing escorts | VI.4–8 · cormallen → minas-tirith → Rohan → orthanc → rivendell → prancing-pony → shire | Stated itinerary with intermediate stops omitted. The western homecoming and fight at Bywater come after the Gondor celebrations. [R14–R18] (C) |
+| ship-departure · Frodo and departing company | VI.9 · shire → grey-havens → sea | Stated. End at the observed departure. [R19] (C) |
+| sam-home · Sam, initially with Merry and Pippin | VI.9 · grey-havens → shire → bag-end | Stated. Sam continues to his family after the three part. [R19] (C) |
+
 ## 6. Codex
 
 | ID | Reader-facing information by gate |
@@ -249,12 +313,21 @@ Rows follow narrative sequence. Reports delivered at the Council stay separate f
 | orthanc-stone | III.10 · A globe is thrown from the tower. III.11 · Identify it as a palantír and explain Pippin’s experience. [T10, T11] (C) |
 | shelob | IV.9 · The lair belongs to Shelob. IV.10 · Her attack leaves Frodo alive. Keep Sam’s initial conclusion distinct from the subsequent evidence. [T20, T21] (C) |
 
+### Volume 4 codex updates
+
+| ID | Disclosure |
+|---|---|
+| oathbreakers | V.2 · At Erech Aragorn calls for help in fulfilment of an oath. V.9 · The account locates their release at Pelargir. [R2, R9] (C) |
+| barrow-blades | 2/I.8 · Keep the weapons’ earlier recovery visible. 4/V.6 · Merry uses his blade against the Witch-king before Éowyn’s blow. [F8, R6] (C) |
+| phial (existing) | 3/IV.9 · Frodo uses its light against Shelob. 4/VI.1 · Sam uses it against the Watchers on his way to Frodo. [T20, R11] (C) |
+| ring (existing) | 3/IV.10 · Sam takes it while he believes Frodo dead. 4/VI.1 · He returns it. 4/VI.3 · Gollum takes it from Frodo and falls with it into the fire. [T21, R11, R13] (C) |
+
 ## 7. Open questions and continuation
 
-1. Next unit: *The Return of the King*, the parallel opening of Books V and VI. Trace Gandalf and Pippin to Minas Tirith, Aragorn’s southern route and the rescue of Frodo. Then chart the siege, the Ring’s destruction and the separate return/departure endings. Check Appendix B dates against the narrative gates.
-2. Continue the remaining LOTR volume and the published *Silmarillion* as separate layers. Audit names against reader progress, particularly object identities and place names that enter earlier through a map, account or song. The first-edition Hobbit chapter 5 is a separate textual witness. The secondary comparison is open, but a first-edition primary passage has not been verified. [S9] (C)
+1. Next unit: the five sections of the published *Silmarillion*. Identify their distinct geographic and historical scopes. For *Quenta Silmarillion*, begin with Valinor, the crossing into Beleriand, the three great hidden strongholds and their later fates. Give each change in sovereignty or coastline a separate era and reader gate.
+2. Keep LOTR appendices separate from the narrative and from the published *Silmarillion*. Audit names against reader progress, particularly object identities and place names that enter earlier through a map, account or song. The first-edition Hobbit chapter 5 is a separate textual witness. The secondary comparison is open, but a first-edition primary passage has not been verified. [S9] (C)
 3. Keep exact dates, route lengths, map geometry and evolving place names out until a primary locator establishes each. Rights attribution and the suitability of the eventual public presentation remain open. See the Estate’s stated policy in S7. Nothing here establishes publication clearance.
-4. **Checkpoint only.** The Hobbit inventory comprises 18 places, 20 events, three journeys (11 segments) and eight codex entries. The Fellowship volume adds 14 place records (including Moria’s volume 1 mention), 22 events, six route segments, four new codex entries and one update to the existing ring record. Selected chapter evidence exists for 19/19 Hobbit chapters and 22/22 Fellowship chapters, plus the Prologue. Volume 3 adds 12 setting records, 21 chapter events, seven route segments and three codex entries. Selected scenes now cover 21/21 Two Towers chapters. Two publication volumes and most appendix material remain pending.
+4. **Checkpoint only.** The Hobbit inventory comprises 18 places, 20 events, three journeys (11 segments) and eight codex entries. The Fellowship volume adds 14 place records (including Moria’s volume 1 mention), 22 events, six route segments, four new codex entries and one update to the existing ring record. Selected chapter evidence exists for 19/19 Hobbit chapters and 22/22 Fellowship chapters, plus the Prologue. Volume 3 adds 12 setting records, 21 chapter events, seven route segments and three codex entries. Selected scenes now cover 21/21 Two Towers chapters. Volume 4 adds nine location records, 19 chapter events, eight journey segments, two codex entries and two updates. Selected scenes cover 19/19 Return of the King chapters. The Silmarillion and a fuller appendix inventory remain pending.
 
 ## 8. Track A additions
 
