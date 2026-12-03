@@ -319,10 +319,10 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `new-reign` · 5/84, 86 | `rifthold-castle` | Dorian names Chaol his Hand and identifies Nesryn as acting Captain. His decree releases conquered kingdoms. [Q8] (C) |
 | `terrasen-homecoming` · 5/88–89 | `rifthold`, `terrasen-border-stone` | Aelin’s party takes leave of its friends. After three weeks riding north she crosses the marked border on foot. No arrival in Orynth is shown here. [Q8] (C) |
 | `nightfall-council` · 6/Nightfall | `black-mountains` | Historical scene. Elena and Gavin discuss delaying Erawan as his forces gather. The passage gives their decision before the reader learns its cost. [E1] (C) |
-| `elide-in-oakwald` · 6/1, 9–10 | `oakwald` | Elide seeks both her queen and the recipient named by Kaltain. Lorcan encounters her along this route. She gives him her mother’s name. [E1, E2] (C) |
+| `elide-in-oakwald` · 6/1, 9–10 | `oakwald` | Elide seeks both her queen and the recipient named by Kaltain. She first sees Lorcan across a stream in Oakwald. She gives him her mother’s name. [E1, E2] (C) |
 | `morath-council-orders` · 6/3 | `morath` | Erawan appears to Manon at the keep and gives orders concerning Rifthold. The city is the target of the order. [E1] (C) |
 | `darrow-refuses` · 6/4–5 | `oakwald-crossroads` | Darrow invokes the opposition of four lords. Aelin’s border crossing did not settle who governs Terrasen. Rowan leaves to aid Dorian. [E1, E2] (C) |
-| `rifthold-attacked` · 6/6–8 | `rifthold-castle`, `rifthold` | The attack reaches Dorian’s tower. Manon intervenes there in chapter 7. Rowan and Dorian reach the castle sewers in chapter 8 and escape by boat. [E9] (C) |
+| `rifthold-attacked` · 6/6–8 | `rifthold-castle`, `rifthold` | The attack reaches Dorian’s tower. Manon intervenes there in chapter 7. At the sewer exit Dorian hides aboard a boat. Rowan takes hawk form and flies above it, shielding Dorian. [E9] (C) |
 | `asterin-sentenced` · 6/11, 17–18 | `morath` | The Matron sentences Asterin in chapter 11. Manon turns her sword against her grandmother in chapter 17. In chapter 18 the Matron identifies Manon’s father as a Crochan prince. [E9] (C) |
 | `ilium-vision` · 6/14–16 | `ilium`, `ilium-temple` | Aelin steps onto the sacred Rock at the end of chapter 14. Brannon directs her to the Stone Marshes in chapter 15. The former overseer appears at Ilium, where Erawan speaks through him. [E9] (C) |
 | `return-to-sea-dragon` · 6/20–23 | `skulls-bay`, `sea-dragon-inn` | Rowan and Dorian enter the dockside Sea Dragon in chapter 20 and speak with Rolfe. Their encounters with Fenrys and Gavriel follow. The tavern and Rolfe’s ship bear the same name. [E9] (C) |
@@ -572,7 +572,7 @@ Waypoints · Aelin — `anielle` → `endovier` → `theralis-plain` → `orynth
 
 - **`lord-darrow` · 6/2, 4.** Aedion recalls Darrow’s relationship with King Orlon. Darrow speaks for the surviving majority when he refuses recognition. The Allsbrooks’ presence at the meeting does not make them signatories to his position. [E1] (C)
 
-- **`traveling-mirror` · 6/58 object, 6/62 use, 6/64–68 visions.** Track the mirror recovered at Sandrian separately from the ancient Lock in Elena’s account and from the Wyrdkeys Manon later gives Dorian. [E6–E8] (C)
+- **`traveling-mirror` · 6/58 object, 6/62 use, 6/64–68 visions.** Manon identifies the object as a witch mirror and doubts that it is the Lock they sought. Aelin still questions its identity. The mirror later transmits memories. Elena’s history distinguishes the spent power of the old Lock from the cost of forging a new one. Keep these disclosures in order. [E6–E8] (C)
 
 - **`rukhin` · 7/2, 12.** Sartaq commands the ruk riders. Kadara is his individual mount. Keep the palace roost, the people who ride and the distant mountain hearth as distinct records. [D1, D2] (C)
 
@@ -580,7 +580,7 @@ Waypoints · Aelin — `anielle` → `endovier` → `theralis-plain` → `orynth
 
 - **`crochans` · 4/4 early encounter, 6/18 Manon’s parentage, 8/13–15 family meeting.** Gate the Crochan identity and Glennis’s kinship separately from Manon’s original introduction as a Blackbeak. [H1, E3, K1] (C)
 
-- **`the-yielding` · 6/44 explanation, 8/89–90 use and aftermath.** Manon and Dorian discuss the witches’ last expenditure of power well before the siege. Gate the identities of those who use it and the surviving witness at the later book. [E5, K4] (C)
+- **`the-yielding` · 6/7 name, 6/44 explanation, 8/89–90 use and aftermath.** Manon and Dorian discuss the witches’ last expenditure of power well before the siege. Gate the identities of those who use it and the surviving witness at the later book. [E5, K4] (C)
 
 - **`brannon-galathynius` · 1/25 family connection, 4/57 royal tradition.** The first book identifies Elena’s father. Aelin later recalls the royal amulet and the stags Brannon brought from Wendlyn to Oakwald. The amulet’s contents belong to the later gate. [T11, H6] (C)
 
