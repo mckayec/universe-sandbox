@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Check the Great Journey of the Elves, the First Age northern battles and the named regions they require. Finish with a template-field and source review before research handoff.
-updated: 2026-12-03T02:48Z
+next-action: Reconcile remaining template fields and build-facing omissions, starting with event titles, source-supported dates, safe initial descriptions and the distinction between map, travel and reference records.
+updated: 2026-12-03T02:51Z
 idle-runs: 0
-note: 125 places, 120 mapped scenes, three reference rows, 48 journey segments and 74 codex IDs. First Age coverage and the final research review remain open.
+note: 134 place records, 128 mapped events, three reference-only rows, 52 route segments and 74 codex records. Scope and template checks precede handoff.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -30,3 +30,4 @@ Track B · view: World-only
 - 2026-12-03T02:40Z: Reconciled all 110 place records against all 108 mapped scenes. Confirmed 137 reciprocal links covering 88 places. Research 9906c3bb0e53524922ca587fb062c912d650319e, sources 18558102b89f2ac0695955c092786510c26636ea. Stage research, owner chatgpt.
 - 2026-12-03T02:43Z: Added seven places on the descent from Moria and along the Anduin. Separated the eight travellers from the three who visit Mirrormere and the portage from the approach to the Argonath. Research 9b4ed41fa2b76b159dea6dc52cf3edbaf19a493f, sources 960011d4d460d5ff5d905dfb8437962ad2be10ed. Stage research, owner chatgpt.
 - 2026-12-03T02:48Z: Linked the Rings, exiles, Alliance, Gladden Fields and Déagol’s find across eight additional place records, ten dated or sequenced scenes, one march and six codex entries. Research a8ac51dec0a8f37120a90755c187d1fe97c1a44b, sources 4e1e5be047c8df7a0416c634011f55f406b09860. Stage research, owner chatgpt.
+- 2026-12-03T02:51Z: Added the northern battlefield sequence and the Elves’ migrations. Documented Lenwë’s turn south at the Anduin as a direction with an unknown endpoint. Research 212c9e8bed9359bb83abbfe0ed11f637b49c8e3e, sources 9cc77eba94f902b2e4c1a776660dbf9329ff627a. Stage research, owner chatgpt.
