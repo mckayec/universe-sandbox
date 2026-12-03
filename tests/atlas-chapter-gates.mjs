@@ -47,6 +47,8 @@ const GATED = [
   ['The rider again', 6],
   ['Trollocs', 6],
   ['Lan identifies', 8],
+  ['Myrddraal', 8],
+  ['myrddraal', 8],
   ['Saidin', 12],
   ['Egwene’s lesson', 12],
   ['Elyas', 23],
@@ -54,11 +56,15 @@ const GATED = [
   ['Horn of Valere', 52],
   ['Dragon banner', 52],
   ['Broken seal', 52],
+  ['seven seals', 52],
+  ['summon dead heroes', 52],
   ['Dark One', 52],
   ['Five Powers', 99],
   ['Angreal', 99],
   ['Calendar key', 99],
   ['Ba’alzamon', 99],
+  ['Gentling', 99],
+  ['flow of the One Power', 99],
 ];
 const chOf = tok => (tok === '1' ? 54 : Number(tok.split('ch')[1]));
 
@@ -150,16 +156,36 @@ try {
     checkLeaks(await harvest(), R.before, 'downgrade');
   }
 
-  // the rider's three evidence states, downgrading 8 → 6 → 1 (addendum §6)
-  await setProgress('1ch8');
+  // the rider's three evidence states, 7 → 8 → 6 → 1 (addendum §6 and Q1)
+  await setProgress('1ch7');
   let t = await harvest();
+  if (/myrddraal/i.test(t)) errs.push('ch7: Myrddraal identification visible');
+  await setProgress('1ch8');
+  t = await harvest();
   if (!t.includes('Lan identifies the rider') || !t.includes('The rider with Trollocs')) errs.push('ch8 rider states');
+  if (!t.includes('the rider he saw was a Myrddraal')) errs.push('ch8: Lan’s Myrddraal identification missing');
   await setProgress('1ch6');
   t = await harvest();
   if (t.includes('Lan identifies') || !t.includes('The rider with Trollocs')) errs.push('8→6 downgrade wrong');
   await setProgress('1ch1');
   t = await harvest();
   if (t.includes('Trollocs') || !t.includes('an unidentified rider')) errs.push('6→1 downgrade wrong');
+  if (/myrddraal/i.test(t)) errs.push('6→1: Myrddraal still visible');
+
+  // WCB-1: downgrading while a locked category is selected must drop it from the address at once
+  for (const [pos, cx] of [
+    ['1ch52', 'eye-finds'],
+    ['1ch23', 'wolves'],
+  ]) {
+    await setProgress(pos);
+    await tab.click('#tabs [data-tab="codex"]');
+    await tab.click(`[data-cx="${cx}"]`);
+    if (!(await tab.evaluate(() => location.hash)).includes('cx=' + cx)) errs.push(`${cx}: not in address at ${pos}`);
+    await setProgress('1ch1');
+    const h = await tab.evaluate(() => location.hash);
+    if (h.includes(cx)) errs.push(`${cx}: locked category kept in address after downgrade (${h})`);
+    checkLeaks(await snap(), '1ch1', `${cx} downgrade`);
+  }
 
   // glossary: never before the finished book; at the finished book only on request; gone again after a downgrade
   await setProgress('1ch53');
@@ -175,9 +201,28 @@ try {
   if (g.includes('More appears')) errs.push('glossary "more" note counts hidden entries before opt-in');
   await tab.click('[data-optin="glossary"]');
   g = await snap();
-  for (const s of ['Five Powers', 'Angreal', 'Calendar key', 'Ba’alzamon'])
+  for (const s of [
+    'Five Powers',
+    'Angreal',
+    'Calendar key',
+    'Ba’alzamon',
+    'Trolloc name for the Dark One',
+    'Channel',
+    'Gentling',
+  ])
     if (!g.includes(s)) errs.push(`glossary: ${s} missing after opt-in`);
   if (process.env.SCREENSHOTS) await tab.screenshot({ path: join(process.env.SCREENSHOTS, 'wot-glossary-1280.png') });
+  await setProgress('1ch52');
+  {
+    const h = await tab.evaluate(() => location.hash);
+    if (h.includes('glossary')) errs.push(`glossary kept in address after downgrade (${h})`);
+  }
+  checkLeaks(await snap(), '1ch52', 'glossary immediate downgrade');
+  // consent resets: back at the finished book the glossary needs a fresh opt-in
+  await setProgress('1');
+  await tab.click('#tabs [data-tab="codex"]');
+  await tab.click('[data-cx="glossary"]');
+  if ((await snap()).includes('Calendar key')) errs.push('glossary consent survived a downgrade');
   await setProgress('1ch52');
   t = await harvest();
   checkLeaks(t, '1ch52', 'glossary downgrade');

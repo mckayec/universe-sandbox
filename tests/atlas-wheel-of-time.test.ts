@@ -100,6 +100,8 @@ test('wheel-of-time: chapter gates match research §6 and the addendum', () => {
     angreal: null,
     'calendar-key': null,
     'baalzamon-glossary': null,
+    channel: null,
+    gentling: null,
   };
   assert.deepEqual(codex.map((x: any) => x.id).sort(), Object.keys(want).sort());
   for (const [id, ch] of Object.entries(want)) {
@@ -122,6 +124,8 @@ test('wheel-of-time: the rider stays unidentified before chapter 8', () => {
   const early = [...pack.events, ...codex].filter((x: any) => (x.ch ?? 99) < 8);
   for (const x of early) assert.doesNotMatch(JSON.stringify(x), /Lan|Fade|Myrddraal|identifies/i, x.id);
   assert.ok(pack.events[0].who.includes('an unidentified rider'));
+  // Q1: chapter 8 states Lan’s answer
+  assert.match(cx('rider-identified').desc, /Myrddraal/);
 });
 
 test('wheel-of-time: no coordinates, numbers for magic, dates or durations', () => {

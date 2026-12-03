@@ -750,6 +750,12 @@
       S.optin = [];
       store(BOOK_KEY, Gt.progressToken(b));
       if (S.place && !placeSeen(S.place)) S.place = null;
+      /* a progress change must not leave a now-locked journey or codex category in the state or the address */
+      if (S.j) {
+        const j = K.journeys.find(x => x.id === S.j);
+        if (!j || !jrSeen(j)) S.j = null;
+      }
+      if (S.cx && !cxTabs().some(t => t.id === S.cx)) S.cx = null;
       render();
     }
     function openPlace(key) {
