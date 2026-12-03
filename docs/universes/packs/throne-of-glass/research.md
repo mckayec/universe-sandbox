@@ -6,7 +6,7 @@
 |---|---|---|
 | 1 | Throne of Glass (2012) | First pass through all 55 chapters and the opening map. Major scenes and routes inventoried. Earliest-name and reciprocal-link audit still pending. |
 | 2 | Crown of Midnight (2013) | First pass through 56/56 chapters, including Calaculla, the Rifthold investigations and the Wendlyn departure. Link and completeness audit pending. |
-| 3 | The Assassin’s Blade (2014 collection) | 3/5 novellas checked (Pirate Lord, Healer, Desert). Underworld and Empire pending. |
+| 3 | The Assassin’s Blade (2014 collection) | First pass through 5/5 novellas, including the prologue and two closing sections of Empire. Prequel events retain gate 3. |
 | 4 | Heir of Fire (2014) | Pending |
 | 5 | Queen of Shadows (2015) | Pending |
 | 6 | Empire of Storms (2016) | Pending |
@@ -68,6 +68,11 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 | `silent-fortress` · 1/12 training recalled, 3, Desert ch. 1 site described | Stronghold at a Red Desert oasis | The Silent Assassins train here. Ansel accompanies Celaena to a separate oasis during training. `desert-admission`, `fortress-defense`. [T6, A3] (C) |
 | `xandria` · 3, Desert visit | City under Lord Berick | Ansel visits Berick while Celaena explores the market. Berick’s territorial claim over the assassins’ desert is disputed in dialogue. `xandria-market`. [A3] (C) |
 | `desert-cleaver` · 3, Desert ch. 6 route | Rock formation, Deserted Land | A fissure divides the rock wall which the riders reach after leaving Xandria. `cleaver-crossing`. [A3] (C) |
+| `assassins-keep` · 1, recalled during the contest | Guild headquarters, Rifthold | Arobynn trains his assassins here. Gate 3 adds the council, Celaena’s break with him and the return after Sam’s disappearance. `rolfe-commission`, `guild-debts`, `sam-at-keep`. [T8, A1, A4, A5] (C) |
+| `bardingale-house` · 3, Underworld ch. 5 | Riverfront house, Rifthold | Leighfer hosts the Harvest Moon party. `harvest-moon-party`. [A4] (C) |
+| `doneval-house` · 3, Underworld ch. 4 | Rented residence, Rifthold | Doneval stays here during the delegation’s visit. The sewer and cellar provide access to the house. `doneval-papers`. [A4] (C) |
+| `rifthold-flat` · 3, Underworld and Empire | Private residence, Rifthold | Celaena’s home outside the Keep becomes a shared home with Sam. This is where Arobynn brings the news about Sam. `departure-plans`, `sam-at-keep`. [A4, A5] (C) |
+| `jayne-house` · 3, Empire | Rifthold residence | Celaena goes here seeking retribution and is captured. `jayne-trap`. [A5] (C) |
 
 ## 4. Events
 
@@ -144,6 +149,13 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 | `desert-admission` · 3, Desert chs. 1–3 | Silent Assassins’ fortress. Celaena seeks training and the Master’s written approval. The first book already remembers this period of training. [T6, A3] (C) |
 | `xandria-market`, `cleaver-crossing` · 3, Desert chs. 4–6 | Xandria and the desert. A spidersilk merchant entrusts Celaena with a sample. Ansel and Celaena leave on Hisli and Kasida, respectively, and cross the fissure. [A3] (C) |
 | `fortress-defense` · 3, Desert chs. 10–12 | Near Xandria, Celaena discovers the letter sending her away is blank. She turns back, intervenes in Ansel’s betrayal and lets her leave. The Master gives Celaena a genuine letter and gold. [A3] (C) |
+| `harvest-moon-party` · 3, Underworld chs. 4–5 | Bardingale’s riverfront house. Using the name Dianna Brackyn, Celaena talks to Doneval at the party to learn about his arrangements. [A4] (C) |
+| `doneval-papers` · 3, Underworld chs. 6–7, 10–12 | Doneval’s residence and the sewers. Sam helps Celaena after a first attempt goes wrong. On a later visit she obtains documents that reveal a network helping enslaved people escape. Arobynn had misrepresented Doneval’s role. [A4] (C) |
+| `guild-debts` · 3, Underworld chs. 9, 12 | Assassins’ Keep. Celaena uses the Master’s gold for her debt. The sale of Kasida finances Sam’s release. Keep the two payments distinct. [A3, A4] (C) |
+| `departure-plans` · 3, Empire chs. 1–6 | Rifthold. Sam and Celaena plan to leave and have passage booked to the southern continent. They do not make this crossing. [A5] (C) |
+| `sam-at-keep` · 3, Empire chs. 7–8 | Arobynn brings news to the flat. Celaena sees Sam’s body at the Keep. The Keep is the place of discovery in this scene. Book 1 already remembers his loss. [T9, A5] (C) |
+| `jayne-trap`, `endovier-sentence` · 3, Empire chs. 9–12 | From the Keep to Jayne’s house, then into custody. The king sentences Celaena to labour at Endovier. A separate rooftop scene discloses Arobynn’s dealings with Farran. [A5] (C) |
+| `stag-on-road` · 3, Empire, “After” and “Beginning” at the end | Oakwald on the prison journey. Celaena sees a white stag from the wagon. The final approach to Endovier precedes the first novel’s opening by her year there. [T1, A5] (C) |
 
 ## 5. Journeys
 
@@ -181,6 +193,8 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 
 **`xandria-excursion` · 3, Desert chs. 4–7.** Ansel and Celaena leave the fortress, reach Xandria, ride out on Berick’s mares and cross the Desert Cleaver on their return. [A3] (C)
 
+**`prison-wagon` · 3, Empire ch. 12 and ending.** Rifthold → Oakwald → Endovier. The wagon enters the forest on its first day. The ending marks roughly two weeks in transit. Plot this before `endovier-to-rifthold` in story time and unlock the fuller account at gate 3. [T1, T4, A5] (C)
+
 ## 6. Codex
 
 - **`celaena` · 1/1.** Imprisoned assassin. She has spent a year at Endovier when Chaol arrives. [T1] (C)
@@ -211,6 +225,9 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 - **`rolfe` · 3, Pirate Lord ch. 2.** Pirate lord at Skull’s Bay. Treat his obligations under the later signed agreement as a distinct update. [A1] (C)
 - **`yrene-towers` · 3, Healer ch. 1.** A healer from Fenharrow, working at the White Pig while her travel plans are stalled. [A2] (C)
 - **`silent-assassins` · 1/12, 3, Desert.** The first novel mentions their training. The prequel introduces the Master, Ilias and Ansel at the oasis fortress. Ansel’s account of the fall of Briarcliff does not establish a present-day visit there. [T6, A3] (C)
+
+- **`arobynn-hamel` · 1, prequel layer 3.** Celaena’s former master is known in the first novel. The prequels disclose what his agreements with Rolfe, Leighfer and Farran meant for her. [T8, A1, A4, A5] (C)
+- **`sam-cortland` · 1, prequel layer 3.** Keep the earlier memories and the later reader’s knowledge of the alliance, relationship and death under one identity. [T9, A1, A4, A5] (C)
 
 ## 7. Open questions
 
