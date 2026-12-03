@@ -168,7 +168,7 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `healer-gift` · 3, Healer ch. 6 | `white-pig` | Yrene finds the funds and unsigned note that make onward travel possible and leaves the inn. [A2] (C) |
 | `desert-admission` · 3, Desert chs. 1–3 | `silent-fortress` | Silent Assassins’ fortress. Celaena seeks training and the Master’s written approval. The first book already remembers this period of training. [T6, A3] (C) |
 | `xandria-market` · 3, Desert chs. 4–5 | `xandria` | Ansel carries a message to Xandria. At the market a spidersilk merchant entrusts Celaena with a sample. [A3] (C) |
-| `cleaver-crossing` · 3, Desert ch. 6 | `desert-cleaver` | Ansel and Celaena ride Hisli and Kasida, respectively, out of Xandria and cross the fissure on their return. [A3] (C) |
+| `cleaver-crossing` · 3, Desert ch. 6 | `desert-cleaver` | Ansel and Celaena ride Hisli and Kasida, respectively, out of Xandria. They ride through the passage in the Cleaver and jump the ravine on their return. [A3] (C) |
 | `fortress-defense` · 3, Desert chs. 10–12 | `silent-fortress` | Near Xandria, Celaena discovers the letter sending her away is blank. She turns back, intervenes in Ansel’s betrayal and lets her leave. The Master gives Celaena a genuine letter and gold. [A3] (C) |
 | `harvest-moon-party` · 3, Underworld chs. 4–5 | `bardingale-house` | Bardingale’s riverfront house. Using the name Dianna Brackyn, Celaena talks to Doneval at the party to learn about his arrangements. [A4] (C) |
 | `doneval-papers` · 3, Underworld chs. 6–7, 10–12 | `doneval-house` | Doneval’s residence and the sewers. Sam helps Celaena after a first attempt goes wrong. On a later visit she obtains documents that reveal a network helping enslaved people escape. Arobynn had misrepresented Doneval’s role. [A4] (C) |
@@ -199,7 +199,7 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `wall-test` · 1/21–22 | `rifthold-castle` | Outside on the castle wall. During the second Test Celaena gives up her lead to save Nox. Cain wins. A later report of another death is distinct from the climbing accident. [T10] (C) |
 | `name-wyrdmark` · 1/23 | `clock-garden` | Clock garden on Samhuinn. Cain has cleared dirt from an existing inscription. Nehemia names it a Wyrdmark. The earlier unexplained paving mark remains a chapter 8 disclosure. [T5, T10] (C) |
 | `samhuinn-exploration` · 1/24 | `castle-passage`, `stone-suite` | Stone rooms and hidden passages. Celaena looks down at the feast in the Great Hall, then returns. She does not attend the feast by this route. [T10] (C) |
-| `elena-warning` · 1/25–26 | `royal-tomb` | Royal tomb. Elena charges Celaena with opposing an evil in the castle. Celaena wakes wearing an amulet and returns to inspect the tomb. Keep the nocturnal encounter and the subsequent inspection distinct. [T11] (C) |
+| `elena-warning` · 1/25–26 | `royal-tomb` | Royal tomb. Elena charges Celaena with opposing an evil in the castle. Back in her room, Celaena wakes with the amulet in her hand and later fastens it around her neck. She returns to inspect the tomb. Keep the nocturnal encounter and the subsequent inspection distinct. [T11] (C) |
 | `xavier-report` · 1/26 | `rifthold-castle` | Castle. Xavier’s death cancels a scheduled Test. Later Celaena sees the body and markings on the way to the library. [T11] (C) |
 | `gate-theories` · 1/27 | `castle-library` | Library. Celaena discusses competing theories about the Wyrd. The creation account she has read is an in-world theory. [T11] (C) |
 | `verin-test` · 1/29 | `training-hall` | Celaena defeats Verin in a match. [T12] (C) |
@@ -456,7 +456,7 @@ Waypoints · `fenharrow` → `melisande` → `oakwald` → `innish` → `white-p
 
 Waypoints · `innish` → `yurpa` → `singing-sands` → `silent-fortress`.
 
-**`xandria-excursion` · 3, Desert chs. 4–7.** Ansel and Celaena leave the fortress, reach Xandria, ride out on Berick’s mares and cross the Desert Cleaver on their return. [A3] (C)
+**`xandria-excursion` · 3, Desert chs. 4–7.** Ansel and Celaena go around the Cleaver on the outward journey to Xandria. Returning on Berick’s mares, they ride through the rock wall and jump the ravine. [A3] (C)
 
 Waypoints · `silent-fortress` → `xandria` → `desert-cleaver` → `silent-fortress`.
 
