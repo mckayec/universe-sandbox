@@ -41,3 +41,64 @@ I independently ran the exact PR versions of the seven pack tests and two place-
 | Silmarillion | 139 | 132 | 36 | 77 |
 
 Both viewports reproduced the preselection spoiler, the Hobbit Caradhras/Gondor text, the premature ruler name and Paths note, the fourth-volume Dale appendix disclosure, and the misplaced final Fellowship Chronicle card. Those observations explain why nine passing automated tests cannot close ME-B01–04. For the source passage on the Argonath see [II.9](https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf#page=416). For the flower/fruit distinction see [Quenta 11](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/). The current verdict returns **12 findings (3 high, 7 medium, 2 low)**. A replacement build requires a fresh audit of the resolved rows and outstanding source coverage.
+
+## Fixing pass (Claude) · replacement head `69c10807b189e24e438e6e8c756ba519ea59c5d9`
+
+Branch `pack/lord-of-the-rings`, PR #55, replacing `89208b31ac031a74e941abdf3deb2425f5801d74`. One commit on top of the audited build. Line numbers below are omitted because the file was reflowed; search by record id.
+
+### Resolutions
+
+| ID | Resolution |
+|---|---|
+| ME-B01 | Resolved. `intro.text` is neutral ("Bilbo's expedition, the later journeys of The Lord of the Rings and the older histories of The Silmarillion"). New test checks every pre-selection string (intro, coverage, legend, gate text, source note, notice, switch tip) against /divid\|breaks\|broken\|falls\|dies\|death\|fate\|crown\|destroy/. Browser check at 1440×900: first-visit text has none of them. |
+| ME-B02 | Resolved. `underground-lake` Caradhras note moved to a vol. 2 line; `anduin` vol. 1 text no longer names Gondor (moved to vol. 2). Codex `theoden` is titled "The lord of Rohan" at 2 and becomes "Théoden" at 3 via a new gate-dependent `names` field. `dunharrow` vol. 3 text is "Mountain refuge that Théoden proposes"; Harrowdale and the Paths note open at 4. The later-name test now scans names, notes, facts, `more` lines and journey legs and adds Caradhras/Gondor (1), Théoden/Harrowdale/Paths of the Dead (2), Harrowdale/Paths of the Dead (3). Browser: book 2 codex shows "The lord of Rohan" and no Théoden; book 3 Dunharrow card has neither name. |
+| ME-B03 | Resolved with a separate opt-in. New generic engine option `extras` (PACK_FORMAT §22 EC-5): an **Appendices** switch appears in the header from vol. 4, off by default, remembered per pack and never read from the address. Appendix-only events (`northern-dale`, `northern-woods`, `sack-eregion`), 19 appendix `more` lines, `lindon`/`meneltarma`/`andunie` and codex `tuor`/`melian`/`numenor-parties` carry `layer:'app'`. The last six also carry `layerFree:5` because The Silmarillion discloses them. The Chronicle says where the switch hides cards. Gate text and the legend now say the appendices stay hidden until switched on. Browser, book 4: with the switch off, no appendix events, Dale shows no fall of Brand and Dáin, and the hidden-entries note is visible. With it on, all three events and the Dale line appear. The choice survives a reload. At book 2 the switch is hidden. Narrative facts (Vilya, Narya, Cormallen, Sammath Naur) stay visible in both states. Selecting the Silmarillion still does not switch on appendix-only lines. |
+| ME-B04 | Resolved by first-disclosure order. The eight retrospective cards now sit where they are first told: five after the I.2 test, `alliance-muster` after I.11, `realms-exile` and `dagorlad-battle` after II.2. `chronNote` now promises first-telling order. New test: book 2–4 narrative locators never go backwards. Browser: the last Fellowship card is "The company divides" (II.10). |
+| ME-B05 | Resolved. `east-road` is "From Bag End to Rivendell" with locator Book I, ch. 3 – Book II, ch. 1; its last leg says Frodo wakes in II.1. The first leg and `leave-home` say Sam takes the key home and rejoins Frodo and Pippin at the lane gate. |
+| ME-B06 | Resolved. `lake-town` separates the old piles, the town destroyed by Smaug and the planned town farther north along the shore (Balin later reports it prospers). `dragon-falls` says the same. New `party-field` (vol. 2, under Hobbiton) is the primary location of `birthday`; Bag End is the second location, for the handover indoors. ME-SA-24–25. |
+| ME-B07 | Resolved. New `araman-coast` (vol. 5, the West) and `beleriand-western-shore` (vol. 5, Beleriand, editorial label "Coast between Drengist and the Bay of Balar"), per Q1. `western-march` ends at the coast. `first-crossing` starts in the bay. `sea-exile` is Alqualondë → Araman → Losgar and `ice-exile` starts at Araman, with legs for the parting. `ships-and-ice` links Araman. The `embassy` leg says Eärendil sights Eressëa and sails past without landing. |
+| ME-B08 | Resolved. `three-rings` at vol. 2: Gandalf counts the Three, the Elves hid them, Sauron never touched them, Elrond confirms and names Celebrimbor, and Galadriel keeps Nenya (II.7). At 4: Elrond wears Vilya and Gandalf openly wears Narya (VI.9); also in `havens`. The Appendix B transfers are an `app` line. At 5: Of the Rings of Power. `cirdan` keeps the Havens meeting as narrative; the earlier gift is an `app` line. ME-SA-29. |
+| ME-B09 | Resolved. `argonath`: "one on either side of the river, both facing north toward the approaching boats". The journey leg says the same. ME-SA-44. |
+| ME-B10 | Resolved. Restored `escape-route` (vol. 1, Bilbo, Gollum's lake → back door) and `teleri-west` (vol. 5, Elwë and Olwë's Teleri, Anduin → Beleriand). `teleri-west` keeps the delay and those who stay. The `outward` legs refer to the separate escape. `western-ride` stays represented under `three-hunters`, as the audit accepts. Other stop dispositions: `outward` now includes `last-homely-house`, `long-lake`, `troll-clearing` and `forest-gate`. The later Alliance phase is the new vol. 5 journey `alliance-march` (RP: Arnor → Imladris → several passes → Anduin → Dagorlad → siege of Barad-dûr), separate from the vol. 2 `last-alliance`. Its Appendix B dates are not shown. |
+| ME-B11 | Resolved. New `city-gate` (vol. 4, under Minas Tirith) is where `crown` happens. Faramir comes out, Frodo brings the crown, and the king then enters. "The king is crowned here" is removed from `minas-tirith`. The new `sapling` event (VI.5) is at `mindolluin-hallow`, with planting in the court of the fountain and the withered tree laid in `rath-dinen`. The descent claim is attributed to Gandalf. ME-SA-38–39. |
+| ME-B12 | Resolved. `last-bloom` and codex `two-trees`: Telperion's last silver flower becomes the Moon and Laurelin's last golden fruit the Sun. A test checks both cards. |
+
+### ME-SA-24 … ME-SA-44 dispositions
+
+| Row | Disposition |
+|---|---|
+| ME-SA-24 | Applied (ME-B06). Three states of Lake-town are described relatively, with no coordinates. |
+| ME-SA-25 | Applied (ME-B06). `party-field` vol. 2; the felled tree and the mallorn are a vol. 4 line. |
+| ME-SA-26 | Applied. New `bucklebury-ferry` (vol. 2) and new event `ferry` (I.5). Maggot drives the three to the lane, where Merry meets them, and is noted as not making the crossing. Sam's errand with the key is in ME-B05. |
+| ME-SA-27 | Applied. New `last-bridge` (vol. 2; beryl and Glorfindel's token) and `troll-clearing` (vol. 1, lifted; stone trolls, with a vol. 2 revisit). `troll-hoard` gains Strider and Merry's look into the cave. New event `stone-trolls` (I.12). `east-road` gains both stops. The 1/19 buried coins are **not added** (minor, optional). |
+| ME-SA-28 | Applied. `weathertop` names Amon Sûl and its ruined summit, distinct from the dell. The loss of the seeing-stone is **not shown**. |
+| ME-SA-29 | Applied (ME-B08). |
+| ME-SA-30 | Applied. New `chamber-of-records` (Chamber of Mazarbul). `tomb` and `bridge` link it. `mirrormere` records Balin's death there from the record; the chamber records the burial. |
+| ME-SA-31 | Applied. New `nimrodel-stream` and `silverlode` under Lothlórien. `wood` and `gifts` link them, and `nine-walkers` crosses the Silverlode by rope and later sets out from it. The phial is given at the farewell, not in the city. |
+| ME-SA-32 | Applied. New `cerin-amroth`. The betrothal and Arwen's grave are an `app` line; the wedding stays in Minas Tirith. |
+| ME-SA-33 | Applied. New `wellinghall` and `derndingle`; `entmoot` is placed at Derndingle. The Huorn distinction is **not used**: the pack makes no Huorn claim. |
+| ME-SA-34 | Applied. New `glittering-caves` (Aglarond) with the shelter in III.7, Legolas's visit at 4, and Gimli's lordship and the new gates as an `app` line. `siege-hornburg` and `partings` link it. |
+| ME-SA-35 | Applied. The phial outside Minas Morgul is in `morgul-march` and the codex. `sam-choice` takes Sting and the phial and leaves his sword. `terms` lists the sword, cloak, brooch and mithril. Sting is not among them. |
+| ME-SA-36 | Applied. New `rath-dinen`, linked from `pyre`. `healing-houses` is in the sixth circle by the south wall. New event `houses-garden` (VI.5). Éomer's announcement of the betrothal is in `partings` (VI.6), separate from `wedding`. |
+| ME-SA-37 | Applied. New `sammath-naur` inside `mount-doom`, and `ring-ends` is placed there. The door in the side is in the vol. 4 line. `sauron-overthrown` is "on the slopes of Orodruin". |
+| ME-SA-38 | Applied (ME-B11). New `mindolluin-hallow`. `nimloth-fruit` stays in Armenelos and Rómenna. |
+| ME-SA-39 | Applied as attribution only. No June 25 date is shown. The line claim is Gandalf's ("he says"), and no single family tree is asserted. |
+| ME-SA-40 | Applied. New `stonewain-valley`, added to `hidden-road` and `rohan-ride` with legs for the guided section and the broken outer wall. |
+| ME-SA-41 | Partly applied. New `forest-gate` is the company's forest entrance in `outward`. The `carrock` and `beorn-aids` text names the ford of stones at its foot. The Old Ford and the southern road are **not shown**, because no map view exists. The lake inflows were already distinct. |
+| ME-SA-42 | Applied as a `sirion` fact: three leagues underground from the Falls to the Gates. The 25-league Nargothrond distance is **not added** (optional). |
+| ME-SA-43 | Applied. New `valmar` (Ezellohar and Máhanaxar described as named elements). `lamps-fall` links it. New event `melkor-chained` (Q3, Ring of Doom, refused and imprisoned). `melkor-released` (Q6) is set before the gates of Valmar, with the restriction inside the city. |
+| ME-SA-44 | Applied (ME-B09). |
+
+### Checks on `69c10807b189e24e438e6e8c756ba519ea59c5d9`
+
+- `pnpm format` and `pnpm check` pass: format clean, build OK, **469/469** unit tests (13 pack and lift tests, 4 of them new), check:dist OK. The atlas validator now accepts `extras` ids as layer ids for card packs and checks `more` line switches; 0 issues for this pack.
+- `pnpm test:pages` passes (18 pages × 2 viewports). `pnpm test:browser` passes with CHROME_PATH set.
+- Exercise in headless Chromium against `vite preview` produced every result reported above, with **0 page errors and 0 console errors**.
+- Counts: 159 places (+20), 137 events (+5), 39 journeys (+3), 77 codex.
+- Screenshots looked at, in `shots/fix-*.jpg`:
+  - 1440×900: chooser, Chronicle at III with Appendices on, Dale at III with it off, journeys at S.
+  - 3840×2160 CSS px at DPR 1, delivered at half size: Chronicle and Minas Tirith at III. These are true 3840-wide viewports; text is small but sharp.
+  - 1280×800: Chronicle.
+  - 390×844 at DPR 3, delivered at ×2: chooser and Minas Tirith. On the phone the Appendices switch wraps to its own row.
+
+No canon sign-off is claimed. Re-audit of the resolved rows is ChatGPT's.

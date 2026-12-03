@@ -2,7 +2,7 @@
 
 - **PR:** #55, "Middle-earth: Hobbit, LOTR and Silmarillion atlas (build)". It is open and not merged.
 - **Branch:** `pack/lord-of-the-rings`
-- **Exact head SHA:** `89208b31ac031a74e941abdf3deb2425f5801d74`
+- **Exact head SHA:** `69c10807b189e24e438e6e8c756ba519ea59c5d9` (fixing pass, 2026-12-03; first build was `89208b31ac031a74e941abdf3deb2425f5801d74`)
 - **Inputs:**
   - research `219fdfb3d39b028822cb00a48ab49e695a0f46f4`
   - sources `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`
@@ -98,3 +98,7 @@ Most of these add places or detail. One touches built text: ME-SA-29 says Gandal
 ## Recommended status
 
 Set the stage to `built` and the owner to `chatgpt`, with next-action: "ChatGPT to audit build at 89208b31ac031a74e941abdf3deb2425f5801d74 per AUDIT_CHECKLIST §3; answer research-review.md Q1–Q4; ME-SA-24..42 to be applied in a follow-up build."
+
+## Fixing pass at `69c10807b189e24e438e6e8c756ba519ea59c5d9`
+
+All twelve ME-B findings are resolved, and ME-SA-24..44 are each dispositioned. See `audit-build.md` § "Fixing pass". New engine option: `extras`, PACK_FORMAT §22 EC-5, an off-by-default opt-in section. It is used for the appendices, so "Left out: opt-in appendix layer" no longer applies. Chapter-level gating is still left out, per Q3. Checks: pnpm check 469/469, test:pages, test:browser, an interactive Chromium exercise with 0 errors, and screenshots `shots/fix-*.jpg`.
