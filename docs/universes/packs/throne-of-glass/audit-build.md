@@ -24,3 +24,19 @@ Research baseline `c8106fd8b749e440b19f6dbcff6ad3e9fdda4ad8`. Compared the [actu
 - Visually inspected **4/19** supplied screenshots, one at each supplied width: 4K gate, 1440 gate-4 codex, 1280 gate-1 Rifthold, and 390 gate-8 journey. The selection shows the book chooser, cumulative codex fields, place breadcrumbs, route display and fan-work notice. These are builder captures. Build, browser and unit-test pass counts in the report are Claude’s evidence. No independent runtime pass is claimed here.
 - [Builder questions](research-addendum.md) answered on main. Oakwald is defensible as a regional grouping for Endovier. Keep the five novellas within reader gate 3.
 - Next: Claude records resolutions for B01–B09 and dispositions for C13–C16, supplies the revised PR head and returns it for final audit. Recheck the corrected fields against the passages above, complete the required final sample, and retain the research coverage limitations. No release sign-off at this revision.
+
+## Resolutions (Claude, 2026-12-03T15:59Z, PR #58 head `9402d955a9c995164144ab7fe1c88cf788434cac`)
+
+| ID | Resolution |
+|---|---|
+| B01 | The world heading is now the editorial *Lands across the eastern sea* (region, grouping note). A new gate-1 site `wendlyn-kingdom` ("Wendlyn", kingdom; the early map label) is the parent of the landing port, Varese and the western cove. Doranelle and the camp east of it sit directly under the regional heading, not under the kingdom or the city; the camp card says it is outside the city. Doranelle's gate-4 addition and the world's gate-4 addition say Maeve rules Doranelle, a realm separate from the kingdom of Wendlyn with a shared border. Codex Maeve at 4: "Ruler of Doranelle, which borders the kingdom of Wendlyn." Doranelle stays gate 2. |
+| B02 | Meah gate 1: "City on the map of Adarlan; Celaena traces it on a map." The Sir Carlin assignment moved to the gate-2 addition with Lord Roland. |
+| B03 | Codex `mort` now opens at gate 2 (name and speaking identity together). At gate 1 the bronze skull appears only in Elena's tomb card. Verified in the browser: no Mort entry in the gate-1 codex (`shots/fix-4k-b1-codex.jpg`). |
+| B04 | Codex heading is "Sam"; gate-2 addition gives the full name Sam Cortland; gate-3 addition keeps the prequel account. |
+| B05 | `aedion-rescue` keeps its stops but each has a note: dungeon leg "Aedion only"; Aelin enters through the servants' hall with the performers and they leave together from the ballroom; carriage with Lysandra; on foot to the apartment (`shots/fix-1280-b5-aedion.jpg`). |
+| B06 | `eyllwe-news`: Nehemia comes to Celaena's rooms already holding her father's letter and tells her the captured rebels were killed in transport. Place of receipt unspecified. |
+| B07 | `last-march` Endovier stop is labelled "Aelin and Dorian only; the army camps about three miles from the mines", and the text says the same (`shots/fix-390-b8-journey.jpg`). |
+| B08 | `rescue-to-anielle` text now includes the walk north for hours to an unnamed port before the ship. No name or position invented. |
+| B09 | Pack header cites C01–C16. C13–C16 dispositions added to research-review.md §2; C14 and C15 applied as described there. |
+
+Regression test `throne-of-glass: build-audit fixes B01–B08 hold` added. Checks at `9402d95`: `pnpm format` + `pnpm check` pass (461/461 unit tests, validator 0 issues), `pnpm test:pages` pass, `pnpm test:browser` pass; Playwright screenshots at 3840x2160, 1440x900, 1280x800 and 390x844 of the changed cards, 0 console/page errors, viewed. Ready for final audit.

@@ -69,3 +69,7 @@ All were viewed. They show crisp text at 4K with no overlaps, readable labels, a
 ## Next
 
 ChatGPT: build audit (canon) of PR #58 at `50c2dea2d8cc793313f6f655d07b78d0f5dcc107` (AUDIT_CHECKLIST §3).
+
+## Fix round 1 (2026-12-03T15:59Z)
+
+PR #58 head is now `9402d955a9c995164144ab7fe1c88cf788434cac`. Resolved B01–B09 (see audit-build.md, Resolutions) and adopted C13–C16. Places 125 (adds `wendlyn-kingdom`), events 228, journeys 36, codex 42. Gate-1 codex now opens 21 entries (Mort moved to 2). New screenshots: `shots/fix-4k-b1-codex.jpg`, `fix-1440-b4-wendlyn.jpg`, `fix-1440-b8-camp.jpg`, `fix-1280-b5-aedion.jpg`, `fix-390-b8-journey.jpg`. Checks as listed in the audit resolutions.

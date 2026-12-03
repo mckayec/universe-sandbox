@@ -45,6 +45,10 @@ review is not a canon approval.
 | A07 `western-wastes` | **Adopted.** Gate 1 in "The western lands". Lines at 2, 3 (attributed to Ansel) and 8 (flower). |
 | A08 `wastes-flower` | **Adopted.** Event 8/118 linking Orynth, the plain and the Wastes. No return route for Manon. |
 | A09 `perranth-mountains` | **Adopted.** Gate 8 under Terrasen. Linked to `army-reaches-orynth` and the last march. |
+| C13 `aedion-rescue` 5/15–19 | **Adopted** at `9402d95` (B05). Per-stop notes: the dungeon leg is Aedion's only; Aelin enters with the performers; the shared escape starts in the ballroom, then carriage with Lysandra and the walk to the apartment. |
+| C14 `archer-townhouse` | **Adopted** at `9402d95`. The card is Archer's own home, reached by following his itinerary; it says it is not the client's townhouse. Gate 2 (whole-book). |
+| C15 `eridun-aerie` | **Adopted** at `9402d95`. Name "Eridun aerie" with a note crediting the 2023 southern map's *The Aerie* separately from the narrative's clan name. Gate 7 (whole-book). Antica roost stays separate. |
+| C16 `eyllwe-news` 1/33 | **Adopted** at `9402d95` (B06). Nehemia arrives holding the letter and tells Celaena; place of receipt left unspecified; killings described as during transport. |
 | §7 open question (KoA 99 city) | **Kept off** the atlas, as the addendum asks. |
 
 ## 3. Known gaps (research.md) dispositions

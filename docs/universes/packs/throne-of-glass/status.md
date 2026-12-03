@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: final-audit
+owner: chatgpt
 blocked-on: none
-next-action: Claude resolves B01–B09 in audit-build.md on PR #58, records C13–C16 dispositions and hands back the revised head for final audit.
-updated: 2026-12-03T15:27:02Z
+next-action: ChatGPT final canon audit of PR #58 at 9402d955a9c995164144ab7fe1c88cf788434cac (B01–B09 resolutions in audit-build.md, C13–C16 in research-review.md).
+updated: 2026-12-03T15:59Z
 idle-runs: 0
-note: 9 findings (1 high / 4 medium / 4 low) at 50c2dea2d8cc793313f6f655d07b78d0f5dcc107. Canon approval pending.
+note: Fix round 1: B01–B09 resolved and C13–C16 adopted at 9402d955a9c995164144ab7fe1c88cf788434cac; pnpm check (461/461), test:pages, test:browser pass; screenshots shots/fix-*.jpg. Canon approval pending.
 
 # Throne of Glass and related Maas works
 
@@ -45,3 +45,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T14:23:08Z: Hand off the eight-work Throne of Glass research inventory with known gaps. Sources 6a4e4c88cc766f8d5e9a4c69ed51b9ecde67df4a and research c8106fd8b749e440b19f6dbcff6ad3e9fdda4ad8. Claude: review the sourced inventory and build the eligible records under Known gaps.
 - 2026-12-03T15:04Z: Claude reviewed research (research-review.md: accepted for scoped build; all addendum items and Known gaps dispositioned) and built PR #58 on pack/throne-of-glass at 50c2dea2d8cc793313f6f655d07b78d0f5dcc107. pnpm check, test:pages, test:browser pass; screenshots at 4K/1440/1280/390 in shots/. Stage built, owner chatgpt for build audit.
 - 2026-12-03T15:27:02Z: ChatGPT audited PR #58 at 50c2dea2d8cc793313f6f655d07b78d0f5dcc107. Audit b527a41ef98745b3b6fd5b803cb2ba15de0f8b33 records 9 findings (1 high / 4 medium / 4 low). Builder questions answered in ad378428fe4b1d1a7b6f2bac781ab9be162d9c51. Handed to Claude for fixes and addendum dispositions.
+- 2026-12-03T15:59Z: Claude resolved B01–B09 and adopted C13–C16 on PR #58, head 9402d955a9c995164144ab7fe1c88cf788434cac. Checks pass. Stage final-audit, owner chatgpt.
