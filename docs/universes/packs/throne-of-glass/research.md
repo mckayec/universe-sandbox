@@ -99,7 +99,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `mistward` · 4/7 arrival, name attested by 4/35 | Mountain fortress, Wendlyn storyline | Rowan takes Celaena to this outpost. Maeve receives her here and requires training before admission to Doranelle. `outpost-audience`, `elentiya-kitchen`, `mistward-siege`. [H2, H4, H5] (C) | `outpost-audience`, `elentiya-kitchen`, `beltane-fires`, `mistward-siege`, `amulet-in-childhood`, `rowan-reports-camps` |
 | `wendlyn-barrows` · 4/13 | Burial field beyond the outpost’s wards | The grassy mounds have iron doors. `barrow-encounter`. [H3] (C) | `barrow-encounter` |
 | `ferian-gap` · 1, map, 4/9 rendezvous ordered | Mountain pass, Erilea | The pass lies between the Ruhnn and White Fang ranges. Two named peaks face each other across it. [T7, M4] (C) **Book 4, chs. 9–16 and 61–66.** The clans assemble here, train and compete in the War Games. Later they receive orders to go to Morath. [H2, H3, H6] (C) **Book 8, chs. 40–43.** Manon returns to seek support. The witches’ eventual choice has its own later gate. [K2] (C) | `clans-assemble`, `first-wyvern-flight`, `abraxos-crossing`, `gap-war-games`, `morath-summons`, `witches-at-gap` |
-| `omega` · 1, map, 4/12 occupied | Mountain at the Ferian Gap | This peak stands on the Ruhnn side of the Ferian Gap. [T7, M4] (C) **Book 4, ch. 12.** The clans occupy rooms inside it. A bridge connects it to the Northern Fang. [H2, V5] (C) | `clans-assemble` |
+| `omega` · 1, map, 4/12 occupied | Mountain at the Ferian Gap | This peak stands on the Ruhnn side of the Ferian Gap. [T7, M4] (C) **Book 4, ch. 12.** The clans occupy rooms inside it. A bridge connects it to the Northern Fang. [H2, V5] (C) | `clans-assemble`, `witches-at-gap` |
 | `northern-fang` · 1, map, 4/12 facilities | Opposite peak, Ferian Gap | This peak faces the Omega across the pass. [T7, M4] (C) **Book 4, chs. 12 and 23.** The king’s men keep the wyverns here. Manon later chooses her own mount. [H2, H4, V5] (C) | `clans-assemble`, `abraxos-chosen` |
 | `noll` · 1, map, 4/36 tower reported | Outpost at the end of the Deserted Peninsula | The outpost lies on the far southwestern peninsula of the western landmass. [T7, V5] (C) **Book 4, ch. 36.** Commander Jensen recounts his service at Noll while he is in Rifthold. His testimony opens the tower layer without moving the conversation to Noll. [H5, V5] (C) | — |
 | `amaroth` · 1, map, 4/36 tower reported | Outpost north of Noll | This western outpost lies north of Noll, near the Frozen Wastes. [T7, V5] (C) **Book 4, chs. 36 and 56.** Testimony and later investigation connect the two western towers with Rifthold. The investigators’ model is distinct from a visit to the tower. [H5, H6] (C) | — |
@@ -134,7 +134,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `sandrian-temple` · 6/54 ruins, 6/65 name in memory | Temple in the Stone Marshes | The group finds a chest among the ruins. A later memory places Nehemia at the Temple of Sandrian. Gate the proper name with that memory pending any earlier explicit naming. [E6–E8] (C) | `marsh-temple-found`, `mirror-uncovered`, `nehemia-sandrian-memory` |
 | `antica-palace` · 7/1–2 | Khagan’s residence, Antica | The delegation’s audience, guest suite and court dinners belong to the palace. The Torre stands separately on the city’s southern high ground. [D1] (C) | `antica-audience`, `rifthold-news-in-antica`, `hafiza-assigns-yrene`, `torre-lesson`, `tahome-feast`, `skulls-bay-news` |
 | `torre-cesme` · 3, Healer destination, 7/4 scene | Healing institution, Antica | Yrene trains under Hafiza, the Healer on High. The prequel’s funding of her voyage precedes her appearance as a trained healer. [A2, D1] (C) | `hafiza-assigns-yrene`, `torre-lesson` |
-| `torre-library` · 7/10 scene | Library, Torre Cesme | Yrene looks for texts relating to Chaol’s injury. The Parvani Library near Balruhn is a different institution. [D2] (C) | `torre-library-attack`, `duva-revealed` |
+| `torre-library` · 7/10 scene | Library, Torre Cesme | Yrene looks for texts relating to Chaol’s injury. The Parvani Library near Balruhn is a different institution. [D2] (C) | `torre-library-attack`, `torre-stacks-search`, `duva-revealed` |
 | `antica-aerie` · 7/12 flight | Ruk roost, Antica | Nesryn meets Sartaq and his ruk Kadara here before their longer journey to the mountains. [D2, D3] (C) | `first-kadara-flight`, `sartaq-leaves-capital` |
 | `eridun-aerie` · 7, map, 7/29 arrival | Mountain hearth, Tavan Mountains | Houlun is the hearth-mother and Borte her heir. Use the map’s spelling Eridun. This is distinct from the roost in Antica. [D1, D4] (C) | `eridun-welcome`, `return-to-eridun` |
 | `eidolon-watchtower` · 7, map, 7/33–34 visit | Fae watchtower, southern continent | Nesryn and Sartaq enter the old tower and find blades below. Falkan intervenes when a spider attacks. [D1, D4] (C) | `eidolon-search` |
@@ -149,6 +149,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `anielle` · 1, 2023 map and ch. 14, 8/11–19 siege threat | City on the Silver Lake, Adarlan | Chaol names Anielle as his family’s home and explains his decision to return to Rifthold. The map places the city beside the Silver Lake. [M4, T8] (C) **Book 8.** Westfall Keep overlooks the plain. The lake and dam become decisive during the siege. [K1–K3] (C) | `diplomats-turn-inland`, `anielle-relief`, `anielle-flood` |
 | `perranth` · 1, 2023 map and ch. 14, 5/12 Elide’s account | City, Terrasen | The map puts Perranth inland. Nox is from the city, which Celaena knows by reputation. [M4, T8] (C) **Book 5.** Elide recalls growing up here. [Q3] (C) **Book 8.** The Lanis River runs beside the city on the retreat route. [K2, K3] (C) | `lanis-retreat` |
 | `wendlyn-cave-route` · 8/35–41 | Underground waterways, Wendlyn | The Little Folk guide the escaped party through caves toward the sea. Exact distances and a named exit port are unverified. [K2] (C) | `passage-to-sea` |
+| `wendlyn-west-cove` · 8/41 | Cove on Wendlyn’s western shore | The cave mouth opens onto a sandy beach. The nearby port is a separate stop farther north. Its name is unknown in this account. [K6] (C) | `passage-to-sea` |
 | `theralis-plain` · 6/24 recalled battle, 8/1 camp | Plain outside Orynth, Terrasen | The Bane camps here. The final siege gives the plain a later battlefield layer. [E3, K1, K4] (C) | `orynth-invested`, `thirteen-yield`, `army-reaches-orynth` |
 | `orynth-river-tunnels` · 8/81–84 | Passages beneath Orynth | Lysandra uses the connection to the Florine River. Store the Orynth route under Terrasen. Rifthold’s river and sewer routes belong to a different city. [K4] (C) | `florine-tunnel-sortie` |
 | `orynth-west-gate` · 8/108 decisive scene | Western gate, Orynth | Gavriel and Aedion meet here during the defense. [K5] (C) | `gavriel-west-gate` |
@@ -350,8 +351,9 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `torre-library-attack` · 7/10–11 | `torre-library` | Yrene’s search in the stacks ends with a healer dead. At this stage she can describe the attack without identifying its perpetrator. [D2] (C) |
 | `first-kadara-flight` · 7/12 | `antica-aerie`, `antica` | Sartaq takes Nesryn aloft on Kadara. This local flight precedes the expedition to his mountain hearth. [D2] (C) |
 | `torre-lesson` · 7/14–15 | `torre-cesme`, `antica-palace` | Chaol rides to the Torre for the healers’ lesson. On their return he explains how it felt to be discussed in front of the class. [D2] (C) |
-| `tahome-feast` · 7/21 | `antica-palace` | Chaol offers Skull’s Bay as a guess about Aelin’s whereabouts. His intended misdirection does not give him firsthand knowledge of her movements. [D3, E3, E4] (C) |
-| `sartaq-leaves-capital` · 7/24–25 | `antica-aerie` | Nesryn goes south with Sartaq to seek answers from the rukhin. Yrene and Chaol stay in Antica and consult the Torre library. [D3] (C) |
+| `tahome-feast` · 7/21 | `antica-palace` | Yrene asks Chaol for a location to report to Hasar. He gives her Skull’s Bay precisely because he thinks Aelin would avoid Rolfe. The exchange takes place in Antica. [D7] (C) |
+| `sartaq-leaves-capital` · 7/24 | `antica-aerie` | Nesryn writes two letters before she and Sartaq fly from the minaret on Kadara. Their first stop shown in chapter 25 is a rocky outcrop. [D7] (C) |
+| `torre-stacks-search` · 7/25 | `torre-library` | While the riders are away, Yrene and Chaol consult the Torre’s librarian. The stacks contain texts in Eyllwe. [D7] (C) |
 | `eridun-welcome` · 7/29–31 | `eridun-aerie` | Nesryn meets Borte, Houlun and Falkan. Houlun’s account of an ancient gate belongs to the hearth scene. [D4] (C) |
 | `eidolon-search` · 7/33–35 | `eidolon-watchtower` | Nesryn and Sartaq investigate the watchtower. Falkan reveals his shapeshifting there. [D4] (C) |
 | `skulls-bay-news` · 7/36 | `antica-palace` | At dinner the royal family reports sightings of Aelin and Dorian in Skull’s Bay. Distinguish the report from Chaol’s earlier guess at Tahome’s feast. [D3, D4, E4] (C) |
@@ -369,8 +371,8 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `diplomats-turn-inland` · 8/6, 11, 18–19 | `narrow-sea`, `anielle` | The khaganate expedition sails north. After news of the threat, Chaol and Yrene reach Anielle ahead of much of the ground force. [D6, K1] (C) |
 | `captivity-located` · 8/The Princess, 8/8 | `iron-coffin`, `doranelle` | The opening gives Aelin’s enclosure a river-island setting. The later audience places her in Doranelle. Akkadia is a competing lead considered by Rowan’s party in chapter 5. [K1] (C) |
 | `escape-from-camp` · 8/21–31 | `doranelle`, `doranelle-east-camp` | Elide follows the trail in Doranelle. Aelin gets free in the army camp with Fenrys’s help. Her companions reunite with her outside the city. Essar gives Elide the eastern camp as the new destination in chapter 23. [K1, K2] (C) |
-| `passage-to-sea` · 8/35–41 | `wendlyn-cave-route` | A boat carried by the cave waters brings the party to the coast. They then travel on foot to a port to seek a ship. [K2] (C) |
-| `witches-at-gap` · 8/40, 43 | `ferian-gap` | Manon appeals to the witches at the Gap. The audience does not itself establish that Petrah will fight beside her. [K2] (C) |
+| `passage-to-sea` · 8/35, 38, 41 | `wendlyn-cave-route`, `wendlyn-west-cove` | The boat carries the party through the caves. In chapter 41 it puts them ashore at a sandy cove on Wendlyn’s western coast. They walk north for several hours before securing a ship at a port. [K6] (C) |
+| `witches-at-gap` · 8/40 decision, 8/43 audience | `ferian-gap`, `omega` | Manon proposes the journey in chapter 40. In chapter 43 she speaks from Abraxos at the entrance hall of the Omega. Petrah gives her a hearing, but makes no pledge here. [K6] (C) |
 | `lanis-retreat` · 8/34, 46–47, 53 | `perranth` | Aedion’s forces reach the frozen Lanis. Lysandra’s public transformation exposes the impersonation. The withdrawal from Perranth leaves Orynth as the next defense. [K2, K3] (C) |
 | `anielle-relief` · 8/39, 45, 48–50 | `anielle` | The southern allies and Aelin’s returning party meet at the siege. Yrene and Aelin recognize the connection they first made in Innish. [A2, D6, K2, K3] (C) |
 | `anielle-flood` · 8/58–61 | `anielle` | The dam gives way. Elide rides out for Lorcan, and Aelin’s fire stops the flood from overwhelming those on the plain. [K3] (C) |
@@ -516,7 +518,7 @@ Waypoints · `antica` → `narrow-sea`.
 
 **`rescue-to-anielle` · 8/21–50.** Doranelle and the nearby camp → cave waters → coast and port → northern continent → Anielle. The group’s intended journey to Terrasen changes when they hear of the siege. Keep this path independent of Chaol and Yrene’s crossing from Antica. [K1–K3] (C)
 
-Waypoints · Rescuers — `doranelle` → `doranelle-east-camp`. Aelin’s escape and onward travel — `doranelle-east-camp` → `wendlyn-cave-route` → `anielle`.
+Waypoints · Rescuers — `doranelle` → `doranelle-east-camp`. Aelin’s escape and onward travel — `doranelle-east-camp` → `wendlyn-cave-route` → `wendlyn-west-cove` → `anielle`.
 
 **`last-march` · 8/64–106.** The southern allies head north after Anielle. Dorian’s separate journey from Morath brings the keys to Aelin. The Endovier detour and the final approach to Orynth follow. The narrative returns to a site from the opening novel before it reaches the royal capital. [K3–K5] (C)
 
@@ -600,15 +602,7 @@ Waypoints · Aelin — `anielle` → `endovier` → `theralis-plain` → `orynth
 
 Both reader settings must permit the linked material before names appear in titles, previews, search results or reverse links. Where only whole-book gates are available, require completion of both cited books. The account of Bryce’s crossing in the TIME interview concerns Bryce’s journey. [X3] (C)
 
-**Next unit.** Verify the two remaining Tower of Dawn rows and the two Kingdom of Ash rows against the primary text, then examine mixed-source claims and omissions.
-
-**Primary-text verification queue.** Four of 224 event rows cite only chapter-guide entries in the source register. The denominator below is the number of timeline rows for that book. Mixed-source rows may also contain details that need direct verification. These counts measure citation coverage, not canon approval.
-
-| Book | Guide-only rows / indexed events | Event IDs to revisit |
-|---|---:|---|
-| Empire of Storms | 0 / 26 | — |
-| Tower of Dawn | 2 / 20 | `tahome-feast`, `sartaq-leaves-capital` |
-| Kingdom of Ash | 2 / 22 | `passage-to-sea`, `witches-at-gap` |
+**Primary-text verification.** All ten events in the chapter-guide follow-up list have been checked against the novels: six in *Empire of Storms* [E9], two in *Tower of Dawn* [D7] and two in *Kingdom of Ash* [K6]. The library visit has its own entry. Row-level citation coverage cannot establish that every detail in mixed-source entries was independently checked.
 
 **Screen differences.** The 2016 development announcement concerned a proposed pilot. No released adaptation was verified for scene comparison. The atlas uses the books for geography and events. [M3] (C)
 
