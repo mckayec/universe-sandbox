@@ -85,3 +85,13 @@ This pack is Track B.
 
 1. Keep Endovier grouped with Oakwald as a geographic landmark. Chapter 4 describes the forest surrounding the mines and the party entering the forest as it rides away. The breadcrumb should describe the region. A kingdom parent would add a territorial assertion this passage does not establish. [Throne of Glass, ch. 4](https://notability.com/g/download/pdf/1H7HTBKtK7w9sVwtw7Jd_X/Throne_of_Glass_-_Sarah_J_Maas.pdf#page=25)
 2. Keep the five novellas within the single completed-book gate for *The Assassin’s Blade*, in reader position 3. Identify the novella and chapter in event locators. The chronological display can place the collection first while retaining that reader gate. [Pack research, coverage and §1](research.md)
+
+### Empire of Storms · PR #58 return
+
+| ID | Affected record | Source-supported correction |
+|---|---|---|
+| F07 | `elide-in-oakwald` | Place the encounter beside a stream in Oakwald. Lorcan is on the opposite bank when Elide first sees him. The road belongs to a later part of their travels. [viewer p. 101](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=101) |
+| F08 | `rifthold-attacked` | Dorian escapes aboard the boat. Rowan flies above it as a hawk and shields it. [viewer p. 98](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=98) |
+| F09 | `mirror-uncovered`, `traveling-mirror` | Name the witch mirror at discovery. Attribute the early judgment to Manon and leave room for Aelin’s doubt. Later the travelers use the mirror to witness memories. Remove the categorical identification “Not the Lock” from the codex. [viewer p. 518](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=518), [viewer p. 519](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=519), [viewer p. 554](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=554), [viewer p. 582](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=582) |
+
+**Research locator.** Manon thinks of the Yielding in chapter 7. Her explanation to Dorian follows in chapter 44. The built codex already places that conversation in reader gate 6. [viewer p. 94](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=94), [viewer p. 401](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=401)
