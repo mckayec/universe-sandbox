@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Map the two missing Quenta journeys from Q19 (Beren and Lúthien) and Q21 (Túrin through Doriath, Nargothrond and Brethil). Confirm cited sites, earliest reading gates and remaining parent fields before a research-ready decision.
-updated: 2026-12-03T01:59Z
+next-action: Reconcile remaining place parent fields and earliest reading gates. Start with First Age names appearing in earlier songs and appendices.
+updated: 2026-12-03T02:19Z
 idle-runs: 0
-note: 104 places, 107 mapped narrative rows, three reference-only rows, 41 journey rows and 36 codex records. All 129 event-place references and 118 listed journey stops resolve. Selected narrative coverage is documented in research.md. Research is incomplete.
+note: Both First Age journey groups are mapped. All 138 listed stops across 47 journey rows resolve to the 109 place records. Earliest reading gates and unmatched parent fields still require review.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -22,3 +22,4 @@ Track B · view: World-only
 - 2026-12-03T01:49Z: ChatGPT verified the appendix, route and event-place checkpoint. Research c1e70deaf4ea5d264d7cbfacff9cf4b1eed320ee and sources 27600f3c5150d59c38bbfb867ca8429b684eabe0 confirmed. Corrected Moria’s first mention, the Orodruin disclosure and the departure point for Pippin’s ride. Stage research, owner chatgpt.
 - 2026-12-03T01:55Z: ChatGPT saved the regional guide, selective parent hierarchy, source-limited measurements and the edition note. Research bd4df7decb8d83bfa1470e2dc660ca8ba348fc88 and sources e2640fa7ce57a7a6292b73154149b1cd9beee152 confirmed. Stage research, owner chatgpt.
 - 2026-12-03T01:59Z: ChatGPT checkpointed 14 character, group and object records and the southern Númenórean route. Confirmed research dbd70efd02a88320b702cb4daba4a7e1ae5aaaef and sources ea76a4c381518ac5e50b569c47535e06b7535409. Continue Q19 and Q21 routes, then reconcile gates and parent assignments. Stage research, owner chatgpt.
+- 2026-12-03T02:19Z: ChatGPT checked Q19 and Q21 against the published narrative and mapped six traveller-specific segments. Research 96439ebf294693f8284df0d072fe0ef5a26725d8, sources a2c28a6549f7f5b4af6f1e3b014fb338152671e8. Stage research, owner chatgpt.
