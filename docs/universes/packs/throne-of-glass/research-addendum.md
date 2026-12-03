@@ -4,7 +4,7 @@ Audited research commit `c8106fd8b749e440b19f6dbcff6ad3e9fdda4ad8`. Parallel sel
 
 ## Coverage
 
-This addendum supplies corrections to two place-name gates and one route, three river records and two late-series disclosures. The audit lists which checks are complete.
+The tables name each amended record and distinguish early names, reported history and witnessed events. The audit gives the scope of the checks.
 
 ## 1. Meta
 
@@ -24,6 +24,14 @@ On the 2023 eastern map leaf, the Avery approaches Rifthold, the Lanis runs besi
 | A02 | `lanis-river`, river in Terrasen, 1, 2023 map | At 8/34 Aedion proposes a crossing near Perranth. The later retreat belongs to the existing `lanis-retreat` record. Add the river to its place IDs and add the same event to the new place. [M4, K2, K3] (C) [Ch. 34, proposed crossing](https://pdfs.api-turbo.ai/a48fe74e-ac3a-4ea9-a661-073c6a85bd79/books/045dd090-405e-4e38-965d-b69db45b4432/full-book/20250912_222045.pdf#page=273) |
 | A03 | `florine-river`, river in Terrasen, 1, 2023 map | At 8/84–89 the approach below Orynth makes the Florine relevant to Lysandra’s sortie. Add `florine-river` to `florine-tunnel-sortie` and the event to the river. Preserve the distinct city/tunnel IDs and their gates. [M4, K4] (C) [River and city waterways](https://pdfs.api-turbo.ai/a48fe74e-ac3a-4ea9-a661-073c6a85bd79/books/045dd090-405e-4e38-965d-b69db45b4432/full-book/20250912_222045.pdf#page=635) |
 
+| Audit ID | Place and first gate | Copy, later eras and reciprocal event links |
+|---|---|---|
+| C05 | `doranelle`, named by 2/53 | Elena tells Celaena that Wendlyn will bring her close to Doranelle. The conversation takes place beneath Rifthold. Keep the journey objective at 4/2 and the audience there at 4/59. [C9, H1, H6] (C) [Crown 53](https://bookrenzo.com/chapter/crown-of-midnight-chapter-53) |
+| C09 | `theralis-plain`, named by 6/5 | During Darrow’s meeting with Aelin’s party, he recalls Aedion fighting at Theralis. The text identifies the plain outside Orynth. The meeting remains at the Oakwald crossroads. The gate 8 siege and relief stay on the plain. [E2, E9, K5] (C) [Empire 5](https://bookrenzo.com/chapter/empire-of-storms-chapter-no-5) |
+| A06 | `orynth-great-library`, library in Orynth, 1/8 | While touring the palace library in Rifthold, Chaol asks about Orynth’s Great Library. Celaena remembers visiting it as a small child. Its collection’s present size and the fate of individual manuscripts are unknown. Keep `library-visit` anchored in Rifthold and do not animate travel to Orynth during this conversation. [T5] (C) [Two libraries in ch. 8](https://notability.com/g/download/pdf/1H7HTBKtK7w9sVwtw7Jd_X/Throne_of_Glass_-_Sarah_J_Maas.pdf#page=48) |
+| A07 | `western-wastes`, western region, 1/4 former Witch Kingdom in legend, 1/45 Western Wastes | The first volume locates the ruins in the west and refers to the country in legend. At 2/19 Dorian recalls the Crochan dynasty and curse. In *Desert* Ansel puts the Flatlands along the coast of the Western Wastes and identifies the former kingdom. Keep her personal story attributed to her. [T4, T13, C4, A3] (C) [Early legend](https://notability.com/g/download/pdf/1H7HTBKtK7w9sVwtw7Jd_X/Throne_of_Glass_-_Sarah_J_Maas.pdf#page=26) · [Wastes named](https://notability.com/g/download/pdf/1H7HTBKtK7w9sVwtw7Jd_X/Throne_of_Glass_-_Sarah_J_Maas.pdf#page=261) · [Ansel’s account](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=99) |
+| A09 | `perranth-mountains`, mountain range in Terrasen, name verified by 8/87 | The army considers the mountain route and the lowlands as alternatives. The later account confirms the passage through the mountains. Distinguish the range from Perranth city on the Lanis. Link to `army-reaches-orynth` at its later disclosure. Use region or itinerary text if exact geometry is unavailable. [K4, K5] (C) [Decision](https://pdfs.api-turbo.ai/a48fe74e-ac3a-4ea9-a661-073c6a85bd79/books/045dd090-405e-4e38-965d-b69db45b4432/full-book/20250912_222045.pdf#page=649) · [Actual approach](https://pdfs.api-turbo.ai/a48fe74e-ac3a-4ea9-a661-073c6a85bd79/books/045dd090-405e-4e38-965d-b69db45b4432/full-book/20250912_222045.pdf#page=759) |
+
 ## 4. Events
 
 | Audit ID | Event, gate and place | Evidence for implementation |
@@ -31,13 +39,29 @@ On the 2023 eastern map leaf, the Avery approaches Rifthold, the Lanis runs besi
 | A04 | `marriage-recalled`, 6/74 first disclosure, 6/75 account, `eyllwe-coast` | On the shore Rowan identifies Aelin as his wife. In the following chapter he recalls that a captain officiated before dawn about two days earlier, with Aedion and Lysandra as witnesses. Attach the *disclosure* to the shore. Leave the precise ceremony location unidentified and omit the outcome from earlier voyage labels. Add this event to the coastal place. [E8] (C) [Ch. 74](https://bookrenzo.com/chapter/empire-of-storms-chapter-no-74) · [Ch. 75](https://bookrenzo.com/chapter/empire-of-storms-chapter-no-75) |
 | A05 | `wolf-riders-arrive`, 8/114, `theralis-plain` | As the confrontation outside Orynth continues, portals open onto the battlefield. Terrasen Fae and human riders of the Wolf Tribe emerge with their wolves. Add the event to the plain and the plain to the event. The glen seen through the opening has no secure plotted coordinate. [K5] (C) [Ch. 114, arrival](https://pdfs.api-turbo.ai/a48fe74e-ac3a-4ea9-a661-073c6a85bd79/books/045dd090-405e-4e38-965d-b69db45b4432/full-book/20250912_222045.pdf#page=823) |
 
+**C04 · `tahome-feast` and `skulls-bay-news`, 7/21 and 7/36.** Display *Tehome’s feast*. Tehome is the sea goddess. The text distinguishes the morning observance at the docks from the palace feast that evening. Keep the earlier exchange and later dinner report separate. Existing internal IDs may remain if all visible text, aliases and search results use **Tehome**. [D3, D4, D7] (C) [Novel, chs. 19–21, search “Tehome”](https://yourbookshelf.net/wp-content/uploads/2025/04/Yourbookshelf-1397-Tower-of-Dawn.pdf#page=736)
+
+**A08 · `wastes-flower`, 8/118, `theralis-plain` (place of the conversation outside Orynth).** Glennis and the witches bring news from the Wastes. A flower from their homeland gives Manon evidence that the curse has lifted. She lays it where the Thirteen fell. Add the event to the plain. The Wastes may show this in their gate 8 history as the flower’s origin. The chapter records the intention to return, so give Manon no completed return route here. [K5] (C) [Chapter 118](https://pdfs.api-turbo.ai/a48fe74e-ac3a-4ea9-a661-073c6a85bd79/books/045dd090-405e-4e38-965d-b69db45b4432/full-book/20250912_222045.pdf#page=850)
+
 ## 5. Journeys
 
 **C03 · `grave-in-rifthold`, 2/35.** Start the indexed route with `stone-suite` → `castle-passage` → `royal-tomb`, then retain the sewer, city, Vaults and return to the streets. Celaena leaves her watched rooms through the secret door and speaks to Mort before going into the city. Grave is the person she seeks. Give the journey a clear title such as *Celaena searches for Grave*. [C6] (C) [Ch. 35](https://bookrenzo.com/chapter/crown-of-midnight-chapter-35)
 
+**C10 · `last-march`, 8/87 plan, 8/105–106 approach.** After the Endovier sequence use `endovier` → `oakwald` → `perranth-mountains` → `theralis-plain` → `orynth`. The Little Folk and the Lord of the North guide the army on old forest paths and through the mountains. Render the intermediate stops with region-level precision. Do not route this army through Perranth city. The last leg into the city unlocks after the fighting, when the party actually enters. [K4, K5] (C) [Final approach](https://pdfs.api-turbo.ai/a48fe74e-ac3a-4ea9-a661-073c6a85bd79/books/045dd090-405e-4e38-965d-b69db45b4432/full-book/20250912_222045.pdf#page=759)
+
 ## 6. Codex
 
 A04 and A05 supply the reader gates for the marriage and the arrival of the riders if these facts are surfaced in an existing character record.
+
+| ID | Codex change | Reader boundary and evidence |
+|---|---|---|
+| C06 | `maeve`, 2/40 named in a story | Yellowlegs credits the Fae Queen with banishing the Valg. Attribute the account to Yellowlegs. The genealogy at 2/56, the encounter in book 4 and the disclosure at 7/49 keep their own gates. [C7, C9, H1, D5] (C) [Crown 40](https://bookrenzo.com/chapter/crown-of-midnight-chapter-40) |
+| C07 | `crochans`, 2/19 dynasty in legend | Dorian knows the story of the Crochan queens, the Ironteeth clans and their land. Save Manon’s encounter, ancestry and later family meeting for their separate existing gates. [C4, H1, E3, K1] (C) [Crown 19](https://notability.com/g/download/pdf/1ycoX68bW74s6C_Jv0yN7V/_Crown_of_Midnight_-_Sarah_J_Maas.pdf#page=128) |
+| C08 | `elide-lochan`, 4/24 named as missing | In the conversation about Terrasen’s survivors, Elide is named as Cal and Marion’s daughter. Her fate is unknown to the speakers. Introduce the encounter at 5/12 and her viewpoint at 5/20. [H4, Q3, Q4] (C) [Heir 24](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=173) |
+| C11 | `erawan`, 1/25 named in the Damaris legend | In the tomb, Celaena recognizes Gavin’s sword through a story that says it killed Erawan. Attribute his supposed defeat to the legend; withhold the later account of imprisonment and the identification of the present-day host until 5/50 and 5/78. [T11, C2, Q6, Q7] (C) [Throne 25](https://notability.com/g/download/pdf/1H7HTBKtK7w9sVwtw7Jd_X/Throne_of_Glass_-_Sarah_J_Maas.pdf#page=146) |
+| C12 | `brannon-galathynius`, 1/5 royal name and forest lore | Celaena recounts the Fae king’s connection to Oakwald. Keep the identification as Elena’s father at 1/25. Keep the stags and amulet history at the later gates. [T4, T11, H6] (C) [Throne 5](https://notability.com/g/download/pdf/1H7HTBKtK7w9sVwtw7Jd_X/Throne_of_Glass_-_Sarah_J_Maas.pdf#page=29) |
+
+The 2/56 genealogy names **Mab** as Evalin’s grandmother. The linked chapter guide instead says Maeve. Use the novel’s genealogy for this field. [C9] (C) [Chapter 56](https://notability.com/g/download/pdf/1ycoX68bW74s6C_Jv0yN7V/_Crown_of_Midnight_-_Sarah_J_Maas.pdf#page=334)
 
 ## 7. Open questions
 
