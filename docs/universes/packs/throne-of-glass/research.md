@@ -548,7 +548,7 @@ Waypoints · Aelin — `anielle` → `endovier` → `theralis-plain` → `orynth
 - **`mort` · 1/25 physical detail, 2/6 speaking identity.** First-volume readers may see the bronze skull on the door. Its name, voice and account of older magic unlock in the sequel. [T11, C2] (C)
 - **`archer-finn` · 2/2 assignment, 2/7 meeting.** The king names the Rifthold courtesan as a target. His accusation is an allegation at that point. [C1, C2] (C)
 
-- **`wyrdkeys` · 2/37 riddle, 2/40 named explanation, 2/46 specific evidence.** Mort’s three hidden objects, Yellowlegs’s naming of the keys and the empty hiding place are successive disclosures. [C6, C7] (C)
+- **`wyrdkeys` · 2/37 riddle, 2/40 named explanation, 2/46 specific evidence.** The tomb inscription about three hidden objects, Yellowlegs’s naming of the keys and the empty hiding place are successive disclosures. [C6, C7] (C)
 - **`celaena` · 2/49 form, 2/56 identity.** The crossing reveals her Fae form. Only later does Chaol establish that Celaena is Aelin Ashryver Galathynius. Evalin’s grandmother is Mab, the youngest of the three sisters named in the genealogy. Keep aliases on one character record and gate searchable names and family links alike. [C8, C9] (C)
 
 - **`rolfe` · 3, Pirate Lord ch. 2.** Pirate lord at Skull’s Bay. Treat his obligations under the later signed agreement as a distinct update. [A1] (C)
@@ -566,9 +566,9 @@ Waypoints · Aelin — `anielle` → `endovier` → `theralis-plain` → `orynth
 
 - **`nesryn-faliq` · 5/2 sighting, 5/6 identification.** City guard and rebel. Aelin initially sees Chaol with a companion at the Vaults and identifies her later during the city pursuit. [Q1, Q2] (C)
 
-- **`elide-lochan` · 5/12 meeting, 5/20 viewpoint.** Introduce Elide’s connection to Vernon before revealing her understanding of her inheritance. Keep her recollections of Perranth apart from her movements inside Morath. [Q3, Q4] (C)
+- **`elide-lochan` · 4/24 named, 5/12 meeting, 5/20 viewpoint.** Murtaugh names Cal and Marion’s missing daughter. Her fate is unknown to him. [H4] (C) Introduce Elide’s connection to Vernon before revealing her understanding of her inheritance. Keep her recollections of Perranth apart from her movements inside Morath. [Q3, Q4] (C)
 
-- **`erawan` · 5/50 historical inscription, 5/78 identity.** The group’s deduction in the Sin-Eater’s temple concerns an ancient burial. The king’s later testimony identifies the present host. Gate those claims separately. [Q6, Q7] (C)
+- **`erawan` · 1/25 legend, 5/50 historical inscription, 5/78 identity.** In the royal tomb, Celaena recalls the legend that Gavin killed Erawan. [T11] (C) The group’s deduction in the Sin-Eater’s temple concerns an ancient burial. The king’s later testimony identifies the present host. Gate those claims separately. [Q6, Q7] (C)
 
 - **`lord-darrow` · 6/2, 4.** Aedion recalls Darrow’s relationship with King Orlon. Darrow speaks for the surviving majority when he refuses recognition. The Allsbrooks’ presence at the meeting does not make them signatories to his position. [E1] (C)
 
@@ -576,13 +576,13 @@ Waypoints · Aelin — `anielle` → `endovier` → `theralis-plain` → `orynth
 
 - **`rukhin` · 7/2, 12.** Sartaq commands the ruk riders. Kadara is his individual mount. Keep the palace roost, the people who ride and the distant mountain hearth as distinct records. [D1, D2] (C)
 
-- **`maeve` · 4, Wendlyn ruler, 7/49 origin disclosure.** The kharankui’s account revises the apparent relationship between Maeve, Mab and Mora. Earlier books can present what the characters believe without exposing this explanation in search or family links. [H1, H6, D5] (C)
+- **`maeve` · 2/40 legend, 4 ruler of Doranelle, 7/49 origin disclosure.** Yellowlegs names Maeve in her account of the Valg. The Cambrian Mountains divide Maeve’s lands from mortal-ruled Wendlyn. [C7, H1, H2] (C) The kharankui’s account revises the apparent relationship between Maeve, Mab and Mora. Earlier books can present what the characters believe without exposing this explanation in search or family links. [H1, H6, D5] (C)
 
-- **`crochans` · 4/4 early encounter, 6/18 Manon’s parentage, 8/13–15 family meeting.** Gate the Crochan identity and Glennis’s kinship separately from Manon’s original introduction as a Blackbeak. [H1, E3, K1] (C)
+- **`crochans` · 2/19 legend, 4/4 disguise, 6/18 Manon’s parentage, 8/13–15 family meeting.** Dorian recalls the Crochan dynasty. Later Manon uses a red cloak to make her attackers think she is a Crochan. [C4, H1] (C) Gate the Crochan identity and Glennis’s kinship separately from Manon’s original introduction as a Blackbeak. [H1, E3, K1] (C)
 
 - **`the-yielding` · 6/7 name, 6/44 explanation, 8/89–90 use and aftermath.** Manon and Dorian discuss the witches’ last expenditure of power well before the siege. Gate the identities of those who use it and the surviving witness at the later book. [E5, K4] (C)
 
-- **`brannon-galathynius` · 1/25 family connection, 4/57 royal tradition.** The first book identifies Elena’s father. Aelin later recalls the royal amulet and the stags Brannon brought from Wendlyn to Oakwald. The amulet’s contents belong to the later gate. [T11, H6] (C)
+- **`brannon-galathynius` · 1/5 Oakwald, 1/25 family connection, 4/57 royal tradition.** Celaena calls Brannon a Fae king when the party travels through Oakwald. [T4] (C) The tomb connects him to Elena as her father. Aelin later recalls the royal amulet and the stags Brannon brought from Wendlyn to Oakwald. The amulet’s contents belong to the later gate. [T11, H6] (C)
 
 - **`lysandra` · 2/12 name, 3/Underworld prequel, 5/38 disclosure.** At Davis’s masquerade, Celaena recalls her history with Lysandra and learns she will be absent. The prequel shows their earlier rivalry. Wait until Rowan recognizes Lysandra to reveal her shapeshifting in search, portrait captions and affiliations. [V4, A4, Q5] (C)
 
