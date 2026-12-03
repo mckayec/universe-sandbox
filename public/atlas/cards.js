@@ -89,8 +89,12 @@
       ui.gateText ||
       'Nothing is listed until you choose. You will only see places, events and ideas from the books you have completed. You can change this at any time in the header.';
     ui.moreNote = ui.moreNote || 'More appears as you finish later books.';
+    ui.chapterWord = ui.chapterWord || 'Chapter';
+    ui.finishedWord = ui.finishedWord || 'Finished the book';
+    ui.progressBlank = ui.progressBlank || 'Choose…';
+    ui.gatePick = ui.gatePick || 'How far have you read?';
     const worlds = ARR(P.worlds).filter(w => w && w.id != null);
-    const idx = Gt.placeIndex(worlds);
+    const idx = Gt.placeIndex(worlds, books);
     const events = ARR(P.events)
       .filter(e => e && books[e.book])
       .map((e, i) => Object.assign({}, e, { id: String(e.id == null ? 'ev' + i : e.id) }));
@@ -99,7 +103,13 @@
       .map(j => Object.assign({}, j, { id: String(j.id) }));
     const codex = ARR(P.codex)
       .filter(t => t && t.id)
-      .map(t => ({ id: String(t.id), title: t.title || t.id, list: ARR(t.list).filter(x => x && x.name) }));
+      .map(t => ({
+        id: String(t.id),
+        title: t.title || t.id,
+        optin: t.optin || null,
+        note: t.note || null,
+        list: ARR(t.list).filter(x => x && x.name),
+      }));
     const groups = ARR(P.groups).filter(g => g && g.id);
     return { P, meta, books, bookIds, N, ui, worlds, idx, events, journeys, codex, groups, intro: P.intro || {} };
   }
@@ -113,7 +123,11 @@
     const BOOK_KEY = 'atlas-book:' + ID;
     const ORDER_KEY = 'atlas-order:' + ID;
     const CHRON = Gt.hasChron(BOOKS, BOOK_IDS);
-    const S = { book: null, tab: 'places', place: null, ev: null, j: null, cx: null, order: 'publication' };
+    const S = { book: null, tab: 'places', place: null, ev: null, j: null, cx: null, order: 'publication', optin: [] };
+    /* chapter-level progress (gate.js): offered when any book declares `chapters` */
+    const CHAPTERED = BOOK_IDS.some(b => Gt.chapters(BOOKS, b));
+    const parseTok = t => Gt.parseProgress(t, BOOKS, BOOK_IDS, N);
+    const validPos = b => typeof b === 'number' && parseTok(Gt.progressToken(b)) === b;
     const $ = q => document.querySelector(q);
     const store = (k, v) => {
       try {
@@ -134,9 +148,15 @@
     const k = () => (S.book == null ? -1 : S.book);
     const openGate = g => S.book != null && Gt.open(g, k());
     const placeSeen = key => !!IDX.by[key] && openGate(IDX.by[key].gate);
-    const evSeen = e => openGate(e.book) && Gt.eventPlaces(e).every(placeSeen);
-    const jrSeen = j => S.book != null && Gt.journeyOpen(IDX, j, k());
-    const cxSeen = x => openGate(Gt.firstOf(x));
+    const evSeen = e => openGate(Gt.gatePos(BOOKS, e.book, e.ch)) && Gt.eventPlaces(e).every(placeSeen);
+    const jrSeen = j => S.book != null && Gt.journeyOpen(IDX, j, k(), BOOKS);
+    const cxGateOpen = x => openGate(Gt.itemGate(BOOKS, x));
+    /* an opt-in codex tab (e.g. a post-book glossary) lists nothing, and counts nothing, until the reader asks */
+    const optedIn = t => !t.optin || S.optin.includes(t.id);
+    const cxTabOf = x => K.codex.find(t => t.list.includes(x));
+    const cxSeen = x => cxGateOpen(x) && optedIn(cxTabOf(x) || {});
+    const cxTabs = () => K.codex.filter(t => t.list.some(cxGateOpen));
+    const started = b => S.book != null && Gt.bookStarted(BOOKS, b, k());
     const orderIds = () => Gt.bookOrder(BOOKS, BOOK_IDS, S.order);
 
     /* ---------- shell ---------- */
@@ -196,7 +216,7 @@
       return (
         '<span class="ca-badges">' +
         bs
-          .filter(b => openGate(b))
+          .filter(started)
           .map(badge)
           .join('') +
         '</span>'
@@ -204,7 +224,7 @@
     };
     const more = x =>
       ARR(x.more)
-        .filter(m => m && openGate(m[0]))
+        .filter(m => m && openGate(Gt.gatePos(BOOKS, m[0], m[2])))
         .map(m => '<p>' + badge(m[0]) + ' ' + ESC(m[1]) + '</p>')
         .join('');
     const editorial = x =>
@@ -228,7 +248,46 @@
     const src = x => (x.src ? '<p class="ca-src">Source: ' + ESC(x.src) + '</p>' : '');
 
     /* ---------- header ---------- */
+    /* chapter-level progress picker (books with `chapters`): one select, grouped by book */
+    function progressOptions(withBlank) {
+      const ids = orderIds();
+      let h = withBlank ? '<option value="">' + ESC(UI.progressBlank) + '</option>' : '';
+      if (N.all) h += '<option value="0"' + (S.book === 0 ? ' selected' : '') + '>' + ESC(UI.allTitle) + '</option>';
+      ids.forEach(b => {
+        const n = Gt.chapters(BOOKS, b);
+        h += '<optgroup label="' + ESC(BOOKS[b].title) + '">';
+        for (let c = 1; c <= n; c++) {
+          const pos = Gt.gatePos(BOOKS, b, c);
+          h +=
+            '<option value="' +
+            Gt.progressToken(pos) +
+            '"' +
+            (S.book === pos ? ' selected' : '') +
+            '>' +
+            ESC(BOOKS[b].n + ' · ' + UI.chapterWord + ' ' + c) +
+            '</option>';
+        }
+        h +=
+          '<option value="' +
+          b +
+          '"' +
+          (S.book === b ? ' selected' : '') +
+          '>' +
+          ESC(BOOKS[b].n + ' · ' + UI.finishedWord) +
+          '</option></optgroup>';
+      });
+      return h;
+    }
     function renderBooks() {
+      if (CHAPTERED) {
+        $('#books').innerHTML =
+          '<select id="progressSel" class="ca-progress" aria-label="' +
+          ESC(UI.booksAria) +
+          '">' +
+          progressOptions(S.book == null) +
+          '</select>';
+        return;
+      }
       const ids = orderIds();
       let h = N.all
         ? '<button data-b="0" aria-pressed="' + (S.book === 0) + '" title="' + ESC(UI.allTitle) + '">All</button>'
@@ -286,6 +345,18 @@
     /* ---------- the reading gate (EC-1) ---------- */
     function gateHtml() {
       const ids = orderIds();
+      if (CHAPTERED)
+        return (
+          '<section class="ca-gate" aria-labelledby="caGateT"><h2 id="caGateT">' +
+          ESC(UI.gateTitle) +
+          '</h2><p>' +
+          ESC(UI.gateText) +
+          '</p><div class="ca-gate-books"><label class="ca-gate-ch"><span>' +
+          ESC(UI.gatePick) +
+          '</span><select id="gateSel">' +
+          progressOptions(true) +
+          '</select></label></div></section>'
+        );
       return (
         '<section class="ca-gate" aria-labelledby="caGateT"><h2 id="caGateT">' +
         ESC(UI.gateTitle) +
@@ -499,7 +570,11 @@
           ESC(BOOKS[b].title) +
           (BOOKS[b].y ? ' <em>' + ESC(BOOKS[b].y) + '</em>' : '') +
           '</h3>';
-        if (!openGate(b)) h += '<p class="ca-locked">Hidden until you have finished ' + ESC(BOOKS[b].title) + '.</p>';
+        if (!started(b))
+          h +=
+            '<p class="ca-locked">' +
+            ESC((Gt.chapters(BOOKS, b) ? 'Hidden until you start ' : 'Hidden until you have finished ') + BOOKS[b].title) +
+            '.</p>';
         else h += evs.filter(evSeen).map(e => eventCard(e, false)).join('');
         h += '</section>';
       });
@@ -548,15 +623,34 @@
 
     /* ---------- codex ---------- */
     function codexView() {
-      const tab = K.codex.find(t => t.id === S.cx) || K.codex[0];
+      const tabs = cxTabs();
+      if (!tabs.length)
+        return (
+          '<div class="ca-col"><h2 class="ca-eyebrow">' +
+          ESC(UI.tabs.codex) +
+          '</h2><p class="ca-more">' +
+          ESC(UI.moreNote) +
+          '</p></div>'
+        );
+      const tab = tabs.find(t => t.id === S.cx) || tabs[0];
       const list = tab.list.filter(cxSeen);
+      const optBox =
+        tab.optin && !optedIn(tab)
+          ? '<div class="ca-optin"><p class="ca-note">' +
+            ESC(tab.optin.text || '') +
+            '</p><button class="ca-link" data-optin="' +
+            ESC(tab.id) +
+            '">' +
+            ESC(tab.optin.label || 'Show these entries') +
+            '</button></div>'
+          : '';
       return (
         '<div class="ca-col"><h2 class="ca-eyebrow">' +
         ESC(UI.tabs.codex) +
         '</h2>' +
-        (K.codex.length > 1
+        (tabs.length > 1
           ? '<div class="ca-seg ca-cxtabs">' +
-            K.codex
+            tabs
               .map(
                 t =>
                   '<button data-cx="' + ESC(t.id) + '" aria-pressed="' + (t === tab) + '">' + ESC(t.title) + '</button>',
@@ -565,6 +659,8 @@
             '</div>'
           : '') +
         (UI.codexNote ? '<p class="ca-note">' + ESC(UI.codexNote) + '</p>' : '') +
+        (tab.note ? '<p class="ca-note">' + ESC(tab.note) + '</p>' : '') +
+        optBox +
         '<div class="ca-grid">' +
         list
           .map(
@@ -574,6 +670,7 @@
               '><header>' +
               badges(x) +
               (x.role ? '<span class="ca-loc">' + ESC(x.role) + '</span>' : '') +
+              (x.locator ? '<span class="ca-loc">' + ESC(x.locator) + '</span>' : '') +
               '</header><h3>' +
               ESC(x.name) +
               editorial(x) +
@@ -587,7 +684,9 @@
           )
           .join('') +
         '</div>' +
-        (S.book !== 0 && tab.list.length > list.length ? '<p class="ca-more">' + ESC(UI.moreNote) + '</p>' : '') +
+        (S.book !== 0 && optedIn(tab) && tab.list.length > list.length
+          ? '<p class="ca-more">' + ESC(UI.moreNote) + '</p>'
+          : '') +
         '</div>'
       );
     }
@@ -648,7 +747,8 @@
     }
     function setBook(b) {
       S.book = b;
-      store(BOOK_KEY, b);
+      S.optin = [];
+      store(BOOK_KEY, Gt.progressToken(b));
       if (S.place && !placeSeen(S.place)) S.place = null;
       render();
     }
@@ -662,7 +762,7 @@
     /* ---------- address bar ---------- */
     function syncURL() {
       const q = new URLSearchParams();
-      if (S.book != null && S.book !== 0) q.set('book', S.book);
+      if (S.book != null && S.book !== 0) q.set('book', Gt.progressToken(S.book));
       if (S.book != null && S.tab !== 'places') q.set('tab', S.tab);
       if (S.place && S.tab === 'places') q.set('place', S.place);
       if (S.j && S.tab === 'journeys') q.set('journey', S.j);
@@ -681,7 +781,7 @@
       const q = new URLSearchParams((location.hash || '').replace(/^#/, ''));
       const b = q.get('book');
       return {
-        book: b == null || b === '' ? null : parseInt(b, 10),
+        book: b == null || b === '' ? null : CHAPTERED ? parseTok(b) : parseInt(b, 10),
         tab: q.get('tab'),
         place: q.get('place'),
         journey: q.get('journey'),
@@ -712,7 +812,19 @@
       } else if (t.dataset.cx) {
         S.cx = t.dataset.cx;
         render();
+      } else if (t.dataset.optin) {
+        if (!S.optin.includes(t.dataset.optin)) S.optin.push(t.dataset.optin);
+        render();
       }
+    });
+    app.addEventListener('change', ev => {
+      const t = ev.target;
+      if (!t || (t.id !== 'progressSel' && t.id !== 'gateSel') || t.value === '') return;
+      const pos = parseTok(t.value);
+      if (pos == null) return;
+      const fromGate = t.id === 'gateSel';
+      setBook(pos);
+      if (fromGate) $('#view').focus({ preventScroll: true });
     });
     addEventListener('keydown', e => {
       if (e.key === 'Escape' && S.place && S.tab === 'places') openPlace(null);
@@ -723,11 +835,11 @@
     if (CHRON && (so === 'chronological' || so === 'publication')) S.order = so;
     else if (CHRON && UI.order === 'chronological') S.order = 'chronological';
     const raw = load(BOOK_KEY);
-    const stored = raw == null || raw === '' ? null : parseInt(raw, 10);
+    const stored = raw == null || raw === '' ? null : CHAPTERED ? parseTok(raw) : parseInt(raw, 10);
     const st = parseHash();
-    const r = Gt.resolveBook({ N, bookIds: BOOK_IDS, url: st.book, stored });
+    const r = Gt.resolveBook({ N, bookIds: BOOK_IDS, url: st.book, stored, valid: CHAPTERED ? validPos : null });
     S.book = r.book;
-    if (S.book != null && r.book !== stored) store(BOOK_KEY, S.book);
+    if (S.book != null && r.book !== stored) store(BOOK_KEY, Gt.progressToken(S.book));
     let locked = r.capped && st.book != null;
     if (st.tab && ['places', 'chron', 'journeys', 'codex', 'about'].includes(st.tab)) S.tab = st.tab;
     if (st.place) {
@@ -739,7 +851,10 @@
       if (j && jrSeen(j)) S.j = j.id;
       else if (j) locked = true;
     }
-    if (st.cx && K.codex.some(t => t.id === st.cx)) S.cx = st.cx;
+    if (st.cx && K.codex.some(t => t.id === st.cx)) {
+      if (S.book != null && cxTabs().some(t => t.id === st.cx)) S.cx = st.cx;
+      else locked = true;
+    }
     render(S.j ? 'jr-' + S.j : null);
     if (locked && S.book != null) toast(UI.lockedLink);
     const api = { pack: P, S, setBook, openPlace, model: K };
