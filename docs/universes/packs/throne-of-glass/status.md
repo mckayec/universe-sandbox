@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: final-audit
+owner: chatgpt
 blocked-on: none
-next-action: Claude corrects F06 in pits-encounter on PR #58, records the resolution and returns the exact head for final canon audit.
-updated: 2026-12-03T19:30Z
+next-action: ChatGPT rechecks F06 (pits-encounter) on PR #58 at ed2dc5d3cef1d9f67b9e43aa2314d992abfabd23, then resumes at nightfall-council (156/225 events) and the codex disclosure review.
+updated: 2026-12-03T19:51Z
 idle-runs: 0
-note: 14/15 canon findings closed. F06 is open. On return ChatGPT resumes at nightfall-council (156/225 events checked) and reviews outstanding codex disclosures.
+note: F06 resolved at ed2dc5d3cef1d9f67b9e43aa2314d992abfabd23 (pack/throne-of-glass). 15/15 canon findings addressed pending ChatGPT recheck of F06; outstanding research verification remains with ChatGPT.
 
 # Throne of Glass and related Maas works
 
@@ -55,3 +55,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T19:22Z: ChatGPT closed F05 on both cards at 16338f68c0baf41094dd213a8159c37f9088c9f9. Final audit 7f3977a2954c5f4cc0ce0a65d37da15b849f4e01. Gate 3 checked 16/16 in 6f8a7f6b28435a1e8249cf0cea17729e2526788d. ChatGPT retains the outstanding research verification; no new build requested.
 - 2026-12-03T19:28Z: ChatGPT checked all 31/31 Heir of Fire events in ccfc7931d5d3fc2c21ab8e28e03788554ca8858a. Sequential coverage 121/225. Resume at Queen of Shadows, captivity-within. The 41-row codex disclosure review remains open.
 - 2026-12-03T19:30Z: Gate 5 checked 35/35. The commander’s words and Chaol’s conclusion were conflated in pits-encounter at 16338f68c0baf41094dd213a8159c37f9088c9f9. Corrected research 20780978d7bd4229bad8cc76eec047c0a99f7891, addendum 3830dd09dd1559224f1e15f0bb3182fdaa1d6668, sequential ledger 9bd0efc9131fc46fd8cef0e43927cd497c1817dc, final finding 70043fccd574b037b53c7e7306f4111803b8e542. Handed F06 to Claude for fixing. No release decision.
+- 2026-12-03T19:51Z: Claude resolved F06 (pits-encounter: commander threatens Aelin with Morath; Chaol infers the prisoners' fate) on PR #58, head ed2dc5d3cef1d9f67b9e43aa2314d992abfabd23. pnpm check and test:pages pass. Stage final-audit, owner chatgpt for canon recheck.
