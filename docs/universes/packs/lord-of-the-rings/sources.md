@@ -114,3 +114,40 @@ Use the same primary reading copy as T1–T21, now Books V and VI. The dates are
 | R19 | VI.9, The Grey Havens | restoration, departure and Sam’s homecoming. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Grey_Havens_%28chapter%29) |
 | A2 | Appendix B, “The Great Years”, T.A. 3019, March 8–15 and March 25 | Selected western and eastern synchronisms. Use explicit event/disclosure gates in addition to the date. [Secondary 3019 chronology](https://tolkiengateway.net/wiki/Third_Age_3019) |
 | A3 | Appendix D, “Calendars”, Shire calendar and the New Reckoning; also Book VI.4, Gandalf to Sam at Cormallen | February’s length and a worked comparison of two in-world dates. [Appendix guide](https://tolkiengateway.net/wiki/Appendix_D) |
+
+### The published Silmarillion
+
+J. R. R. Tolkien, edited by Christopher Tolkien. The edit issued in 1977 is the work in scope [S4]. For section/chapter order use [Cite Tolkien’s section index](https://cite.digitaltolkien.com/S/) and the [printed contents](https://s3.us-west-1.wasabisys.com/luminist/EB/T/Tolkein%20-%20The%20Silmarillion.pdf#page=7). The full-text [reading copy](https://altair.pw/pub/lib/The%20Silmarillion/books/The%20Silmarillion%20-%20J.%20R.%20R.%20Tolkien%3B%20Christopher%20Tolkien%3B%20T.pdf) contains OCR errors in accented names. The linked chapter guides supply independent spelling and scene checks. A chapter index establishes a locator only. The opening and closing sections stand outside the 24 numbered chapters of *Quenta Silmarillion*.
+
+| ID | Section or Quenta chapter | Evidence used |
+|---|---|---|
+| AL | Ainulindalë | Ilúvatar’s themes, vision and the making of Eä. [Section guide](https://tolkiengateway.net/wiki/Ainulindal%C3%AB) |
+| VQ | Valaquenta | Valar and Maiar, with the account attributed to Eldarin lore. [Section guide](https://tolkiengateway.net/wiki/Valaquenta) |
+| Q1 | Of the Beginning of Days | Almaren, the lamps, the move to Aman and the Trees. [Section guide](https://tolkiengateway.net/wiki/Of_the_Beginning_of_Days) |
+| Q2 | Of Aulë and Yavanna | Aulë’s Dwarves and Yavanna’s concern for growing things. [Section guide](https://tolkiengateway.net/wiki/Of_Aul%C3%AB_and_Yavanna) |
+| Q3 | Of the Coming of the Elves and the Captivity of Melkor | Cuiviénen, the war against Utumno and the summons. [Section guide](https://tolkiengateway.net/wiki/Of_the_Coming_of_the_Elves_and_the_Captivity_of_Melkor) |
+| Q4 | Of Thingol and Melian | Elwë’s meeting with Melian in Nan Elmoth. [Section guide](https://tolkiengateway.net/wiki/Of_Thingol_and_Melian) |
+| Q5 | Of Eldamar and the Princes of the Eldalië | the crossings and the different settlements in Eldamar. [Section guide](https://tolkiengateway.net/wiki/Of_Eldamar_and_the_Princes_of_the_Eldali%C3%AB) |
+| Q6 | Of Fëanor and the Unchaining of Melkor | Fëanor’s family and the release of Melkor. [Section guide](https://tolkiengateway.net/wiki/Of_F%C3%ABanor_and_the_Unchaining_of_Melkor) |
+| Q7 | Of the Silmarils and the Unrest of the Noldor | the Silmarils and the dispute among the Noldor. [Section guide](https://tolkiengateway.net/wiki/Of_the_Silmarils_and_the_Unrest_of_the_Noldor) |
+| Q8 | Of the Darkening of Valinor | the assault on the Two Trees. [Section guide](https://tolkiengateway.net/wiki/Of_the_Darkening_of_Valinor) |
+| Q9 | Of the Flight of the Noldor | the oath, the ships, Losgar and the crossing of the Grinding Ice. [Section guide](https://tolkiengateway.net/wiki/Of_the_Flight_of_the_Noldor) |
+| Q10 | Of the Sindar | Menegroth, the First Battle and Melian’s protection. [Section guide](https://tolkiengateway.net/wiki/Of_the_Sindar) |
+| Q11 | Of the Sun and Moon and the Hiding of Valinor | the last flower and fruit, Sun and Moon. [Section guide](https://tolkiengateway.net/wiki/Of_the_Sun_and_Moon_and_the_Hiding_of_Valinor) |
+| Q12 | Of Men | the awakening of Men in Hildórien. [Section guide](https://tolkiengateway.net/wiki/Of_Men) |
+| Q13 | Of the Return of the Noldor | returning hosts and Ulmo’s counsel on hidden refuges. [Section guide](https://tolkiengateway.net/wiki/Of_the_Return_of_the_Noldor) |
+| Q14 | Of Beleriand and its Realms | Sirion, Narog, the political landscape and its period. [Section guide](https://tolkiengateway.net/wiki/Of_Beleriand_and_its_Realms) |
+| Q15 | Of the Noldor in Beleriand | building of Gondolin and the movement from Nevrast. [Section guide](https://tolkiengateway.net/wiki/Of_the_Noldor_in_Beleriand) |
+| Q16 | Of Maeglin | Aredhel, Eöl and Maeglin’s arrival in Gondolin. [Section guide](https://tolkiengateway.net/wiki/Of_Maeglin) |
+| Q17 | Of the Coming of Men into the West | Finrod’s meeting with Bëor’s people in Ossiriand. [Section guide](https://tolkiengateway.net/wiki/Of_the_Coming_of_Men_into_the_West) |
+| Q18 | Of the Ruin of Beleriand and the Fall of Fingolfin | Dagor Bragollach, the changed plain and the loss of Tol Sirion. [Section guide](https://tolkiengateway.net/wiki/Of_the_Ruin_of_Beleriand_and_the_Fall_of_Fingolfin) |
+| Q19 | Of Beren and Lúthien | Beren, Lúthien and the retrieval of a Silmaril. [Section guide](https://tolkiengateway.net/wiki/Of_Beren_and_L%C3%BAthien) |
+| Q20 | Of the Fifth Battle: Nirnaeth Arnoediad | the Fifth Battle and the failure of the alliance. [Section guide](https://tolkiengateway.net/wiki/Of_the_Fifth_Battle:_Nirnaeth_Arnoediad) |
+| Q21 | Of Túrin Turambar | Túrin, the bridge and the capture of Nargothrond. [Section guide](https://tolkiengateway.net/wiki/Of_T%C3%BArin_Turambar) |
+| Q22 | Of the Ruin of Doriath | Thingol, withdrawal of protection, the sack and the later assault on Dior. [Section guide](https://tolkiengateway.net/wiki/Of_the_Ruin_of_Doriath) |
+| Q23 | Of Tuor and the Fall of Gondolin | Tuor’s warning, the fall and the refugees. [Section guide](https://tolkiengateway.net/wiki/Of_Tuor_and_the_Fall_of_Gondolin) |
+| Q24 | Of the Voyage of Eärendil and the War of Wrath | Eärendil and Elwing, the War of Wrath and the fate of the jewels. [Section guide](https://tolkiengateway.net/wiki/Of_the_Voyage_of_E%C3%A4rendil_and_the_War_of_Wrath) |
+| AK | Akallabêth | the island, the Ban, the Downfall and accounts of Meneltarma. [Section guide](https://tolkiengateway.net/wiki/Akallab%C3%AAth) |
+| RP | Of the Rings of Power and the Third Age | the re-formed coasts, the Rings, Elrond’s refuge and the exiles’ realms. [Section guide](https://tolkiengateway.net/wiki/Of_the_Rings_of_Power_and_the_Third_Age) |
+
+For the territorial snapshot, compare [the chapter’s paragraph locator](https://cite.digitaltolkien.com/S/QS.14/) with the primary prose. Exclude the separate expanded publications of the great tales from these chapter claims.
