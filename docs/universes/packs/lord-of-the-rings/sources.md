@@ -57,3 +57,32 @@ All chapter numbers below preserve the two internal books of the single publicat
 | F20 | Book II ch. 8, Farewell to Lórien | boats and Galadriel’s gifts. [Chapter guide](https://tolkiengateway.net/wiki/Farewell_to_L%C3%B3rien) |
 | F21 | Book II ch. 9, The Great River | Argonath and the landing at Parth Galen. [Chapter guide](https://tolkiengateway.net/wiki/The_Great_River) |
 | F22 | Book II ch. 10, The Breaking of the Fellowship | Boromir’s attempt and Frodo and Sam’s crossing. [Chapter guide](https://tolkiengateway.net/wiki/The_Breaking_of_the_Fellowship) |
+
+### The Two Towers and synchronized dates
+
+[Tolkien, primary text, Books III–IV and Appendices B and D](https://briefnotes.info/storage/books/rWweoRlJQIFlnOU4cYOEoGmQv5kJBQAHb8TBGG1J.pdf). [Open Library edition record and contents](https://openlibrary.org/books/OL26314661M/The_Two_Towers). The narrative and the calendar are different evidence: Book IV goes back in time when it changes viewpoint. Use chapter headings rather than PDF page numbers. A separate online transcription at ae-lib.org.ua did not open here and was not used.
+
+| ID | Book and chapter | Passage or cross-check |
+|---|---|---|
+| T1 | III.1, The Departure of Boromir | Aragorn hears Boromir and chooses the pursuit. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Departure_of_Boromir) |
+| T2 | III.2, The Riders of Rohan | hunters question Éomer and follow the trail to Fangorn. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Riders_of_Rohan) |
+| T3 | III.3, The Uruk-hai | Pippin’s brooch and the prisoners’ escape. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Uruk-hai) |
+| T4 | III.4, Treebeard | Merry and Pippin meet an Ent; the assembly and march. [Chapter cross-check](https://tolkiengateway.net/wiki/Treebeard_%28chapter%29) |
+| T5 | III.5, The White Rider | Gandalf identifies himself to the three companions. [Chapter cross-check](https://tolkiengateway.net/wiki/The_White_Rider) |
+| T6 | III.6, The King of the Golden Hall | Théoden receives the visitors at Meduseld. [Chapter cross-check](https://tolkiengateway.net/wiki/The_King_of_the_Golden_Hall) |
+| T7 | III.7, Helm's Deep | Hornburg, Deeping Wall, siege and relief. [Chapter cross-check](https://tolkiengateway.net/wiki/Helm%27s_Deep_%28chapter%29) |
+| T8 | III.8, The Road to Isengard | arrival at ruined Isengard and meeting at the gate. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Road_to_Isengard) |
+| T9 | III.9, Flotsam and Jetsam | eyewitness account of the Ents’ assault and flood. [Chapter cross-check](https://tolkiengateway.net/wiki/Flotsam_and_Jetsam) |
+| T10 | III.10, The Voice of Saruman | parley at Orthanc and the thrown object. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Voice_of_Saruman) |
+| T11 | III.11, The Palantír | Pippin looks into the stone and rides east with Gandalf. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Palant%C3%ADr) |
+| T12 | IV.1, The Taming of Sméagol | descent from the hills and an agreement with Gollum. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Taming_of_Sm%C3%A9agol) |
+| T13 | IV.2, The Passage of the Marshes | the path through the marshes and the lights. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Passage_of_the_Marshes) |
+| T14 | IV.3, The Black Gate is Closed | sight of the Morannon and the decision to seek another way. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Black_Gate_is_Closed) |
+| T15 | IV.4, Of Herbs and Stewed Rabbit | Rangers meet the hobbits in Ithilien. [Chapter cross-check](https://tolkiengateway.net/wiki/Of_Herbs_and_Stewed_Rabbit) |
+| T16 | IV.5, The Window on the West | Faramir and his refuge at Henneth Annûn. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Window_on_the_West) |
+| T17 | IV.6, The Forbidden Pool | Gollum at the forbidden pool. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Forbidden_Pool) |
+| T18 | IV.7, Journey to the Cross-roads | the stone king at the crossroads. [Chapter cross-check](https://tolkiengateway.net/wiki/Journey_to_the_Cross-roads) |
+| T19 | IV.8, The Stairs of Cirith Ungol | Morgul host passes and the stair ascent. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Stairs_of_Cirith_Ungol) |
+| T20 | IV.9, Shelob's Lair | Shelob, the phial, Sting and the attack. [Chapter cross-check](https://tolkiengateway.net/wiki/Shelob%27s_Lair_%28chapter%29) |
+| T21 | IV.10, The Choices of Master Samwise | Sam chooses to carry the Ring, then learns Frodo lives. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Choices_of_Master_Samwise) |
+| A1 | Tolkien, Appendix B, “The Great Years”, T.A. 3019, February 26, 29 and 30 | Primary entries align separated parties on the same in-world day. [Secondary calendar](https://tolkiengateway.net/wiki/Third_Age_3019). The illustrated alternative-story table in *Anor* 30 was inspected but is excluded as a chronology source. |
