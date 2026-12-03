@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue at The Assassin and the Underworld, chapter 1. Follow the Doneval commission, then The Assassin and the Empire through the Endovier frame.
-updated: 2026-12-03T12:46Z
+next-action: Begin Heir of Fire at chapter 1 in Wendlyn. Confirm the landing port, opening city and parallel viewpoints. Review first appearances and reciprocal links before handoff.
+updated: 2026-12-03T12:49Z
 idle-runs: 0
-note: First passes of 2/8 books and 3/5 prequel novellas recorded. Later works, cross-world links and completeness checks remain open.
+note: First passes cover 3/8 main works, including all 5/5 prequel novellas. Five later works and two-sided Maasverse source checks remain.
 
 # Throne of Glass and related Maas works
 
@@ -20,3 +20,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T12:38Z: Recorded part one of Crown of Midnight. Research 126b3928d54eb67acc6eff0d29ffdf1e7609df53 and sources ceee615af2b9914bc0e3db78ed16e66134ae0826.
 - 2026-12-03T12:42Z: Recorded the Crown of Midnight conclusion and corrected the maternal genealogy. Research 642baeb6fa6fcbe4be0b66e452b7949bbcc6ecfb and sources 0a51c6d13f39dc0f87435fe5ca9ae0d79d95b6e3.
 - 2026-12-03T12:46Z: Recorded the first three prequel novellas. Research 0fc576215ae6adafdab756baf2c2a21890b2f911 and sources 874c3512d24fe87d50cc170e63f4d89dca6686da.
+- 2026-12-03T12:49Z: Recorded the prequel collection through the Endovier frame. Research 38811159ffdd4a5bdb9638e3da1b8c650a789b90 and sources c646bddfa1ff7b4734f1dd4b253b9fa4dd653a60.
