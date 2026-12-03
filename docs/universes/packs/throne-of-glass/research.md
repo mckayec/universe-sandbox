@@ -9,7 +9,7 @@
 | 3 | The Assassin’s Blade (2014 collection) | First pass through 5/5 novellas, including the prologue and two closing sections of Empire. Prequel events retain gate 3. |
 | 4 | Heir of Fire (2014) | First pass through 68/68 chapters. Includes the three tower sites, the War Games, Doranelle and the return sailing. Reconciliation with later volumes pending. |
 | 5 | Queen of Shadows (2015) | First pass through 89/89 chapters. The ballroom rescue, Morath and Oakwald strands, Rifthold’s underground sites and Terrasen border crossing are indexed. |
-| 6 | Empire of Storms (2016) | Nightfall and chs. 1–39 of 75. Opening scenes checked in a Bloomsbury preview. After ch. 4, the first-pass entries use opened chapter guides. |
+| 6 | Empire of Storms (2016) | First pass through Nightfall and 75/75 numbered chapters. Later passages checked directly for the marsh shrine, the mirror, custody of the keys and the separate departures. Other chapter-guide claims await a primary-text audit. |
 | 7 | Tower of Dawn (2017) | Pending |
 | 8 | Kingdom of Ash (2018) | Pending |
 | Cross-world links | Related Maas works specified in PLAN.md | Pending passage-level evidence from each relevant work. |
@@ -110,6 +110,9 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `oakwald-crossroads` · 6/2 change of venue, 6/4 meeting | Tavern at a crossroads in Oakwald | The surviving lords receive Aelin outside the capital. [E1] (C) | `darrow-refuses` |
 | `ilium` · 6/12 visit | Coastal settlement, Terrasen | Aelin’s party stops here on its way to Skull’s Bay. [E3] (C) | `ilium-vision`, `terrasen-party-sails` |
 | `ilium-temple` · 6/12 proposed visit, 6/14–15 scene | Temple, Ilium | The sacred Rock is inside the temple. Brannon appears to Aelin here. [E3] (C) | `ilium-vision` |
+| `eyllwe-coast` · 6/48–51 fire, 6/58–75 shore and fleet | Coastal region, Eyllwe | Regional anchor for the voyagers’ observations, return from the marshes and offshore fleet. The coast has multiple settlements. [E5–E8] (C) | `manon-aboard`, `fires-of-eyllwe`, `ansel-returns`, `mirror-witness`, `maeve-at-shore`, `parties-divide` |
+| `stone-marshes` · 6/15 direction, 6/51–54 expedition | Wetlands, Eyllwe | The expedition goes inland to a drowned city. Elide and Lorcan reach the region by a separate route. [E3, E6, E8] (C) | `marsh-temple-found`, `elide-delivers` |
+| `sandrian-temple` · 6/54 ruins, 6/65 name in memory | Temple in the Stone Marshes | The group finds a chest among the ruins. A later memory places Nehemia at the Temple of Sandrian. Gate the proper name with that memory pending any earlier explicit naming. [E6–E8] (C) | `marsh-temple-found`, `mirror-uncovered`, `mirror-witness` |
 
 ## 4. Events
 
@@ -279,6 +282,15 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `gavriel-meets-aedion` · 6/32 | `skulls-bay` | Aedion meets his father in person. The reader and both men learned the relationship at earlier, different times. [Q4, E3, E4] (C) |
 | `battle-of-skulls-bay` · 6/33–38 | `skulls-bay` | Three distinct roles share a name here. Rolfe’s ship is the Sea Dragon, his tavern bears the same name, and Lysandra assumes a sea dragon’s form in the harbor. [A1, E4] (C) |
 | `elena-marsh-direction` · 6/39 | `skulls-bay` | Elena tells the group to seek a submerged city. This is a direction given in the islands. The marsh expedition follows. [E4] (C) |
+| `manon-aboard` · 6/42–48 | `eyllwe-coast` | On the southbound voyage Manon sends word of Elide through Dorian. Her disclosure of her Crochan lineage to the others occurs aboard ship. The coast is a route anchor, with no fixed offshore point. [E5] (C) |
+| `fires-of-eyllwe` · 6/48, 51, 60 | `eyllwe-coast` | The travelers see the fires before they learn who set them. Record the attribution under the later gate. [E5, E6, E8] (C) |
+| `marsh-temple-found` · 6/51–54 | `stone-marshes`, `sandrian-temple` | The party reaches the temple and locates a marked chest. At this point its contents remain unknown. [E6, E8] (C) |
+| `elide-delivers` · 6/55–57 | `stone-marshes` | The search parties meet after the ilken attack. Elide gives Aelin the black stone and Kaltain’s message. [E6] (C) |
+| `mirror-uncovered` · 6/58 | `sandrian-temple` | Manon identifies the mirror inside the chest. The find revises the party’s expectation that the chest would contain the Lock it needs. [E6, E8] (C) |
+| `ansel-returns` · 6/58–60 | `eyllwe-coast` | Ansel of Briarcliff meets Aelin on the beach with ships taken from Melisande. Her earlier debt to Celaena explains the alliance. [A3, E6, E8] (C) |
+| `mirror-witness` · 6/62, 64–65, 68 | `eyllwe-coast`, `sandrian-temple` | Aelin and Manon enter the traveling mirror at the fleet. They witness Elena’s earlier use of the Lock and Nehemia’s visit to Sandrian. Give the remembered scenes their own time layer. [E7, E8] (C) |
+| `maeve-at-shore` · 6/66–74 | `eyllwe-coast` | The Whitethorn ships change allegiance offshore. Maeve takes Aelin on the shore. Afterward Manon hands the two keys to Dorian. [E7, E8] (C) |
+| `parties-divide` · 6/75 | `eyllwe-coast` | Galan and Ilias arrive. Aedion and Lysandra turn toward Terrasen, Dorian joins the witches, and Rowan sets out with Gavriel, Lorcan and Elide to find Aelin. Their goals are known before their destinations are reached. [E7, E8] (C) |
 
 ## 5. Journeys
 
@@ -334,6 +346,8 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 **`separate-routes-to-skulls-bay` · 6/5–27.** Rowan goes to Rifthold for Dorian, then travels with him to Skull’s Bay. Aelin, Aedion and Lysandra reach the same port via Ilium. Show the two routes converging at Rolfe’s tavern. [E2–E4] (C)
 
+**`marsh-expedition` · 6/39–60.** The sea party leaves Skull’s Bay, approaches the Eyllwe coast and turns inland. Elide and Lorcan travel separately, leaving their troupe by boat. Their stories join in the Stone Marshes. The return to shore leads to Ansel’s fleet. Exact intermediate anchorages and river junctions remain unplaced. [E4–E6, E8] (C)
+
 ## 6. Codex
 
 - **`celaena` · 1/1.** Imprisoned assassin. She has spent a year at Endovier when Chaol arrives. [T1] (C)
@@ -382,9 +396,11 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 - **`lord-darrow` · 6/2, 4.** Aedion recalls Darrow’s relationship with King Orlon. Darrow speaks for the surviving majority when he refuses recognition. The Allsbrooks’ presence at the meeting does not make them signatories to his position. [E1] (C)
 
+- **`traveling-mirror` · 6/58 object, 6/62 use, 6/64–68 visions.** Track the mirror recovered at Sandrian separately from the ancient Lock in Elena’s account and from the Wyrdkeys Manon later gives Dorian. [E6–E8] (C)
+
 ## 7. Open questions
 
-Next unit: Empire of Storms, chapters 40–75. Follow the voyage along Eyllwe, find where the separate search parties meet, and distinguish what the marsh search seeks from what it uncovers. Five of eight works have a first pass. Revisit minor scenes, earliest name appearances in dialogue and front matter, and character-specific knowledge before build. A place’s event links must inherit the event’s reader gate. Cross-series links remain pending passage-level evidence and separate reader settings on both sides.
+Next unit: Tower of Dawn. Begin with the palace audience in Antica and distinguish events concurrent with Empire of Storms from the reader’s order of discovery. Six of eight works have a first pass. Revisit minor scenes, earliest name appearances in dialogue and front matter, and character-specific knowledge before build. A place’s event links must inherit the event’s reader gate. Cross-series links remain pending passage-level evidence and separate reader settings on both sides.
 
 **Screen differences.** Unresearched. This inventory uses the books.
 
