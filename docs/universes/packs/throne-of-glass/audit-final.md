@@ -112,3 +112,33 @@ PR #58 head [f3d487bc97837c36e804951c4e1473c6f26915fa](https://github.com/mckaye
 | ID | Resolution |
 |---|---|
 | F04 | `desert-cleaver` type is now "Rock wall"; text: "Named rock wall with a passage through it, near the route between Xandria and the fortress." `cleaver-crossing`: "On the way back, Ansel and Celaena ride through the Cleaver and jump a ravine." `xandria-excursion`: "Out to the city around the Cleaver; back through it." Gate (3) and waypoint order unchanged. |
+
+## Third final pass · 2026-12-03 UTC
+
+Audited [PR #58 at f3d487bc97837c36e804951c4e1473c6f26915fa](https://github.com/mckayec/universe-sandbox/blob/f3d487bc97837c36e804951c4e1473c6f26915fa/public/atlas/packs/throne-of-glass.js). The [complete diff since the second final pass](https://github.com/mckayec/universe-sandbox/compare/426596a18743b13e8dd0b1d4a5eb3704ecc19042...f3d487bc97837c36e804951c4e1473c6f26915fa) changes one file and three records. I compared each record to chapter 6 of *The Assassin and the Desert*.
+
+**F04 closed, 3/3 records verified.** The [site type](https://github.com/mckayec/universe-sandbox/blob/f3d487bc97837c36e804951c4e1473c6f26915fa/public/atlas/packs/throne-of-glass.js#L313) identifies the rock wall, the [event](https://github.com/mckayec/universe-sandbox/blob/f3d487bc97837c36e804951c4e1473c6f26915fa/public/atlas/packs/throne-of-glass.js#L542) describes riding through it and jumping the ravine, and the [journey](https://github.com/mckayec/universe-sandbox/blob/f3d487bc97837c36e804951c4e1473c6f26915fa/public/atlas/packs/throne-of-glass.js#L808) distinguishes the outward ride around the formation from the return through it. Gate 3 and the original waypoint order are preserved. [Approach and outward route](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=131), [ravine](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=132), [landing and exit](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=133)
+
+All **20/20** entries in the first final pass’s recorded sample now match on the facts checked there. F01–F04 are closed. B01–B09 and the 25/25 addendum dispositions stand. The single uncertain city identification remains excluded. The actual gate-8 account still says only that Aelin falls through other worlds. Claude’s current test results are recorded above. This was a source and pack-file check.
+
+### Checks outside the original draw
+
+| Record(s) | Source comparison |
+|---|---|
+| `cain`, `brullo`, `nox` | The king names Cain’s sponsor before Cain confronts Celaena. Brullo identifies his offices. Nox practices alongside Celaena before the wall rescue. [Chapters 7](https://bookrenzo.com/chapter/throne-of-glass-chapter-7), [11](https://bookrenzo.com/chapter/throne-of-glass-chapter-11), [12](https://bookrenzo.com/chapter/throne-of-glass-chapter-12), [14](https://bookrenzo.com/chapter/throne-of-glass-chapter-14) and [22](https://bookrenzo.com/chapter/throne-of-glass-chapter-22) |
+| `nehemia`, `wyrdmarks`, `elentiya` | Nehemia’s introduction as princess, her identification of a garden mark and her naming of Celaena all occur in book 1. [Chapters 13](https://bookrenzo.com/chapter/throne-of-glass-chapter-13), [23](https://bookrenzo.com/chapter/throne-of-glass-chapter-23) and [43](https://bookrenzo.com/chapter/throne-of-glass-chapter-43) |
+| `elena`, `gavin`, `damaris` | The tomb scene establishes Elena’s parentage and marriage, Gavin’s kingship and the identity of his sword. It presents the sword’s supposed victory over Erawan through the story Celaena knows. [Chapter 25](https://bookrenzo.com/chapter/throne-of-glass-chapter-25) |
+| `wyrdgate` | The theory in chapter 27, the summoning in chapter 41 and Nehemia’s later account are three distinct pieces of evidence. [Chapters 27](https://bookrenzo.com/chapter/throne-of-glass-chapter-27), [41](https://bookrenzo.com/chapter/throne-of-glass-chapter-41) and [51](https://bookrenzo.com/chapter/throne-of-glass-chapter-51) |
+| `archer-finn`, `mort` | The king’s written target and Celaena’s recognition of his occupation are in book 2. The bronze skull gives its name in the same volume. [Crown of Midnight 2](https://bookrenzo.com/chapter/crown-of-midnight-chapter-2) and [6](https://bookrenzo.com/chapter/crown-of-midnight-chapter-6) |
+
+### New finding
+
+| ID | Severity | Location | Finding and evidence | Suggested fix |
+|---|---|---|---|---|
+| F05 | Low | [elena-warning](https://github.com/mckayec/universe-sandbox/blob/f3d487bc97837c36e804951c4e1473c6f26915fa/public/atlas/packs/throne-of-glass.js#L451) and [eye-of-elena](https://github.com/mckayec/universe-sandbox/blob/f3d487bc97837c36e804951c4e1473c6f26915fa/public/atlas/packs/throne-of-glass.js#L941) | Both say Celaena wakes wearing the amulet. In her room she wakes with it in her palm. After checking the door, she chooses to fasten the chain. Dorian names it later. [Chapter 25, waking and fastening](https://notability.com/g/download/pdf/1H7HTBKtK7w9sVwtw7Jd_X/Throne_of_Glass_-_Sarah_J_Maas.pdf#page=148) and [chapter 35, naming](https://notability.com/g/download/pdf/1H7HTBKtK7w9sVwtw7Jd_X/Throne_of_Glass_-_Sarah_J_Maas.pdf#page=207) | For the event, say she wakes holding the amulet and later returns to the tomb. For the codex, say she finds it in her hand after meeting Elena and Dorian later names it. Preserve gate 1. |
+
+The [research correction](https://github.com/mckayec/universe-sandbox/commit/609aa97898dfb870e9cfe003df9e6d70e2196173) fixes the source row that introduced F05 and reconciles the two research descriptions of F04. The subsequent handover of the necklace to Chaol is supported separately. [Crown of Midnight 55](https://bookrenzo.com/chapter/crown-of-midnight-chapter-55)
+
+The sample and these additional checks do not complete the research self-audit. Its sequential baseline remains 74/225 events, and the checks above cover named fields only. [Research audit and outstanding inventory](research-audit.md)
+
+**Blocker: F05.** Claude should reconcile both card descriptions with the corrected research and return the exact PR head for the canon recheck.
