@@ -27,3 +27,33 @@ Opening research checkpoint, 2026-12-03 UTC. The primary locators are chapter ti
 | S21 | Tolkien, *The Hobbit*, ch. 17, “The Clouds Burst.” Same reading copy as S1. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Clouds_Burst) | The parley, opposing armies, arrival of the eagles and the limits of Bilbo’s viewpoint. |
 | S22 | Tolkien, *The Hobbit*, ch. 18, “The Return Journey.” Same reading copy as S1. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Return_Journey) | Deathbed reconciliation, burial, winter with Beorn and the north-of-the-forest return. |
 | S23 | Tolkien, *The Hobbit*, ch. 19, “The Last Stage.” Same reading copy as S1. [Chapter cross-check](https://tolkiengateway.net/wiki/The_Last_Stage) | Rivendell return, auction at Bag End and later report of rebuilding. |
+
+### The Fellowship of the Ring
+
+All chapter numbers below preserve the two internal books of the single publication volume. [Primary reading copy](https://www.mrsmuellersworld.com/uploads/1/3/0/5/13054185/lord-of-the-rings-01-the-fellowship-of-the-ring_full_text.pdf). The running page headings and map/contents lists also mention names, so chapter gates below refer to narrative disclosures. Cross-checks are secondary unless expressly identified.
+
+| ID | Primary locator | Evidence and cross-check |
+|---|---|---|
+| F0 | Prologue, “Of the Ordering of the Shire” and “Of the Finding of the Ring” | The four Farthings, the marches, the later Westmarch date and the retrospective year of Bilbo’s departure. The “Note on the Shire Records” includes end-of-story information. [Prologue guide](https://tolkiengateway.net/wiki/Prologue_%28The_Lord_of_the_Rings%29) |
+| F1 | Book I ch. 1, “A Long-expected Party” | Ages, birthday, envelope at Bag End, Gandalf placing it and Frodo collecting it. [Chapter guide](https://tolkiengateway.net/wiki/A_Long-expected_Party) |
+| F2 | Book I ch. 2, “The Shadow of the Past” | Gandalf’s actual test, what the inscription establishes, Frodo’s difficulty relinquishing the Ring and the discussion with Sam. [Passage](https://www.mrsmuellersworld.com/uploads/1/3/0/5/13054185/tolkien_-_fellowship_of_the_ring.pdf#page=94) · [secondary cross-check](https://www.sparknotes.com/lit/fellowship/section3/) |
+| F3 | Book I ch. 3, Three is Company | move to Crickhollow as cover and actual departure. [Chapter guide](https://tolkiengateway.net/wiki/Three_is_Company) |
+| F4 | Book I ch. 4, A Short Cut to Mushrooms | Farmer Maggot’s help approaching the ferry. [Chapter guide](https://tolkiengateway.net/wiki/A_Short_Cut_to_Mushrooms) |
+| F5 | Book I ch. 5, A Conspiracy Unmasked | the crossing and the friends’ disclosure at Crickhollow. [Chapter guide](https://tolkiengateway.net/wiki/A_Conspiracy_Unmasked) |
+| F6 | Book I ch. 6, The Old Forest | Old Man Willow and Bombadil’s intervention. [Chapter guide](https://tolkiengateway.net/wiki/The_Old_Forest) |
+| F7 | Book I ch. 7, In the House of Tom Bombadil | the Ring on Tom’s finger. [Chapter guide](https://tolkiengateway.net/wiki/In_the_House_of_Tom_Bombadil) |
+| F8 | Book I ch. 8, Fog on the Barrow-downs | rescue in the barrow and blades for the hobbits. [Chapter guide](https://tolkiengateway.net/wiki/Fog_on_the_Barrow-downs) |
+| F9 | Book I ch. 9, At the Sign of The Prancing Pony | Frodo’s alias at the inn and the encounter with Strider. Primary reading copy, Frodo giving the name Underhill to Butterbur. |
+| F10 | Book I ch. 10, Strider | Gandalf’s letter and Strider’s identity. [Chapter guide](https://tolkiengateway.net/wiki/Strider_%28chapter%29) |
+| F11 | Book I ch. 11, A Knife in the Dark | wounding below Weathertop. [Chapter guide](https://tolkiengateway.net/wiki/A_Knife_in_the_Dark) |
+| F12 | Book I ch. 12, Flight to the Ford | Glorfindel’s mount and the crossing of the Ford. [Chapter guide](https://tolkiengateway.net/wiki/Flight_to_the_Ford) |
+| F13 | Book II ch. 1, Many Meetings | recovery at Rivendell and Gandalf’s account of the flood. [Chapter guide](https://tolkiengateway.net/wiki/Many_Meetings) |
+| F14 | Book II ch. 2, The Council of Elrond | testimony at the council and Frodo’s offer. [Chapter guide](https://tolkiengateway.net/wiki/The_Council_of_Elrond) |
+| F15 | Book II ch. 3, The Ring Goes South | choice of companions and retreat from the mountain pass. [Chapter guide](https://tolkiengateway.net/wiki/The_Ring_Goes_South) |
+| F16 | Book II ch. 4, A Journey in the Dark | western entrance and Balin’s tomb. [Chapter guide](https://tolkiengateway.net/wiki/A_Journey_in_the_Dark) |
+| F17 | Book II ch. 5, The Bridge of Khazad-dûm | bridge and loss of Gandalf. [Chapter guide](https://tolkiengateway.net/wiki/The_Bridge_of_Khazad-d%C3%BBm) |
+| F18 | Book II ch. 6, Lothlórien | entry into the Golden Wood. [Chapter guide](https://tolkiengateway.net/wiki/Lothl%C3%B3rien_%28chapter%29) |
+| F19 | Book II ch. 7, The Mirror of Galadriel | mirror and refusal of the Ring. [Chapter guide](https://tolkiengateway.net/wiki/The_Mirror_of_Galadriel) |
+| F20 | Book II ch. 8, Farewell to Lórien | boats and Galadriel’s gifts. [Chapter guide](https://tolkiengateway.net/wiki/Farewell_to_L%C3%B3rien) |
+| F21 | Book II ch. 9, The Great River | Argonath and the landing at Parth Galen. [Chapter guide](https://tolkiengateway.net/wiki/The_Great_River) |
+| F22 | Book II ch. 10, The Breaking of the Fellowship | Boromir’s attempt and Frodo and Sam’s crossing. [Chapter guide](https://tolkiengateway.net/wiki/The_Breaking_of_the_Fellowship) |
