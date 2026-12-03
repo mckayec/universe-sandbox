@@ -1,9 +1,9 @@
 /* =====================================================================================================
    THRONE OF GLASS: world-only reference-card pack (schema: docs/atlas/PACK_FORMAT.md §6.1, §22).
-   BUILD (awaiting build audit). Not a complete atlas, canon clearance or release.
+   BUILD (build-audit fixes B01–B09 applied; awaiting final audit). Not a complete atlas, canon clearance or release.
 
    Research: docs/universes/packs/throne-of-glass/ — research.md at c8106fd8b749e440b19f6dbcff6ad3e9fdda4ad8,
-   sources.md at 6a4e4c88cc766f8d5e9a4c69ed51b9ecde67df4a, research-audit.md and research-addendum.md (C01–C12,
+   sources.md at 6a4e4c88cc766f8d5e9a4c69ed51b9ecde67df4a, research-audit.md and research-addendum.md (C01–C16,
    A01–A09), and the builder review research-review.md (the build authority).
 
    Rules followed here:
@@ -113,7 +113,8 @@
       'Celaena uses it to find her bearings in the city and remembers hearing Rena sing there.', {
         more: [[5, 'Aelin plays the piano here for Rowan.']], src: 'C3, Q5',
       }),
-    S('archer-townhouse', 2, "Archer's townhouse", 'Townhouse', 'rifthold', 'Archer’s carriage stops outside.', { src: 'C2, C3' }),
+    S('archer-townhouse', 2, "Archer's townhouse", 'Townhouse', 'rifthold',
+      'Archer’s own home. Celaena follows his itinerary back here; it is not the client’s townhouse she watched earlier.', { src: 'C2, C3' }),
     S('apothecary-roof', 2, 'Apothecary rooftop', 'Rooftop greenhouse', 'rifthold',
       'A rooftop greenhouse above the Avery, arranged by Celaena for one evening.', { src: 'C4' }),
     S('rebel-warehouse', 2, 'Rebel warehouse', 'Warehouse', 'rifthold', 'Chaol is held here; a nearby roof looks into the building.', { src: 'C5' }),
@@ -150,8 +151,8 @@
       'Bone-lined chambers below the sewers, keeping an account attributed to Gavin.', { src: 'Q6' }),
     S('rifthold-foothills', 2, 'Foothills above Rifthold', 'Wooded hills', 'adarlan',
       'Where Celaena spends the anniversary of her parents’ deaths, away from the city.', { src: 'C4' }),
-    S('meah', 1, 'Meah', 'Coastal city', 'adarlan', 'Sir Carlin’s estate was an earlier assignment of Celaena’s.', {
-      more: [[2, 'Lord Roland is from Meah.']], src: 'T7, T12, C1',
+    S('meah', 1, 'Meah', 'Coastal city', 'adarlan', 'City on the map of Adarlan; Celaena traces it on a map.', {
+      more: [[2, 'Sir Carlin’s estate here was an earlier assignment of Celaena’s. Lord Roland is from Meah.']], src: 'T7, T12, C1',
     }),
     S('morath', 1, 'Morath', 'Stronghold', 'adarlan', 'The map marks Morath inland in Adarlan.', {
       more: [
@@ -313,21 +314,27 @@
   ];
 
   const WENDLYN = [
-    S('wendlyn-port', 4, 'Wendlyn landing port', 'Port', null, 'The kingdom’s largest port, behind a coastal reef. Its name is not given.', { src: 'H1' }),
-    S('varese', 4, 'Varese', 'Capital city', null, 'Capital of Wendlyn in the foothills.', { src: 'H1' }),
+    S('wendlyn-kingdom', 1, 'Wendlyn', 'Kingdom', null, 'Kingdom across the sea to the east; the opening map points toward it.', {
+      more: [[2, 'Its coastal reefs figure in the king’s planned campaign.']], src: 'T7, C9',
+    }),
+    S('wendlyn-port', 4, 'Wendlyn landing port', 'Port', 'wendlyn-kingdom', 'The kingdom’s largest port, behind a coastal reef. Its name is not given.', { src: 'H1' }),
+    S('varese', 4, 'Varese', 'Capital city', 'wendlyn-kingdom', 'Capital of Wendlyn in the foothills.', { src: 'H1' }),
     S('wendlyn-forest', 4, 'Wendlyn forest', 'Woodland', null, 'Woods around the mountain outpost.', { src: 'H2–H4' }),
     S('mistward', 4, 'Mistward', 'Mountain fortress', null,
       'Mountain outpost where Maeve receives Celaena and sets her training.', { src: 'H2, H4, H5' }),
     S('wendlyn-barrows', 4, 'Barrows', 'Burial field', 'mistward', 'Grassy mounds with iron doors beyond the outpost’s wards.', { src: 'H3' }),
     S('frozen-cave', 4, 'Frozen cave', 'Cavern', 'mistward', 'Cavern with a frozen lake on the training route.', { src: 'H4' }),
     S('doranelle', 2, 'Doranelle', 'Fae city', null, 'Maeve’s seat. Elena says Wendlyn will bring Celaena close to it.', {
-      more: [[4, 'Aelin and Rowan go before Maeve here.'], [8, 'Aelin is held here.']], src: 'C9, H1, H6, K1',
+      more: [
+        [4, 'Maeve rules Doranelle, a realm separate from the kingdom of Wendlyn with its own border. Aelin and Rowan go before Maeve here.'],
+        [8, 'Aelin is held here.'],
+      ], src: 'C9, H1, H6, K1',
     }),
-    S('doranelle-east-camp', 8, 'Camp east of Doranelle', 'Army camp', 'doranelle', 'Army camp outside Doranelle; its exact place is unknown.', { src: 'K2' }),
+    S('doranelle-east-camp', 8, 'Camp east of Doranelle', 'Army camp', null, 'Army camp east of Doranelle, outside the city; its exact place is unknown.', { src: 'K2' }),
     S('wendlyn-farewell-port', 4, 'Wendlyn farewell port', 'Harbour', null,
       'The nearest port to the outpost route. Its name, and whether it is the landing port, are unknown.', { src: 'H6' }),
     S('wendlyn-cave-route', 8, 'Cave waterways', 'Underground waterways', null, 'Caves through which the Little Folk guide an escaped party toward the sea.', { src: 'K2' }),
-    S('wendlyn-west-cove', 8, 'Western cove', 'Cove', null, 'Sandy cove on Wendlyn’s western shore where the caves open.', { src: 'K6' }),
+    S('wendlyn-west-cove', 8, 'Western cove', 'Cove', 'wendlyn-kingdom', 'Sandy cove on Wendlyn’s western shore where the caves open.', { src: 'K6' }),
   ];
 
   const SOUTH = [
@@ -340,7 +347,9 @@
     S('torre-library', 7, 'Torre library', 'Library', 'torre-cesme', 'The Torre’s library; Yrene searches it for help with Chaol’s injury.', { src: 'D2' }),
     S('torre-necropolis', 7, 'Tombs under the Torre', 'Tomb and treasury', 'torre-cesme', 'Chamber reached from the library tunnels, below the bathing cavern.', { src: 'D6' }),
     S('aksara-oasis', 7, 'Aksara Oasis', 'Desert retreat', null, 'Royal retreat inland, with an old burial site.', { src: 'D1, D4–D6' }),
-    S('eridun-aerie', 7, 'Eridun Aerie', 'Mountain hearth', null, 'Ruk riders’ hearth in the Tavan Mountains, led by Houlun.', { src: 'D1, D4' }),
+    S('eridun-aerie', 7, 'Eridun aerie', 'Mountain hearth', null, 'Ruk riders’ hearth in the Tavan Mountains, led by Houlun; the Eridun are its clan.', {
+      src: 'D1, D4', note: 'The 2023 southern map labels it The Aerie; the clan name Eridun comes from the narrative.',
+    }),
     S('eidolon-watchtower', 7, 'Watchtower of Eidolon', 'Fae watchtower', null, 'Old tower east of the aerie, with blades hidden below.', { src: 'D1, D4' }),
     S('dagul-fells', 7, 'Dagul Fells', 'Peaks and caves', null, 'Peaks southeast of the watchtower, home of the kharankui.', { src: 'D1, D5' }),
   ];
@@ -362,9 +371,11 @@
       editorialNote: 'This atlas groups the lands across the Gulf of Oro under one heading.',
       blurb: 'Lands west across the Gulf of Oro: the Red Desert, the Singing Sands and the far western outposts.', note: GROUPING,
       src: 'T7, M4', sites: WEST },
-    { id: 'wendlyn', name: 'Wendlyn', group: 'lands', type: 'Kingdom across the sea', first: 1,
-      blurb: 'Land across the sea to the east; the opening map points toward it.',
-      more: [[2, 'Its coastal reefs figure in the king’s planned campaign.']], src: 'T7, C9', sites: WENDLYN },
+    { id: 'wendlyn', name: 'Lands across the eastern sea', group: 'lands', type: 'Region', first: 1, editorial: true,
+      editorialNote: 'This atlas groups the lands across the eastern sea under one heading.',
+      blurb: 'Lands across the sea to the east. The opening map points toward Wendlyn.',
+      more: [[4, 'The kingdom of Wendlyn and Maeve’s realm of Doranelle are separate realms that share a border.']],
+      note: GROUPING, src: 'T7, H2, K1', sites: WENDLYN },
     { id: 'south', name: 'The southern continent', group: 'lands', type: 'Continent', first: 3, editorial: true,
       editorialNote: 'This atlas supplies the display label for the southern continent.',
       blurb: 'Continent across the sea to the south, ruled from Antica.', src: 'A2, D1', sites: SOUTH },
@@ -446,7 +457,7 @@
       'Celaena traces Banjali, Rifthold, Meah, Orynth, the Sorian Coast and the North Sea on a map; no one travels this route.'),
     E('pelor-test', 1, 'Ch. 31', 'An identification Test', ['rifthold-castle'], 'Pelor’s knowledge helps Celaena through a Test.'),
     E('eyllwe-news', 1, 'Ch. 33', 'News from Eyllwe', ['stone-suite'],
-      'In Celaena’s rooms, Nehemia receives news that Eyllwe rebels have been killed; the attack happened far away.'),
+      'Nehemia comes to Celaena’s rooms already holding her father’s letter and tells her that captured Eyllwe rebels were killed in transport, far from the castle.'),
     E('eye-identified', 1, 'Ch. 35', 'The Eye of Elena', ['rifthold-castle', 'stone-suite'],
       'Dorian names the amulet the Eye of Elena. Later Celaena finds chalk markings under her bed.'),
     E('yulemas-ball', 1, 'Chs. 36–40', 'Yulemas', ['rifthold-castle'], 'Dorian gives Celaena a puppy, Fleetfoot, and she attends the Yulemas ball.'),
@@ -806,7 +817,12 @@
     J('return-to-rifthold', 5, 'Home to Rifthold', ['Aelin'], ['wendlyn-farewell-port', 'rifthold', 'the-vaults'],
       'By sea to Adarlan; the opening scene finds her in the Vaults.', 'HoF 68; QoS 2'),
     J('aedion-rescue', 5, "Aedion's rescue", ['Aelin', 'Aedion'], ['rifthold-dungeon', 'rifthold-castle', 'rifthold', 'rifthold-flat'],
-      'Dungeon to ballroom and gardens, by carriage and on foot to the apartment.', 'Chs. 15–19'),
+      'Separate approaches to the ballroom, then a shared escape.', 'Chs. 15–19', [
+        'Aedion only: brought up under guard to the ballroom platform.',
+        'Aelin comes in through the servants’ hall with the performers; from here they leave together through the gardens.',
+        'By carriage, with Lysandra’s help.',
+        'On foot to the apartment.',
+      ]),
     J('oakwald-rescue', 5, 'The Oakwald rescue', ['Aelin'], ['rifthold', 'oakwald', 'temis-temple', 'faliq-farm'],
       'To the forest meeting place, across the ravine shrine, to the Faliq farm.', 'Chs. 55–61'),
     J('elide-north', 5, 'Elide leaves Morath', ['Elide'], ['morath', 'oakwald'], 'With the witches, then on alone from Oakwald.', 'Chs. 82, 85'),
@@ -832,11 +848,12 @@
       'From Doranelle to the camp named as the new destination.', 'Chs. 21–31'),
     J('rescue-to-anielle', 8, 'From Wendlyn to Anielle', ['Aelin and companions'],
       ['doranelle-east-camp', 'wendlyn-cave-route', 'wendlyn-west-cove', 'anielle'],
-      'Through the caves to the coast, by ship to the northern continent, and to the siege instead of Terrasen.', 'Chs. 31–50'),
+      'Through the caves to the cove, on foot north for hours to an unnamed port, by ship to the northern continent, and to the siege instead of Terrasen.', 'Chs. 31–50'),
     J('last-march', 8, 'The last march to Orynth', ['Aelin', 'the allied army'],
       ['anielle', 'endovier', 'oakwald', 'perranth-mountains', 'theralis-plain', 'orynth'],
-      'After Anielle and the Endovier detour, the Little Folk and the Lord of the North guide the army by forest paths and through the mountains, not through Perranth city.',
-      'Chs. 64–106'),
+      'After Anielle the army camps about three miles from the Endovier mines while Aelin and Dorian go on into the abandoned camp. The Little Folk and the Lord of the North then guide the army by forest paths and through the mountains, not through Perranth city.',
+      'Chs. 64–106',
+      ['', 'Aelin and Dorian only; the army camps about three miles from the mines.', '', '', '', '']),
   ];
 
   /* ---------- codex ---------- */
@@ -868,12 +885,15 @@
       C('erawan', 1, 'Erawan', 'Named in a legend that says Gavin’s sword killed him.', [
         [5, 'Gavin’s account tells of an ancient burial; the old king identifies Erawan as the present possessor.'],
       ], { note: 'The early mention is legend.' }),
-      C('mort', 1, 'Mort', 'A bronze skull set on the tomb door.', [[2, 'He speaks, gives his name and tells of older magic.']]),
+      C('mort', 2, 'Mort', 'The bronze skull on the tomb door. He speaks, gives his name and tells of older magic.'),
       C('arobynn-hamel', 1, 'Arobynn Hamel', 'Celaena’s former master.', [
         [3, 'The prequels show what his agreements with Rolfe, Leighfer and Farran meant for her.'],
         [5, 'Lysandra kills him.'],
       ]),
-      C('sam-cortland', 1, 'Sam Cortland', 'Remembered by Celaena.', [[3, 'The prequels show their alliance, relationship and his death.']]),
+      C('sam-cortland', 1, 'Sam', 'Remembered by Celaena.', [
+        [2, 'His full name, Sam Cortland, is given.'],
+        [3, 'The prequels show their alliance, relationship and his death.'],
+      ]),
       C('archer-finn', 2, 'Archer Finn', 'Rifthold courtesan named by the king as a target.'),
       C('lysandra', 2, 'Lysandra', 'A former rival Celaena remembers at Davis’s masquerade.', [
         [3, 'The prequel shows their earlier rivalry.'],
@@ -884,7 +904,7 @@
         [5, 'Gavriel is his father.'],
       ]),
       C('maeve', 2, 'Maeve', 'A Fae queen credited, in Yellowlegs’s story, with banishing the Valg.', [
-        [4, 'Ruler in Wendlyn, with her seat at Doranelle.'],
+        [4, 'Ruler of Doranelle, which borders the kingdom of Wendlyn.'],
         [7, 'The kharankui say she is a Valg queen who came among the Fae.'],
       ]),
       C('rolfe', 3, 'Rolfe', 'Pirate lord of Skull’s Bay.', [[6, 'Lends a ship for the voyage to Eyllwe.']]),

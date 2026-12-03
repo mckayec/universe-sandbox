@@ -26,7 +26,7 @@ for (const w of pack.worlds) {
 const codex = pack.codex.flatMap((t: any) => t.list);
 
 test('throne-of-glass: counts match the reviewed inventory', () => {
-  assert.equal(gates.size, 124);
+  assert.equal(gates.size, 125);
   assert.equal(pack.events.length, 228);
   assert.equal(pack.journeys.length, 36);
   assert.equal(codex.length, 42);
@@ -70,4 +70,33 @@ test('throne-of-glass: reading order puts the prequel collection third', () => {
   assert.equal(pack.books[3].title, "The Assassin's Blade");
   assert.equal(pack.books[3].chron, 1);
   assert.deepEqual(pack.spoilers, { mode: 'cumulative', start: 'choose', all: false });
+});
+
+test('throne-of-glass: build-audit fixes B01–B08 hold', () => {
+  const w = pack.worlds.find((x: any) => x.id === 'wendlyn');
+  const site = (id: string) => w.sites.find((s: any) => s.id === id);
+  // B01: the eastern heading is not the kingdom; Doranelle and the camp are not inside Wendlyn or the city.
+  assert.notEqual(w.name, 'Wendlyn');
+  assert.equal(site('wendlyn-kingdom').first, 1);
+  assert.equal(site('doranelle').parent, undefined);
+  assert.equal(site('doranelle-east-camp').parent, undefined);
+  assert.equal(site('varese').parent, 'wendlyn-kingdom');
+  const cx = (id: string) => codex.find((c: any) => c.id === id);
+  assert.match(cx('maeve').more.find((m: any) => m[0] === 4)[1], /Ruler of Doranelle/);
+  // B02: the Meah assignment waits for book 2.
+  const meah = pack.worlds[0].sites.find((s: any) => s.id === 'meah');
+  assert.doesNotMatch(meah.desc, /Carlin/);
+  // B03, B04: names held back at gate 1.
+  assert.equal(cx('mort').first, 2);
+  assert.equal(cx('sam-cortland').name, 'Sam');
+  for (const it of items) if (it.first < 2) assert.doesNotMatch(it.text, /Mort\b|Cortland/, it.id);
+  for (const c of codex) if (c.first < 2) assert.doesNotMatch(`${c.name} ${c.desc}`, /Mort\b|Cortland|Carlin/, c.id);
+  // B05, B07: the stops that only some travellers make are labelled.
+  const jr = (id: string) => pack.journeys.find((j: any) => j.id === id);
+  assert.match(jr('aedion-rescue').legs[0], /^Aedion only/);
+  const march = jr('last-march');
+  assert.match(march.legs[march.path.indexOf('erilea/endovier')], /Aelin and Dorian only/);
+  // B06, B08
+  assert.doesNotMatch(pack.events.find((e: any) => e.id === 'eyllwe-news').text, /receives/);
+  assert.match(jr('rescue-to-anielle').text, /on foot north/);
 });
