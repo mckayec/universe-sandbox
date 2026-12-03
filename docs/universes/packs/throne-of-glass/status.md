@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Verify Kingdom of Ash 99 against the counterpart texts. Separate direct observations, author identifications, and held cross-world labels.
-updated: 2026-12-03T13:37Z
+next-action: Reconcile journey waypoint IDs and mobile scene anchors, then audit first appearances, eras and missing major sites.
+updated: 2026-12-03T13:43Z
 idle-runs: 0
-note: 8/8 core works have a first pass. The last novel covers both frames, 121/121 chapters and its epilogue. 212/212 events mapped across 101 places. 270/270 reciprocal links resolve. Cross-world work remains open.
+note: 8/8 core works have a first pass. Both chapter 99 sightings were checked against counterpart texts. The river-city identification is held. 212/212 events mapped across 101 places. 270/270 reciprocal links resolve.
 
 # Throne of Glass and related Maas works
 
@@ -33,3 +33,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T13:33Z: Recorded Tower of Dawn chapters 29–68 and Fireheart. Research efb07c3a4be129511e9aa9107aa2bea49e2bbb6e and sources 73e9099f005fd22d4d73ba24e1bfc0455ff024a4. Begin Kingdom of Ash with the separated parties, the captivity setting, and the opening of the northern campaign.
 - 2026-12-03T13:35Z: Recorded Kingdom of Ash opening through chapter 67. Research 35823fa44c4867cacdbfe4453537cb918aa9af88 and sources 1fa3c700974f89e4d2b0d022f2ad674f837ad5a6. Continue Kingdom of Ash at chapter 68. Check Morath, the Orynth siege, Endovier and the final chapter and epilogue.
 - 2026-12-03T13:37Z: Recorded Kingdom of Ash chapters 68–121 and A Better World. Research 78721e55ba353d4f6ccc0329e62cbdda056d8efa and sources 3057044384cd6196ebec0da54e80a0f7e5989a5b. Verify Kingdom of Ash 99 against the counterpart texts. Separate direct observations, author identifications, and held cross-world labels.
+- 2026-12-03T13:43Z: Recorded Throne of Glass cross-series passage comparisons. Research 0e3b0ebd60b29e06a5c67aa3845b4d396b41b017 and sources 858440573aa92367c91fa1d83fdc2013626c4c56. Reconcile journey waypoint IDs and mobile scene anchors, then audit first appearances, eras and missing major sites.
