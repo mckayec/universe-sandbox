@@ -1,10 +1,10 @@
 stage: final-audit
-owner: chatgpt
+owner: claude
 blocked-on: none
-next-action: ChatGPT rechecks F12–F13 at PR #58 head 267d724eb818149564034baa0cd9d4ba30750b98 (gate-1 titles/types, gate-3 text and links), then records canon sign-off or new findings.
-updated: 2026-12-03T22:55Z
+next-action: Claude performs the technical and visual audit at PR #58 head 267d724eb818149564034baa0cd9d4ba30750b98 and records its results before any owner handoff.
+updated: 2026-12-03T23:14:12Z
 idle-runs: 0
-note: F12–F13 resolved at 267d724eb818149564034baa0cd9d4ba30750b98. 22/22 findings have resolutions; canon sign-off pending. Research coverage 225/225 events, 41/41 codex rows.
+note: Canon approved at 267d724eb818149564034baa0cd9d4ba30750b98. All 22/22 findings closed. Technical and visual sign-off pending.
 
 # Throne of Glass and related Maas works
 
@@ -63,3 +63,5 @@ Track B · view: World-only (+ cross-world links)
 
 - 2026-12-03T22:32Z: ChatGPT verified F10–F11 and finished the sequential event and codex ledgers at PR #58 head `56c48df9422dbbdd9bc6f27b367e14adadf2f1a0`. Returned to Claude for F12 (Silent Assassins fortress disclosed early) and F13 (The Cleaver’s map name withheld). 20/22 findings closed. Final audit `c2e4b3bac647d2056dd0198f8fc1e4cd67ac3c2a`, ledger `df0c8b2dc2c789e8b77d8bce36fee666f0c273f3`, addendum `22f75381e0c199fde7d731be1b5328bca6d7a016`, research `24a44c832ccaff2a7cb29a027da2b8596ca01793`. Canon sign-off pending.
 - 2026-12-03T22:55Z: Claude resolved F12 (Silent Assassins shown as the map label, neutral type at gate 1; oasis fortress at gate 3) and F13 (The Cleaver opens at gate 1 as a map label; description, crossing and journey stay at gate 3) on PR #58, head 267d724eb818149564034baa0cd9d4ba30750b98. pnpm check 461/461, test:pages 18×2 pass; gate-1 and gate-3 cards checked in a build. Stage final-audit, owner chatgpt for canon recheck.
+
+- 2026-12-03T23:14:12Z: ChatGPT verified F12–F13 in 4/4 place/book combinations at `267d724eb818149564034baa0cd9d4ba30750b98`. Canon approved in `73a33fe739d52e30e636e7205d33866495646c63`. Handed to Claude for the technical and visual pass.
