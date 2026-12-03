@@ -7,7 +7,7 @@
 | The Two Towers | Selected scenes in 21/21 chapters. The western and eastern routes have independent chapter gates. Three Appendix B dates checked. [T1–T21, A1] (C) |
 | The Return of the King | Selected scenes in 19/19 chapters. The siege and rescue have distinct tracks, with a limited date crosswalk from Appendices B and D. All six appendices indexed separately below. [R1–R19, A1–A3] (C) |
 | The Silmarillion | Selected material in 5/5 principal sections, including 24/24 Quenta chapters. The realm survey, changed coastlines and reported survivals have separate disclosure gates. [S4, AL, VQ, Q1–Q24, AK, RP] (C) |
-| Remaining research | Two First Age route groups in §7 lack a complete ordered set of cited stops. Reader gates and parentage still require reconciliation before handoff. |
+| Remaining research | Six Q19/Q21 route segments now distinguish travellers and reported destinations. Earlier reader gates and remaining parent fields still require reconciliation. |
 | Exclusions | Screen adaptations, later editorial reconstructions, screen locations and copied map artwork. |
 
 ## 1. Meta
@@ -229,6 +229,16 @@ A broad area is an intentional anchor when a passage gives a district or records
 | sirion | Sirion · river separating broad western and eastern divisions of Beleriand | 5 · Q14 gives its falls and underground passage and places Doriath and the Narog country in relation to it. Q23–24 give the later refuge at its mouths. [Q14, Q23, Q24, G5] (C) |
 | valinor | Valinor · realm of the Valar in Aman | 2 · Bilbo’s song in II.1 names Valinor. Use 5/Q1 for the development of the realm and the light of the Trees. In Q24 Eärendil crosses from the shore to the Valar. Show this as a different geographic frame from the countries around the Anduin. [F13, Q1, Q24, AK] (C) |
 
+### Places on the First Age journeys
+
+| ID | Name and first supported display | Later disclosures |
+|---|---|---|
+| dorthonion | Dorthonion · wooded highlands. Treebeard recalls the pines in 3/III.4. [T4, J1] (C) | 5/Q18–19 supplies the war in the north and Beren’s departure. The remembered landscape in Treebeard’s song does not reveal the escape route. [Q18, Q19, J1] (C) |
+| neldoreth | Neldoreth · beech wood remembered by Treebeard at 3/III.4. [T4, J1] (C) | 5/Q14 locates it in northern Doriath. At Q19 Beren finds Lúthien dancing here. Keep the earlier story at 2/I.11 available without assigning the named wood to that scene prematurely. [F11, Q14, Q19, J1] (C) |
+| brethil | Brethil · forest in western Beleriand, between Sirion and Teiglin in the 5/Q14 survey. [Q14, J2] (C) | Haleth’s people settle here at Q17. The forest is on Beren and Lúthien’s way at Q19. Túrin lives with its woodmen at Q21. [Q17, Q19, Q21, J1, J2] (C) |
+| dor-lomin | Dor-lómin · district of Hithlum in volume 5. Q14 describes its position relative to the mountains. [Q14, J2] (C) | At Q21 Morwen remains when her son leaves. His return to an empty home happens after Nargothrond falls. [Q21, J2] (C) |
+| amon-rudh | Amon Rûdh · hill between the river valleys of Sirion and Narog. At 5/Q21 Mîm leads Túrin’s band to his home inside it. [Q21, J2] (C) | Beleg joins them. The later assault ends Túrin’s stay. Keep this distinct from the camp where Beleg subsequently finds the captive. [Q21, J2] (C) |
+
 ### Selected parent relationships
 
 These groups describe physical location. Political ownership, an army’s destination and the site of a later burial are different facts. Where a child appears before the source names its parent, show the child alone until the parent’s gate. Broad regions are conventional groupings. A river passing through several countries has no single country as its parent.
@@ -255,8 +265,8 @@ These groups describe physical location. Political ownership, an army’s destin
 | `minas-tirith` | healing-houses | The wounded are treated within the city. [R8] (C) |
 | `ithilien` | henneth-annun, crossroads, cormallen | The refuge, road junction and field of celebration remain distinct. [T16, T18, R14] (C) |
 | `mordor` | mount-doom, barad-dur, cirith-tower | The mountain is the destination. The Dark Tower is seen from afar. Sam enters another tower to rescue Frodo. [F14, F22, R11, R13] (C) |
-| `beleriand` | doriath, nargothrond, gondolin, sirion-havens, nan-elmoth, ossiriand, sirion | First Age frame. Use Q14’s river geography for a period view and Q21–Q24 for the later destruction and refuges. [Q4, Q14, Q17, Q21–Q24] (C) |
-| `doriath` | menegroth | Thingol’s halls are within the broader realm. [Q10, Q14] (C) |
+| `beleriand` | doriath, nargothrond, gondolin, sirion-havens, nan-elmoth, ossiriand, sirion, brethil, amon-rudh | First Age frame. Use Q14’s river geography for a period view and Q21–Q24 for the later destruction and refuges. [Q4, Q14, Q17, Q21–Q24] (C) |
+| `doriath` | menegroth, neldoreth | Thingol’s halls and the northern forest lie within the realm. [Q10, Q14, J1] (C) |
 | `aman` | valinor, alqualonde | The western realm and the Telerin harbour are separate records within Aman. [Q1, Q5, Q9, Q24] (C) |
 | `numenor` | meneltarma | The mountain is on the island before the Downfall. [AK] (C) |
 
@@ -462,6 +472,12 @@ AL, VQ and Q14 are reference records. Their place fields are empty. Other rows n
 | survivors-doriath · Elwing and others | Q22 · doriath → sirion-havens | Elwing escapes with the jewel. [Q22] (C) |
 | survivors-gondolin · Tuor, Idril and others | Q23 · gondolin → sirion-havens | Survivors escape through the mountains and later reach the settlements at the mouths. [Q23] (C) |
 | embassy · Eärendil; Elwing joins at sea | Q24 · sirion-havens → aman | Elwing brings him the Silmaril at sea. Both go ashore. Eärendil goes on alone to present the plea; the three mariners stay behind. [Q24] (C) |
+| beren-outward · Beren, later joined by Finrod and companions | Q19 · dorthonion → neldoreth → menegroth → nargothrond → tol-sirion-tower | Beren flees south alone. He meets Lúthien in the wood and receives Thingol’s challenge at court. At Nargothrond Finrod chooses to go with him. Sauron captures their company as it travels north. The crossing into Doriath has no recoverable trail. [Q19, J1] (C) |
+| luthien-rescue · Lúthien, then Huan | Q19 · doriath → nargothrond → tol-sirion-tower | She leaves her father’s realm seeking Beren. Celegorm and Curufin keep her at Nargothrond. Huan helps her escape and accompanies her to the island where Beren is held. Finrod dies before she reaches Beren. [Q19, J1] (C) |
+| jewel-quest · Beren and Lúthien | Q19 · tol-sirion-tower → brethil → angband → menegroth | After leaving the island they travel in Brethil. Beren goes north alone for a time before Lúthien catches up. They enter Angband together. Carcharoth takes the hand holding the jewel. Eagles carry the pair part of the return journey. They reach Thingol’s court before the wolf-hunt. These are selected stops. [Q19, J1] (C) |
+| turin-fostering · Túrin, with escorts as a child | Q21 · dor-lomin → doriath → amon-rudh | Morwen sends her son to safety. Thingol fosters him. After Saeros’s death Túrin flees and joins outlaws. Mîm leads the band to his dwelling. Beleg returns to court to report during the separation. That journey belongs to Beleg. [Q21, J2] (C) |
+| turin-exile · Túrin, later guided by Gwindor | Q21 · amon-rudh → nargothrond | Orcs take Túrin captive from the hill. Beleg and Gwindor find him. After Beleg’s death Gwindor guides Túrin by Ivrin to Nargothrond. The endpoints span captivity, rescue and a change of companion. [Q21, J2] (C) |
+| turin-return · Túrin | Q21 · nargothrond → dor-lomin → brethil | Deceived by Glaurung, he goes north seeking his family. They have already gone to Doriath. Túrin turns south in search of Finduilas, learns her fate from the woodmen and stays in Brethil. Doriath is a reported destination for his mother and sister, not a stop on his return. [Q21, J2] (C) |
 | faithful-north · Elendil | AK–RP · numenor → lindon | AK gives the flight east. RP distinguishes Elendil’s northern landfall from his sons’ approach up the Anduin. [AK, RP] (C) |
 | faithful-south · Isildur and Anárion | AK–RP · numenor → anduin → gondor | The two brothers’ ships reach Middle-earth separately from their father’s party. They go up the Anduin. The first chief city of their southern realm is Osgiliath. The text establishes the river approach but gives no continuous coastal track from the island. [F14, AK, RP] (C) |
 
@@ -539,12 +555,12 @@ Use the first field as a volume gate. Each later locator releases only the addit
 
 ## 7. Open questions and continuation
 
-1. Next unit: add the missing journey for Beren and Lúthien and Túrin’s moves between Doriath, Nargothrond and Brethil. Add the minimum cited places for those journeys, separating the wanderers’ movements from what is reported back at court. Then reconcile first-volume and parent fields and decide whether the scoped pack is ready for Claude.
+1. Reconcile first-volume/name gates for remaining location records, starting with the First Age and geography recalled in songs or appendices. Reconcile remaining parent fields and record intentionally unparented landscapes before handoff.
 2. Keep LOTR appendices separate from the narrative and from the published *Silmarillion*. Audit names against reader progress, particularly object identities and place names that enter earlier through a map, account or song. The first-edition Hobbit chapter 5 is a separate textual witness. A modern transcription of the 1937 wording presents the ring as an intended prize. When Gollum cannot give it to him, Bilbo asks for help finding the exit. The revised chapter has the dangerous pursuit. The 1937 printed page itself remains unverified. Exclude that variant from the default route. [S9, V1] (C)
 3. Keep exact dates, route lengths, map geometry and evolving place names out until a primary locator establishes each. Rights attribution and the suitability of the eventual public presentation remain open. See the Estate’s stated policy in S7. Nothing here establishes publication clearance.
 4. **Checkpoint only.** The Hobbit inventory comprises 18 places, 20 events, three journeys (11 segments) and eight codex entries. The Fellowship volume adds 14 place records (including Moria’s volume 1 mention), 22 events, six route segments, four new codex entries and one update to the existing ring record. Selected chapter evidence exists for 19/19 Hobbit chapters and 22/22 Fellowship chapters, plus the Prologue. Volume 3 adds 12 setting records, 21 chapter events, seven route segments and three codex entries. Selected scenes now cover 21/21 Two Towers chapters. Volume 4 adds nine location records, 19 chapter events, eight journey segments, two codex entries and two updates. Selected scenes cover 19/19 Return of the King chapters. The initial volume 5 inventory added 19 place records, eight route segments, five new codex entries and one update. Its chapter/section table covers 28/28 reading keys, including two opening accounts, the 24 Quenta chapters and two closing retrospectives. This counts selected material, not exhaustive coverage within chapters. The appendix inventory covers 6/6 appendices at the selected scope. Additional records above anchor route stops and events.
 
-5. Cross-reference check of this checkpoint: 104 distinct place IDs. All 129/129 place references across 107 mapped narrative rows and all 118/118 listed stops across 41 journey rows resolve to §3. The three reference-only rows in volume 5 carry no map point. The selected hierarchy contains 62 parent–child relationships under 24 parents. All resolve, with no cycle or duplicated child. The 36 distinct codex entries include 14 new character, group and object records in the latest unit. Source tags, including ranges, resolve against 133 distinct source-register entries. A chapter locator and its cross-check can share an entry. These checks establish link integrity. Earliest chapter and source accuracy require separate review.
+5. Cross-reference check of this checkpoint: 109 distinct place IDs. All 129/129 place references across 107 mapped narrative rows and all 138/138 listed stops across 47 journey rows resolve to §3. The three reference-only rows in volume 5 carry no map point. The selected hierarchy contains 65 parent–child relationships under 24 parents. All resolve, with no cycle or duplicated child. The 36 distinct codex entries include 14 new character, group and object records in the latest unit. Source tags, including ranges, resolve against 135 distinct source-register entries. A chapter locator and its cross-check can share an entry. These checks establish link integrity. Earliest chapter and source accuracy require separate review.
 
 ## 8. Track A additions
 
