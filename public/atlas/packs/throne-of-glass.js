@@ -334,7 +334,8 @@
     S('wendlyn-farewell-port', 4, 'Wendlyn farewell port', 'Harbour', null,
       'The nearest port to the outpost route. Its name, and whether it is the landing port, are unknown.', { src: 'H6' }),
     S('wendlyn-cave-route', 8, 'Cave waterways', 'Underground waterways', null, 'Caves through which the Little Folk guide an escaped party toward the sea.', { src: 'K2' }),
-    S('wendlyn-west-cove', 8, 'Western cove', 'Cove', 'wendlyn-kingdom', 'Sandy cove on Wendlyn’s western shore where the caves open.', { src: 'K6' }),
+    S('wendlyn-west-cove', 8, 'Western cove', 'Cove', null,
+      'Sandy cove on the western shore where the caves open. From here the party walks north into Wendlyn’s lands toward an unnamed port.', { src: 'K6' }),
   ];
 
   const SOUTH = [
@@ -439,7 +440,7 @@
     E('sven-falls', 1, 'Ch. 16', 'A run for the door', ['training-hall'], 'A competitor runs for a door during training and the guards shoot him.'),
     E('princess-trains', 1, 'Chs. 17–18', 'The princess trains', ['training-hall'], 'Nehemia practises with Dorian before Chaol steps in.'),
     E('case-remains-open', 1, 'Ch. 19', 'No killer named', ['rifthold-castle'],
-      'Dorian asks about the deaths; Chaol can describe the evidence but cannot name the killer.'),
+      'Dorian asks who killed the Eye Eater; Chaol can describe the evidence but still cannot name the killer.'),
     E('pianoforte', 1, 'Ch. 20', 'The pianoforte', ['stone-suite'], 'Music brings Sam to Celaena’s mind before Dorian visits.'),
     E('wall-test', 1, 'Chs. 21–22', 'The wall Test', ['rifthold-castle'],
       'Celaena gives up her lead on the castle wall to save Nox. Cain wins.'),
@@ -690,7 +691,7 @@
     E('maeve-at-shore', 6, 'Chs. 66–74', 'Maeve takes Aelin', ['eyllwe-coast'],
       'Ships change sides offshore and Maeve takes Aelin on the shore. Manon gives Dorian the two keys.'),
     E('marriage-recalled', 6, 'Chs. 74–75', 'Husband and wife', ['eyllwe-coast'],
-      'On the shore Rowan calls Aelin his wife. He recalls a dawn ceremony two days before, with Aedion and Lysandra as witnesses.',
+      'On the shore Rowan calls Aelin his wife. He recalls a ceremony before dawn, nearly two days earlier, with Aedion and Lysandra as witnesses.',
       { note: 'Where the ceremony took place is not identified.' }),
     E('parties-divide', 6, 'Ch. 75', 'The parties divide', ['eyllwe-coast'],
       'Aedion and Lysandra turn for Terrasen, Dorian joins the witches, and Rowan sets out with Gavriel, Lorcan and Elide to find Aelin.'),

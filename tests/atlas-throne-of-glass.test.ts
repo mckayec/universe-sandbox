@@ -50,6 +50,9 @@ test('throne-of-glass: addendum gates are applied', () => {
   assert.deepEqual(['maeve', 'crochans', 'elide-lochan', 'erawan', 'brannon-galathynius'].map(cx), [2, 2, 4, 1, 1]);
   const ev = (id: string) => pack.events.find((e: any) => e.id === id);
   assert.equal(ev('marriage-recalled').book, 6);
+  // F02/F03 wording.
+  assert.match(JSON.stringify(ev('case-remains-open')), /Eye Eater/);
+  assert.match(JSON.stringify(ev('marriage-recalled')), /before dawn, nearly two days earlier/);
   assert.equal(ev('wolf-riders-arrive').book, 8);
   assert.ok(ev('lanis-retreat').places.includes('erilea/lanis-river'));
   assert.ok(ev('florine-tunnel-sortie').places.includes('erilea/florine-river'));
@@ -81,6 +84,9 @@ test('throne-of-glass: build-audit fixes B01–B08 hold', () => {
   assert.equal(site('doranelle').parent, undefined);
   assert.equal(site('doranelle-east-camp').parent, undefined);
   assert.equal(site('varese').parent, 'wendlyn-kingdom');
+  // F01: the western cove is not nested in the kingdom; the party walks into Wendlyn's lands afterward.
+  assert.equal(site('wendlyn-west-cove').parent, undefined);
+  assert.match(site('wendlyn-west-cove').desc, /walks north/);
   const cx = (id: string) => codex.find((c: any) => c.id === id);
   assert.match(cx('maeve').more.find((m: any) => m[0] === 4)[1], /Ruler of Doranelle/);
   // B02: the Meah assignment waits for book 2.
