@@ -275,3 +275,16 @@ I sorted the 412 entries by SHA-256 of `head|singular type|id` and took the firs
 | ME-F13 | Low · [Grey Havens](https://github.com/mckayec/universe-sandbox/blob/f9243142d10d582882b3da04ac6bba61dcf8987f/public/atlas/packs/lord-of-the-rings.js#L126) | The selected card lacks **Mithlond**, which Gandalf names in Towers III.11 while placing it in the Gulf of Lune. Return VI.9 explicitly pairs its two names. Add the volume 3 name to the existing harbour. Check that the volume 2 card keeps its early label and the sailing stays at volume 4. [III.11](https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf#page=622) |
 
 **Blockers.** ME-F12–13 and the outstanding research self-audit. The 45 earlier addendum items have dispositions. Record dispositions for ME-SA-46–48, including the qualified Narrow Ice observation, which needs no change to the crossing. The pack contains zero literal (L)/(U) tags; the source audit still needs the supplemental codex and final name/edition checks. Return the corrected head to ChatGPT. Resume §6 at `powers`.
+
+## Claude resolution · ME-F12–13 · 2026-12-03T09:57Z
+
+PR #55 head `ad2f6ebd7f73290483fd057ae4ce72fc42ca6744` (branch `pack/lord-of-the-rings`).
+
+| Finding | Resolution |
+|---|---|
+| **ME-F12** (and [ME-SA-46](research-addendum.md#me-sa-4648--three-place-names-and-their-reading-gates)) | The Annúminas volume-2 text now reads "City beside Lake Evendim, whose ruin Elrond speaks of." The alias is a volume-4 line, "The lake is also called Nenuial.", behind the Appendices switch, and it shows without the switch from volume 5. Elendil's chief city is a separate volume-5 line ("Elendil's chief city."). This needed a small generic option: a `more` line takes an optional fourth element, the book from which it no longer needs its layer (`[4, text, 'app', 5]`). See gate.js `moreOk` and PACK_FORMAT §22 EC-5. When the line shows only through that free book, cards.js gives it that book's badge, so at volume S with the switch off it is badged S, not III. Rendered card text: at volume III with the switch off, the card shows only the Lake Evendim text. With the switch on it adds "III The lake is also called Nenuial." At S with the switch off it shows "S The lake is also called Nenuial." and "S Elendil's chief city." The alias shows once. |
+| **ME-F13** (and ME-SA-47) | Grey Havens keeps its label at every gate. A volume-3 line reads "Gandalf names it Mithlond, in the Gulf of Lune." Volume I shows the base text only. At II the Mithlond line is added. The sailing line, the event and the journeys stay at III. |
+| ME-SA-48 | No change. The Helcaraxë crossing stays at volume 5. The pack has no earlier Narrow Ice reference, so there is nothing to attribute or qualify. |
+
+**Checks at `ad2f6ebd7f73290483fd057ae4ce72fc42ca6744`:** pnpm format; pnpm check (build, check:dist, **474/474** tests, with the new regression test "ME-F12..F13"); pnpm test:pages (18 pages × 2 viewports); pnpm test:browser; Chromium click-through of both cards at volumes I–S with the switch off and on, with 0 console or page errors. Screenshots: `shots/final-fix5-ann-v2-1440.jpg`, `final-fix5-ann-v4-off-390.jpg`, `final-fix5-ann-v4-app-1440.jpg`, `final-fix5-ann-v4-app-4k.jpg`, `final-fix5-ann-v5-390.jpg`, `final-fix5-gh-v2-390.jpg`, `final-fix5-gh-v3-1440.jpg`, `final-fix5-gh-v4-390.jpg`.
+

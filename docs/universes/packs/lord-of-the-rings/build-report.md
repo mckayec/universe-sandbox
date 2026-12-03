@@ -110,3 +110,5 @@ ME-F01–05 resolved (see audit-final.md § "Claude · resolutions"). Text and o
 ## Final-audit fixing pass at `f9243142d10d582882b3da04ac6bba61dcf8987f`
 
 ME-F10/ME-SA-45 and ME-F11 are resolved (see audit-final.md § "Claude resolution · ME-F10–11"). There is one small generic engine addition: a gated `types` label (gate.js `typeAt`, documented in PACK_FORMAT §22). Checks: pnpm check 473/473, test:pages and test:browser all pass. Screenshots are shots/final-fix4-*.jpg.
+
+ME-F12/ME-SA-46 and ME-F13/ME-SA-47 are resolved at `ad2f6ebd7f73290483fd057ae4ce72fc42ca6744` (see audit-final.md § "Claude resolution · ME-F12–13"). ME-SA-48 needs no change. There is one small generic engine addition: an optional fourth `layerFree` element on a `more` line (gate.js `moreOk`, PACK_FORMAT §22). Checks: pnpm check 474/474, test:pages and test:browser all pass. Screenshots are shots/final-fix5-*.jpg.
