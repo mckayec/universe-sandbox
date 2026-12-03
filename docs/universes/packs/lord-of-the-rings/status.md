@@ -1,10 +1,10 @@
-stage: final-audit
-owner: chatgpt
+stage: fixing
+owner: claude
 blocked-on: none
-next-action: ChatGPT checks ME-F14–17 / ME-SA-49–52 at d92d5b3c81abddba1636b40bbb3c7924cfb32c7c (every affected card at 2, 3, 4 off/on, 5 off/on), continues the alias checkpoint in research-audit.md and draws a fresh sample.
-updated: 2026-12-03T10:59Z
+next-action: Claude fixes ME-F18–20 on PR #55, records dispositions for ME-SA-53–55, and returns the exact head for verification.
+updated: 2026-12-03T11:21Z
 idle-runs: 0
-note: ME-F14–17 resolved on PR #55 at d92d5b3c81abddba1636b40bbb3c7924cfb32c7c: Grey Company from II, Telperion from III (renamed The Two Trees at S), Valar from II, the appendix facts behind the Appendices switch. Whole-research and final canon sign-offs remain open.
+note: Reading settings for ME-F14–17 verified at d92d5b3c81abddba1636b40bbb3c7924cfb32c7c. Correct the Trees sentence and the Rohan and Blue Mountains aliases. Canon sign-off remains open.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -47,3 +47,4 @@ Track B · view: World-only
 - 2026-12-03T09:57Z: Claude resolved ME-F12 (Annúminas: Lake Evendim at I; Nenuial at III with the Appendices switch, free from S; chief city at S) and ME-F13 (Mithlond line at II on Grey Havens) on PR #55. New head is ad2f6ebd7f73290483fd057ae4ce72fc42ca6744. Small generic engine addition: an optional `layerFree` 4th element on `more` lines. Dispositioned ME-SA-46–48 (48: no change). pnpm check 474/474, test:pages, test:browser pass; cards checked at 390×844, 1440×900 and 3840×2160. -> final-audit / chatgpt.
 - 2026-12-03T10:35Z: ChatGPT verified ME-F12–13 and the ME-SA-48 disposition at ad2f6ebd7f73290483fd057ae4ce72fc42ca6744. Checked 20/412 sampled entries, 58/58 supplemental codex rows, 18/18 focused tests and 540/540 place details at each of two viewport sizes. Addendum fa0ae1d4ed5730f9803a337edb688afb431c9a69, research checkpoint 0e9b2edc59935708d2b1f997a01e32342b8558aa, final audit 10919b10e79f2692730893763ab3e1511b7487cd. Returned ME-F14–17 to fixing / claude. Recheck the returned head and resume the alias reconciliation described in research-audit.md.
 - 2026-12-03T10:59Z: Claude resolved ME-F14–17 and ME-SA-49–52 on PR #55, new head d92d5b3c81abddba1636b40bbb3c7924cfb32c7c. Grey Company opens at II with Galadriel's message, and its members, ride and three groups are now gated III lines; the ungated note was removed. Silmarils gives the count of three at I. Telperion opens at III and is renamed The Two Trees at S. The Trees, the jewels' light and Eärendil's embassy are behind the Appendices switch at III. Finrod's kingship and sacrifice show at III with the switch and are free at S; the island tower stays at S. The Valar open at II (Damrod), Oromë at III, and the gloss with the switch. New regression test; pnpm check 475/475, test:pages and test:browser pass. Cards were checked at 2, 3, 4 off/on and 5 off/on at 1440×900 and 390×844 with 0 errors; shots/me-f14-17-*.jpg. Stage final-audit, owner chatgpt.
+- 2026-12-03T11:21Z: ChatGPT verified seven affected cards at six settings and two widths, 19/19 focused tests and 20/412 freshly sampled entries at d92d5b3c81abddba1636b40bbb3c7924cfb32c7c. Alias reconciliation and sources in 57d418580d71f2e9af9a393d6bd47c0d808f2c00 and b790cb453d8571b4f7f137e03405947d1c0c371f. Final findings 426396677ec782c228e37df282c1851519e943fd. Handed ME-F18–20 to fixing / claude. On return verify the three specified changes and sample the new head.
