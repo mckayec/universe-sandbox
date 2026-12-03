@@ -181,3 +181,43 @@ Research `609aa97898dfb870e9cfe003df9e6d70e2196173`. The revised amulet and Clea
 | `stag-on-road` | Celaena sees the white stag from the moving wagon. | [Maas, p. 315](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=315) |
 
 **Checkpoint.** All 16/16 prequel event rows received a passage check across the five novellas. The sequential total is now 90/225. The other 135 start at gate 4, `wendlyn-landfall`. The full disclosure-by-field pass for the 41 research codex rows is outstanding. Prior targeted codex checks remain valid for their cited fields. No new correction arose in this batch.
+
+### Gate 4 · Heir of Fire
+
+Reopened the primary text for all 31 event rows. Each locator below identifies the disclosure tested. Page numbers are one-based PDF viewer pages in the linked edition. Compound rows may contain additional details outside the indicated passage. [Publisher preview for opening chapters](https://api.pageplace.de/preview/DT0400.9781526634375_A40508169/preview-9781526634375_A40508169.pdf)
+
+| Research event | Disclosure tested | Viewer page |
+|---|---|---|
+| `wendlyn-landfall` | Four-day approach to Varese | [13](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=13) |
+| `rowan-summons` | Departure with Rowan | [20–21](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=20) |
+| `aedion-at-court` | Terrasen sword in court | [29](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=29) |
+| `manon-fenharrow` | Northern Fenharrow field | [33](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=33) |
+| `sorscha-heals` | Prior treatment recalled | [46](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=46) |
+| `outpost-audience` | Training condition | [56](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=56) |
+| `clans-assemble` | Summons and opposed peaks | [63](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=63), [81](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=81) |
+| `elentiya-kitchen` | Kitchen alias | [73](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=73) |
+| `barrow-encounter` | Figure beyond barrow | [96](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=96) |
+| `first-wyvern-flight` | Thirteen airborne | [112](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=112) |
+| `aedion-ring` | Replica disclosed | [130](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=130) |
+| `training-fire` | Air withdrawn | [141](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=141) |
+| `forest-ambush` | Diversion during pursuit | [150](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=150) |
+| `abraxos-chosen` | Choice in pit | [162](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=162) |
+| `dorian-overhears` | Overheard necklace identification | [167](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=167) |
+| `three-origin-theory` | Merchant testimony and hypothesis | [188](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=188), [221](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=221) |
+| `abraxos-crossing` | Wing repair then Crossing | [278](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=278), [325](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=325) |
+| `cave-recovery` | Sword and loose ring | [248](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=248) |
+| `tower-testimony` | Tower geometry and model | [268–269](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=268), [403](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=403) |
+| `beltane-fires` | Fires and power-sharing | [303](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=303), [312](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=312) |
+| `mistward-siege` | Rowan offers power | [397–398](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=397) |
+| `mine-massacres` | Two deployments reported | [351](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=351) |
+| `rowan-reports-camps` | Endovier follow-up question | [351](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=351) |
+| `king-reports-camps` | Luncheon announcement | [353–354](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=353) |
+| `amulet-in-childhood` | Mother fastens heirloom | [386](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=386) |
+| `orynth-amulet` | Inference about third key | [408](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=408) |
+| `doranelle-oath` | Exchange and oath | [432–434](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=432) |
+| `gap-war-games` | Rescue then command | [444](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=444), [446](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=446) |
+| `court-arrests` | Collar at court | [464](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=464) |
+| `morath-summons` | Split deployment ordered | [467](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=467) |
+| `return-sailing` | Hawk turns back | [472](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=472) |
+
+**Checkpoint.** 31/31 gate-4 rows received a passage check. Sequential coverage is 121/225 events. The next of the 104 remaining rows is gate 5, `captivity-within`. The 41-row codex disclosure review remains open. For `morath-summons`, the order divides the host between Manon and Iskra. The existing card describes the order without specifying troop strength. Preserve the split if that card is expanded. [Chapter 66](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=467)
