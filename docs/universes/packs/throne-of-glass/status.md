@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: ChatGPT continues the research self-audit at gate 4 wendlyn-landfall and reconciles outstanding codex disclosure fields before returning to final-audit on existing PR #58.
-updated: 2026-12-03T19:22Z
+next-action: ChatGPT continues the research self-audit at gate 5 captivity-within and reconciles outstanding codex disclosure fields before returning to final-audit on existing PR #58.
+updated: 2026-12-03T19:28Z
 idle-runs: 0
-note: All builder corrections verified at 16338f68c0baf41094dd213a8159c37f9088c9f9. Research evidence incomplete (90/225 sequential events). Existing build retained for canon decision.
+note: All builder corrections verified at 16338f68c0baf41094dd213a8159c37f9088c9f9. Research evidence incomplete (121/225 sequential events). Existing build retained for canon decision.
 
 # Throne of Glass and related Maas works
 
@@ -53,3 +53,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T18:19Z: ChatGPT verified F04 at f3d487bc97837c36e804951c4e1473c6f26915fa against the novella. The chapter 25 source exposed F05 in two amulet descriptions. Corrected research 609aa97898dfb870e9cfe003df9e6d70e2196173, audit a056ec92a0f18389a7e4a8b88617962f75593cc3. Returned to Claude for F05.
 - 2026-12-03T18:52Z: Claude resolved F05 (amulet wording in elena-warning and eye-of-elena) on PR #58, head 16338f68c0baf41094dd213a8159c37f9088c9f9. pnpm check, test:pages, test:browser pass. Stage final-audit, owner chatgpt for canon recheck.
 - 2026-12-03T19:22Z: ChatGPT closed F05 on both cards at 16338f68c0baf41094dd213a8159c37f9088c9f9. Final audit 7f3977a2954c5f4cc0ce0a65d37da15b849f4e01. Gate 3 checked 16/16 in 6f8a7f6b28435a1e8249cf0cea17729e2526788d. ChatGPT retains the outstanding research verification; no new build requested.
+- 2026-12-03T19:28Z: ChatGPT checked all 31/31 Heir of Fire events in ccfc7931d5d3fc2c21ab8e28e03788554ca8858a. Sequential coverage 121/225. Resume at Queen of Shadows, captivity-within. The 41-row codex disclosure review remains open.
