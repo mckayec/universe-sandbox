@@ -1,6 +1,6 @@
 # Middle-earth parallel research audit
 
-Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** Passage checks cover 52/52 journey rows and the opening Hobbit tables of 21/21 events and 8/8 codex rows. The addendum contains 32 numbered findings through ME-SA-32. The map, edition and Dale corrections are in `bb71aa82f86514451a30e0b367da5b4ddec083e2`. Contextual verification continues.
+Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** Passage checks cover 52/52 journey rows and the opening Hobbit tables of 21/21 events and 8/8 codex rows. The addendum contains 35 numbered findings through ME-SA-35. The map, edition and Dale corrections are in `bb71aa82f86514451a30e0b367da5b4ddec083e2`. Contextual verification continues.
 
 ## Findings
 
@@ -188,3 +188,18 @@ Checked the identifying scene, setting, and reader-facing distinctions for **18/
 **Places.** The early Shire/Bree section distinguishes the four Farthings, Ivy Bush, Crickhollow, Old Forest, Bombadil’s house, barrow, Prancing Pony, Weathertop and Bruinen ford. Later rows distinguish Caradhras from its pass, Khazad-dûm from the later visit, and Lórien’s earlier mention in the account of Arwen from the company’s entry. Parth Galen and the far-side landing have different banks. The routed tributaries and sites inside Moria and Lórien are documented above.
 
 **Codex.** The Prologue’s archival note names the tale of Aragorn and Arwen. The letter in I.10 identifies Strider. I.1–2 distinguish inheritance from Gandalf’s identification of the Ring. II.3 names the nine, II.7 separates possible futures from observed history in the Mirror, and II.8 identifies the phial’s light. For the inherited `three-rings` record see ME-SA-29. Primary chapter text and secondary locations are linked in the [addendum](research-addendum.md).
+
+## Two Towers chapter tables
+
+Compared **21/21 event rows**, **12/12 volume 3 field-guide places** and **3/3 volume 3 codex entries** with their stated chapter scenes. The seven route rows have their own ledger above.
+
+| Event rows | Passage evidence and results |
+|---|---|
+| `last-words`, `riders`, `captive-escape` | III.1–3. The glade, shore and funeral boat are distinct. The hunters find Pippin’s brooch before the captives’ account shows him dropping it. Éomer’s account of destroying the Orcs leaves the hobbits’ fate open. |
+| `entmoot`, `white-rider`, `king-rides`, `siege-hornburg` | III.4–7. Distinguish Wellinghall from Derndingle. Gandalf’s recognition takes place in Fangorn before the visit to Meduseld. The relief at the Hornburg includes Erkenbrand and men of the Westfold. The civilians gather farther back in the caves. ME-SA-33–34. |
+| `isengard-gate`, `ents-report`, `parley`, `seeing-stone` | III.8–11. Merry and Pippin greet the visitors and later recount the attack. Merry marks his Huorn theory as a guess. Gandalf breaks Saruman’s staff. The object that falls from Orthanc is identified as a palantír in the next chapter, after Pippin looks into it at Dol Baran. |
+| `take-guide`, `marsh-lights`, `shut-gate`, `rangers` | IV.1–4. Gollum’s promise follows the descent. The faces appear to the hobbits in the marshes. The three stay outside the Morannon. The later encounter with the Rangers in Ithilien precedes the southern soldiers’ ambush and Sam’s sight of the mûmak. |
+| `faramir`, `pool`, `fallen-king`, `morgul-march` | IV.5–8. Faramir describes the boat before the evening at the refuge. Sam’s words reveal the Ring. Frodo draws Gollum toward capture at the pool. The fallen king’s crown of flowers and the Morgul host’s departure are observed at separate sites. Frodo touches the phial before the lair. |
+| `lair`, `sam-choice` | IV.9–10. Distinguish Frodo’s use of light and blade from Sam’s fight after Gollum’s attack. Sam’s conclusion about Frodo changes when he hears the Orcs. The altered equipment matters at the later Black Gate parley. ME-SA-35. |
+
+**Places and codex.** Western rows cover Fangorn, Meduseld, Hornburg and Orthanc. Eastern rows cover the Emyn Muil, Dead Marshes, Morannon, Henneth Annûn, Cross-roads, stairs, lair and gated approach to the tower. The two different gates at Cirith Ungol remain qualified in the Return journey ledger. The entries for Ents, the Orthanc stone and Shelob have different gates for introduction, interpretation and outcome. The relevant primary and secondary passages are linked in the [addendum](research-addendum.md).
