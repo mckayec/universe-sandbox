@@ -5,7 +5,7 @@
 | Reader gate | Work and publication year [M1, M2] (C) | Coverage |
 |---|---|---|
 | 1 | Throne of Glass (2012) | First pass through all 55 chapters and the opening map. Major scenes and routes inventoried. Earliest-name and reciprocal-link audit still pending. |
-| 2 | Crown of Midnight (2013) | Opening mission and selected Rifthold scenes through chapter 29 of 56 (end of Part One) |
+| 2 | Crown of Midnight (2013) | First pass through 56/56 chapters, including Calaculla, the Rifthold investigations and the Wendlyn departure. Link and completeness audit pending. |
 | 3 | The Assassin’s Blade (2014 collection) | Pending. Keep novella chronology separate from the reader’s gate. |
 | 4 | Heir of Fire (2014) | Pending |
 | 5 | Queen of Shadows (2015) | Pending |
@@ -42,19 +42,24 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 | `training-hall` · 1/11 | Palace training space | Candidates train here with weapons and instructors. `training-opens`. [T6] (C) |
 | `eyllwe` · 1, front map | Country, southern Erilea | The map locates Eyllwe. In chapter 13 its princess meets Celaena in Rifthold. The meeting belongs to the castle. [T7, T8] (C) |
 | `castle-passage` · 1/24 | Passage network, stone castle | Accessible from Celaena’s room. The water gate and the overlook into the Great Hall lie on different branches. `samhuinn-exploration`. [T10] (C) |
-| `royal-tomb` · 1/25 | Tomb beneath Rifthold castle | The effigies identify Elena and Gavin. Their tomb holds Gavin’s sword Damaris. See `elena-warning`, `ridderak-pursuit`, `tomb-knocker-speaks`, `tomb-eye`. [T11, T13, C2–C4] (C) |
+| `royal-tomb` · 1/25 | Tomb beneath Rifthold castle | The effigies identify Elena and Gavin. Their tomb holds Gavin’s sword Damaris. See `elena-warning`, `ridderak-pursuit`, `tomb-knocker-speaks`, `tomb-eye`, `sword-eye`, `missing-key`. [T11, T13, C2–C4, C6, C7] (C) |
 | `summoning-chamber` · 1/41–42 | Underground chamber, palace | Celaena encounters Cain above the tomb level. Treat the chamber and the tomb as two sites connected by stairs. `ridderak-pursuit`. [T13] (C) |
 | `duel-veranda` · 1/47, finals | Open-air palace venue | Finalists compete in a marked ring here. It is distinct from the indoor training hall and the room where the contract is signed. `champion-duel`. [T14] (C) |
-| `orynth` · 1, front map | City, Terrasen | The printed map locates Orynth in the north. Chapter 30 identifies it as the capital and Celaena’s birthplace while she is reading in Rifthold. [T7, T12] (C) |
-| `calaculla` · 1, front map | Labour camp, Eyllwe | Chapter 12 calls it Endovier’s southern counterpart. Celaena speculates about competitors having worked there. That inference supplies no route for those competitors. At 2/18 the council debates expanding the camp in `camp-debate`. [T6, T7, C3] (C) |
+| `orynth` · 1, front map | City, Terrasen | The printed map locates Orynth in the north. Chapter 30 identifies it as the capital and Celaena’s birthplace while she is reading in Rifthold. See `terrasen-chronicle` at 2/56. [T7, T12, C9] (C) |
+| `calaculla` · 1, front map | Labour camp, Eyllwe | Chapter 12 calls it Endovier’s southern counterpart. Celaena speculates about competitors having worked there. That inference supplies no route for those competitors. At 2/18 the council debates expansion in `camp-debate`. The viewpoint enters the mine at 2/33 in `calaculla-news`. [T6, T7, C3, C6] (C) |
 | `bellhaven` · 1, front map | Coastal city | Named in Lillian’s cover story at 1/10. The Nirall estate lies outside the city. `nirall-mission`. [T5, T7, C1] (C) |
 | `nirall-manor` · 2/1 | Estate outside Bellhaven | The opening scene takes place in the manor. `nirall-mission`. [C1] (C) |
 | `meah` · 1, opening map and 1/30 map reading | Coastal city in Adarlan | Sir Carlin’s estate was an earlier assignment. Celaena recalls it in Rifthold. Lord Roland is introduced as being from Meah at 2/4. `carlin-recalled`, `erilea-map-reading`. [T7, T12, C1] (C) |
 | `the-willows` · 2/7 | Tea court, Rifthold | Members dine inside. Celaena and Chaol wait outside for Archer on this visit. `willows-meeting`. [C2] (C) |
 | `davis-house` · 2/11 invitation, 2/12 visit | City residence, Rifthold | The ball and Davis’s private office occupy the same property. `davis-riddle`. [C3] (C) |
-| `lower-library` · 1/8 legend, 2/14 entered | Below `castle-library` | A concealed door and carved stairs lead to shelving, then to a locked iron door. `lower-library-descent`. [T5, C3] (C) |
+| `lower-library` · 1/8 legend, 2/14 entered | Below `castle-library` | A concealed door and carved stairs lead to shelving, then to a locked iron door. `lower-library-descent`, `catacombs-to-tower`. [T5, C3, C7] (C) |
 | `apothecary-roof` · 2/22 | Rooftop greenhouse, Rifthold | The greenhouse overlooks the Avery. Its garden setting for one evening was arranged by Celaena. `birthday-dinner`. [C4] (C) |
 | `rebel-warehouse` · 2/27 captivity, 2/28 identified | Warehouse, Rifthold | Chaol is held here. The nearby roof provides a view into the building. `warehouse-rescue`. [C5] (C) |
+| `the-vaults` · 2/35 scene | Underground establishment, Rifthold | Celaena asks the barkeep where to find Grave. She finds him elsewhere. `grave-inquiry`. [C6] (C) |
+| `mausoleum-graves` · 2/37 scene | Burial ground behind Rifthold’s royal mausoleum | Nehemia’s temporary grave is outside the building. Keep this surface cemetery and Elena’s underground tomb separate. `mourning-song`, `oath-at-grave`. [C6, C9] (C) |
+| `portal-hall` · 2/46 identified | Passage one level above Elena’s tomb | The hall offers Celaena room for a different working. `nehemia-farewell`, `archer-admission`, `otherworld-return`. [C7, C8] (C) |
+| `wendlyn` · 1, map points east | Land across the sea | At 2/53 its coastal reefs figure in the king’s proposed campaign. `wendlyn-orders`, `wendlyn-departure`. [T7, C9] (C) |
+| `florine-estate` · 2/56 recorded location | Country estate on the River Florine, Terrasen | The chronicle places Rhoe and Evalin here on the night it places Orlon in Orynth. `terrasen-chronicle`. [C9] (C) |
 
 ## 4. Events
 
@@ -111,6 +116,20 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 | `docks-departure` · 2/24 | Rifthold docks. Men Celaena has been watching leave by ship. Archer admits warning them. Their destination is unknown at this scene. [C4] (C) |
 | `warehouse-rescue` · 2/26–28 | Chaol disappears from the palace gardens. A note directs Celaena into Rifthold. At the warehouse she finds Chaol and Archer, whose account of the rebels is his own. [C5] (C) |
 | `nehemia-found` · 2/29 | Nehemia’s castle rooms. Celaena finds the princess and her guards dead. Discovery, responsibility and motive require separate gates. [C5] (C) |
+| `dungeon-aftermath` · 2/30–32 | Nehemia’s rooms and the castle dungeon. Dorian intervenes when Celaena attacks Chaol. Celaena learns of the funeral after returning to her rooms. [C6] (C) |
+| `calaculla-news` · 2/33 | Calaculla. News of the princess’s death reaches an enslaved girl working underground. The scene shows her response in the mine. [C6] (C) |
+| `grave-inquiry` · 2/34–36 | Rifthold. Celaena traces Grave through the Vaults to another tavern and confronts him in the streets. Minister Mullison’s subsequent arrest records an accusation. The commission is resolved in chapter 48. [C6, C8] (C) |
+| `sword-eye` · 2/37 | Royal tomb. The eye in Damaris’s pommel lets Celaena read a second riddle through the carved face. Her unsuccessful attempt with her amulet precedes this discovery. [C3, C4, C6] (C) |
+| `mourning-song` · 2/37–38 | Near the mausoleum. Chaol witnesses Celaena singing at the grave. A later conversation in the library changes what he suspects about her. [C6] (C) |
+| `witch-wagon` · 2/40–41 | Carnival wagon. Baba Yellowlegs describes the three Wyrdkeys and wagers that the king possesses at least one. She dies during her confrontation with Celaena. [C6, C7] (C) |
+| `catacombs-to-tower` · 2/43–44 | From the lower library, Celaena works through the iron doors and identifies a connection to the clock tower. Dorian joins her during the return. They stop the creature at a threshold. [C7] (C) |
+| `morath-report` · 2/45 | Rifthold dungeon. Kaltain’s cell is empty. A guard reports that Perrington has taken her away to Morath. This chapter supplies a reported destination. [C7] (C) |
+| `missing-key` · 2/46 | Royal tomb. The hiding place in Elena’s sarcophagus is empty. Mort says the king found the key as a young man. Gate additional conjecture about the number he holds separately. [C7] (C) |
+| `nehemia-farewell`, `archer-admission` · 2/47–48 | Passage above the tomb. Nehemia speaks from beyond the opening. After she leaves, Archer admits hiring Grave using Mullison’s identity. Grave killed the princess. Archer commissioned the killing. [C8] (C) |
+| `otherworld-return` · 2/49–50 | Through the opening. Chaol follows Fleetfoot, then Celaena crosses. Her Fae form becomes visible beyond it. Dorian remains on the Erilea side. The survivors return and the opening closes. [C8] (C) |
+| `archer-dies` · 2/51–52 | Palace sewer. Celaena catches Archer. Chaol witnesses his death. [C9] (C) |
+| `wendlyn-orders`, `oath-at-grave` · 2/52–54 | Rifthold. Chaol bargains with his father. Separately the king orders the Wendlyn mission. At Nehemia’s grave Celaena makes her own commitment to Eyllwe. [C9] (C) |
+| `wendlyn-departure`, `terrasen-chronicle` · 2/55–56 | Rifthold docks, then Celaena’s vacated rooms. While she sails, Chaol reads the chronicle and Wendlyn’s maternal genealogy. Orlon died in Orynth. His nephew and heir Rhoe and Rhoe’s wife Evalin died at the Florine estate. [C9] (C) |
 
 ## 5. Journeys
 
@@ -136,6 +155,12 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 
 **`warehouse-return` · 2/28–29.** Celaena returns across Rifthold from the warehouse to the castle gardens and Nehemia’s rooms. Route endpoints are known. Leave street geometry unspecified. [C5] (C)
 
+**`grave-in-rifthold` · 2/35.** Royal tomb → sewer → city → Vaults → separate tavern and streets. The Vaults supplies information. The final confrontation takes place outside it. [C6] (C)
+
+**`portal-rescue` · 2/47–50.** Nehemia remains on the far side during the farewell. The later crossing takes Fleetfoot, Chaol and Celaena away from Erilea and back. The books of the other two series need independent evidence before any companion-world link is drawn. [C8] (C)
+
+**`sailing-to-wendlyn` · 2/55–56.** Celaena sails from Rifthold toward Wendlyn. The farewell at the dock and progress at sea close this book. Gate arrival, port and inland route to evidence in the next work that depicts them. [C9] (C)
+
 ## 6. Codex
 
 - **`celaena` · 1/1.** Imprisoned assassin. She has spent a year at Endovier when Chaol arrives. [T1] (C)
@@ -160,9 +185,12 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 - **`mort` · 1/25 physical detail, 2/6 speaking identity.** First-volume readers may see the bronze skull on the door. Its name, voice and account of older magic unlock in the sequel. [T11, C2] (C)
 - **`archer-finn` · 2/2 assignment, 2/7 meeting.** The king names the Rifthold courtesan as a target. His accusation is an allegation at that point. [C1, C2] (C)
 
+- **`wyrdkeys` · 2/37 riddle, 2/40 named explanation, 2/46 specific evidence.** Mort’s three hidden objects, Yellowlegs’s naming of the keys and the empty hiding place are successive disclosures. [C6, C7] (C)
+- **`celaena` · 2/49 form, 2/56 identity.** The crossing reveals her Fae form. Only later does Chaol establish that Celaena is Aelin Ashryver Galathynius. Evalin’s grandmother is Mab, the youngest of the three sisters named in the genealogy. Keep aliases on one character record and gate searchable names and family links alike. [C8, C9] (C)
+
 ## 7. Open questions
 
-Resume Crown of Midnight at chapter 30, the opening of Part Two. Verify the evidence concerning Nehemia, the library beyond the iron door, and the eventual solution to the tomb riddle before adding those layers. Check the series’ earliest names against the first volume’s dialogue and map before introducing later revelations. The first-volume scene inventory is selective. A subsequent audit should check coverage of omitted secondary scenes and reconcile links before build. Track each character’s knowledge separately from later reveals. Confirm geography against the relevant edition’s map before assigning parents beyond those established above. Cross-world links need independent reader settings when their two source works differ. Screen differences have not been researched. Research remains in progress.
+Next unit: The Assassin’s Blade. Inventory all five novellas in collection order. Distinguish prequel story dates from gate 3 and reconcile returning characters and locations with books 1–2. Check the series’ earliest names against the first volume’s dialogue and map before introducing later revelations. The first-volume scene inventory is selective. A subsequent audit should check coverage of omitted secondary scenes and reconcile links before build. Track each character’s knowledge separately from later reveals. Confirm geography against the relevant edition’s map before assigning parents beyond those established above. Cross-world links need independent reader settings when their two source works differ. Screen differences have not been researched. Research remains in progress.
 
 ## 8. Track A additions
 
