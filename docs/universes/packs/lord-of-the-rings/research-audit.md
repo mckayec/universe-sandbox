@@ -1,8 +1,23 @@
 # Middle-earth parallel research audit
 
-**Self-audit in progress.** Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` and source register revision `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. The [research addendum](research-addendum.md) contains 52 numbered items. The initial parallel pass was performed while Claude owned `research-ready`. See the latest checkpoint and the pack status for the current stage.
+**Self-audit in progress.** Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` and source register revision `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. The [research addendum](research-addendum.md) contains 55 numbered items. The initial parallel pass was performed while Claude owned `research-ready`. See the latest checkpoint and the pack status for the current stage.
 
-### Latest checkpoint · supplemental codex and source exceptions · PR #55 at `ad2f6ebd7f73290483fd057ae4ce72fc42ca6744`
+### Latest checkpoint · aliases and appendix disclosures · `d92d5b3c81abddba1636b40bbb3c7924cfb32c7c`
+
+Checked both dynamic card titles, all **33/33 place and codex headings first displayed at volume 5**, **9/9 whole records** requiring the appendix switch at introduction, and the **25/25** later disclosure lines with an appendix switch. The last count includes dates and historical information as well as names. I compared the late headings to normalized earlier book text, then checked contextual names against the primary passages. A full-heading search alone misses translated forms, inflections and descriptions. It cannot establish an earliest occurrence in every edition’s maps or index.
+
+| Contextual checks | Result |
+|---|---|
+| Changed names and identities | Théoden’s personal name appears in III.2. Telperion appears in VI.5 and the pair in Appendix A. III.4 distinguishes Treebeard’s own name Fangorn from the forest. I.11 gives Tinúviel. V.3 and V.6 separate Dernhelm’s introduction from the revelation. The Gondorian king Turambar in Appendix A is distinct from Túrin. |
+| Western lands and mountains | II.8 gives Mount Everwhite in translation, *Oiolossëo* in verse and Valimar in the farewell. The later city and summit references require care. II.1’s Narrow Ice remains a qualified song reference under ME-SA-48. The later narrative independently gives Ered Luin, which the rendered card hides at 5 off. |
+| Settlement and realm names | II.2 gives Riddermark, Minas Anor and Minas Ithil. III.2 gives the Mark and IV.3 the Morannon. Keep the old tower names separate from their later captures. The annalistic renaming to Eryn Lasgalen and the grant of land by Cirion are later disclosures. Lake Evendim, Nenuial and Mithlond retain the previously verified settings. |
+| Later lore | Quenta 18 gives the burning of Ard-galen and its later name. Q21 supplies Gurthang after the reforging of Anglachel. The Númenórean parties and the claims about Meneltarma are qualified in the pack. References to a king’s men elsewhere do not establish a Númenórean political affiliation. |
+
+[The Hobbit](https://englishclubmskh.wordpress.com/wp-content/uploads/2014/06/the-hobbit-by-john-ronald-reuel-tolkien.pdf) · [The Lord of the Rings](https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf) · [The Silmarillion](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/) · [Valimar usage](https://eldamo.org/content/words/word-1349319001.html)
+
+**Continuation.** The alias inventory above is complete for this head. Three corrections have identifiable tests in ME-SA-53–55. On return, verify the revised Trees sentence, the Rohan card at 2 and 3, and Ered Luin at 4 off/on and 5 off/on. Reconcile all three dispositions, check the actual diff, and draw the new head’s final sample. The 1937 printed chapter remains outside the selected edition and unverified. Whole-research sign-off remains open pending the corrections.
+
+### Previous checkpoint · supplemental codex and source exceptions · PR #55 at `ad2f6ebd7f73290483fd057ae4ce72fc42ca6744`
 
 I compared all **58/58 supplemental §6 rows** with the reading copies and the PR data. Together with the earlier 20 row checks, these cover 78 research rows. Repeated entries describe the same objects at different points in the research. The four corrections from this pass are [ME-SA-49–52](research-addendum.md#me-sa-4952--earlier-disclosures-in-the-codex).
 
