@@ -48,6 +48,8 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `chaol-office` · 2/12 scene | Office, palace barracks | Chaol is seated at his desk when Celaena reaches him. The healers later treat her in her own rooms. [V1] (C) | `barracks-return` |
 | `southbound-ship` · 6/39 departure | Ship under way, Dead Islands toward Eyllwe | Rolfe supplies a ship for Aelin’s expedition. At the helm, Dorian meets its captain. The vessel’s position changes during the voyage. Ch. 39 does not name the vessel. [V2] (C) | `wyvern-at-sea`, `manon-aboard`, `bloodhound-in-cabin`, `crochan-disclosure` |
 | `doranelle-east-camp` · 8/23 identified | Army camp outside Doranelle | Essar gives Elide the camp’s location. The war tent, the city tavern where Elide learns of it and the place where the fugitives reunite are separate scenes. The exact coordinates are unknown. [K2] (C) | `escape-from-camp` |
+| `wendlyn-farewell-port` · 4/68 | Harbor, Wendlyn | Rowan and Celaena walk to the nearest port. She boards here. Its name and its identity relative to the landing port of chapter 1 are unknown. [H6, V3] (C) | `return-sailing` |
+| `unnamed-portal-world` · 2/48–50 | Realm on the far side of the opening | The creature takes Fleetfoot through the opening. Chaol and Celaena cross in the rescue while Dorian stays behind. Its geographical relationship to any named Maas world is unknown. [C8, V3] (C) | `otherworld-return` |
 | `endovier` · 1, map and chapter 1 | Penal mining complex | Prisoners work rock salt. Officials occupy a separate building within the establishment. `wall-account`, `prison-escort`, `offer`. The sequel revisits the wall incident in `anniversary-memory`. [T1, T2, T3, C4] (C) | `wall-account`, `prison-escort`, `mine-massacres`, `lock-at-endovier` |
 | `endovier-audience` · 1/1 | Audience room, Endovier | Chaol escorts Celaena here after work. The prince receives her here. `prison-escort`, `offer`. [T1, T3] (C) | `prison-escort`, `offer` |
 | `rifthold` · 1/1 | Capital, Adarlan | Celaena names the city while still in Endovier. It becomes the planned destination at the end of chapter 3. The party enters the city in chapter 7. [T1, T3] (C) | `arrive-rifthold`, `grave-inquiry`, `endovier-sentence`, `aedion-ring`, `three-origin-theory`, `tower-testimony`, `sewer-reunion`, `rowan-arrives`, `manon-message`, `dorian-breaks-collar`, `southern-healers-proposed`, `terrasen-homecoming`, `rifthold-attacked` |
@@ -238,7 +240,7 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `missing-key` · 2/46 | `royal-tomb` | Royal tomb. The hiding place in Elena’s sarcophagus is empty. Mort says the king found the key as a young man. Gate additional conjecture about the number he holds separately. [C7] (C) |
 | `nehemia-farewell` · 2/47 | `portal-hall` | Nehemia speaks to Celaena from beyond the portal. She stays on the far side. [C8] (C) |
 | `archer-admission` · 2/48 | `portal-hall` | Archer admits hiring Grave under Mullison’s identity. Grave killed Nehemia. Archer commissioned the killing. [C8] (C) |
-| `otherworld-return` · 2/49–50 | `portal-hall` | Through the opening. Chaol follows Fleetfoot, then Celaena crosses. Her Fae form becomes visible beyond it. Dorian remains on the Erilea side. The survivors return and the opening closes. [C8] (C) |
+| `otherworld-return` · 2/49–50 | `portal-hall`, `unnamed-portal-world` | Through the opening. Chaol follows Fleetfoot, then Celaena crosses. Her Fae form becomes visible beyond it. Dorian remains on the Erilea side. The survivors return and the opening closes. [C8] (C) |
 | `archer-dies` · 2/51–52 | `rifthold-sewer` | Palace sewer. Celaena catches Archer. Chaol witnesses his death. [C9] (C) |
 | `wendlyn-orders` · 2/52–53 | `rifthold-council` | Chaol bargains with his father. In the council room the king orders Celaena to Wendlyn. [C9] (C) |
 | `oath-at-grave` · 2/54 | `mausoleum-graves` | At Nehemia’s grave, Celaena commits herself to freeing Eyllwe. [C9] (C) |
@@ -271,7 +273,7 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `gap-war-games` · 4/61–62 | `ferian-gap` | Ferian Gap. Manon rescues Petrah during the competition. The Blackbeaks win and Manon receives command. Her earlier appointment within the Blackbeak clan had narrower scope. [H3, H6] (C) |
 | `court-arrests` · 4/63–65 | `rifthold-castle` | Rifthold castle. The king detains Aedion and orders Sorscha killed. Dorian helps Chaol escape and is collared. [H6] (C) |
 | `morath-summons` · 4/66 | `ferian-gap` | The witches receive orders to report to Morath. The order supplies their destination. [H6] (C) |
-| `return-sailing` · 4/68 | `wendlyn` | Aelin sails from a Wendlyn port, accompanied for a short distance by Rowan in hawk form. He turns back after the reef. Arrival in Adarlan follows in a later volume. [H6] (C) |
+| `return-sailing` · 4/68 | `wendlyn`, `wendlyn-farewell-port` | Aelin sails from a Wendlyn port, accompanied for a short distance by Rowan in hawk form. He turns back after the reef. Arrival in Adarlan follows in a later volume. [H6] (C) |
 | `captivity-within` · 5/1 | `rifthold-castle` | The opening returns to Dorian’s experience of the black collar, which he received in the preceding volume. The narration presents an internal darkness. It supplies no room coordinates. [H6, Q1] (C) |
 | `vaults-return` · 5/2–3 | `the-vaults` | Back in Rifthold, Aelin sees Chaol in the Vaults and speaks to Arobynn. Her account of the return voyage places the loss of her magic offshore, at a boundary she could not see. [H6, Q1] (C) |
 | `aedion-in-custody` · 5/3–4, 10 | `rifthold-dungeon` | Arobynn reports Aedion’s detention. The next chapter enters Aedion’s cell. The collared Dorian visits later. The proposed execution remains a future event at these gates. [Q1, Q2] (C) |
@@ -375,69 +377,139 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 ## 5. Journeys
 
+Arrows connect the attested stops in travel order. Intermediate tracks, coastwise courses and road geometry are unspecified unless a leg is described. A planned destination or reported sighting alone produces no travel line. Multiple parties have separate sequences.
+
 **`endovier-escort` · 1/1.** Celaena, Chaol and guards. Endovier mine shaft → officials’ building → `endovier-audience`. The deliberately circuitous walk is stated. No floor plan is established. [T1] (C)
 
-**Planned departure · 1/3.** Dorian announces Rifthold as the party’s destination for the following morning. The offer and its acceptance establish intent. The actual journey follows. [T3] (C)
+Waypoints · `endovier` → `endovier-audience`.
+
+**Planned departure (no travel line) · 1/3.** Dorian announces Rifthold as the party’s destination for the following morning. The offer and its acceptance establish intent. The actual journey follows. [T3] (C)
 
 **`endovier-to-rifthold` · 1/4–7.** Celaena travels under escort with Chaol and Dorian. `endovier` → `oakwald` → hill outside the capital → `rifthold` → `rifthold-castle`. The chapters describe the forest and hill, then entry into the city the next day. The hill is a viewpoint on the route. The overland trek does not establish a river voyage. [T4] (C)
 
+Waypoints · `endovier` → `oakwald` → `rifthold` → `rifthold-castle`.
+
 **`castle-tour` · 1/8.** Chaol and Celaena: `rifthold-castle` → `clock-garden` → `castle-library`. These are attested stops. Intermediate corridors have no plotted coordinates. [T5] (C)
+
+Waypoints · `rifthold-castle` → `clock-garden` → `castle-library`.
 
 **`samhuinn-passages` · 1/24.** Celaena goes from her bedroom behind the tapestry into `castle-passage`. One branch leads to boats and a water gate. She returns to the junction and investigates another branch, reaching a high grate overlooking the Great Hall. The feast is visible from there. Leave the stream’s downstream course and the builders’ intended use undrawn. [T10] (C)
 
+Waypoints · `stone-suite` → `castle-passage`.
+
 **`tomb-and-pursuit` · 1/25–26, 41–43.** The Samhuinn experience introduces the royal tomb. Celaena returns by the passage the next morning. On the later descent she hears Cain in the separate chamber and is chased downstairs to the tomb. Her return to her rooms and Nehemia’s help follow. These are separate trips through the underground network. [T11, T13] (C)
 
-**Reported journey · 1/44.** The king returns. Chaol considers the loss of his travelling party and the mention of the White Fang Mountains. The text explicitly leaves his precise itinerary unclear. Give it no drawn route. [T13] (C)
+Waypoints · Next morning — `stone-suite` → `castle-passage` → `royal-tomb`. Later pursuit — `summoning-chamber` → `royal-tomb` → `stone-suite`.
+
+**Reported journey (no travel line) · 1/44.** The king returns. Chaol considers the loss of his travelling party and the mention of the White Fang Mountains. The text explicitly leaves his precise itinerary unclear. Give it no drawn route. [T13] (C)
 
 **`bellhaven-return` · 2/1–2.** Nirall manor → Rifthold castle. The text supplies both endpoints. It cuts directly to the council report, leaving the return itinerary unspecified. [C1] (C)
 
+Waypoints · `nirall-manor` → `rifthold-council`.
+
 **`willows-walk` · 2/7.** Celaena and Chaol walk through Rifthold to the Willows. Place their encounter with Archer on the steps. His meal inside and her memories of dining there are distinct. [C2] (C)
+
+Waypoints · `rifthold` → `the-willows`.
 
 **`davis-return` · 2/12–13.** Davis’s house → side entrance of the barracks → Chaol’s office. Chaol carries Celaena onward to her own rooms for treatment. [C3, V1] (C)
 
+Waypoints · `davis-house` → `palace-barracks` → `chaol-office` → `stone-suite`.
+
 **`warehouse-return` · 2/28–29.** Celaena returns across Rifthold from the warehouse to the castle gardens and Nehemia’s rooms. Route endpoints are known. Leave street geometry unspecified. [C5] (C)
+
+Waypoints · `rebel-warehouse` → `rifthold` → `rifthold-castle`.
 
 **`grave-in-rifthold` · 2/35.** Royal tomb → sewer → city → Vaults → separate tavern and streets. The Vaults supplies information. The final confrontation takes place outside it. [C6] (C)
 
+Waypoints · `royal-tomb` → `rifthold-sewer` → `rifthold` → `the-vaults` → `rifthold`.
+
 **`portal-rescue` · 2/47–50.** Nehemia remains on the far side during the farewell. The later crossing takes Fleetfoot, Chaol and Celaena away from Erilea and back. The books of the other two series need independent evidence before any companion-world link is drawn. [C8] (C)
+
+Waypoints · `portal-hall` → `unnamed-portal-world` → `portal-hall`.
 
 **`sailing-to-wendlyn` · 2/55–56.** Celaena sails from Rifthold toward Wendlyn. The farewell at the dock and progress at sea close this book. Gate arrival, port and inland route to evidence in the next work that depicts them. [C9] (C)
 
+Waypoints · `rifthold-docks`.
+
+**`assassins-to-skulls-bay` · 3, Pirate Lord chs. 1–3.** Celaena and Sam travel on Arobynn’s business. The Keep supplies the assignment. Rolfe receives them at the Sea Dragon in Skull’s Bay. The itinerary between the two ports is unknown. [A1] (C)
+
+Waypoints · `assassins-keep` → `skulls-bay` → `sea-dragon-inn`.
+
 **`yrene-to-innish` · 3, Healer ch. 2.** Yrene recalls walking from Fenharrow across the mountains into Melisande, through Oakwald, then to Innish. Antica across the sea is her goal. The novella closes her inn chapter before showing her arrival at the academy. [A2] (C)
+
+Waypoints · `fenharrow` → `melisande` → `oakwald` → `innish` → `white-pig`.
 
 **`desert-training-journey` · 3, Healer ch. 6 and Desert chs. 1, 10.** Celaena leaves Innish by sea. She later identifies Yurpa as her landing port and recalls crossing the Singing Sands with a guide. He leaves her to approach the fortress on foot. Later she heads toward Xandria to avoid retracing that northern approach and turns back to the fortress. [A2, A3] (C)
 
+Waypoints · `innish` → `yurpa` → `singing-sands` → `silent-fortress`.
+
 **`xandria-excursion` · 3, Desert chs. 4–7.** Ansel and Celaena leave the fortress, reach Xandria, ride out on Berick’s mares and cross the Desert Cleaver on their return. [A3] (C)
+
+Waypoints · `silent-fortress` → `xandria` → `desert-cleaver` → `silent-fortress`.
 
 **`prison-wagon` · 3, Empire ch. 12 and ending.** Rifthold → Oakwald → Endovier. The wagon enters the forest on its first day. The ending marks roughly two weeks in transit. Plot this before `endovier-to-rifthold` in story time and unlock the fuller account at gate 3. [T1, T4, A5] (C)
 
+Waypoints · `rifthold` → `oakwald` → `endovier`.
+
 **`wendlyn-inland` · 2/55–56 and 4/1–8.** Rifthold → sea → Wendlyn’s largest port (name unspecified here) → Varese → mountain outpost with Rowan. Four days pass before Celaena sees Varese on her walk inland. Doranelle is a goal beyond this stop. [C9, H1, H2] (C)
+
+Waypoints · `rifthold-docks` → `wendlyn-port` → `varese` → `wendlyn-forest` → `mistward`.
 
 **`ironteeth-summons` · 4/4, 9, 12.** Manon leaves Fenharrow, meets her grandmother in Adarlan and joins the gathering at the Ferian Gap. Treat these chapters as a separate path from the Wendlyn voyage. [H1, H2] (C)
 
+Waypoints · `fenharrow` → `adarlan` → `ferian-gap` → `omega`.
+
 **`outpost-to-doranelle` · 4/57–60, 68.** After the battle, Aelin and Rowan travel to Doranelle. Later they trek for two weeks to the nearest Wendlyn port. Aelin boards the ship. Rowan flies out after it and turns back. This port is unnamed in the farewell scene. [H6] (C)
+
+Waypoints · `mistward` → `doranelle` → `wendlyn-farewell-port`.
 
 **`return-to-rifthold` · 4/68, 5/2.** Aelin boards on the Wendlyn coast. In book 5 she recalls losing access to magic while approaching Adarlan. The opening city scene puts her in the Vaults. Leave both the offshore boundary and the intervening streets unplotted. [H6, Q1] (C)
 
+Waypoints · `wendlyn-farewell-port` → `rifthold` → `the-vaults`.
+
 **`aedion-rescue` · 5/15–19.** Dungeon → ballroom → castle gardens → city streets → warehouse flat. Lysandra meets the fugitives in a carriage. After changing coaches, they dismount at the slums and finish on foot. The text gives no street-by-street route. [Q3] (C)
+
+Waypoints · `rifthold-dungeon` → `rifthold-castle` → `rifthold` → `rifthold-flat`.
 
 **`oakwald-rescue` · 5/55–61.** Rifthold → forest meeting site → ravine shrine → Faliq country house. Give Lysandra the wagon journey and release. Aelin and Manon take the shrine crossing. Rowan reaches the farmhouse wounded. [Q6] (C)
 
+Waypoints · Aelin — `rifthold` → `oakwald` → `temis-temple` → `faliq-farm`.
+
 **`roads-north` · 5/82, 85, 88–89.** Elide leaves Morath with the witches and goes on separately from Oakwald. Aelin’s companions ride north from Rifthold and reach the boundary of Terrasen. Their paths have separate travelers and evidence. [Q8] (C)
+
+Waypoints · Elide — `morath` → `oakwald`. Aelin’s party — `rifthold` → `terrasen-border-stone`.
 
 **`separate-routes-to-skulls-bay` · 6/5–27.** Rowan goes to Rifthold for Dorian, then travels with him to Skull’s Bay. Aelin, Aedion and Lysandra reach the same port via Ilium. Show the two routes converging at Rolfe’s tavern. [E2–E4] (C)
 
+Waypoints · Rowan — `oakwald-crossroads` → `rifthold` → `skulls-bay` → `sea-dragon-inn`. Aelin’s party — `ilium` → `skulls-bay` → `sea-dragon-inn`.
+
 **`marsh-expedition` · 6/39–60.** The sea party leaves Skull’s Bay, approaches the Eyllwe coast and turns inland. Elide and Lorcan travel separately, leaving their troupe by boat. Their stories join in the Stone Marshes. The return to shore leads to Ansel’s fleet. Exact intermediate anchorages and river junctions remain unplaced. [E4–E6, E8] (C)
+
+Waypoints · Aelin’s party — `skulls-bay` → `southbound-ship` → `eyllwe-coast` → `stone-marshes` → `sandrian-temple` → `eyllwe-coast`. Elide and Lorcan’s meeting point — `stone-marshes`.
 
 **`to-antica` · 5/84, 88 and 7/1–2.** The mission proposed in Rifthold reaches the southern capital after a sea crossing. Open the palace audience at gate 7. Display the fall of Rifthold as court news here even when the reader has witnessed it in book 6. [Q8, E2, D1] (C)
 
+Waypoints · `rifthold` → `antica` → `antica-palace`.
+
 **`rukhin-expedition` · 7/24–57.** Antica → Eridun Aerie → Watchtower of Eidolon and back → Dagul Fells → aerie. The watchtower search and the later expedition into spider territory are separate outings. Chaol and Yrene remain on their own route via Aksara. [D3–D6] (C)
+
+Waypoints · Nesryn and Sartaq — `antica` → `eridun-aerie` → `eidolon-watchtower` → `eridun-aerie`. Spider expedition — `eridun-aerie` → `dagul-fells` → `eridun-aerie`.
+
+**`aksara-visit` · 7/32, 43–46.** Chaol and Yrene travel with the royal party from Antica to its desert retreat. The earlier lead and the later visit to the tombs have separate gates. [D4, D5] (C)
+
+Waypoints · `antica` → `aksara-oasis`.
 
 **`southern-fleet` · 7/67–68.** Antica → Narrow Sea. The ships carry southern soldiers and Torre healers, with Sartaq and Nesryn among the accompanying ruk riders. More forces are still rallying ashore. Do not draw a landing from a departure chapter. [D6] (C)
 
+Waypoints · `antica` → `narrow-sea`.
+
 **`rescue-to-anielle` · 8/21–50.** Doranelle and the nearby camp → cave waters → coast and port → northern continent → Anielle. The group’s intended journey to Terrasen changes when they hear of the siege. Keep this path independent of Chaol and Yrene’s crossing from Antica. [K1–K3] (C)
 
+Waypoints · Rescuers — `doranelle` → `doranelle-east-camp`. Aelin’s escape and onward travel — `doranelle-east-camp` → `wendlyn-cave-route` → `anielle`.
+
 **`last-march` · 8/64–106.** The southern allies head north after Anielle. Dorian’s separate journey from Morath brings the keys to Aelin. The Endovier detour and the final approach to Orynth follow. The narrative returns to a site from the opening novel before it reaches the royal capital. [K3–K5] (C)
+
+Waypoints · Aelin — `anielle` → `endovier` → `theralis-plain` → `orynth`. Dorian’s separate departure — `morath`.
 
 ## 6. Codex
 
@@ -511,7 +583,7 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 Both reader settings must permit the linked material before names appear in titles, previews, search results or reverse links. Where only whole-book gates are available, require completion of both cited books. The account of Bryce’s crossing in the TIME interview concerns Bryce’s journey. [X3] (C)
 
-**Next unit.** Give each documented journey an ordered list of place IDs, including separate paths where parties diverge. Then check early place names beyond the first-volume map pass and separate later events from base descriptions.
+**Next unit.** Review place descriptions against their first-appearance gates. Start with the Ferian Gap and the Rifthold palace, then separate reported, witnessed and remembered events on the timeline. Compare the book-by-book inventory with the main cast and geographical omissions.
 
 **Screen differences.** The 2016 development announcement concerned a proposed pilot. No released adaptation was verified for scene comparison. The atlas uses the books for geography and events. [M3] (C)
 
