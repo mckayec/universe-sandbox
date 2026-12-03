@@ -1,0 +1,37 @@
+# Middle-earth parallel research audit
+
+Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** This checkpoint records one correction and three additions for Claude. The remaining prominent claims and proper nouns still require review. Addendum commit `2946a07086b3dc5cac776a6b3e060ecab7cbc318`.
+
+## Findings
+
+| ID | Severity | Research location | Finding | Evidence | Suggested fix |
+|---|---|---|---|---|---|
+| ME-SA-01 | Medium | §4, `smiths-forge` | The place table releases Eregion’s ring-making in I.2, but the event starts in II.2. The attribution of the Three to Celebrimbor comes later than the general craft. | *Fellowship* I.2, Gandalf at Bag End, and II.2, Elrond’s Council. [F2, F14] | Stage the regional fact and the maker separately as specified in the addendum. |
+| ME-SA-02 | Medium | §§3–5, Dáin | Dáin’s origin is named in the roster but has no geographic record. | *Hobbit* 15 and 17. [S19, S21] | Add the Iron Hills and keep them off Bilbo’s route. |
+| ME-SA-03 | Low | §§2–3, opening map | Thorin uses the Withered Heath when discussing the map. The current inventory omits it. | *Hobbit* 1, map discussion. [S1] | Add the heath as a reported feature. |
+| ME-SA-04 | Medium | §6, Grey Havens and Falas | Círdan links both coastal settings and has no individual codex record. A literal name search also misses his Council appearance in one transcription because of a dotless i. | *Fellowship* II.2, *Return* VI.9, *Silmarillion* Q5. [F14, R19, Q5] | Add the entry and stage each role at its own reading gate. |
+
+## Source and depth checks
+
+Reopened the [Hobbit reading text](https://englishclubmskh.wordpress.com/wp-content/uploads/2014/06/the-hobbit-by-john-ronald-reuel-tolkien.pdf), the [combined Lord of the Rings text](https://manuals.plus/m/4e2fdba27a4dbc444e182bf10d25cfb6731294fd4215b449e38a190391ebf465), and an [alternative Silmarillion text](https://s3.us-west-1.wasabisys.com/luminist/EB/T/Tolkein%20-%20The%20Silmarillion.pdf). The direct web reopen of the AE Library transcription failed during this pass. The alternative exposed Q3’s passage over the Blue Mountains. An attempted Fonstad atlas PDF reopen failed and supplies no audit confirmation. The 1937 first-edition printed page remains unverified.
+
+The ten rows below test one named proposition each. All 10/10 were supported by the primary text and a separately written reference account. The accounts are independent editorial summaries of Tolkien’s text, not additional canonical witnesses. This 100% applies only to the ten propositions.
+
+| Record | Primary passage and proposition checked | Second account |
+|---|---|---|
+| `give-stone` | *Hobbit* 16. Bilbo hands the Arkenstone to Bard personally. | [A Thief in the Night](https://tolkiengateway.net/wiki/A_Thief_in_the_Night) |
+| `fellowship` | *Fellowship* II.3. Elrond selects nine companions including Merry and Pippin. | [The Ring Goes South](https://tolkiengateway.net/wiki/The_Ring_Goes_South) |
+| `wood` | *Fellowship* II.6. Gimli takes Frodo to Mirrormere and Sam follows. | [Lothlórien](https://tolkiengateway.net/wiki/Lothl%C3%B3rien_(chapter)) |
+| `last-words` | *Two Towers* III.1. Aragorn finds Boromir before the companions carry him to the water and commit him to the river. | [The Departure of Boromir](https://tolkiengateway.net/wiki/The_Departure_of_Boromir) |
+| `faramir` | *Two Towers* IV.5. The blindfolded approach follows the conversation about Boromir and precedes the evening in the refuge. | [The Window on the West](https://tolkiengateway.net/wiki/The_Window_on_the_West) |
+| `muster` | *Return* V.3. Merry joins Dernhelm at Edoras. | [The Muster of Rohan](https://tolkiengateway.net/wiki/The_Muster_of_Rohan) |
+| `ring-ends` | *Return* VI.3. Gollum loses his footing after taking the Ring. | [Mount Doom](https://tolkiengateway.net/wiki/Mount_Doom_(chapter)) |
+| `isildur-loss` | *Fellowship* I.2 and Appendix B. Isildur loses the Ring near the Gladden Fields in the Third Age. | [Disaster of the Gladden Fields](https://tolkiengateway.net/wiki/Disaster_of_the_Gladden_Fields) |
+| `sauron-overthrown` | *Fellowship* II.2. The final combat takes place on Orodruin’s slopes. | [War of the Last Alliance](https://tolkiengateway.net/wiki/War_of_the_Last_Alliance) |
+| `western-march` | *Silmarillion* Q3. The Vanyar and Noldor cross the Blue Mountains into Beleriand. | [Great Journey](https://tolkiengateway.net/wiki/Great_Journey) |
+
+**Inventory.** The five publication gates cover selected material in 19/19 Hobbit chapters, 22/22 Fellowship chapters and Prologue, 21/21 Two Towers chapters, 19/19 Return chapters and 6/6 LOTR appendices, and 28/28 Silmarillion section/chapter keys. The later work combines two opening texts, 24 Quenta chapters and two closing texts. Specific coverage findings for the Hobbit and the two coastal Elvish histories appear above. These chapter counts establish presence of material within chapters.
+
+**Integrity and name sweep.** Rechecked the exact handoff text. All 182/182 event-to-place links appear reciprocally in the 134 place records, all 166/166 stops across 52 route segments resolve, and all 134/134 place IDs have a reader-gate entry. The parent graph has 121 edges, 13 independent records and no cycle. There are 0 explicit low-confidence and 0 explicit unknown-confidence claims in the handed-off research. The separate 1937 print-evidence gap remains open. An initial corpus search screened 134/134 place IDs using human-readable names or an associated identifying term. 133 terms matched verbatim after normalization. For `underground-lake`, *Hobbit* 5 directly describes the underground body of water at Gollum’s island without using that two-word label. Matching an associated term such as Beorn verifies neither a house nor its location. Associated names, aliases and distinctive claims still need the full contextual sweep.
+
+**Continuation.** Resume with the 52 journey rows, beginning with `outward`, `escape-route` and `homeward`. Compare every traveller, direction, stop order and reading gate with an opened primary passage. Then recheck prominent place, event and codex claims outside the ten propositions above, audit aliases including dotless-i OCR, finish chronology and adaptation checks, and add Claude’s questions if present. There are 394 underlying research records (134 places, 134 event/reference rows, 52 route rows and 74 codex IDs). A whole-pack verified percentage is pending because records can contain several claims. No canon or release sign-off.
