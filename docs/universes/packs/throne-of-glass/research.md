@@ -10,7 +10,7 @@
 | 4 | Heir of Fire (2014) | First pass through 68/68 chapters. Includes the three tower sites, the War Games, Doranelle and the return sailing. Reconciliation with later volumes pending. |
 | 5 | Queen of Shadows (2015) | First pass through 89/89 chapters. The ballroom rescue, Morath and Oakwald strands, Rifthold’s underground sites and Terrasen border crossing are indexed. |
 | 6 | Empire of Storms (2016) | First pass through Nightfall and 75/75 numbered chapters. Later passages checked directly for the marsh shrine, the mirror, custody of the keys and the separate departures. Other chapter-guide claims await a primary-text audit. |
-| 7 | Tower of Dawn (2017) | Chapters 1–28 of 68, plus opening map. The palace, Torre and first ruk flights are mapped. Fireheart follows the numbered chapters. |
+| 7 | Tower of Dawn (2017) | First pass through 68/68 numbered chapters and Fireheart. Includes the southern map, both inland journeys, the separate necropolises, the family’s decision and the departure. Earlier-name and minor-scene review remains. |
 | 8 | Kingdom of Ash (2018) | Pending |
 | Cross-world links | Related Maas works specified in PLAN.md | Pending passage-level evidence from each relevant work. |
 
@@ -68,7 +68,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `skulls-bay` · 1, front map and finals reference | Port, Dead Islands | Renault is identified as coming from here in the first book. The gate 3 story visits the harbour. `rolfe-commission`, `bay-liberation`. [T7, T14, A1] (C) | `bay-liberation`, `return-to-sea-dragon`, `gavriel-meets-aedion`, `battle-of-skulls-bay`, `elena-marsh-direction` |
 | `sea-dragon-inn` · 3, Pirate Lord | Tavern, Skull’s Bay | Rolfe uses the upper floor. His ship also bears the name Sea Dragon. Keep the building and vessel distinct. `rolfe-commission`. [A1] (C) | `rolfe-commission`, `return-to-sea-dragon`, `terrasen-party-sails` |
 | `innish` · 1, front map | Port town, Melisande | The White Pig is the inn where Yrene works. The prequel shows two travellers with different destinations. `white-pig-meeting`, `healer-gift`. [T7, A2] (C) | — |
-| `antica` · 3, Healer destination | City, southern continent | Yrene hopes to study at the Torre Cesme. Her route pauses in Innish. `healer-gift` takes place there. [A2] (C) | `antica-audience`, `faliq-family-news`, `first-kadara-flight` |
+| `antica` · 3, Healer destination | City, southern continent | Yrene hopes to study at the Torre Cesme. Her route pauses in Innish. `healer-gift` takes place there. [A2] (C) | `antica-audience`, `faliq-family-news`, `first-kadara-flight`, `duva-freed`, `antica-departure` |
 | `silent-fortress` · 1, map label for Silent Assassins, 1/12 training recalled, 3, Desert ch. 1 site described | Stronghold at a Red Desert oasis | The Silent Assassins train here. Ansel accompanies Celaena to a separate oasis during training. `desert-admission`, `fortress-defense`. [T6, T7, A3] (C) | `desert-admission`, `fortress-defense` |
 | `xandria` · 1, front map, 3, Desert visit | City under Lord Berick | Ansel visits Berick while Celaena explores the market. Berick’s territorial claim over the assassins’ desert is disputed in dialogue. `xandria-market`. [T7, A3] (C) | `xandria-market` |
 | `desert-cleaver` · 3, Desert ch. 6 route | Rock formation, Deserted Land | A fissure divides the rock wall which the riders reach after leaving Xandria. `cleaver-crossing`. [A3] (C) | `cleaver-crossing` |
@@ -115,10 +115,17 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `eyllwe-coast` · 6/48–51 fire, 6/58–75 shore and fleet | Coastal region, Eyllwe | Regional anchor for the voyagers’ observations, return from the marshes and offshore fleet. The coast has multiple settlements. [E5–E8] (C) | `manon-aboard`, `fires-of-eyllwe`, `ansel-returns`, `mirror-witness`, `maeve-at-shore`, `parties-divide` |
 | `stone-marshes` · 6/15 direction, 6/51–54 expedition | Wetlands, Eyllwe | The expedition goes inland to a drowned city. Elide and Lorcan reach the region by a separate route. [E3, E6, E8] (C) | `marsh-temple-found`, `elide-delivers` |
 | `sandrian-temple` · 6/54 ruins, 6/65 name in memory | Temple in the Stone Marshes | The group finds a chest among the ruins. A later memory places Nehemia at the Temple of Sandrian. Gate the proper name with that memory pending any earlier explicit naming. [E6–E8] (C) | `marsh-temple-found`, `mirror-uncovered`, `mirror-witness` |
-| `antica-palace` · 7/1–2 | Khagan’s residence, Antica | The delegation’s audience, guest suite and court dinners belong to the palace. The Torre stands separately on the city’s southern high ground. [D1] (C) | `antica-audience`, `rifthold-news-in-antica`, `hafiza-assigns-yrene`, `torre-lesson`, `tahome-feast` |
+| `antica-palace` · 7/1–2 | Khagan’s residence, Antica | The delegation’s audience, guest suite and court dinners belong to the palace. The Torre stands separately on the city’s southern high ground. [D1] (C) | `antica-audience`, `rifthold-news-in-antica`, `hafiza-assigns-yrene`, `torre-lesson`, `tahome-feast`, `skulls-bay-news` |
 | `torre-cesme` · 3, Healer destination, 7/4 scene | Healing institution, Antica | Yrene trains under Hafiza, the Healer on High. The prequel’s funding of her voyage precedes her appearance as a trained healer. [A2, D1] (C) | `hafiza-assigns-yrene`, `torre-lesson` |
-| `torre-library` · 7/10 scene | Library, Torre Cesme | Yrene looks for texts relating to Chaol’s injury. The Parvani Library near Balruhn is a different institution. [D2] (C) | `torre-library-attack` |
+| `torre-library` · 7/10 scene | Library, Torre Cesme | Yrene looks for texts relating to Chaol’s injury. The Parvani Library near Balruhn is a different institution. [D2] (C) | `torre-library-attack`, `duva-revealed` |
 | `antica-aerie` · 7/12 flight | Ruk roost, Antica | Nesryn meets Sartaq and his ruk Kadara here before their longer journey to the mountains. [D2, D3] (C) | `first-kadara-flight`, `sartaq-leaves-capital` |
+| `eridun-aerie` · 7, map, 7/29 arrival | Mountain hearth, Tavan Mountains | Houlun is the hearth-mother and Borte her heir. Use the map’s spelling Eridun. This is distinct from the roost in Antica. [D1, D4] (C) | `eridun-welcome`, `return-to-eridun` |
+| `eidolon-watchtower` · 7, map, 7/33–34 visit | Fae watchtower, southern continent | Nesryn and Sartaq enter the old tower and find blades below. Falkan intervenes when a spider attacks. [D1, D4] (C) | `eidolon-search` |
+| `dagul-fells` · 7, map, 7/41–51 expedition | Peaks and caves, southern continent | The party travels here after investigating the watchtower. Nesryn hears the kharankui’s account in captivity. [D1, D5] (C) | `dagul-testimony` |
+| `aksara-oasis` · 7, map, 7/32 lead, 7/43–46 visit | Royal desert retreat | Chaol and Yrene reach the oasis with the court and investigate its burial site. Keep it distinct from the hoard beneath the Torre. [D1, D4–D6] (C) | `aksara-tombs` |
+| `torre-necropolis` · 7/60–62 discovery | Tomb and treasury beneath Antica | A passage from the Torre library reaches the chamber where Hafiza is held. It lies deeper than the bathing cavern. [D6] (C) | `duva-revealed`, `chaol-life-bond` |
+| `narrow-sea` · 7, opening map and ch. 2, 7/67–68 voyage | Water between the northern and southern continents | The fleet departs Antica with ruk riders accompanying it. Its first northern landfall is outside this volume. [D1, D6] (C) | `antica-departure` |
+| `iron-coffin` · 6/72–73, 7/Fireheart | Movable enclosure | The closing viewpoint is inside Aelin’s enclosure. It gives no fixed geographic coordinate for the scene. [E7, D6] (C) | `fireheart-enclosure` |
 
 ## 4. Events
 
@@ -306,6 +313,17 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `torre-lesson` · 7/14–15 | `torre-cesme`, `antica-palace` | Chaol rides to the Torre for the healers’ lesson. On their return he explains how it felt to be discussed in front of the class. [D2] (C) |
 | `tahome-feast` · 7/21 | `antica-palace` | Chaol offers Skull’s Bay as a guess about Aelin’s whereabouts. His intended misdirection does not give him firsthand knowledge of her movements. [D3, E3, E4] (C) |
 | `sartaq-leaves-capital` · 7/24–25 | `antica-aerie` | Nesryn goes south with Sartaq to seek answers from the rukhin. Yrene and Chaol stay in Antica and consult the Torre library. [D3] (C) |
+| `eridun-welcome` · 7/29–31 | `eridun-aerie` | Nesryn meets Borte, Houlun and Falkan. Houlun’s account of an ancient gate belongs to the hearth scene. [D4] (C) |
+| `eidolon-search` · 7/33–35 | `eidolon-watchtower` | Nesryn and Sartaq investigate the watchtower. Falkan reveals his shapeshifting there. [D4] (C) |
+| `skulls-bay-news` · 7/36 | `antica-palace` | At dinner the royal family reports sightings of Aelin and Dorian in Skull’s Bay. Distinguish the report from Chaol’s earlier guess at Tahome’s feast. [D3, D4, E4] (C) |
+| `aksara-tombs` · 7/43–46 | `aksara-oasis` | At the royal retreat, Yrene and Chaol recognize a Fae burial site. Their ideas about the healers’ ancestry are inferences at this gate. [D5] (C) |
+| `dagul-testimony` · 7/41–42, 47–51 | `dagul-fells` | The ruk expedition encounters the kharankui. A captive Nesryn hears a spider identify Maeve as a Valg queen and recount her arrival among the Fae. The testimony changes how a reader interprets the earlier Fae genealogy. [D5] (C) |
+| `return-to-eridun` · 7/57 | `eridun-aerie` | Back at the aerie, the hearth leaders consider sending riders to war. Their participation and that of the khagan’s wider forces are separate decisions. [D6] (C) |
+| `duva-revealed` · 7/60–62 | `torre-library`, `torre-necropolis` | Nousha directs the searchers to the tunnels. Chaol and Yrene reach Hafiza and recognize the Valg presence in Duva. [D6] (C) |
+| `chaol-life-bond` · 7/63–64 | `torre-necropolis` | The healers save Chaol. Hafiza explains that his mobility varies with Yrene’s strength. Later scenes show him using a cane or chair as needed. [D6] (C) |
+| `duva-freed` · 7/64–65 | `antica` | Sartaq brings Duva before the family. Yrene removes the Valg and saves the princess. Hasar commits ships and Sartaq pledges riders. [D6] (C) |
+| `antica-departure` · 7/67–68 | `antica`, `narrow-sea` | Yrene watches the Torre recede from the departing ship. Once at sea, Chaol recognizes the handwriting on the note she kept from Innish. [A2, D6] (C) |
+| `fireheart-enclosure` · 7/Fireheart | `iron-coffin` | The final scene returns to Aelin’s captivity. Avoid assigning her to the southern fleet on the basis of the preceding chapter. [D6] (C) |
 
 ## 5. Journeys
 
@@ -365,6 +383,10 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 **`to-antica` · 5/84, 88 and 7/1–2.** The mission proposed in Rifthold reaches the southern capital after a sea crossing. Open the palace audience at gate 7. Display the fall of Rifthold as court news here even when the reader has witnessed it in book 6. [Q8, E2, D1] (C)
 
+**`rukhin-expedition` · 7/24–57.** Antica → Eridun Aerie → Watchtower of Eidolon and back → Dagul Fells → aerie. The watchtower search and the later expedition into spider territory are separate outings. Chaol and Yrene remain on their own route via Aksara. [D3–D6] (C)
+
+**`southern-fleet` · 7/67–68.** Antica → Narrow Sea. The ships carry southern soldiers and Torre healers, with Sartaq and Nesryn among the accompanying ruk riders. More forces are still rallying ashore. Do not draw a landing from a departure chapter. [D6] (C)
+
 ## 6. Codex
 
 - **`celaena` · 1/1.** Imprisoned assassin. She has spent a year at Endovier when Chaol arrives. [T1] (C)
@@ -417,9 +439,11 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 
 - **`rukhin` · 7/2, 12.** Sartaq commands the ruk riders. Kadara is his individual mount. Keep the palace roost, the people who ride and the distant mountain hearth as distinct records. [D1, D2] (C)
 
+- **`maeve` · 4, Wendlyn ruler, 7/49 origin disclosure.** The kharankui’s account revises the apparent relationship between Maeve, Mab and Mora. Earlier books can present what the characters believe without exposing this explanation in search or family links. [H1, H6, D5] (C)
+
 ## 7. Open questions
 
-Next unit: Tower of Dawn, chapter 29. Track Nesryn and Sartaq through the Eridun aerie while Yrene and Chaol continue in Antica. Six of eight works have a first pass. Revisit minor scenes, earliest name appearances in dialogue and front matter, and character-specific knowledge before build. A place’s event links must inherit the event’s reader gate. Cross-series links remain pending passage-level evidence and separate reader settings on both sides.
+Next unit: Kingdom of Ash. Start with its opening frame and the separated theaters. Record where the narrative actually locates Aelin before naming any captivity site. Seven of eight works have a first pass. Revisit minor scenes, earliest name appearances in dialogue and front matter, and character-specific knowledge before build. A place’s event links must inherit the event’s reader gate. Cross-series links remain pending passage-level evidence and separate reader settings on both sides.
 
 **Screen differences.** Unresearched. This inventory uses the books.
 
