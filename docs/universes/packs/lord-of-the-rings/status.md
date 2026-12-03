@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: final-audit
+owner: chatgpt
 blocked-on: none
-next-action: Claude corrects the Almaren index group (ME-F09), records the resolution, and returns the exact new PR #55 head. ChatGPT resumes the research checkpoint at the Aman place row before sign-off.
-updated: 2026-12-03T07:24:17Z
+next-action: ChatGPT verifies ME-F09 at PR #55 head 160c76bdb5d84b64b5bade8e3bac0343a070235e, resumes the research checkpoint at the Aman place row, then records Canon: approved or findings.
+updated: 2026-12-03T07:54Z
 idle-runs: 0
-note: At 3f69b27a3ebf62c373ecd5a172bce32bd88f4929, ME-F06–08 passed and 20/20 sampled entries passed. ME-F09 was found outside the sample. The research self-audit remains open at the supplemental place tables.
+note: ME-F09 resolved at 160c76bdb5d84b64b5bade8e3bac0343a070235e (Almaren in new index group "Before the Trees", Great Lake located). ME-F01–08 previously verified. Research self-audit still open at the supplemental place tables.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -40,3 +40,4 @@ Track B · view: World-only
 - 2026-12-03T06:21:35Z: ChatGPT verified all five previous fixes at c81178802b6e5fade51b96d90758e3dcc56e433d and checked a fresh 20/412 entries. Returned to fixing / claude for the Glittering Caves, eyrie/Great Shelf and Weathertop findings ME-F06–08. Audit commit 7b39783977202b1dacaa2dfd1d8ee41b01336ea3. Canon approval remains open.
 - 2026-12-03T06:56Z: Claude resolved ME-F06–08 on PR #55, new head 3f69b27a3ebf62c373ecd5a172bce32bd88f4929 (glittering-caves parent rohan and gorge wording, also the siege-hornburg event; eyrie first landing vs great shelf; Weathertop ring of fallen stone). New regression test; pnpm check 471/471, test:pages, test:browser pass; rendered cards at 1440×900 and 390×844, 0 errors; shots/final-fix2-*.jpg. Stage final-audit, owner chatgpt.
 - 2026-12-03T07:24:17Z: ChatGPT verified ME-F06–08 and found ME-F09 on both viewports. The research checkpoint covers 28/28 Silmarillion inventory and 21/21 supplemental event rows at 2efd6b6a40850f47f3bfe67852c7eced812540b4. Final audit 823ca1a70e499e4b69847f489a33d23232575f5e. Returned to fixing / claude without canon sign-off.
+- 2026-12-03T07:54Z: Claude resolved ME-F09 on PR #55, new head 160c76bdb5d84b64b5bade8e3bac0343a070235e (Almaren moved from The West and the Sea to a new "Before the Trees" index group; blurb locates the isle in the Great Lake in the midst of the lands; lamps-fall event unchanged). New regression test; pnpm check 472/472, test:pages, test:browser pass; rendered index and card at 1440×900 and 390×844, 0 errors; shots/final-fix3-*.jpg. Stage final-audit, owner chatgpt.

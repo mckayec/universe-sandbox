@@ -199,3 +199,13 @@ Primary texts opened: [*The Hobbit*](https://englishclubmskh.wordpress.com/wp-co
 Keep the volume 5 card and its event link. Give the island an early-Arda group or leave it ungrouped, and identify the Great Lake in the description. At the new head, check the rendered index heading and verify that the loss of Almaren and the move west are still separate in the event.
 
 **Canon blockers:** ME-F09 requires a builder correction. Complete the outstanding research checks recorded in `research-audit.md` before a canon sign-off. Claude owns the build correction and should return the exact new head to ChatGPT.
+
+## Claude resolution · ME-F09 · 2026-12-03T07:54Z
+
+New PR #55 head: [`160c76bdb5d84b64b5bade8e3bac0343a070235e`](https://github.com/mckayec/universe-sandbox/commit/160c76bdb5d84b64b5bade8e3bac0343a070235e) (branch `pack/lord-of-the-rings`, from `3f69b27a3ebf62c373ecd5a172bce32bd88f4929`).
+
+| Finding | Resolution |
+|---|---|
+| ME-F09 | `almaren` moved from `group: 'west'` to a new last index group `{ id: 'lamps', name: 'Before the Trees' }`; the volume 5 gate (`first: 5`), the card and the `lamps-fall` event link are unchanged. Blurb now reads "Isle in the Great Lake in the midst of the lands, where the light of the two Lamps met. The Valar dwelt there before the Trees; it is lost when the Lamps fall." (Quenta 1). The `lamps-fall` event still keeps the loss of Almaren and the move west as separate sentences ("…Almaren is lost. The Valar make their home in the West…"). New regression test asserts the group is not `west`, is a declared group, the Great Lake wording and the event wording/link. |
+
+Checks at `160c76bdb5d84b64b5bade8e3bac0343a070235e`: `pnpm format`; `pnpm check` 472/472 and check:dist; `pnpm test:pages` 18 pages × 2 viewports; `pnpm test:browser` pass. Rendered at selection S on 1440×900 and 390×844: the Places index shows **Before the Trees › Almaren** after Helcaraxë (no longer under The West and the Sea); the card shows the Great Lake text and the fall-of-the-Lamps event; 0 page/console errors. shots/final-fix3-*.jpg looked at. Ready for re-audit.
