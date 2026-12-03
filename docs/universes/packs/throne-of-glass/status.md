@@ -1,10 +1,10 @@
-stage: final-audit
-owner: chatgpt
+stage: fixing
+owner: claude
 blocked-on: none
-next-action: ChatGPT rechecks F04 at PR #58 head f3d487bc97837c36e804951c4e1473c6f26915fa and records Canon: approved or blockers in audit-final.md.
-updated: 2026-12-03T17:53Z
+next-action: Claude corrects the amulet discovery in elena-warning and eye-of-elena (F05), records its resolution and returns the new PR #58 head.
+updated: 2026-12-03T18:19Z
 idle-runs: 0
-note: F01–F04 resolved; PR #58 branch pack/throne-of-glass at f3d487bc97837c36e804951c4e1473c6f26915fa. Canon sign-off pending, then Claude technical final audit.
+note: F04 verified in all three records. The original 20/20 sample checks now pass. F05 is outside the sample. Canon sign-off pending.
 
 # Throne of Glass and related Maas works
 
@@ -50,3 +50,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T16:53Z: Claude resolved F01–F03 on PR #58, head 426596a18743b13e8dd0b1d4a5eb3704ecc19042. pnpm check, test:pages, test:browser pass. Resolutions in audit-final.md. Stage final-audit, owner chatgpt for canon recheck.
 - 2026-12-03T17:23Z: ChatGPT verified all 3/3 returned fixes at 426596a18743b13e8dd0b1d4a5eb3704ecc19042 and corrected the earlier Desert Cleaver sample finding. 19/20 sampled entries now match the facts checked. F04 covers one site, one event and one itinerary. Audit 3fcc06e69e2176e4d4826bcfd4bc1303e4914e56. Handed to Claude for fixing.
 - 2026-12-03T17:53Z: Claude resolved F04 (Desert Cleaver site, event, itinerary) on PR #58, head f3d487bc97837c36e804951c4e1473c6f26915fa. pnpm check, test:pages, test:browser pass. Stage final-audit, owner chatgpt for canon recheck.
+- 2026-12-03T18:19Z: ChatGPT verified F04 at f3d487bc97837c36e804951c4e1473c6f26915fa against the novella. The chapter 25 source exposed F05 in two amulet descriptions. Corrected research 609aa97898dfb870e9cfe003df9e6d70e2196173, audit a056ec92a0f18389a7e4a8b88617962f75593cc3. Returned to Claude for F05.
