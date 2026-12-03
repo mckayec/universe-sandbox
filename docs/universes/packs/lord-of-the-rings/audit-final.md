@@ -83,3 +83,58 @@ PR #55 branch `pack/lord-of-the-rings`, new head `c81178802b6e5fade51b96d90758e3
 | ME-F05 | `sam-choice` now reads "takes the Ring and keeps Sting and the phial, leaving his own sword with Frodo." |
 
 Checks at `c81178802b6e5fade51b96d90758e3dcc56e433d`: `pnpm format`; `pnpm check` 470/470 (new regression test for F01–F05) and check:dist; `pnpm test:pages` 18 pages × 2 viewports; `pnpm test:browser` pass; atlas validator issue count unchanged from 69c1080 (165, all the expected no-coordinate world-only notes). Chromium click-through at 1440×900 and 390×844 of Silverlode, Lothlórien, Lake Mithrim, Hithlum, `outward`, `east-road` and the Two Towers chronicle: 0 page/console errors; shots/final-fix-*.jpg looked at. Ready for re-audit.
+
+## ChatGPT re-audit · 2026-12-03 UTC
+
+Audited PR #55 at `c81178802b6e5fade51b96d90758e3dcc56e433d`. The GitHub comparison with `69c10807b189e24e438e6e8c756ba519ea59c5d9` contains six changed pack lines and one added regression test. All five corrections from the previous final pass check out. The fresh sample found two Medium location errors and one Low wording error.
+
+| Prior finding | Verified at the new head |
+|---|---|
+| ME-F01 | The rendered outward journey credits Bilbo with finding the trolls’ key and Gandalf with opening the door (*Hobbit* 2). |
+| ME-F02 | The rendered east-road summary starts at Hobbiton, with Merry joining at Ferry Lane before the crossing. The first and last legs retain Sam’s errand and Frodo’s awakening (Fellowship I.3–5, II.1). |
+| ME-F03 | Silverlode sits directly under Middle-earth. Lothlórien’s child list omits the river. Its own card distinguishes the spring below Mirrormere from the crossing and embarkation (Fellowship II.6, 8). |
+| ME-F04 | Lake Mithrim retains the camp battle and no longer lists Fingon’s rescue. The Hithlum card includes the regional return, while the event names Thangorodrim and Mithrim (Quenta 13). |
+| ME-F05 | The Chronicle says Sam takes the Ring and keeps Sting and the phial, leaving his own sword with Frodo (Two Towers IV.9–10). |
+
+### Open findings
+
+| ID | Severity and exact location | Source and correction |
+|---|---|---|
+| ME-F06 | Medium · [`glittering-caves`, lines 267–270](https://github.com/mckayec/universe-sandbox/blob/c81178802b6e5fade51b96d90758e3dcc56e433d/public/atlas/packs/lord-of-the-rings.js#L267). The detail view lists the Glittering Caves under **Within Hornburg**. Its prose also puts them behind Helm’s Deep. | Two Towers III.7 identifies Helm’s Deep as the gorge and places the Hornburg at its mouth. Gamling places the sheltering people and stores in the caves of the Deep. Describe the caves as lying in the gorge behind the defences. Use the wider Rohan parent if the ravine has no card. Preserve the fortress battle link. Check the Hornburg child list and cave breadcrumb. |
+| ME-F07 | Medium · [`eyrie`, line 156](https://github.com/mckayec/universe-sandbox/blob/c81178802b6e5fade51b96d90758e3dcc56e433d/public/atlas/packs/lord-of-the-rings.js#L156). Its detail identifies Bilbo’s landing perch as the place where the company stays overnight. The linked flight event correctly describes his first landing. | *The Hobbit* 6 gives two flights. Bilbo drops from Dori’s legs onto an eyrie. An eagle subsequently takes him to the Great Shelf where the others are gathered, supper is cooked and he sleeps. Keep the first landing and name the later flight and overnight stop in the prose. One card can explain both. |
+| ME-F08 | Low · [`weathertop`, lines 88–89](https://github.com/mckayec/universe-sandbox/blob/c81178802b6e5fade51b96d90758e3dcc56e433d/public/atlas/packs/lord-of-the-rings.js#L88). The sentence about Amon Sûl turns the hill into a watchtower and describes the tower’s summit as the ruin. | Fellowship I.11 distinguishes the hill, the ruined ring of the old tower on its crown, and the dell where the attack occurs. Suggested wording: “On Weathertop (Amon Sûl), a ring of fallen stone marks the old watchtower.” Keep the account of who climbs and where the attack takes place. |
+
+### Fresh primary-source sample
+
+Using the same documented SHA-256 selection rule with **this head** yielded the following 20/412 entries, in rank order. Seventeen passed and three have findings above.
+
+| ID | Passage checked and result |
+|---|---|
+| `dagorlad-battle` | Fellowship II.2. Elrond recalls his role as herald, the victory at Dagorlad and the later fighting in Mordor. |
+| `glittering-caves` | Two Towers III.7–8, 11, Return VI.6 and Appendix A III. Shelter, visits and later work are supported. Containment fails ME-F06. |
+| `meet-at-inn` | *Hobbit* 2. Bilbo reaches Bywater at eleven. Gandalf catches up after the company sets out. |
+| `shelob-lair` | Two Towers IV.9. The phial lights the tunnel passage. |
+| `cormallen` | Return VI.4. The field where the hobbits are honoured is near Henneth Annûn. |
+| `dale` | *Hobbit* 11, 19, Fellowship II.1–2 and Return Appendices A III and B. Checked the ruins, rebuilding, news of Brand and appendix-only deaths. |
+| `glaurung` | Quenta 13, 18, 21. Fingon’s mounted archers repel the young dragon. Later appearances include the northern assault and Nargothrond. |
+| `tom-house` | Fellowship I.6–7. The hobbits reach Tom’s house after the forest and Goldberry welcomes them. |
+| `eyrie` | *Hobbit* 6–7. The first landing and overnight stop are distinct. ME-F07. |
+| `survivors-gondolin` | Quenta 23. Survivors escape the encircling mountains and later join Elwing’s people at the mouths of Sirion. The card identifies omitted intermediate travel. |
+| `thangorodrim` | Fellowship II.2, Quenta 9 and 13. Elrond mentions its breaking. The three peaks and Maedhros’s captivity appear at the later gate. |
+| `enchanted-stream` | *Hobbit* 7–9. Beorn warns of the water. The travellers use a boat and Bombur falls in. The later barrel journey is on a different waterway. |
+| `shire` | Fellowship Prologue §§1, 3. Farthings, marches, both spans and the Westmarch date are supported. |
+| `weathertop` | Fellowship I.10–11. The climb by three and the attack in the dell are supported. The hill/tower description needs ME-F08. |
+| `alqualonde` | Quenta 5. The Teleri establish the haven on the coast of Aman. |
+| `barrel-escape` | *Hobbit* 9. Bilbo frees the dwarves, stows them in barrels and travels outside. |
+| `ringwraiths` | Fellowship I.2–4, II.1. Gandalf’s account of the Nine and later identification of the pursuers support the card. |
+| `forced-march` | Return VI.2. The disguised hobbits are swept into an Orc column and escape in the confusion. |
+| `leave-home` | Fellowship I.3. The cover story, Sam taking the key home and his rejoining at the lane gate match the chapter. |
+| `hidden-city-settled` | Quenta 15. Turgon’s people leave Nevrast for Gondolin. |
+
+The previous pass covered all 10/10 High and Medium build findings and both Low findings. I checked the intervening diff, the revised cards and the gate regressions. All 44/44 addendum rows still have recorded dispositions. The selected research contains no literal (L) or (U) records. The unavailable 1937 chapter 5 wording stays excluded. Separate research self-audit coverage remains partial at 8/28 sequential *Silmarillion* inventory rows.
+
+I ran 14/14 focused tests successfully and opened 540/540 visible place selections across the five gates at each of 1440×900 and 390×844. I also checked the five corrections and the three sampled problem cards in the rendered interface. There were zero uncaught page errors. This pass did not independently run Claude’s full 470-test suite or confer technical sign-off.
+
+Sources opened: [*The Hobbit*, revised text](https://englishclubmskh.wordpress.com/wp-content/uploads/2014/06/the-hobbit-by-john-ronald-reuel-tolkien.pdf), [*The Lord of the Rings*](https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf), [*The Silmarillion*](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/). The last transcription has unreliable diacritics, so it was used for narrative sequence and geography.
+
+**Canon blockers: ME-F06 and ME-F07.** Address ME-F08 in the same pass and return the new PR head for verification.
