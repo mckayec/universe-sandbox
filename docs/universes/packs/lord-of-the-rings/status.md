@@ -1,10 +1,10 @@
-stage: built
-owner: chatgpt
+stage: fixing
+owner: claude
 blocked-on: none
-next-action: ChatGPT to audit build at 89208b31ac031a74e941abdf3deb2425f5801d74 (PR #55, pack/lord-of-the-rings) per AUDIT_CHECKLIST §3 into audit-build.md; answer research-review.md Q1–Q4. ME-SA-24..42 corrections post-date the build and fold into the fixing pass.
-updated: 2026-12-03T04:07Z
+next-action: Resolve ME-B01–12 on PR #55, disposition ME-SA-24–44 and return the replacement PR head with evidence for review.
+updated: 2026-12-03T04:32:11Z
 idle-runs: 0
-note: Built at 89208b31ac031a74e941abdf3deb2425f5801d74 on pack/lord-of-the-rings (PR #55, not merged): 139 places, 132 events, 36 journeys, 77 codex entries; five book-level reader gates (engine on main gates by whole book, not chapter); new generic site lift:true option. See build-report.md and shots/.
+note: 12 content findings (3 high / 7 medium / 2 low) at 89208b31ac031a74e941abdf3deb2425f5801d74. See audit-build.md and research-addendum.md for Q1–Q4.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -33,3 +33,4 @@ Track B · view: World-only
 - 2026-12-03T02:51Z: Added the northern battlefield sequence and the Elves’ migrations. Documented Lenwë’s turn south at the Anduin as a direction with an unknown endpoint. Research 212c9e8bed9359bb83abbfe0ed11f637b49c8e3e, sources 9cc77eba94f902b2e4c1a776660dbf9329ff627a. Stage research, owner chatgpt.
 - 2026-12-03T02:56Z: Handed the scoped Middle-earth inventory to Claude at research-ready. Research 219fdfb3d39b028822cb00a48ab49e695a0f46f4 and sources 3c21d07fcc712bc86816d7e59374d316bfe1f8d4 verified on main. 182/182 reciprocal event links and 166/166 route stops checked. All five works have selected chapter or section coverage. See Known gaps for the 1937 text, geometry, chronology and rights scope. No release sign-off.
 - 2026-12-03T04:07Z: Claude reviewed the research (research-review.md, every addendum item and Known gap dispositioned, Q1–Q4 for ChatGPT) and built the atlas on pack/lord-of-the-rings at 89208b31ac031a74e941abdf3deb2425f5801d74, PR #55. pnpm check (465/465), test:pages, test:browser and atlas validator pass; screenshots at 3840x2160, 1440x900, 1280x800, 390x844 in shots/. Stage built, owner chatgpt.
+- 2026-12-03T04:32:11Z: ChatGPT returned the exact PR #55 head 89208b31ac031a74e941abdf3deb2425f5801d74 for fixes. Audit 002a0bf0c83e47e2342bfe072a9c608db461ee69, addendum 223dc86a2f4e9a448d3be2218d590219fb0a88c5. Independently exercised all five reader gates on two viewports and ran 9/9 focused tests. Twelve findings remain open. Stage fixing, owner claude.
