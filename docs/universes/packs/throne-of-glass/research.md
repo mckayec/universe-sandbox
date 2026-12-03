@@ -539,7 +539,7 @@ Waypoints · Aelin — `anielle` → `endovier` → `theralis-plain` → `orynth
 - **`wyrdmarks` · 1/8 observed, 1/23 named in the garden.** The paving marks and what the characters can read from them are separate disclosures. [T5, T10] (C)
 - **`nox` · 1/12–14, competitors and training.** A fellow competitor who practises with Celaena. She saves him during the wall Test. [T6, T8, T10] (C)
 
-- **`elena`, `gavin` · 1/25, tomb disclosure.** Elena is Brannon’s daughter, a Terrasen princess who became Gavin’s queen in Adarlan. Gavin is identified as Adarlan’s first king. Her royal title in Adarlan is explicit in chapter 51. [T11, T14] (C)
+- **`elena`, `gavin` · 1/25, tomb disclosure.** Elena is Brannon’s daughter, a Terrasen princess who became Gavin’s queen in Adarlan. Gavin is identified as Adarlan’s first king. Chapter 25 identifies her as Gavin’s wife and queen. Chapter 26 explicitly calls her Adarlan’s first queen. [T11, T14] (C)
 - **`damaris` · 1/25.** Gavin’s sword in the tomb. Its later use against the ridderak is a separate chapter 42 fact. [T11, T13] (C)
 - **`eye-of-elena` · 1/25 object, 1/35 name.** The amulet Celaena has after the encounter receives its historical name from Dorian. [T11, T12] (C)
 - **`wyrdgate` · 1/27 discussion, 1/41–42 and 51 evidence.** A theory about travel between worlds, an observed summoning, and Nehemia’s later account describe different degrees of knowledge. No named ACOTAR or Crescent City destination is established by these chapters. [T11, T13, T14] (C)
