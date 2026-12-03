@@ -698,13 +698,13 @@
 
     /* 7 · Tower of Dawn */
     E('antica-audience', 7, 'Chs. 1–2', "The khagan's court", ['antica-palace', 'antica'],
-      'Khagan Urus receives Chaol and Nesryn while mourning Tumelun; healing is granted, military aid undecided.'),
+      'Khagan Urus receives Chaol and Nesryn while mourning Tumelun. He asks the Torre to send a healer; military aid stays undecided.'),
     E('rifthold-news-in-antica', 7, 'Ch. 2', 'News of Rifthold', ['antica-palace'], 'The court hears that Rifthold has fallen.'),
     E('hafiza-assigns-yrene', 7, 'Chs. 4–5', 'Yrene assigned', ['torre-cesme', 'antica-palace'], 'Hafiza asks Yrene to treat Chaol; she assesses him in his suite.'),
     E('faliq-family-news', 7, 'Chs. 6–17', 'The Faliq family', ['antica'], 'Nesryn seeks her relatives and news of her family in Rifthold.'),
     E('torre-library-attack', 7, 'Chs. 10–11', 'Attack in the stacks', ['torre-library'], 'Yrene’s search in the library ends with a healer dead.'),
     E('first-kadara-flight', 7, 'Ch. 12', 'Aloft on Kadara', ['antica-aerie', 'antica'], 'Sartaq takes Nesryn up on his ruk, Kadara.'),
-    E('torre-lesson', 7, 'Chs. 14–15', 'A lesson at the Torre', ['torre-cesme', 'antica-palace'], 'Chaol rides to the Torre for a lesson and talks about it on the way back.'),
+    E('torre-lesson', 7, 'Chs. 14–15', 'A lesson at the Torre', ['torre-cesme', 'antica-palace'], 'Chaol teaches the Torre’s acolytes self-defense. He and Yrene ride back in silence; at the palace she asks about the lesson, and he explains his objection in his bedroom.'),
     E('tahome-feast', 7, 'Ch. 21', "Tehome's feast", ['antica-palace'],
       'Chaol gives Yrene Skull’s Bay as a location to report, guessing Aelin would avoid Rolfe.',
       { aka: ['Tehome', 'sea goddess feast'] }),
