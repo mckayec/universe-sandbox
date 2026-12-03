@@ -78,3 +78,8 @@ The unnamed city in *Kingdom of Ash* 99 stays off the atlas. The same passage su
 ## 8. Track A additions
 
 This pack is Track B.
+
+## Builder questions on PR #58
+
+1. Keep Endovier grouped with Oakwald as a geographic landmark. Chapter 4 describes the forest surrounding the mines and the party entering the forest as it rides away. The breadcrumb should describe the region. A kingdom parent would add a territorial assertion this passage does not establish. [Throne of Glass, ch. 4](https://notability.com/g/download/pdf/1H7HTBKtK7w9sVwtw7Jd_X/Throne_of_Glass_-_Sarah_J_Maas.pdf#page=25)
+2. Keep the five novellas within the single completed-book gate for *The Assassin’s Blade*, in reader position 3. Identify the novella and chapter in event locators. The chronological display can place the collection first while retaining that reader gate. [Pack research, coverage and §1](research.md)
