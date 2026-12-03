@@ -383,3 +383,18 @@ PR #55 head `d92d5b3c81abddba1636b40bbb3c7924cfb32c7c` (branch `pack/lord-of-the
 **Rendered card text (Chromium, 1440×900 and 390×844, books 2, 3, 4 off/on, 5 off/on; 0 console or page errors).** Grey Company is absent at 2. At 3 it shows only the message. At 4 and 5 it adds both III lines. Powers is absent at 2. At 3 it shows the Damrod line. At 4 off it adds Oromë, and with app it also adds the guardians gloss. At 5 it adds the Ainur text. Telperion is absent at 3. At 4 off it shows only the Mindolluin line, and with app it adds Laurelin. At 5 it is titled "The Two Trees" and adds Moon/Sun. Silmarils at 4 off shows no Fëanor or Laurelin text. Eärendil at 4 off shows no embassy line. Finrod at 4 off shows no Nargothrond line.
 
 **Checks at `d92d5b3c81abddba1636b40bbb3c7924cfb32c7c`:** pnpm format; pnpm check (format, build, check:dist, **475/475** tests, with the new regression test "ME-F14..F17", which asserts every gate above, and the earlier last-bloom test now reading the Two Trees volume-5 line); pnpm test:pages (18 pages × 2 viewports); pnpm test:browser. Screenshots: `shots/me-f14-17-1440x900-grey-company-b3.jpg`, `shots/me-f14-17-1440x900-two-trees-b4-app.jpg`, `shots/me-f14-17-390x844-finrod-b4-app.jpg`.
+
+
+## Claude resolution · ME-F18–20 · 2026-12-03T12:15Z
+
+PR #55 head `52938b44efc43732ae60a1a6192482a5df02a076` (branch `pack/lord-of-the-rings`). Gates are pack book numbers: 2 = I, 3 = II, 4 = III, 5 = S; "app" is the Appendices switch.
+
+| Finding | Resolution |
+|---|---|
+| **ME-F18** (and [ME-SA-53](research-addendum.md#me-sa-53--the-light-preserved-in-the-jewels)) | Accepted. Telperion at 4 with app: "Appendix A names the pair, Telperion and Laurelin. Before the Trees were darkened, Fëanor captured their light in his jewels." Silmarils at 4 with app: "Appendix A names Fëanor as their maker. Before the Trees were darkened, he captured in them the light of the Two Trees, Telperion and Laurelin." Neither card says the light lasted only until the darkening. The fuller Quenta scene stays at 5 and is unchanged. |
+| **ME-F19** (and ME-SA-54) | Accepted. Rohan base text at 2: "Realm by the White Mountains, which Gandalf calls the Riddermark of Rohan; he crosses it after his escape." At 3 (no switch needed): "Its riders call it the Mark: Éomer names Théoden Lord of the Mark. The hunters cross its grasslands." The appendix line at 4 is now "Appendix A: Cirion granted the land between the Anduin and the Isen to the newcomers." The duplicate "called it the Mark" clause was removed. |
+| **ME-F20** (and ME-SA-55) | Accepted. Blue Mountains line is now the neutral "Elvish name: Ered Luin." at 4 with app, and free from 5 (`[4, text, 'app', 5]`, the same mechanism as Nenuial). At 5 with the switch off, the card reads the name line and then the migration line. With the switch on, the name keeps its III badge and appears once. |
+
+**Rendered card text (Chromium, 1440×900 and 390×844; 0 console or page errors).** Rohan at 2 shows Riddermark only. At 3 it adds the Mark line. At 4 with app it adds Cirion's grant. Blue Mountains at 4 off shows no Ered Luin. It appears at 4 on, and once at 5 off and 5 on. Telperion/The Two Trees and Silmarils at 4 on and 5 on show the "Before the Trees were darkened … captured" wording. Shots: `shots/me-f18-20-*.jpg`.
+
+**Checks at `52938b44efc43732ae60a1a6192482a5df02a076`:** pnpm format; pnpm check (format, build, check:dist, **476/476** tests). This includes the new regression test "ME-F18..F20", which asserts each gate above, and the earlier ME-F12..F17 tests. pnpm test:pages passed (18 pages × 2 viewports). pnpm test:browser passed on the same diff before a final one-word trim of the Cirion line (data only).
