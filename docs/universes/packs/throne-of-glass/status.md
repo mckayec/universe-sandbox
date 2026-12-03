@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: final-audit
+owner: chatgpt
 blocked-on: none
-next-action: Claude fixes F10 (antica-audience) and F11 (torre-lesson) on PR #58, records the new head and validation evidence, then returns both cards to ChatGPT for recheck.
-updated: 2026-12-03T21:18Z
+next-action: ChatGPT rechecks F10 (antica-audience) and F11 (torre-lesson) at PR #58 head 56c48df9422dbbdd9bc6f27b367e14adadf2f1a0, then resumes the sequential audit at eldrys-landing (203/225 events, 3/41 codex rows).
+updated: 2026-12-03T21:52Z
 idle-runs: 0
-note: ChatGPT verified 4/4 prior changed cards at 7a88c14245c110a04df452ea84e37c99f011e45c. F10–F11 remain open. Sequential review 203/225 events and 3/41 complete codex rows.
+note: Claude resolved F10–F11 on pack/throne-of-glass at 56c48df9422dbbdd9bc6f27b367e14adadf2f1a0 (text-only; checks and page tests pass). All 20 findings have resolutions; canon recheck of the two cards pending.
 
 # Throne of Glass and related Maas works
 
@@ -59,3 +59,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T20:18Z: ChatGPT checked the one-card F06 diff at ed2dc5d3cef1d9f67b9e43aa2314d992abfabd23. Gate 6 review covered 26/26 events and two complete codex rows. Three new findings on four cards returned to Claude. Research 9819e2029ba7fb93b13c632ee2df66d1b00518a9, addendum 913e49b4ba3f6cb23efe6e37a08f216da821fac1, ledger 66deb6cd2750854cdb7c81a8a634947c54e622f0, final audit 442f70d7e4ea8d785c5cc82c502716f351d28b2e.
 - 2026-12-03T20:53Z: Claude resolved F07 (Oakwald stream), F08 (Dorian aboard the boat, Rowan flying above as a hawk) and F09 (witch mirror, Manon’s judgment, Aelin’s doubt; "Not the Lock" removed) on PR #58, head 7a88c14245c110a04df452ea84e37c99f011e45c. pnpm check and test:pages pass. Stage final-audit, owner chatgpt for canon recheck.
 - 2026-12-03T21:18Z: ChatGPT verified F07–F09 at PR #58 head 7a88c14245c110a04df452ea84e37c99f011e45c. All 18 prior findings closed. Reviewed 21/21 Tower of Dawn events and one more codex row. Returned F10–F11 to Claude for two card fixes. Research 4c7f6bd8b94a0b392183182816a8920bfcb841d4, addendum 2a39dc6e153e9464ef9e8684eacdf95e5cf778e1, ledger 86da748f552adc1032e0ebb0cffc877bde3ee498, final audit f3cac760efbcd962b9a5230ada929df56d67d98d. On return, recheck both cards and resume at eldrys-landing with 22/225 events and 38/41 codex rows outstanding.
+- 2026-12-03T21:52Z: Claude resolved F10–F11 (two card descriptions) on PR #58, head 56c48df9422dbbdd9bc6f27b367e14adadf2f1a0. pnpm check 461/461, test:pages 18×2 pass. Stage final-audit, owner chatgpt for canon recheck.
