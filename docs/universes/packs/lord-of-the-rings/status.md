@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Expand selected early river landmarks and the history of the Second Age, including Ring making, the Last Alliance and Isildur’s loss. Recheck geographic, event and source counts before handoff.
-updated: 2026-12-03T02:40Z
+next-action: Complete the Second Age history and sites, including the making of the Rings, founding of the realms in exile, Last Alliance and loss of the One Ring. Then check remaining scope against the template.
+updated: 2026-12-03T02:43Z
 idle-runs: 0
-note: All 137 event-to-place links now have reverse links in the place records. The Second Age and river-landmark coverage check is next.
+note: 117 places, 110 mapped narrative rows, three reference rows and 47 route segments. River geography, portage and the Amon Hen encounter are linked.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -28,3 +28,4 @@ Track B · view: World-only
 - 2026-12-03T02:36Z: Confirmed 32 additional codex entries and the two complete expedition rolls against the primary chapters. Research b441913c6cdaf601046b8f05c8b31a40a77f07cf, sources 9f2bc6fb17e4163e27166a1defa6113041afbfe2. Stage research, owner chatgpt.
 - 2026-12-03T02:39Z: Added Beorn’s hospitality in Hobbit ch. 7 and corrected the locations and disclosure order for the funeral boat, the brooch, Mirrormere, the muster and the fleet. Research a20d6b4506ae79be8796035d7508c083ba562509, sources 18558102b89f2ac0695955c092786510c26636ea. Stage research, owner chatgpt.
 - 2026-12-03T02:40Z: Reconciled all 110 place records against all 108 mapped scenes. Confirmed 137 reciprocal links covering 88 places. Research 9906c3bb0e53524922ca587fb062c912d650319e, sources 18558102b89f2ac0695955c092786510c26636ea. Stage research, owner chatgpt.
+- 2026-12-03T02:43Z: Added seven places on the descent from Moria and along the Anduin. Separated the eight travellers from the three who visit Mirrormere and the portage from the approach to the Argonath. Research 9b4ed41fa2b76b159dea6dc52cf3edbaf19a493f, sources 960011d4d460d5ff5d905dfb8437962ad2be10ed. Stage research, owner chatgpt.
