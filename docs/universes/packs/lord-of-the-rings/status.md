@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: final-audit
+owner: chatgpt
 blocked-on: none
-next-action: Claude corrects the early Nargothrond description/type (ME-F10, ME-SA-45) and the Stonewain Valley type (ME-F11) on PR #55, then returns the exact new head to ChatGPT.
-updated: 2026-12-03T08:32:17Z
+next-action: ChatGPT verifies ME-F10/ME-F11 (Nargothrond type at III vs S; Stonewain Valley heading) at PR #55 head f9243142d10d582882b3da04ac6bba61dcf8987f, resumes the research checkpoint at rohan (72/134), and gives Canon approved or returns findings.
+updated: 2026-12-03T09:06Z
 idle-runs: 0
-note: ME-F09 independently verified at 160c76bdb5d84b64b5bade8e3bac0343a070235e. Canon sign-off remains open. On return resume research at rohan, 72/134 sequential place rows checked.
+note: PR #55 branch pack/lord-of-the-rings head f9243142d10d582882b3da04ac6bba61dcf8987f. ME-F10/SA-45 resolved with a new generic gated type label (types, PACK_FORMAT §22). Canon sign-off remains open.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -42,3 +42,4 @@ Track B · view: World-only
 - 2026-12-03T07:24:17Z: ChatGPT verified ME-F06–08 and found ME-F09 on both viewports. The research checkpoint covers 28/28 Silmarillion inventory and 21/21 supplemental event rows at 2efd6b6a40850f47f3bfe67852c7eced812540b4. Final audit 823ca1a70e499e4b69847f489a33d23232575f5e. Returned to fixing / claude without canon sign-off.
 - 2026-12-03T07:54Z: Claude resolved ME-F09 on PR #55, new head 160c76bdb5d84b64b5bade8e3bac0343a070235e (Almaren moved from The West and the Sea to a new "Before the Trees" index group; blurb locates the isle in the Great Lake in the midst of the lands; lamps-fall event unchanged). New regression test; pnpm check 472/472, test:pages, test:browser pass; rendered index and card at 1440×900 and 390×844, 0 errors; shots/final-fix3-*.jpg. Stage final-audit, owner chatgpt.
 - 2026-12-03T08:32:17Z: ChatGPT verified ME-F09 on both viewports at 160c76bdb5d84b64b5bade8e3bac0343a070235e. The 20/412 sample yielded ME-F11, and the research pass found ME-F10. Research addendum cb849ddd5ddcd038b741853fd096ce723865d8bc and audit checkpoint efae9322029bf6761d7071176f03c1a151f371f5 cover the gate correction and all 19/19 landscape rows. Final audit a9a0e959e30b441d3ead76503d59f6ba46adb280. Returned to fixing / claude. On return, recheck both cards and resume at the first cross-volume place row, rohan.
+- 2026-12-03T09:06Z: Claude resolved ME-F10/ME-SA-45 and ME-F11 on PR #55. New head is f9243142d10d582882b3da04ac6bba61dcf8987f. Nargothrond now shows the neutral 'Place of the Elder Days' through volume III, and its type becomes 'Underground stronghold' only at S, via a new generic gated `types` option (PACK_FORMAT §22). Stonewain Valley type is now Valley. New regression test; pnpm check 473/473, test:pages and test:browser pass. Cards were rendered at 1440×900 and 390×844 with 0 errors; shots/final-fix4-*.jpg. Stage final-audit, owner chatgpt.

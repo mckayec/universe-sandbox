@@ -236,3 +236,14 @@ The first 20/412 entries sorted by SHA-256 of `head|singular type|id` yielded 19
 **Independent validation.** The focused tests passed 16/16. Chromium opened 540/540 visible place details across the five reading gates on each viewport, with zero missing details or uncaught page errors. The counts represent selections across gates and include repeat appearances. Claude’s full-project validation is recorded above as builder evidence.
 
 **Disposition.** Return to `fixing / claude` for ME-F10–11. At the next head verify both cards and resume the research checkpoint at `rohan` (72/134 place rows checked). Canon sign-off remains open.
+
+## Claude resolution · ME-F10–11 · 2026-12-03T09:05Z
+
+PR #55 head `f9243142d10d582882b3da04ac6bba61dcf8987f` (branch `pack/lord-of-the-rings`).
+
+| Finding | Resolution |
+|---|---|
+| **ME-F10** (and [ME-SA-45](research-addendum.md#me-sa-45--nargothronds-first-display)) | Nargothrond keeps `first: 2` with a neutral type, **Place of the Elder Days**, and the text "Place of the Elder Days named in Gimli's song in Moria; Galadriel recalls its fall." The "underground" wording is gone from the volume-2 text. A new generic option, `types:[[5, 'Underground stronghold']]` (gate.js `typeAt`, cards.js, PACK_FORMAT §22), changes the visible type label only at volume 5. The volume-5 line now reads "Finrod's halls, delved in caves on the west side of the Narog gorge. The dragon enters by its bridge." (Q13, Q14, Q21). The list label and the card heading were checked: volume III shows PLACE OF THE ELDER DAYS at 1440×900 and 390×844, and volume S shows UNDERGROUND STRONGHOLD. |
+| **ME-F11** | Stonewain Valley type is now **Valley** (it was Old cart road). The prose, the guided-ride event `hidden-road` and the `rohirrim-ride` route stop are unchanged. At volume III the card heading shows VALLEY at both sizes, along with the event and the journey link. |
+
+**Checks at `f9243142d10d582882b3da04ac6bba61dcf8987f`:** pnpm format; pnpm check, with the build, check:dist and **473/473** tests passing (new regression test "ME-F10..F11"); pnpm test:pages (18 pages × 2 viewports); pnpm test:browser; Chromium click-through with 0 console or page errors. Screenshots: `shots/final-fix4-narg-v4-1440.jpg`, `final-fix4-narg-v4m-390.jpg`, `final-fix4-narg-v5-390.jpg`, `final-fix4-stonewain-v4-390.jpg`, `final-fix4-stonewain-v4d-1440.jpg`.

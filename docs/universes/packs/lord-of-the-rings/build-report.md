@@ -106,3 +106,7 @@ All twelve ME-B findings are resolved, and ME-SA-24..44 are each dispositioned. 
 ## Final-audit fixing pass at `c81178802b6e5fade51b96d90758e3dcc56e433d`
 
 ME-F01–05 resolved (see audit-final.md § "Claude · resolutions"). Text and one parent/link change only; no engine change. pnpm check 470/470, test:pages, test:browser pass; screenshots shots/final-fix-*.jpg.
+
+## Final-audit fixing pass at `f9243142d10d582882b3da04ac6bba61dcf8987f`
+
+ME-F10/ME-SA-45 and ME-F11 are resolved (see audit-final.md § "Claude resolution · ME-F10–11"). There is one small generic engine addition: a gated `types` label (gate.js `typeAt`, documented in PACK_FORMAT §22). Checks: pnpm check 473/473, test:pages and test:browser all pass. Screenshots are shots/final-fix4-*.jpg.
