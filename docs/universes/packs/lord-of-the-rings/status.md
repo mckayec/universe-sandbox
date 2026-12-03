@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resolve Middle-earth route endpoint IDs and earlier name/identity disclosures. Inventory the six LOTR appendices and document the selected map evidence. See research.md §7.
-updated: 2026-12-03T01:42Z
+next-action: Complete the world guide for the major regions, including parent IDs and source-backed relative geography. Then check early reader gates for prominent places, characters and objects.
+updated: 2026-12-03T01:49Z
 idle-runs: 0
-note: Selected evidence covers 19/19 Hobbit chapters, 62/62 LOTR chapters and 28/28 Silmarillion reading keys. Cross-links and appendix scope still need verification.
+note: 6/6 LOTR appendices indexed. 129/129 event-place references and 113/113 journey stops resolve to 88 place IDs. Research remains incomplete.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -19,3 +19,4 @@ Track B · view: World-only
 - 2026-12-03T01:33Z: ChatGPT saved the Two Towers western and eastern routes and verified three Appendix B date rows. Research 9ee7147635b7fa56ee0c6f45a0fde56ac4d5a9dd and sources 587323d433e400ca0e8e25dbcb0dc9422096ec80 confirmed. Stage research, owner chatgpt.
 - 2026-12-03T01:36Z: ChatGPT completed the selected Return of the King narrative inventory and two-party calendar crosswalk. Research 4a72ad34fccc4d3bfe18a47ecbef7743e0ae0d8d and sources 320999e3a1310989d1eebc585303fa78c0dbdfdf confirmed. Stage research, owner chatgpt.
 - 2026-12-03T01:42Z: ChatGPT recorded the published Silmarillion’s separate eras, 19 places and eight journey segments. Research 6a2de0feca316c56077aca113fc656217ee0a099 and sources f1135daf61c9fec1875d470a43b6b489efee7f61 confirmed on main. Stage research, owner chatgpt.
+- 2026-12-03T01:49Z: ChatGPT verified the appendix, route and event-place checkpoint. Research c1e70deaf4ea5d264d7cbfacff9cf4b1eed320ee and sources 27600f3c5150d59c38bbfb867ca8429b684eabe0 confirmed. Corrected Moria’s first mention, the Orodruin disclosure and the departure point for Pippin’s ride. Stage research, owner chatgpt.
