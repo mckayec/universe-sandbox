@@ -193,7 +193,7 @@ test('lotr: build-audit corrections ME-B05..B12 hold', () => {
     /crowned here/,
   );
   assert.equal(ev('sapling').site, 'mindolluin-hallow');
-  for (const t of [ev('last-bloom').text, cx('two-trees').desc]) {
+  for (const t of [ev('last-bloom').text, cx('two-trees').more.find((m: any) => m[0] === 5)[1]]) {
     assert.match(t, /Telperion’s last silver flower becomes the Moon/);
     assert.match(t, /Laurelin’s last golden fruit (becomes )?the Sun/);
   }
@@ -281,4 +281,48 @@ test('lotr: final canon audit corrections ME-F12..F13', () => {
   assert.match(lines('grey-havens', 3, null).join(' '), /Mithlond.*Gulf of Lune/);
   assert.doesNotMatch(lines('grey-havens', 3, null).join(' '), /sail/);
   assert.match(lines('grey-havens', 4, null).join(' '), /sail/);
+});
+
+test('lotr: final canon audit corrections ME-F14..F17', () => {
+  const at = (k: number) => (g: number) => G.open(g, k);
+  const on = new Set(['app']);
+  const card = (id: string) => pack.codex.flatMap((t: any) => t.list).find((x: any) => x.id === id);
+  const view = (id: string, k: number, sw: Set<string> | null) => {
+    const x = card(id);
+    if (!G.open(x.first, k)) return '';
+    const more = (x.more || []).filter((m: unknown[]) => G.moreOk(m, sw, at(k))).map((m: string[]) => m[1]);
+    return [G.nameAt(x, at(k)), x.desc, ...more, x.note || ''].join(' ');
+  };
+  // ME-F14 / ME-SA-49: the name and Galadriel's message at 3; the ride, members and groups at 4.
+  assert.equal(view('grey-company', 2, on), '');
+  assert.match(view('grey-company', 3, on), /Galadriel.*Grey Company.*North/);
+  assert.doesNotMatch(view('grey-company', 3, on), /Halbarad|Dead|ships/);
+  assert.match(view('grey-company', 4, null), /Halbarad.*Elladan.*distinct groups/);
+  assert.equal(card('grey-company').note, undefined);
+  // ME-F15 / ME-SA-50: three jewels at 2; Telperion at 4; the pair, the light and the embassy with the appendices.
+  assert.match(view('silmarils', 2, null), /one of the three jewels/);
+  assert.doesNotMatch(view('silmarils', 4, null), /Laurelin|Fëanor/);
+  assert.match(view('silmarils', 4, on), /Fëanor.*Telperion and Laurelin/);
+  assert.doesNotMatch(view('silmarils', 4, on), /oath|chasm/);
+  assert.equal(view('two-trees', 3, on), '');
+  assert.match(view('two-trees', 4, null), /^Telperion .*Eldest of Trees/);
+  assert.doesNotMatch(view('two-trees', 4, null), /Laurelin|Moon/);
+  assert.match(view('two-trees', 4, on), /Laurelin/);
+  assert.doesNotMatch(view('two-trees', 4, on), /Moon|Sun/);
+  assert.match(view('two-trees', 5, null), /^The Two Trees .*Moon/);
+  assert.doesNotMatch(view('earendil', 4, null), /embassy/);
+  assert.match(view('earendil', 4, on), /embassy.*Elves and Men/);
+  // ME-F16 / ME-SA-51: kingship and sacrifice at 4 with the appendices; free at 5 with the island tower.
+  assert.doesNotMatch(view('finrod', 4, null), /Nargothrond/);
+  assert.match(view('finrod', 4, on), /King of Nargothrond.*Beren/);
+  assert.doesNotMatch(view('finrod', 4, on), /island tower/);
+  for (const sw of [null, on]) assert.match(view('finrod', 5, sw), /King of Nargothrond.*island tower/);
+  // ME-F17 / ME-SA-52: the Valar at 3 in Damrod's words; Oromë at 4; the gloss with the appendices; the Ainur at 5.
+  assert.equal(view('powers', 2, on), '');
+  assert.match(view('powers', 3, null), /Damrod invokes the Valar/);
+  assert.match(view('powers', 4, null), /Oromë/);
+  assert.doesNotMatch(view('powers', 4, null), /guardians|Ainur/);
+  assert.match(view('powers', 4, on), /guardians/);
+  assert.doesNotMatch(view('powers', 4, on), /Ainur|Ilúvatar/);
+  assert.match(view('powers', 5, null), /Ainur/);
 });

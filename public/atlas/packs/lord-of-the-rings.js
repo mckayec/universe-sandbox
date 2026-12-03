@@ -845,8 +845,9 @@
           [4, 'On Mount Mindolluin Gandalf shows Aragorn a sapling and says it is of the line of Nimloth; Aragorn plants it in the Citadel court.'],
           [5, 'The Akallabêth tells how Isildur saved a fruit of Nimloth.'],
         ]),
-        C('silmarils', 2, 'The Silmarils', "Strider tells how Beren and Lúthien won a jewel from the Enemy's crown, later worn by Eärendil in the sky.", [
-          [5, 'Fëanor makes three; the oath, the quest and the war follow. One sails the sky, one goes into a fiery chasm and one into the sea.'],
+        C('silmarils', 2, 'The Silmarils', "Strider tells how Beren and Lúthien won one of the three jewels from the Enemy's crown, later worn by Eärendil in the sky.", [
+          [4, 'Appendix A names Fëanor as their maker and says they held the light of the Two Trees, Telperion and Laurelin, before the Trees were darkened.', 'app'],
+          [5, 'The Quenta tells of their making, the oath, the quest and the war. One sails the sky, one goes into a fiery chasm and one into the sea.'],
         ]),
         C('black-sword', 5, 'The black sword', 'Anglachel, reforged for Túrin at Nargothrond and named Gurthang; he uses it against Glaurung.'),
         C('nauglamir', 5, 'The Nauglamír', 'Necklace made for Finrod. Húrin brings it to Thingol, who has a Silmaril set in it.'),
@@ -877,9 +878,10 @@
           [3, 'He guides the hobbits.'],
           [4, 'He takes the Ring at the end and falls with it.'],
         ]),
-        C('grey-company', 4, 'The Grey Company', 'Halbarad and thirty northern Rangers, with Elladan and Elrohir, who ride with Aragorn.', null, {
-          note: 'The living company, the Dead and the reinforcements in the ships are distinct groups.',
-        }),
+        C('grey-company', 3, 'The Grey Company', 'Gandalf recites Galadriel’s message to Aragorn, which foretells that the Grey Company will ride from the North.', [
+          [4, 'Halbarad and thirty northern Rangers, with Elladan and Elrohir, reach Aragorn and ride south with him.'],
+          [4, 'The living company, the Dead and the reinforcements in the ships are distinct groups.'],
+        ]),
       ],
     },
     {
@@ -928,22 +930,35 @@
       id: 'elder', title: 'Elder Days', list: [
         C('beren', 2, 'Beren', "Son of Barahir, who meets Lúthien and wins a jewel from the Enemy's crown.", [[5, 'The Quenta tells the stages of the quest and the loss of his hand.']]),
         C('luthien', 2, 'Lúthien', 'Called Tinúviel by Beren; she rescues him and chooses mortality.', [[5, 'Her deeds in Sauron’s stronghold and in Angband are told in full.']]),
-        C('earendil', 2, 'Eärendil', "Elwing's husband, who bears the jewel in the sky; Elrond's father.", [[5, 'His voyage and embassy to the West are told in full.']]),
+        C('earendil', 2, 'Eärendil', "Elwing's husband, who bears the jewel in the sky; Elrond's father.", [
+          [4, 'Appendix A tells of his embassy to the West on behalf of both Elves and Men, and the aid that followed against the Enemy.', 'app'],
+          [5, 'His voyage and embassy to the West are told in full.'],
+        ]),
         C('elwing', 2, 'Elwing', "Dior's daughter, Eärendil's wife and Elrond's mother.", [[5, 'She escapes with the jewel and carries it to Eärendil.']]),
         C('thingol', 2, 'Thingol', "Lúthien's father and king.", [[5, 'As Elwë he meets Melian in Nan Elmoth.']]),
         C('feanor', 2, 'Fëanor', "The star of his house is on Moria's western doors.", [
           [4, 'Appendix A names him maker of the Silmarils.', 'app'],
           [5, 'His family, his work and his oath are told.'],
         ]),
-        C('finrod', 2, 'Finrod', 'Gildor speaks of the House of Finrod.', [[5, 'King of Nargothrond, who dies for Beren at the island tower.']]),
+        C('finrod', 2, 'Finrod', 'Gildor speaks of the House of Finrod.', [
+          [4, 'Once King of Nargothrond, he gave his life for Beren.', 'app', 5],
+          [5, 'The Quenta tells of his captivity with Beren and his death in the island tower.'],
+        ]),
         C('turin', 2, 'Túrin', 'Named by Elrond among earlier friends of the Elves.', [[5, 'His fostering, the fall of Nargothrond and the dragon are told; he takes the name Turambar.']]),
         C('tuor', 4, 'Tuor', 'Appendix A names Tuor, son of Huor, with Idril and their son Eärendil.', [[5, 'He brings Ulmo’s warning to Gondolin and escapes its fall.']], { layer: 'app', layerFree: 5 }),
         C('melian', 4, 'Melian', "Lúthien's mother, named in Appendix A.", [[5, 'One of the Maiar, whose protection guards Doriath.']], { layer: 'app', layerFree: 5 }),
         C('ungoliant', 3, 'Ungoliant', "Shelob's forebear.", [[5, 'She helps Melkor darken the Trees.']]),
         C('glaurung', 5, 'Glaurung', 'Dragon driven back by Fingon’s archers, later loosed in the northern assault and at Nargothrond.'),
-        C('powers', 5, 'The Powers', 'The Ainulindalë tells of Ilúvatar and the Ainur; the Valaquenta, as the Eldar tell it, describes the Valar and Maiar.'),
+        C('powers', 3, 'The Powers', 'As the mûmak approaches, Damrod invokes the Valar.', [
+          [4, 'At the Pelennor, Théoden is likened to Oromë the Great in the battle of the Valar when the world was young.'],
+          [4, 'Appendix A describes the Valar as guardians of the world.', 'app'],
+          [5, 'The Ainulindalë tells of Ilúvatar and the Ainur; the Valaquenta, as the Eldar tell it, describes the Valar and Maiar.'],
+        ]),
         C('music', 5, 'The Music of the Ainur', 'Ilúvatar shows the Ainur a vision and gives the world being.'),
-        C('two-trees', 5, 'The Two Trees', 'Telperion and Laurelin light Valinor until darkened. Telperion’s last silver flower becomes the Moon and Laurelin’s last golden fruit the Sun.'),
+        C('two-trees', 4, 'Telperion', 'On Mount Mindolluin the sapling’s line is traced back to Telperion, Eldest of Trees.', [
+          [4, 'Appendix A names the pair, Telperion and Laurelin, whose light was held in Fëanor’s jewels until the Trees were darkened.', 'app'],
+          [5, 'Telperion and Laurelin light Valinor until darkened. Telperion’s last silver flower becomes the Moon and Laurelin’s last golden fruit the Sun.'],
+        ], { names: [[5, 'The Two Trees']] }),
         C('girdle', 5, 'The Girdle of Melian', "Melian's protection around Thingol's realm, lost after his death.", null, {
           note: 'A marker for Menegroth cannot stand for the whole protected woodland.',
         }),
