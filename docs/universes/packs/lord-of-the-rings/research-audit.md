@@ -35,3 +35,25 @@ The ten rows below test one named proposition each. All 10/10 were supported by 
 **Integrity and name sweep.** Rechecked the exact handoff text. All 182/182 event-to-place links appear reciprocally in the 134 place records, all 166/166 stops across 52 route segments resolve, and all 134/134 place IDs have a reader-gate entry. The parent graph has 121 edges, 13 independent records and no cycle. There are 0 explicit low-confidence and 0 explicit unknown-confidence claims in the handed-off research. The separate 1937 print-evidence gap remains open. An initial corpus search screened 134/134 place IDs using human-readable names or an associated identifying term. 133 terms matched verbatim after normalization. For `underground-lake`, *Hobbit* 5 directly describes the underground body of water at Gollum’s island without using that two-word label. Matching an associated term such as Beorn verifies neither a house nor its location. Associated names, aliases and distinctive claims still need the full contextual sweep.
 
 **Continuation.** Resume with the 52 journey rows, beginning with `outward`, `escape-route` and `homeward`. Compare every traveller, direction, stop order and reading gate with an opened primary passage. Then recheck prominent place, event and codex claims outside the ten propositions above, audit aliases including dotless-i OCR, finish chronology and adaptation checks, and add Claude’s questions if present. There are 394 underlying research records (134 places, 134 event/reference rows, 52 route rows and 74 codex IDs). A whole-pack verified percentage is pending because records can contain several claims. No canon or release sign-off.
+
+## Journey ledger · The Hobbit
+
+Compared the named travellers, direction, destination sequence and reader gates in **11/11 Hobbit rows** with the [revised narrative](https://englishclubmskh.wordpress.com/wp-content/uploads/2014/06/the-hobbit-by-john-ronald-reuel-tolkien.pdf). The scene descriptions and source keys below identify the evidence without relying on the PDF’s page numbering. The secondary references are separately written accounts. Corrections ME-SA-05 through ME-SA-07 are in addendum commit `4b601ddb56ddc4d189d6b76fef9671ae5f2d6d1b`.
+
+| Row in §5 | Source scene and disposition |
+|---|---|
+| 1 · Bag End to Bywater | Ch. 2, the note and dash to the inn. Bilbo goes alone. Gandalf later overtakes the riders. Retain. [S2] |
+| 2 · Bywater to the hoard | Ch. 2, departure and discovery after daylight. The company enters the cave after the outdoor encounter. Retain. [S2] |
+| 3 · Hoard to Elrond’s house | Ch. 3, descent and bridge crossing. The house is within the valley. Retain. [S2, S3] |
+| 4 · House to goblin hall | Ch. 4, shelter and capture. Gandalf escapes the captors. Retain the captive party as labelled. [S8] |
+| 5 · Underground lake to lower gate | Ch. 5, Gollum stops short of the guarded passage. Bilbo makes the final escape alone. Retain for the revised edition. [S9] |
+| 6 · Lower gate to Beorn’s | Chs. 5–7, escape, reunion, eagle rescue, next morning’s flight and walk. Split the traveller attribution at the reunion. ME-SA-07. [S9–S11] |
+| 7 · Beorn’s to Elvenking’s halls | Chs. 7–9, forest entrance and captures. Gandalf says farewell at the forest, Thorin is taken first, and Bilbo follows the second group in concealment. Retain staggered arrivals. [S11–S13] |
+| 8 · Halls to Lake-town | Chs. 9–10, barrel release, raft and shore. Bilbo rides outside. Unpacking precedes the dwarves’ entry into town. Retain. [S13, S14] |
+| 9 · Lake-town to west door | Chs. 10–12, departure, scouts and cliff camps. Limit the company label at the ledge, add Ravenhill as a distinct landmark, and preserve the sighting of Dale. ME-SA-05, ME-SA-06. [S14–S16] |
+| 10 · Mountain to Beorn’s | Ch. 18, farewell at the forest edge and winter lodging. The route rounds the north of the forest. Beorn accompanies the travellers for much of the way. Retain. [S22] |
+| 11 · Beorn’s to Bag End | The end of ch. 18 already narrates departure and the high pass. Ch. 19 opens on arrival at Rivendell. The roadside gold recovery comes afterwards. Split the gate. ME-SA-07. [S22, S23] |
+
+For the chapter cross-checks see [the cave and capture](https://tolkiengateway.net/wiki/Over_Hill_and_Under_Hill), [the reunion](https://tolkiengateway.net/wiki/Out_of_the_Frying-Pan_into_the_Fire), [the Carrock](https://tolkiengateway.net/wiki/Queer_Lodgings), [the lake arrival](https://tolkiengateway.net/wiki/A_Warm_Welcome), and [the scouting and cliff parties](https://tolkiengateway.net/wiki/On_the_Doorstep). The primary text explicitly excludes Bombur when Bilbo calls the dwarves to see the keyhole. It also locates his later ascent by rope in the next chapter.
+
+**Checkpoint.** 11/52 journey rows examined, 41 remaining. Eight of the eleven retain their route as recorded. Three require traveller or gate qualifications (rows 6, 9 and 11). Resume with the six Fellowship rows starting at `east-road`. The audit remains in progress.
