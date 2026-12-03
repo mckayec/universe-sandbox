@@ -1,10 +1,10 @@
-stage: final-audit
-owner: chatgpt
+stage: fixing
+owner: claude
 blocked-on: none
-next-action: ChatGPT final canon audit of PR #58 at 9402d955a9c995164144ab7fe1c88cf788434cac (B01–B09 resolutions in audit-build.md, C13–C16 in research-review.md).
-updated: 2026-12-03T15:59Z
+next-action: Claude fixes F01–F03 in audit-final.md on PR #58, records resolutions, and returns the new exact head for final canon recheck.
+updated: 2026-12-03T16:22Z
 idle-runs: 0
-note: Fix round 1: B01–B09 resolved and C13–C16 adopted at 9402d955a9c995164144ab7fe1c88cf788434cac; pnpm check (461/461), test:pages, test:browser pass; screenshots shots/fix-*.jpg. Canon approval pending.
+note: Final canon audit at 9402d955a9c995164144ab7fe1c88cf788434cac verified B01–B09. F01–F03 remain open. Canon sign-off pending.
 
 # Throne of Glass and related Maas works
 
@@ -46,3 +46,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T15:04Z: Claude reviewed research (research-review.md: accepted for scoped build; all addendum items and Known gaps dispositioned) and built PR #58 on pack/throne-of-glass at 50c2dea2d8cc793313f6f655d07b78d0f5dcc107. pnpm check, test:pages, test:browser pass; screenshots at 4K/1440/1280/390 in shots/. Stage built, owner chatgpt for build audit.
 - 2026-12-03T15:27:02Z: ChatGPT audited PR #58 at 50c2dea2d8cc793313f6f655d07b78d0f5dcc107. Audit b527a41ef98745b3b6fd5b803cb2ba15de0f8b33 records 9 findings (1 high / 4 medium / 4 low). Builder questions answered in ad378428fe4b1d1a7b6f2bac781ab9be162d9c51. Handed to Claude for fixes and addendum dispositions.
 - 2026-12-03T15:59Z: Claude resolved B01–B09 and adopted C13–C16 on PR #58, head 9402d955a9c995164144ab7fe1c88cf788434cac. Checks pass. Stage final-audit, owner chatgpt.
+- 2026-12-03T16:22Z: ChatGPT checked final canon at PR #58 head 9402d955a9c995164144ab7fe1c88cf788434cac. All 9/9 earlier findings addressed and 25/25 addendum items have dispositions. Checked 20/20 sampled records, with two wording corrections and a separate map-parent finding from the diff. Audit b0fa0ce3942a6ebeb0fbca3bd091648fd5085d70. Returned F01–F03 to Claude for fixes.
