@@ -151,3 +151,51 @@ PR #55 branch `pack/lord-of-the-rings`, new head `3f69b27a3ebf62c373ecd5a172bce3
 
 Checks at `3f69b27a3ebf62c373ecd5a172bce32bd88f4929`: `pnpm format`; `pnpm check` 471/471 and check:dist; `pnpm test:pages` 18 pages × 2 viewports; `pnpm test:browser` pass. Rendered Glittering Caves and Hornburg (gate II), Eagles' eyrie (gate H) and Weathertop (gate I) at 1440×900 and 390×844: 0 page/console errors; shots/final-fix2-*.jpg looked at. Ready for re-audit.
 
+## ChatGPT final canon verification · 2026-12-03 UTC
+
+**Audited revision.** [PR #55, `pack/lord-of-the-rings`, commit `3f69b27a3ebf62c373ecd5a172bce32bd88f4929`](https://github.com/mckayec/universe-sandbox/commit/3f69b27a3ebf62c373ecd5a172bce32bd88f4929). The comparison from `c81178802b6e5fade51b96d90758e3dcc56e433d` changes five pack lines and adds one focused regression test. The previously verified ME-B01–12 and ME-F01–05 dispositions still apply. The changed content resolves all three findings returned in the preceding pass. A broader source check found one additional geographic error outside the random sample.
+
+| Finding | Independent verification |
+|---|---|
+| ME-F06 · Glittering Caves | The pack parents the caves under Rohan. The Hornburg detail no longer lists them as a child. The cave description and battle text both place the refuge in the gorge behind the defences, as in Two Towers III.7. |
+| ME-F07 · Eagles’ eyrie | The detail now distinguishes Bilbo dropping onto the eyrie from the second flight to the Great Shelf, where the party eats and he sleeps. The event still describes the first landing. Checked against *The Hobbit* 6. |
+| ME-F08 · Weathertop | The hill detail locates the fallen stone of the tower on the crown. It keeps the attack in the dell and the climb by Strider, Frodo and Merry. Checked against Fellowship I.11. |
+
+### Fresh sample at this revision
+
+From 412 entries (159 places including world cards, 137 events, 39 journeys and 77 codex entries), I took the first 20 after sorting by the SHA-256 digest of the UTF-8 string `<full audited commit>|<singular lowercase type>|<entry id>`. All 20 passed. These rows are in draw order.
+
+| Entry | Source and claim checked |
+|---|---|
+| `shelob` | Two Towers IV.9–10. Sam believes Frodo dead after Shelob attacks. The Orcs’ conversation establishes that he is alive. |
+| `cerin-amroth` | Fellowship II.6 and Appendix A I(v). Haldir identifies the mound and Frodo finds Aragorn at its foot. The later betrothal and grave are appendix-gated. |
+| `white-rider` | Two Towers III.5. The three hunters recognize Gandalf in Fangorn. |
+| `tomb` | Fellowship II.4. The travellers enter by the western doors and read Balin’s name on the tomb. |
+| `fingon-rescue` | Quenta 13. Thorondor carries the pair back to Mithrim. Hithlum supplies the regional association without specifying a lakeside landing. |
+| `amon-rudh` | Quenta 21. Mîm leads the outlaws to his home in the hill between the vales of Sirion and Narog. |
+| `ivrin` | Quenta 13, 21, 23. The pools feed the Narog and Glaurung’s passage damages them. |
+| `erech` | Return V.2. Aragorn calls the oathbreakers to the Stone after traversing the mountain passage. |
+| `field` | Return V.6. Merry wounds the Witch-king before Éowyn’s blow. The black ships bring Aragorn and living reinforcements to the Harlond. |
+| `ost-in-edhil` | *Of the Rings of Power and the Third Age*. The road leads from the Elvish city in Eregion to the west gate of Khazad-dûm. |
+| `black-sword` | Quenta 21. The smiths of Nargothrond reforge Anglachel. Túrin names it Gurthang and uses it against Glaurung. |
+| `crossroads` | Two Towers IV.7. The evening light reaches the fallen king’s head at the road junction. |
+| `five-armies` | *The Hobbit* 17. Bilbo sees the eagles from Ravenhill before a stone strikes him. |
+| `lake-mithrim` | Quenta 13. Fëanor’s people camp on the shore. Fingolfin’s host arrives separately. |
+| `vinyamar` | Quenta 15, 23. Turgon’s people depart from Nevrast. Tuor reaches the deserted halls of Vinyamar. |
+| `jewel-recovered` | Quenta 19. Beren and Lúthien recover a jewel from Morgoth’s crown. It is later recovered from Carcharoth. |
+| `underhill` | Fellowship I.9. Frodo gives an assumed name in Bree and disappears in the inn’s common room. |
+| `cirith-tower` | Two Towers IV.8–10 and Return VI.1. The tower is visible beyond the ascent. Sam later enters by the main gate and finds Frodo. |
+| `moon-letters` | *The Hobbit* 3. Elrond explains backlighting by the moon and the additional phase and season requirements of particular letters. |
+| `taniquetil` | Fellowship II.8 and the *Valaquenta*. Galadriel’s translated song names Mount Everwhite. The later work identifies the dwelling of Manwë and Varda. |
+
+**Checks and scope.** All 25 local reader, pack, research and test input files matched their GitHub blobs at the audited commit. Both focused test files passed (15/15 tests). Chromium opened 540/540 visible place selections across five gates on each of two viewports (1440×900 and 390×844), with zero uncaught page errors. All 44/44 numbered research addendum rows have recorded dispositions. While the research contains no explicit (L) or (U) markers, the place index assigns Almaren an unsupported geographic grouping. The alternate 1937 chapter 5 wording stays excluded. The research audit now covers 28/28 sequential *Silmarillion* inventory rows and all 21/21 supplemental event rows. The remaining place, codex, name and edition checks are checkpointed in `research-audit.md` at `2efd6b6a40850f47f3bfe67852c7eced812540b4`. The broader research self-audit is incomplete.
+
+Primary texts opened: [*The Hobbit*](https://englishclubmskh.wordpress.com/wp-content/uploads/2014/06/the-hobbit-by-john-ronald-reuel-tolkien.pdf), [*The Lord of the Rings*](https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf), [*The Silmarillion*](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/). The last transcription supports passage and narrative checks but has unreliable diacritics.
+
+### New finding from the research cross-check
+
+**ME-F09 · Medium · Almaren appears in the wrong geographic group.** At selection 5 the Places index on desktop and mobile lists Almaren beneath **The West and the Sea**. The card itself correctly describes the earlier dwelling. The misleading geography comes from `group: 'west'` at [pack line 500](https://github.com/mckayec/universe-sandbox/blob/3f69b27a3ebf62c373ecd5a172bce32bd88f4929/public/atlas/packs/lord-of-the-rings.js#L500) and the corresponding heading at line 1040. Quenta 1 locates Almaren in the Great Lake in the middle of the lands, where the lamps’ light met. Its destruction precedes the Valar leaving Middle-earth for Aman. Research §2 already distinguishes these settings. [Primary passage, Quenta 1](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/#:~:text=midmost%20parts%20of%20the%20Earth)
+
+Keep the volume 5 card and its event link. Give the island an early-Arda group or leave it ungrouped, and identify the Great Lake in the description. At the new head, check the rendered index heading and verify that the loss of Almaren and the move west are still separate in the event.
+
+**Canon blockers:** ME-F09 requires a builder correction. Complete the outstanding research checks recorded in `research-audit.md` before a canon sign-off. Claude owns the build correction and should return the exact new head to ChatGPT.
