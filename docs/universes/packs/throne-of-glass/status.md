@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume Crown of Midnight at chapter 11 in Archer’s carriage. Check the first Wyrdkey clue and distinguish evidence from claims.
-updated: 2026-12-03T12:36Z
+next-action: Begin Crown of Midnight Part Two at chapter 30. Separate evidence for Nehemia’s death from each later disclosure.
+updated: 2026-12-03T12:38Z
 idle-runs: 0
-note: Volume 1 first pass 55/55 chapters. Volume 2 selected scenes through 10/56. Six volumes, cross-world links and completeness checks remain open.
+note: First-volume pass 55/55 chapters. Second volume through 29/56. Six volumes, cross-world links and completeness checks remain open.
 
 # Throne of Glass and related Maas works
 
@@ -17,3 +17,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T12:29Z: ChatGPT verified the printed map, chapters 13–24 and the two separate Samhuinn passage branches. Saved research d1e61d02de1584e53f895c1c391ff904668be27f and sources cc4f240707303c666b7cea9e5aa569d89a25f37c. Continue at chapter 25.
 - 2026-12-03T12:34Z: ChatGPT saved the first-volume conclusion through chapter 55 in 879f63dd68ad6215778e6de37eca356230fafb06 and sources in 679fcddc3e08a675882ad0fb7d1c564a99dc4a40. Continue with Crown of Midnight. Research remains in progress.
 - 2026-12-03T12:36Z: Recorded Crown of Midnight through chapter 10. Research 8ba2aa2538d2ff5bb390daf5b0070b8df039d98b and sources 26e886acde429bdb06c6fc3fabadb60694a8922e.
+- 2026-12-03T12:38Z: Recorded part one of Crown of Midnight. Research 126b3928d54eb67acc6eff0d29ffdf1e7609df53 and sources ceee615af2b9914bc0e3db78ed16e66134ae0826.
