@@ -1,20 +1,21 @@
 # Middle-earth research
 
-| Work or layer | Coverage at this checkpoint |
+| Work or layer | Coverage for the build handoff |
 |---|---|
 | The Hobbit | Selected passage or scene checks in 19/19 chapters. The route, four object histories and the late shift in viewpoint have chapter gates. Chapter 5 follows the revised story. Minor sites and a complete character roster remain outside this inventory. [S1–S3, S6, S8–S23] (C) |
 | The Fellowship of the Ring | Selected material from the Prologue and 22/22 narrative chapters. Book I follows the journey to the Ford. Book II follows the company to its division at the Anduin. [F0–F22] (C) |
 | The Two Towers | Selected scenes in 21/21 chapters. The western and eastern routes have independent chapter gates. Three Appendix B dates checked. [T1–T21, A1] (C) |
 | The Return of the King | Selected scenes in 19/19 chapters. The siege and rescue have distinct tracks, with a limited date crosswalk from Appendices B and D. All six appendices indexed separately below. [R1–R19, A1–A3] (C) |
 | The Silmarillion | Selected material in 5/5 principal sections, including 24/24 Quenta chapters. The realm survey, changed coastlines and reported survivals have separate disclosure gates. [S4, AL, VQ, Q1–Q24, AK, RP] (C) |
-| Remaining research | Six Q19/Q21 route segments now distinguish travellers and reported destinations. All 134 location records now have a reader gate and an explicit parent disposition. Earlier river landmarks and the travellers’ changes of route are indexed below. |
+| Build scope | 134 places, 131 mapped events, three reference-only records, 52 route segments and 74 codex entries. The five-work selection covers the principal narratives and regional changes. Limits on individual scenes and the map are listed under Known gaps. |
 | Exclusions | Screen adaptations, later editorial reconstructions, screen locations and copied map artwork. |
 
 ## 1. Meta
 
 - **Pack** `lord-of-the-rings`, Middle-earth. Track B, world-only. The first route follows Bilbo from his home to the Lonely Mountain and back. [S1–S3, S8–S23] (C)
+- **Atlas description.** Follow Bilbo’s expedition, the divided Fellowship and the earlier peoples of Middle-earth through locations and journeys unlocked in the order the books disclose them. [S1, F22, T1, T12, Q3, Q5] (C)
 - **Reading gates** use publication order. 1. *The Hobbit* (1937). 2. *The Fellowship of the Ring* (1954). 3. *The Two Towers* (1954). 4. *The Return of the King* (1955). 5. *The Silmarillion* (1977), edited by Christopher Tolkien. Gates 2–4 divide one work by published volume. [S4] (C)
-- **Presentation**: moss green and slate, original typography and a list of stops. The Estate identifies Tolkien’s maps, drawings and scripts among the protected artwork. Record the applicable rights credit before publication. The research references confer no permission. [S7] (C)
+- **Presentation**: moss green and slate, original typography and a list of stops. The Estate identifies Tolkien’s maps, drawings and scripts among the protected artwork. For the fan-work notice, credit J.R.R. Tolkien as author, Christopher Tolkien as editor of the published *Silmarillion*, and identify the Tolkien Estate and Middle-earth Enterprises, LLC in their respective roles. The Estate lists its own marks and identifies Middle-earth Enterprises’ marks for elements of *The Hobbit* and *The Lord of the Rings*. Middle-earth Enterprises describes its licensing categories, and directs printed book inquiries to HarperCollins. [S4, S7, J12] (C)
 - **Screen differences**: no adaptation details assessed or included.
 
 ## 2. Structure
@@ -78,6 +79,23 @@ Book I.11 already includes Angband, the theft of the Silmarils and Beren and Lú
 
 **Beleriand before its breaking.** Q14 measures the broadest reach of East Beleriand at 100 leagues between Sirion and the Gelion side of Ossiriand. It locates the falls of Sirion roughly 25 leagues east of the gorge of Nargothrond. The city stands on the west side of the Narog gorge where Ringwil enters. These measurements give two scale comparisons within the same landscape. Neither supplies an alignment with the later Gulf of Lhûn. [Q14, Q24, RP, G5] (C)
 
+### Event dates in the Shire calendar
+
+The dates below come from the appendix “The Tale of Years”. Keep the calendar behind the volume 4 appendix selector. A single chapter can cover multiple days, and two chapters can describe a single day. Each row names the portion of the scene that the date anchors. [A1–A3, J11] (C)
+
+| Third Age date, Shire calendar | Related event IDs | Dated action |
+|---|---|---|
+| T.A. 3018 · Sept. 23, 26–30 | `leave-home`, `willow`, `tom-ring`, `barrow-rescue`, `underhill`, `letter` | Sept. 23 departure. On the 26th the hobbits reach Tom, and the 27th is their second night there. They are captured on the 28th and reach Bree on the evening of the 29th. The raids occur early on the 30th. The annal dates capture and arrival, without giving a clock time for the rescue or the letter. [F3, F6–F10, J11] (C) |
+| 3018 · Oct. 6, 20, 24–25; Dec. 25 | `wound`, `ford`, `recovery`, `council`, `turn-back` | The attack below Weathertop is Oct. 6, the ford crossing Oct. 20, Frodo’s awakening Oct. 24 and the Council Oct. 25. The company leaves Rivendell Dec. 25. The failed mountain crossing happens in the following year. [F11–F15, J11] (C) |
+| 3019 · Jan. 11–15, 17 | `turn-back`, `tomb`, `bridge`, `wood` | Snow on Caradhras Jan. 11–12. The company reaches Moria’s west gate on the 13th. It spends the night of the 14th in the Twenty-first Hall. The bridge and the survivors’ arrival at Nimrodel are on the 15th. They reach Caras Galadhon on the 17th. The annal dates the journey, while II.4 supplies the tomb identification. [F15–F19, J11] (C) |
+| Feb. 15–16, 23, 25–26 | `mirror`, `gifts`, `river-portage`, `argonath-passage`, `crossing`, `last-words` | Mirror on the 15th, departure on the 16th and attack near the rapids on the night of the 23rd. The annal places the pillars and the camp on the 25th, although the landing opens the next chapter. The party separates and Boromir dies on the 26th. [F19–F22, T1, J11] (C) |
+| Feb. 29–30 and Mar. 1–5 | `captive-escape`, `take-guide`, `riders`, `entmoot`, `white-rider`, `king-rides`, `siege-hornburg`, `parley`, `seeing-stone`, `shut-gate` | Captives escape and Frodo meets Gollum on Feb. 29. Éomer meets Aragorn and the Entmoot begins on Feb. 30. The hunters recognize Gandalf Mar. 1. Théoden rides west and the Ents march Mar. 2. The battle at the Hornburg begins Mar. 3. The parley, departure from Dol Baran and eastern party’s departure from the Black Gate fall on Mar. 5. [T2–T7, T10–T14, A1, A5, J11] (C) |
+| Mar. 7–10 | `faramir`, `pool`, `oath-call`, `steward-service`, `muster`, `fallen-king`, `morgul-march` | Mar. 7 Faramir brings Frodo to the refuge. Mar. 8 Frodo leaves it while Aragorn takes the Paths to Erech. Mar. 9 Gandalf reaches Minas Tirith and Théoden reaches Dunharrow. On the 10th the riders leave Harrowdale while Frodo reaches the Cross-roads and sees the Morgul host. [T16–T19, R1–R3, A2, J11] (C) |
+| Mar. 12–16 | `lair`, `sam-choice`, `fleet`, `hidden-road`, `tower-rescue`, `city-gate`, `pyre`, `field` | The eastern party enters the lair Mar. 12. On the 13th Orcs capture Frodo, Aragorn takes the fleet, and Théoden is in Drúadan Forest. Sam finds Frodo on the 14th. The gate, pyre and Pelennor battle are dated to the 15th. The captains debate on the 16th, when the southern route is recounted. [T20, T21, R4–R7, R9, R11, A2, J11] (C) |
+| Mar. 18–19, 24–25 and Apr. 8 | `forced-march`, `terms`, `ring-ends`, `honour` | Frodo and Sam are overtaken by Orcs Mar. 18 and escape on the 19th. On the 24th they approach the mountain while the captains camp before the gate. The Ring falls and the tower collapses on the 25th. The honour at Cormallen is Apr. 8. [R10, R12–R14, A2, J11] (C) |
+| May 1 to Nov. 3, 3019 | `crown`, `partings`, `back-at-bree`, `bywater` | Aragorn is crowned May 1. The sapling is found June 25. Théoden’s funeral is Aug. 10. The returning party reaches Isengard Aug. 22, Rivendell Sept. 21 and Bree Oct. 28. The Battle of Bywater occurs Nov. 3. [R15–R18, J11] (C) |
+| 3021 · Sept. 29 and Oct. 6 | `havens` | Frodo and Bilbo sail on Sept. 29. Sam reaches Bag End on Oct. 6. The annals distinguish the Shire and Gondor conventions for the change of Age. [R19, J11] (C) |
+
 ## 3. Places
 
 The gate is volume/chapter. The parent hierarchy follows the place tables. Each Event IDs field points back to every mapped §4 row that references the place. A dash means that the place has no linked event in the selected inventory. The later name and history of any object or location require their own gate.
@@ -85,8 +103,8 @@ The gate is volume/chapter. The parent hierarchy follows the place tables. Each 
 | ID | First | Name, type and parent | Description and later information | Event IDs |
 |---|---|---|---|---|
 | bag-end | 1/1 | Bag End · home under the Hill | Bilbo hosts an unplanned gathering here. The expedition’s first planning scene takes place indoors. [S1] (C) | party, auction, birthday, fire-test, leave-home, bywater, havens |
-| mountain | 1/1 | The Mountain · distant landmark | Thorin describes his people’s former home. Gandalf shows a western entrance on the map. At 1/3 Balin identifies the *Lonely Mountain* as the goal beyond the mountain range ahead. The volume 2 Prologue uses Erebor for the Mountain. [S1, S3, F0, G2] (C) | find-weakness, take-stone, claims, give-stone, five-armies |
-| dale | 1/1 | Dale · town near the Mountain | Thorin describes the ruins below the Mountain. The company considers approaching this way. At 1/19 news comes of Bard’s rebuilding. At 2/II.2 Glóin reports a threat to King Brand. Only at 4/Appendix B does the later Battle of Dale give the fates of Brand and Dáin. [S1, S23, F14, G3] (C) | farewell |
+| mountain | 1/1 | The Mountain · distant landmark | Thorin describes his people’s former home. Gandalf shows a western entrance on the map. At 1/3 Balin identifies the *Lonely Mountain* as the goal beyond the mountain range ahead. The volume 2 Prologue uses Erebor for the Mountain. [S1, S3, F0, G2] (C) | find-weakness, take-stone, claims, give-stone, five-armies, northern-dale |
+| dale | 1/1 | Dale · town near the Mountain | Thorin describes the ruins below the Mountain. The company considers approaching this way. At 1/19 news comes of Bard’s rebuilding. At 2/II.2 Glóin reports a threat to King Brand. Only at 4/Appendix B does the later Battle of Dale give the fates of Brand and Dáin. [S1, S23, F14, G3] (C) | farewell, northern-dale |
 | green-dragon | 1/2 | Green Dragon Inn · Bywater | Bilbo finds Balin at the door. The mounted dwarves arrive and the journey begins. [S2] (C) | meet-at-inn |
 | troll-hoard | 1/2 | Trolls’ cave · hoard in the woods | A key opens the cave where the trolls keep provisions, money and weapons. Keep the cave separate from the outdoor encounter. [S2] (C) | recover-blades |
 | rivendell | 1/2 | Rivendell · valley | Gandalf names it when recounting a meeting with Elrond’s people. At 1/3 the company descends into the valley west of the mountains. [S2, S3, S5] (C) | recovery, council, partings, refuge-founded, sack-eregion, alliance-muster |
@@ -97,7 +115,7 @@ The gate is volume/chapter. The parent hierarchy follows the place tables. Each 
 | eyrie | 1/6 | Eagles’ eyrie · mountain refuge | The eagles bring the party to a rocky perch for the night. [S10] (C) | eagle-rescue |
 | carrock | 1/7 | Carrock · rock in the Great River | The eagles set their passengers down here the next day. Beorn’s home is a separate stop. [S11] (C) | beorn-aids |
 | beorn-house | 1/7 | Beorn’s house · homestead | The company receives shelter and help for the road. At 1/18 Bilbo and Gandalf stay here over winter on their way back. [S11, S22] (C) | beorn-aids |
-| mirkwood | 1/1 | Mirkwood · forest | Thorin recognizes the forest on the map. At 1/7 the travellers reach its edge. At 1/8 they cross a stream and lose their way in the woods. The volume 2 Prologue supplies the older Greenwood the Great name. The new name Eryn Lasgalen and the division of the forest after the war belong to 4/Appendix B. [S1, S11, S12, F0, G3] (C) | spider-rescue |
+| mirkwood | 1/1 | Mirkwood · forest | Thorin recognizes the forest on the map. At 1/7 the travellers reach its edge. At 1/8 they cross a stream and lose their way in the woods. The volume 2 Prologue supplies the older Greenwood the Great name. The new name Eryn Lasgalen and the division of the forest after the war belong to 4/Appendix B. [S1, S11, S12, F0, G3] (C) | spider-rescue, northern-woods |
 | elf-halls | 1/8 | Elvenking’s halls · Mirkwood | Thorin is a prisoner before his companions are taken. At 1/9 Bilbo slips in behind the others and finds a water exit used for cargo. At 2/II.2 the narrative identifies Legolas as the son and messenger of Thranduil, king in northern Mirkwood. Unlock the names there. [S12, S13, F14] (C) | barrel-escape |
 | long-lake | 1/1 | Long Lake · lake on the projected route | Thorin proposes this as a landmark. At 1/10 the raft reaches the lake from the Forest River. [S1, S14] (C) | — |
 | lake-town | 1/9 | Lake-town · settlement on Long Lake | Bilbo learns about the town through the barrel trade. At 1/10 he sees its buildings on piles and the bridge linking them to land. At 1/14 the settlement burns, and at 1/19 visitors report its renewal. [S13, S14, S18, S23] (C) | lake-welcome, dragon-falls |
@@ -120,7 +138,7 @@ Each place first enters this research as a record in volume 2 except Moria. The 
 | bruinen-ford | 2 | Ford of Bruinen · river crossing on the approach to Rivendell. Floodwater cuts off the pursuing Riders. [F12, F13] (C) | I.12 | ford |
 | caradhras | 2 | Caradhras · mountain on the Redhorn route. Snow forces the travellers back before they complete the crossing. [F15] (C) | Visit II.3 | turn-back |
 | moria | 1 | Moria · Thorin mentions its goblins during the meeting at Bag End. Elrond later speaks of the mines. At the Council, Glóin gives the Dwarvish name Khazad-dûm. [S1, S3, F14, X1] (C) | Mention 1/1. Visit 2/II.4–5 | tomb, bridge |
-| golden-wood | 2 | Lothlórien · woodland refuge. The diminished company enters with Aragorn leading. [F18, F19] (C) | Visit II.6 | wood, gifts |
+| golden-wood | 2 | Lothlórien · woodland refuge. The diminished company enters with Aragorn leading. [F18, F19] (C) | Visit II.6 | wood, gifts, northern-woods |
 | parth-galen | 2 | Parth Galen · landing beside the lake above Rauros. Aragorn names the lawn as the boats turn to the western shore at the opening of II.10. [F21, F22] (C) | II.10 | crossing, last-words |
 | east-bank | 2 | East bank of the Anduin opposite the final camp · landing. Frodo and Sam pull their boat ashore. Their onward route belongs to the next volume. [F22] (C) | II.10 | crossing |
 
@@ -149,7 +167,7 @@ First visit, outcome and later reconstruction have separate gates. Reuse earlier
 
 | ID | Site and relative location | Gate for this description and subsequent changes | Event IDs |
 |---|---|---|---|
-| minas-tirith | Minas Tirith · city of Gondor, earlier Minas Anor. At 2/II.2 the Council describes the renaming. In 4/V.1 Gandalf and Pippin advance through successive levels to the Citadel. The Steward receives them below the vacant royal throne. [F14, R1, X2] (C) | V.1 · steward-service. Renewal and coronation at VI.5. [R15] (C) | steward-service, city-gate, pyre, fleet, crown |
+| minas-tirith | Minas Tirith · city of Gondor, earlier Minas Anor. At 2/II.2 the Council describes the renaming. In 4/V.1 Gandalf and Pippin advance through successive levels to the Citadel. The Steward receives them below the vacant royal throne. [F14, R1, X2] (C) | V.1 · steward-service. Renewal and coronation at VI.5. [R15] (C) | steward-service, city-gate, pyre, fleet, crown, wedding |
 | paths-dead | Paths of the Dead · passage under the mountains from the Dunharrow side. Aragorn’s southern companions take this road. [R2] (C) | V.2 · oath-call | oath-call |
 | erech | Stone of Erech · meeting place beyond the passage. Aragorn summons the oathbreakers to follow him south. [R2] (C) | V.2 · oath-call | oath-call |
 | pelargir | Pelargir · harbour on the Anduin. Aragorn secures the fleet and releases the Dead here. Distinguish the earlier event from the later account. [R9, A2] (C) | Full account V.9 · fleet | fleet |
@@ -215,7 +233,7 @@ A broad area is an intentional anchor when a passage gives a district or records
 | eriador | Eriador · western lands between the Blue and Misty Mountains | 2 · Prologue. The southern river limits, Greyflood and Glanduin, are in 4/Appendix A I(iii). The name designates a region broader than the Shire. [F0, G2, G3] (C) | — |
 | misty-mountains | Misty Mountains · mountain chain west of Wilderland | 1 · At ch. 3 Balin distinguishes this range from the company’s ultimate destination. The company attempts a high crossing and escapes through tunnels. In volume 2 the Fellowship tries another route farther south. [S3, S8–S10, F15–F17, G1] (C) | — |
 | wilderland | Wilderland · eastern region on Bilbo’s expedition | 1 · Balin places it beyond the Misty Mountains on the way to the Lonely Mountain. Reuse the sites of the forest, lake and Mountain. The caption of the Estate’s map explains the Edge of the Wild at its western side. [S3, S5, G1] (C) | — |
-| anduin | Great River / Anduin · river east of the Misty Mountains, continuing into Gondor | 1 · Show the Great River and Carrock on Bilbo’s journey. The volume 2 Prologue names Anduin in its account of the upper vales. The Fellowship later descends it by boat. The Gondor route to the Harlond runs upstream. [S11, F0, F20, F21, R6, R9, G4] (C) | summons-and-division, isildur-loss, deagol-finds-ring |
+| anduin | Great River / Anduin · river east of the Misty Mountains, continuing into Gondor | 1 · Show the Great River and Carrock on Bilbo’s journey. The volume 2 Prologue names Anduin in its account of the upper vales. The Fellowship later descends it by boat. The Gondor route to the Harlond runs upstream. [S11, F0, F20, F21, R6, R9, G4] (C) | summons-and-division, isildur-loss, deagol-finds-ring, northern-woods |
 | forest-river | Forest River · inland waterway from the woodland realm to Long Lake | 1 · Bilbo travels downstream with the barrels. Its mouth is a separate inflow from the river from Dale. [S13, S14, G1] (C) | — |
 | running-river | Running River · water flowing from the Mountain past Dale into Long Lake | 1 · The lake approach in chapter 10 fixes the direction of flow. The two rivers meet the lake separately. [S14, S15, G1] (C) | — |
 | hobbiton | Hobbiton · settlement containing Bag End | 1 · Bilbo’s home is available from the opening. The auction notice at 1/19 explicitly gives the Hobbiton address. Use the Shire-wide context when the Prologue supplies it. [S1, S23, F0, G2] (C) | — |
@@ -225,7 +243,7 @@ A broad area is an intentional anchor when a passage gives a district or records
 | minas-morgul | Minas Ithil / Minas Morgul · stronghold by the Mountains of Shadow | 2 · The Council gives its former name and its renaming after capture. In 3/IV.8 the hobbits see troops emerge from outside. Place the observers on their approach, outside the city. [F14, T19, G3] (C) | morgul-march |
 | gondor-harlond | Harlond · river quays at the southern edge of the Pelennor | 4 · V.1 locates the quays. V.6 gives the landing from the captured fleet, and V.9 recounts how the ships were taken. Keep Pelargir as the upstream expedition’s starting harbour. [R1, R6, R9, G4] (C) | field |
 | barad-dur | Dark Tower / Barad-dûr · Sauron’s fortress in Mordor | 2 · Gandalf distinguishes it from Dol Guldur. Frodo’s distant sight from Amon Hen is a vision, without a journey there. 4/VI.3 shows the collapse after the Ring falls. The Estate identifies a Mordor sketch as an earlier layout. [F15, F22, R13, S5] (C) | dagorlad-battle |
-| dol-guldur | Necromancer’s stronghold / Dol Guldur · southern Mirkwood | 1 · At the opening Gandalf recalls finding Thorin’s father in the dungeons. In ch. 19 Bilbo hears of the expulsion from southern Mirkwood. At 2/I.2 Gandalf associates the Ring’s master with Mirkwood. At 2/II.2 he names Dol Guldur and explicitly identifies the Necromancer as Sauron. [S1, S23, F14, X1] (C) | — |
+| dol-guldur | Necromancer’s stronghold / Dol Guldur · southern Mirkwood | 1 · At the opening Gandalf recalls finding Thorin’s father in the dungeons. In ch. 19 Bilbo hears of the expulsion from southern Mirkwood. At 2/I.2 Gandalf associates the Ring’s master with Mirkwood. At 2/II.2 he names Dol Guldur and explicitly identifies the Necromancer as Sauron. [S1, S23, F14, X1] (C) | northern-woods |
 | sirion | Sirion · river separating broad western and eastern divisions of Beleriand | 5 · Q14 gives its falls and underground passage and places Doriath and the Narog country in relation to it. Q23–24 give the later refuge at its mouths. [Q14, Q23, Q24, G5] (C) | — |
 | valinor | Valinor · realm of the Valar in Aman | 2 · Bilbo’s song in II.1 names Valinor. Use 5/Q1 for the development of the realm and the light of the Trees. In Q24 Eärendil crosses from the shore to the Valar. Show this as a different geographic frame from the countries around the Anduin. [F13, Q1, Q24, AK] (C) | — |
 
@@ -376,175 +394,183 @@ The Harlond is a river port beside the outer defences on the southern side of th
 
 ## 4. Events
 
-| ID and gate | Place · people | Account and timing | Place IDs |
-|---|---|---|---|
-| party · 1/1 | bag-end · Bilbo, Gandalf, Thorin and the dwarves | Gandalf proposes Bilbo for the expedition and entrusts the key to Thorin. [S1] (C) | bag-end |
-| meet-at-inn · 1/2 | green-dragon · Bilbo, Balin, company | The message specifies eleven. Bilbo reaches the inn on time and rides out shortly before May. Gandalf catches up on the road. [S2] (C) | green-dragon |
-| recover-blades · 1/2 | troll-hoard · Bilbo, Gandalf, Thorin | Bilbo takes a knife fit to serve him as a sword. Gandalf and Thorin take the two larger blades. The chapter leaves their names for later. [S2, S3] (C) | troll-hoard |
-| read-finds · 1/3 | last-homely-house · Elrond, Thorin, Gandalf, Bilbo | Elrond identifies the swords and reads additional writing on the map. The map reading occurs on midsummer’s eve. [S3] (C) | last-homely-house |
-| captured · 1/4 | goblin-hall · Bilbo, dwarves, Great Goblin, Gandalf | The Great Goblin questions the captives. Gandalf rescues them, but Bilbo falls behind during the flight. [S8] (C) | goblin-hall |
-| riddles · 1/5 | underground-lake · Bilbo, Gollum | A game of riddles gives Bilbo a chance of learning a way out. The ring was in his pocket before the game began. [S9] (C) | underground-lake |
-| escape · 1/5 | lower-gate · Bilbo, goblin guards | After sparing Gollum in the passages, Bilbo evades the guards and reaches daylight. [S9] (C) | lower-gate |
-| eagle-rescue · 1/6 | eyrie · Bilbo, Dori, Gandalf, dwarves, eagles | The reunited party takes refuge in trees. Eagles lift them from the burning trees. Bilbo holds Dori’s legs until he can drop onto the eyrie. Use the eyrie for the landing. [S10] (C) | eyrie |
-| beorn-aids · 1/7 | carrock and beorn-house · Beorn, Bilbo, Gandalf and dwarves | From the Carrock the company walks to Beorn’s house. Once Beorn checks their account, he lends ponies and supplies for the forest approach. [S11] (C) | carrock, beorn-house |
-| spider-rescue · 1/8 | mirkwood · Bilbo and the dwarves caught by spiders | Bilbo draws the spiders away and helps his companions escape. Thorin has been taken separately by the Wood-elves. [S12] (C) | mirkwood |
-| barrel-escape · 1/9 | elf-halls · Bilbo and thirteen dwarves | Bilbo frees the prisoners and hides them in the returning provision barrels. He travels outside the cargo on the same river. [S13] (C) | elf-halls |
-| lake-welcome · 1/10 | lake-town · Thorin, Bilbo, company, townspeople | Thorin presents himself and the town welcomes and provisions the travellers. [S14] (C) | lake-town |
-| open-door · 1/11 | west-door · Bilbo, Thorin, company | The thrush and the evening light recall the clue. Thorin turns the key. [S15] (C) | west-door |
-| find-weakness · 1/12 | mountain · Bilbo, Smaug | Bilbo observes a bare spot in the dragon’s covering on his second visit to the hoard. [S16] (C) | mountain |
-| take-stone · 1/13 | mountain · Bilbo | While the dragon is absent, Bilbo finds the Arkenstone and keeps it to himself. [S17] (C) | mountain |
-| dragon-falls · 1/14 | lake-town · Bard, thrush, Smaug | The thrush conveys the clue to Bard, whose black arrow kills Smaug. The town is destroyed. Chapter 14 shifts the reader to the lake and recounts the attack. [S18] (C) | lake-town |
-| claims · 1/15 | mountain · Bard, Thorin, envoys | Bard presses both Dale’s claim to wealth in the hoard and the needs of the lake survivors. Thorin resists settlement under armed pressure. [S19] (C) | mountain |
-| give-stone · 1/16 | mountain, outside the defended gate · Bilbo, Bard, Elvenking | Bilbo gives Bard the Arkenstone to use in negotiation and returns to his companions. [S20] (C) | mountain |
-| five-armies · 1/17 | mountain · dwarves, elves, men, goblins and wolves | A common enemy interrupts the confrontation. Bilbo sees the eagles arrive, then loses consciousness. Reserve the outcome for the next chapter. [S21, S22] (C) | mountain |
-| farewell · 1/18 | dale · Bilbo and Thorin, in a tent in the valley | After the battle Bilbo and the mortally wounded Thorin reconcile. Bilbo learns how the fighting ended after he fell. [S22] (C) | dale |
-| auction · 1/19 | bag-end · Bilbo, prospective buyers | Bilbo returns during an auction of his belongings. The later visit from Gandalf and Balin provides the news of rebuilding at Dale and the lake. [S23] (C) | bag-end |
+| ID and gate | Title | Place · people | Account and timing | Place IDs |
+|---|---|---|---|---|
+| party · 1/1 | The meeting at Bag End | bag-end · Bilbo, Gandalf, Thorin and the dwarves | Gandalf proposes Bilbo for the expedition and entrusts the key to Thorin. [S1] (C) | bag-end |
+| meet-at-inn · 1/2 | The appointment in Bywater | green-dragon · Bilbo, Balin, company | The message specifies eleven. Bilbo reaches the inn on time and rides out shortly before May. Gandalf catches up on the road. [S2] (C) | green-dragon |
+| recover-blades · 1/2 | Blades from the trolls’ hoard | troll-hoard · Bilbo, Gandalf, Thorin | Bilbo takes a knife fit to serve him as a sword. Gandalf and Thorin take the two larger blades. The chapter leaves their names for later. [S2, S3] (C) | troll-hoard |
+| read-finds · 1/3 | Elrond reads the map | last-homely-house · Elrond, Thorin, Gandalf, Bilbo | Elrond identifies the swords and reads additional writing on the map. The map reading occurs on midsummer’s eve. [S3] (C) | last-homely-house |
+| captured · 1/4 | In the Great Goblin’s hall | goblin-hall · Bilbo, dwarves, Great Goblin, Gandalf | The Great Goblin questions the captives. Gandalf rescues them, but Bilbo falls behind during the flight. [S8] (C) | goblin-hall |
+| riddles · 1/5 | Riddles by the lake | underground-lake · Bilbo, Gollum | A game of riddles gives Bilbo a chance of learning a way out. The ring was in his pocket before the game began. [S9] (C) | underground-lake |
+| escape · 1/5 | Out through the back door | lower-gate · Bilbo, goblin guards | After sparing Gollum in the passages, Bilbo evades the guards and reaches daylight. [S9] (C) | lower-gate |
+| eagle-rescue · 1/6 | The flight to the eyrie | eyrie · Bilbo, Dori, Gandalf, dwarves, eagles | The reunited party takes refuge in trees. Eagles lift them from the burning trees. Bilbo holds Dori’s legs until he can drop onto the eyrie. Use the eyrie for the landing. [S10] (C) | eyrie |
+| beorn-aids · 1/7 | Beorn receives the travellers | carrock and beorn-house · Beorn, Bilbo, Gandalf and dwarves | From the Carrock the company walks to Beorn’s house. Once Beorn checks their account, he lends ponies and supplies for the forest approach. [S11] (C) | carrock, beorn-house |
+| spider-rescue · 1/8 | Bilbo and the spiders | mirkwood · Bilbo and the dwarves caught by spiders | Bilbo draws the spiders away and helps his companions escape. Thorin has been taken separately by the Wood-elves. [S12] (C) | mirkwood |
+| barrel-escape · 1/9 | Downriver in barrels | elf-halls · Bilbo and thirteen dwarves | Bilbo frees the prisoners and hides them in the returning provision barrels. He travels outside the cargo on the same river. [S13] (C) | elf-halls |
+| lake-welcome · 1/10 | Thorin at Lake-town | lake-town · Thorin, Bilbo, company, townspeople | Thorin presents himself and the town welcomes and provisions the travellers. [S14] (C) | lake-town |
+| open-door · 1/11 | The hidden door opens | west-door · Bilbo, Thorin, company | The thrush and the evening light recall the clue. Thorin turns the key. [S15] (C) | west-door |
+| find-weakness · 1/12 | Bilbo speaks with Smaug | mountain · Bilbo, Smaug | Bilbo observes a bare spot in the dragon’s covering on his second visit to the hoard. [S16] (C) | mountain |
+| take-stone · 1/13 | Bilbo finds the Arkenstone | mountain · Bilbo | While the dragon is absent, Bilbo finds the Arkenstone and keeps it to himself. [S17] (C) | mountain |
+| dragon-falls · 1/14 | The attack on Lake-town | lake-town · Bard, thrush, Smaug | The thrush conveys the clue to Bard, whose black arrow kills Smaug. The town is destroyed. Chapter 14 shifts the reader to the lake and recounts the attack. [S18] (C) | lake-town |
+| claims · 1/15 | Bard and Thorin debate the hoard | mountain · Bard, Thorin, envoys | Bard presses both Dale’s claim to wealth in the hoard and the needs of the lake survivors. Thorin resists settlement under armed pressure. [S19] (C) | mountain |
+| give-stone · 1/16 | Bilbo’s offer to Bard | mountain, outside the defended gate · Bilbo, Bard, Elvenking | Bilbo gives Bard the Arkenstone to use in negotiation and returns to his companions. [S20] (C) | mountain |
+| five-armies · 1/17 | The armies at the Mountain | mountain · dwarves, elves, men, goblins and wolves | A common enemy interrupts the confrontation. Bilbo sees the eagles arrive, then loses consciousness. Reserve the outcome for the next chapter. [S21, S22] (C) | mountain |
+| farewell · 1/18 | Bilbo and Thorin’s farewell | dale · Bilbo and Thorin, in a tent in the valley | After the battle Bilbo and the mortally wounded Thorin reconcile. Bilbo learns how the fighting ended after he fell. [S22] (C) | dale |
+| auction · 1/19 | The auction at Bag End | bag-end · Bilbo, prospective buyers | Bilbo returns during an auction of his belongings. The later visit from Gandalf and Balin provides the news of rebuilding at Dale and the lake. [S23] (C) | bag-end |
 
 ### The Fellowship of the Ring
 
 Rows follow narrative sequence. Reports delivered at the Council stay separate from journeys the assembled company actually makes.
 
-| ID | Book and chapter | People, place and action | Place IDs |
-|---|---|---|---|
-| birthday | I.1 | Bilbo disappears at his 111th birthday celebration. Back at Bag End he leaves his ring for Frodo, who turns 33 the same day. Gandalf sets the dropped packet on the mantelpiece. Frodo takes it after Bilbo leaves. [F1] (C) | shire, bag-end |
-| fire-test | I.2 | At Bag End, Gandalf heats the ring. The inscription confirms to him that Frodo holds Sauron’s One Ring. The wizard explains the danger to Frodo. [F2] (C) | bag-end |
-| leave-home | I.3 | Frodo, Sam and Pippin leave Bag End. The announced move to Crickhollow accounts for the departure in the eyes of their neighbours. [F3] (C) | bag-end |
-| farmer | I.4 | Farmer Maggot shelters the three hobbits and helps them toward the ferry. Merry meets them before the crossing. [F4, F5] (C) | maggot-farm |
-| friends | I.5 | At Crickhollow, Frodo learns how much his friends already know. Merry, Pippin and Sam intend to go with him. [F5] (C) | crickhollow |
-| willow | I.6 | In the Old Forest, Bombadil intervenes when Old Man Willow traps Merry and Pippin. [F6] (C) | old-forest |
-| tom-ring | I.7 | In his house Tom puts the Ring on his finger and stays visible. The scene establishes the observation without explaining what kind of being he is. [F7] (C) | tom-house |
-| barrow-rescue | I.8 | Tom answers Frodo’s call from the barrow and frees the captives. The hobbits receive blades from its hoard. [F8] (C) | barrow |
-| underhill | I.9 | Frodo gives his name as Underhill at the Prancing Pony. His disappearance in the common room undermines the party’s attempt to pass unnoticed. [F9] (C) | prancing-pony |
-| letter | I.10 | Butterbur delivers Gandalf’s delayed letter at the inn. The hobbits gain grounds to trust the Ranger called Strider, whose name is Aragorn. [F10] (C) | prancing-pony |
-| wound | I.11 | Below Weathertop a Rider wounds Frodo in the left shoulder. [F11] (C) | weathertop |
-| ford | I.12 | The wounded Frodo rides Glorfindel’s horse across the Ford. He sees the flood overtake his pursuers before losing consciousness. [F12] (C) | bruinen-ford |
-| recovery | II.1 | Frodo awakes in Rivendell. Gandalf credits Elrond with raising the flood and describes his own additions to its appearance. [F13] (C) | rivendell |
-| council | II.2 | In Rivendell the Council hears witnesses. Frodo volunteers to take the Ring. The complete travelling party is chosen later. [F14, F15] (C) | rivendell |
-| turn-back | II.3 | The nine depart Rivendell. Deep snow stops the attempt on the Redhorn route and they descend again. [F15] (C) | caradhras |
-| tomb | II.4 | The company enters Moria through its western doors. A tomb inscription identifies Balin. The group learns fuller details from a written record in the following chapter. [F16, F17] (C) | moria |
-| bridge | II.5 | A Balrog falls from the bridge and drags Gandalf down. The surviving companions escape to the east. [F17] (C) | moria |
-| wood | II.6 | After leaving Moria, Gimli takes Frodo to Mirrormere in the vale beneath the eastern mountains. Sam follows. The survivors reach the woods of Lothlórien later in the chapter. [F18, J7] (C) | mirrormere, golden-wood |
-| mirror | II.7 | Sam and Frodo look into Galadriel’s Mirror. Galadriel refuses Frodo’s offer of the Ring. [F19] (C) | caras-galadhon |
-| gifts | II.8 | At the farewell Galadriel gives Frodo a phial bearing the light of Eärendil’s star. The company takes boats downriver. [F20] (C) | golden-wood |
-| river-portage | II.9 | After approaching Sarn Gebir at night, the company withdraws. Aragorn and Legolas scout the western bank. The travellers carry their boats and supplies past the rapids, then take to the water again. [F21, J8] (C) | sarn-gebir |
-| argonath-passage | II.9 | The travellers pass between the carved figures in their boats and reach the lake above Rauros. They are still on the water at the close of the chapter. [F21, J5] (C) | argonath, nen-hithoel |
-| hill-vision | II.10 | Frodo flees uphill from Boromir, reaches the seat at Amon Hen and sees distant lands. After taking off the Ring he makes his decision about the road ahead. [F22, J8] (C) | amon-hen |
-| crossing | II.10 | The boats come ashore at Parth Galen. Later Boromir tries to take the Ring. Frodo intends to leave alone, but Sam joins him and the two cross the river together. [F22] (C) | parth-galen, east-bank |
+| ID | Title | Book and chapter | People, place and action | Place IDs |
+|---|---|---|---|---|
+| birthday | Bilbo’s birthday party | I.1 | Bilbo disappears at his 111th birthday celebration. Back at Bag End he leaves his ring for Frodo, who turns 33 the same day. Gandalf sets the dropped packet on the mantelpiece. Frodo takes it after Bilbo leaves. [F1] (C) | shire, bag-end |
+| fire-test | Gandalf’s test at Bag End | I.2 | At Bag End, Gandalf heats the ring. The inscription confirms to him that Frodo holds Sauron’s One Ring. The wizard explains the danger to Frodo. [F2] (C) | bag-end |
+| leave-home | Three hobbits leave home | I.3 | Frodo, Sam and Pippin leave Bag End. The announced move to Crickhollow accounts for the departure in the eyes of their neighbours. [F3] (C) | bag-end |
+| farmer | At Farmer Maggot’s | I.4 | Farmer Maggot shelters the three hobbits and helps them toward the ferry. Merry meets them before the crossing. [F4, F5] (C) | maggot-farm |
+| friends | The friends at Crickhollow | I.5 | At Crickhollow, Frodo learns how much his friends already know. Merry, Pippin and Sam intend to go with him. [F5] (C) | crickhollow |
+| willow | Old Man Willow | I.6 | In the Old Forest, Bombadil intervenes when Old Man Willow traps Merry and Pippin. [F6] (C) | old-forest |
+| tom-ring | Tom and the Ring | I.7 | In his house Tom puts the Ring on his finger and stays visible. The scene establishes the observation without explaining what kind of being he is. [F7] (C) | tom-house |
+| barrow-rescue | Rescue on the Barrow-downs | I.8 | Tom answers Frodo’s call from the barrow and frees the captives. The hobbits receive blades from its hoard. [F8] (C) | barrow |
+| underhill | An evening at the Prancing Pony | I.9 | Frodo gives his name as Underhill at the Prancing Pony. His disappearance in the common room undermines the party’s attempt to pass unnoticed. [F9] (C) | prancing-pony |
+| letter | Gandalf’s letter | I.10 | Butterbur delivers Gandalf’s delayed letter at the inn. The hobbits gain grounds to trust the Ranger called Strider, whose name is Aragorn. [F10] (C) | prancing-pony |
+| wound | The attack below Weathertop | I.11 | Below Weathertop a Rider wounds Frodo in the left shoulder. [F11] (C) | weathertop |
+| ford | Crossing the Bruinen | I.12 | The wounded Frodo rides Glorfindel’s horse across the Ford. He sees the flood overtake his pursuers before losing consciousness. [F12] (C) | bruinen-ford |
+| recovery | Frodo awakes at Rivendell | II.1 | Frodo awakes in Rivendell. Gandalf credits Elrond with raising the flood and describes his own additions to its appearance. [F13] (C) | rivendell |
+| council | The Council of Elrond | II.2 | In Rivendell the Council hears witnesses. Frodo volunteers to take the Ring. The complete travelling party is chosen later. [F14, F15] (C) | rivendell |
+| turn-back | Snow on the Redhorn route | II.3 | The nine depart Rivendell. Deep snow stops the attempt on the Redhorn route and they descend again. [F15] (C) | caradhras |
+| tomb | Balin’s tomb | II.4 | The company enters Moria through its western doors. A tomb inscription identifies Balin. The group learns fuller details from a written record in the following chapter. [F16, F17] (C) | moria |
+| bridge | The bridge of Khazad-dûm | II.5 | A Balrog falls from the bridge and drags Gandalf down. The surviving companions escape to the east. [F17] (C) | moria |
+| wood | From Mirrormere to Lórien | II.6 | After leaving Moria, Gimli takes Frodo to Mirrormere in the vale beneath the eastern mountains. Sam follows. The survivors reach the woods of Lothlórien later in the chapter. [F18, J7] (C) | mirrormere, golden-wood |
+| mirror | Galadriel’s mirror | II.7 | Sam and Frodo look into Galadriel’s Mirror. Galadriel refuses Frodo’s offer of the Ring. [F19] (C) | caras-galadhon |
+| gifts | Gifts at the farewell | II.8 | At the farewell Galadriel gives Frodo a phial bearing the light of Eärendil’s star. The company takes boats downriver. [F20] (C) | golden-wood |
+| river-portage | The portage at Sarn Gebir | II.9 | After approaching Sarn Gebir at night, the company withdraws. Aragorn and Legolas scout the western bank. The travellers carry their boats and supplies past the rapids, then take to the water again. [F21, J8] (C) | sarn-gebir |
+| argonath-passage | Between the Argonath | II.9 | The travellers pass between the carved figures in their boats and reach the lake above Rauros. They are still on the water at the close of the chapter. [F21, J5] (C) | argonath, nen-hithoel |
+| hill-vision | Frodo at the high seat | II.10 | Frodo flees uphill from Boromir, reaches the seat at Amon Hen and sees distant lands. After taking off the Ring he makes his decision about the road ahead. [F22, J8] (C) | amon-hen |
+| crossing | The company divides | II.10 | The boats come ashore at Parth Galen. Later Boromir tries to take the Ring. Frodo intends to leave alone, but Sam joins him and the two cross the river together. [F22] (C) | parth-galen, east-bank |
 
 ### The Two Towers
 
-| ID | Gate | Scene and participants | Place IDs |
-|---|---|---|---|
-| last-words | III.1 | Aragorn finds Boromir dying in a glade roughly a mile from Parth Galen. The survivors carry his body to the shore and send the funeral boat toward Rauros. Use the lawn as the shore reference. The text supplies no exact position for the glade. [T1, J7] (C) | parth-galen, rauros |
-| riders | III.2 | Éomer tells the hunters about the destroyed orc-band in Rohan. He cannot confirm that the hobbits escaped. [T2] (C) | rohan |
-| captive-escape | III.3 | Pippin drops his brooch on the plain, the clue the hunters have already found in III.2. Later he and Merry escape the Orcs near Fangorn. [T2, T3, J7] (C) | rohan, fangorn |
-| entmoot | III.4 | In Fangorn the hobbits meet Treebeard. After the Ents confer they march against Isengard. [T4] (C) | fangorn |
-| white-rider | III.5 | In Fangorn Aragorn, Legolas and Gimli recognize Gandalf, returned in white. His return stays hidden in the preceding volume’s bridge scene. [T5, F17] (C) | fangorn |
-| king-rides | III.6 | At Meduseld Gandalf counsels Théoden. The king resumes command and rides out. [T6] (C) | meduseld |
-| siege-hornburg | III.7 | Théoden’s defenders hold the Hornburg. Gandalf returns at dawn with Erkenbrand and men of the Westfold. [T7] (C) | hornburg |
-| isengard-gate | III.8 | The riders reach Isengard and find Merry and Pippin at the gate. Orthanc stands above the destruction. [T8] (C) | isengard |
-| ents-report | III.9 | Merry and Pippin recount the Ents’ assault and the flooding of Isengard. Put their story at the time of the earlier assault if showing event time, with disclosure here. [T9] (C) | isengard |
-| parley | III.10 | At Orthanc Saruman speaks to the visitors. Gandalf breaks his staff. A thrown globe falls from above; hold its explanation for the next chapter. [T10, T11] (C) | orthanc |
-| seeing-stone | III.11 | Pippin looks into the stone. Gandalf questions him and rides away with him on Shadowfax toward Minas Tirith. [T11] (C) | dol-baran |
-| take-guide | IV.1 | Beneath the Emyn Muil, Frodo and Sam confront their follower. Gollum agrees to guide them. [T12] (C) | emyn-muil |
-| marsh-lights | IV.2 | Gollum guides the two across the marshes. The hobbits perceive dead faces and lights along the route. [T13] (C) | dead-marshes |
-| shut-gate | IV.3 | The guarded Morannon prompts a choice: Gollum offers a different approach to Mordor. [T14] (C) | morannon |
-| rangers | IV.4 | In Ithilien Frodo and Sam meet Faramir’s Rangers. The action turns to an ambush of a force from the south. [T15] (C) | ithilien |
-| faramir | IV.5 | In the woods of Ithilien, Faramir tells Frodo of seeing what looked like Boromir’s funeral boat on the Anduin. Later, inside Henneth Annûn, Sam’s words disclose the Ring and Faramir declines to take it. [T16, J7] (C) | ithilien, henneth-annun |
-| pool | IV.6 | At the forbidden pool Frodo coaxes Gollum into reach of Faramir’s men, saving his life at a cost to his trust. [T17] (C) | henneth-annun |
-| fallen-king | IV.7 | At the Cross-roads Frodo notices flowers growing on the fallen head of a defaced statue. [T18] (C) | crossroads |
-| morgul-march | IV.8 | From outside Minas Morgul the hobbits see its army cross the bridge. They continue up the stairs. Keep the army’s starting point separate from the hobbits’ route. [T19] (C) | minas-morgul, stairs-cirith-ungol |
-| lair | IV.9 | Frodo uses the phial and his blade in the tunnels. Gollum attacks Sam as Shelob closes on Frodo. [T20] (C) | shelob-lair |
-| sam-choice | IV.10 | Sam wounds Shelob. Believing Frodo dead, he takes the Ring to continue the quest. Overheard orc conversation tells him Frodo is alive and captive. [T21] (C) | shelob-lair, cirith-gate |
+| ID | Title | Gate | Scene and participants | Place IDs |
+|---|---|---|---|---|
+| last-words | Boromir’s last words | III.1 | Aragorn finds Boromir dying in a glade roughly a mile from Parth Galen. The survivors carry his body to the shore and send the funeral boat toward Rauros. Use the lawn as the shore reference. The text supplies no exact position for the glade. [T1, J7] (C) | parth-galen, rauros |
+| riders | Éomer meets the hunters | III.2 | Éomer tells the hunters about the destroyed orc-band in Rohan. He cannot confirm that the hobbits escaped. [T2] (C) | rohan |
+| captive-escape | The captives near Fangorn | III.3 | Pippin drops his brooch on the plain, the clue the hunters have already found in III.2. Later he and Merry escape the Orcs near Fangorn. [T2, T3, J7] (C) | rohan, fangorn |
+| entmoot | The gathering of the Ents | III.4 | In Fangorn the hobbits meet Treebeard. After the Ents confer they march against Isengard. [T4] (C) | fangorn |
+| white-rider | The white rider in Fangorn | III.5 | In Fangorn Aragorn, Legolas and Gimli recognize Gandalf, returned in white. His return stays hidden in the preceding volume’s bridge scene. [T5, F17] (C) | fangorn |
+| king-rides | Théoden rides from Edoras | III.6 | At Meduseld Gandalf counsels Théoden. The king resumes command and rides out. [T6] (C) | meduseld |
+| siege-hornburg | The battle at the Hornburg | III.7 | Théoden’s defenders hold the Hornburg. Gandalf returns at dawn with Erkenbrand and men of the Westfold. [T7] (C) | hornburg |
+| isengard-gate | The gate of Isengard | III.8 | The riders reach Isengard and find Merry and Pippin at the gate. Orthanc stands above the destruction. [T8] (C) | isengard |
+| ents-report | The hobbits recount the assault | III.9 | Merry and Pippin recount the Ents’ assault and the flooding of Isengard. Put their story at the time of the earlier assault if showing event time, with disclosure here. [T9] (C) | isengard |
+| parley | The parley at Orthanc | III.10 | At Orthanc Saruman speaks to the visitors. Gandalf breaks his staff. A thrown globe falls from above; hold its explanation for the next chapter. [T10, T11] (C) | orthanc |
+| seeing-stone | Pippin and the stone | III.11 | Pippin looks into the stone. Gandalf questions him and rides away with him on Shadowfax toward Minas Tirith. [T11] (C) | dol-baran |
+| take-guide | A guide beneath the Emyn Muil | IV.1 | Beneath the Emyn Muil, Frodo and Sam confront their follower. Gollum agrees to guide them. [T12] (C) | emyn-muil |
+| marsh-lights | Lights in the Dead Marshes | IV.2 | Gollum guides the two across the marshes. The hobbits perceive dead faces and lights along the route. [T13] (C) | dead-marshes |
+| shut-gate | At the Black Gate | IV.3 | The guarded Morannon prompts a choice: Gollum offers a different approach to Mordor. [T14] (C) | morannon |
+| rangers | The Rangers of Ithilien | IV.4 | In Ithilien Frodo and Sam meet Faramir’s Rangers. The action turns to an ambush of a force from the south. [T15] (C) | ithilien |
+| faramir | Faramir hears of the Ring | IV.5 | In the woods of Ithilien, Faramir tells Frodo of seeing what looked like Boromir’s funeral boat on the Anduin. Later, inside Henneth Annûn, Sam’s words disclose the Ring and Faramir declines to take it. [T16, J7] (C) | ithilien, henneth-annun |
+| pool | The forbidden pool | IV.6 | At the forbidden pool Frodo coaxes Gollum into reach of Faramir’s men, saving his life at a cost to his trust. [T17] (C) | henneth-annun |
+| fallen-king | The fallen king at the Cross-roads | IV.7 | At the Cross-roads Frodo notices flowers growing on the fallen head of a defaced statue. [T18] (C) | crossroads |
+| morgul-march | The host leaves Minas Morgul | IV.8 | From outside Minas Morgul the hobbits see its army cross the bridge. They continue up the stairs. Keep the army’s starting point separate from the hobbits’ route. [T19] (C) | minas-morgul, stairs-cirith-ungol |
+| lair | The passage through Shelob’s lair | IV.9 | Frodo uses the phial and his blade in the tunnels. Gollum attacks Sam as Shelob closes on Frodo. [T20] (C) | shelob-lair |
+| sam-choice | Sam’s choice | IV.10 | Sam wounds Shelob. Believing Frodo dead, he takes the Ring to continue the quest. Overheard orc conversation tells him Frodo is alive and captive. [T21] (C) | shelob-lair, cirith-gate |
 
 ### The Return of the King
 
-| ID | Gate | Scene and participants | Place IDs |
-|---|---|---|---|
-| steward-service | V.1 | In Minas Tirith Pippin offers service to Denethor after the death of Boromir. [R1] (C) | minas-tirith |
-| oath-call | V.2 | Aragorn takes the mountain passage with the Grey Company, Legolas and Gimli. At Erech he calls on the Dead to fulfil their oath. [R2] (C) | paths-dead, erech |
-| muster | V.3 | The host assembles at Dunharrow and rides to Edoras. At Edoras Merry accepts Dernhelm’s offer to carry him after Théoden refuses to take him farther. The rider’s identity is disclosed at V.6. [R3, R6, J7] (C) | dunharrow, edoras |
-| city-gate | V.4 | Minas Tirith comes under siege. The gate breaks and Gandalf confronts the Lord of the Nazgûl as horns announce Rohan. [R4] (C) | minas-tirith |
-| hidden-road | V.5 | Ghân-buri-Ghân helps the Rohirrim bypass the blocked approach. Théoden’s arrival resumes the moment heard in the city. [R4, R5] (C) | druadan-forest |
-| field | V.6 | On the Pelennor Merry wounds the Witch-king and Éowyn strikes him down. Men watching the black sails fear an enemy fleet. Aragorn’s banner is revealed and living reinforcements land at the Harlond. The account of how they took the ships at Pelargir follows in V.9. [R6, R9, J7] (C) | pelennor, gondor-harlond |
-| pyre | V.7 | Pippin and Beregond help bring Gandalf to the threatened Faramir. Faramir survives; Denethor dies on the pyre. [R7] (C) | minas-tirith |
-| healing | V.8 | Aragorn treats Faramir, Éowyn and Merry at the Houses of Healing. The report of his work spreads in the city. [R8] (C) | healing-houses |
-| fleet | V.9 | Legolas and Gimli recount the seizure of the ships at Pelargir and the release of the Dead. The captains then decide to draw Sauron’s attention to the Black Gate. [R9] (C) | pelargir, minas-tirith |
-| terms | V.10 | At the Morannon the Mouth of Sauron produces captured possessions to pressure the captains. They cannot establish Frodo’s fate from the objects. [R10, R11] (C) | morannon |
-| tower-rescue | VI.1 | Sam finds Frodo in the tower and restores the Ring to him. [R11] (C) | cirith-tower |
-| forced-march | VI.2 | In Mordor the hobbits use orc gear and are forced into a marching column before escaping it. [R12] (C) | mordor |
-| ring-ends | VI.3 | At the Cracks of Doom Frodo claims the Ring. Gollum bites it free and loses his footing while celebrating. He falls with it. [R13] (C) | mount-doom |
-| honour | VI.4 | Eagles carry Frodo and Sam away from the mountain. Recovered in Ithilien, the two are honoured at Cormallen. [R14] (C) | mount-doom, cormallen |
-| crown | VI.5 | At Minas Tirith Frodo brings the crown to Gandalf, who crowns Aragorn. The new White Tree follows as a separate sign of renewal. [R15] (C) | minas-tirith |
-| partings | VI.6 | The travellers honour Théoden in Rohan. Members of the returning company part along the way; the hobbits visit Bilbo in Rivendell. [R16] (C) | edoras, isengard, rivendell |
-| back-at-bree | VI.7 | The returning hobbits visit Butterbur in Bree. Gandalf leaves them before they address conditions at home. [R17] (C) | prancing-pony |
-| bywater | VI.8 | The returning hobbits help the Shire resist its occupiers. A battle at Bywater precedes the final encounter with Saruman at Bag End. [R18] (C) | bywater, bag-end |
-| havens | VI.9 | Frodo and Bilbo sail west with Gandalf and the others aboard. Merry, Pippin and Sam ride home. The narrative follows Sam back to Rose and Elanor. [R19] (C) | grey-havens, bag-end |
+| ID | Title | Gate | Scene and participants | Place IDs |
+|---|---|---|---|---|
+| steward-service | Pippin enters the Steward’s service | V.1 | In Minas Tirith Pippin offers service to Denethor after the death of Boromir. [R1] (C) | minas-tirith |
+| oath-call | The summons at Erech | V.2 | Aragorn takes the mountain passage with the Grey Company, Legolas and Gimli. At Erech he calls on the Dead to fulfil their oath. [R2] (C) | paths-dead, erech |
+| muster | The muster and the rider at Edoras | V.3 | The host assembles at Dunharrow and rides to Edoras. At Edoras Merry accepts Dernhelm’s offer to carry him after Théoden refuses to take him farther. The rider’s identity is disclosed at V.6. [R3, R6, J7] (C) | dunharrow, edoras |
+| city-gate | The gate of Minas Tirith | V.4 | Minas Tirith comes under siege. The gate breaks and Gandalf confronts the Lord of the Nazgûl as horns announce Rohan. [R4] (C) | minas-tirith |
+| hidden-road | The road through Drúadan Forest | V.5 | Ghân-buri-Ghân helps the Rohirrim bypass the blocked approach. Théoden’s arrival resumes the moment heard in the city. [R4, R5] (C) | druadan-forest |
+| field | The Battle of the Pelennor Fields | V.6 | On the Pelennor Merry wounds the Witch-king and Éowyn strikes him down. Men watching the black sails fear an enemy fleet. Aragorn’s banner is revealed and living reinforcements land at the Harlond. The account of how they took the ships at Pelargir follows in V.9. [R6, R9, J7] (C) | pelennor, gondor-harlond |
+| pyre | The pyre of Denethor | V.7 | Pippin and Beregond help bring Gandalf to the threatened Faramir. Faramir survives; Denethor dies on the pyre. [R7] (C) | minas-tirith |
+| healing | At the Houses of Healing | V.8 | Aragorn treats Faramir, Éowyn and Merry at the Houses of Healing. The report of his work spreads in the city. [R8] (C) | healing-houses |
+| fleet | The account of the southern fleet | V.9 | Legolas and Gimli recount the seizure of the ships at Pelargir and the release of the Dead. The captains then decide to draw Sauron’s attention to the Black Gate. [R9] (C) | pelargir, minas-tirith |
+| terms | The parley at the Black Gate | V.10 | At the Morannon the Mouth of Sauron produces captured possessions to pressure the captains. They cannot establish Frodo’s fate from the objects. [R10, R11] (C) | morannon |
+| tower-rescue | Sam finds Frodo | VI.1 | Sam finds Frodo in the tower and restores the Ring to him. [R11] (C) | cirith-tower |
+| forced-march | In the marching column | VI.2 | In Mordor the hobbits use orc gear and are forced into a marching column before escaping it. [R12] (C) | mordor |
+| ring-ends | The Ring at the Cracks of Doom | VI.3 | At the Cracks of Doom Frodo claims the Ring. Gollum bites it free and loses his footing while celebrating. He falls with it. [R13] (C) | mount-doom |
+| honour | Honours at Cormallen | VI.4 | Eagles carry Frodo and Sam away from the mountain. Recovered in Ithilien, the two are honoured at Cormallen. [R14] (C) | mount-doom, cormallen |
+| crown | The crowning of the king | VI.5 | At Minas Tirith Frodo brings the crown to Gandalf, who crowns Aragorn. The new White Tree follows as a separate sign of renewal. [R15] (C) | minas-tirith |
+| partings | The journey of many partings | VI.6 | The travellers honour Théoden in Rohan. Members of the returning company part along the way; the hobbits visit Bilbo in Rivendell. [R16] (C) | edoras, isengard, rivendell |
+| back-at-bree | Back at the Prancing Pony | VI.7 | The returning hobbits visit Butterbur in Bree. Gandalf leaves them before they address conditions at home. [R17] (C) | prancing-pony |
+| bywater | The Battle of Bywater | VI.8 | The returning hobbits help the Shire resist its occupiers. A battle at Bywater precedes the final encounter with Saruman at Bag End. [R18] (C) | bywater, bag-end |
+| havens | Departure from the Grey Havens | VI.9 | Frodo and Bilbo sail west with Gandalf and the others aboard. Merry, Pippin and Sam ride home. The narrative follows Sam back to Rose and Elanor. [R19] (C) | grey-havens, bag-end |
 
 ### Volume 5 chapter and section inventory
 
 AL, VQ and Q14 are reference records. Their place fields are empty. Other rows name the place or region appropriate to the selected action. Entries containing a reported event and the location of its telling identify the difference in their account. Story order can differ from chapter order as described in §2.
 
-| Key · locator | Selected claim and narrative function | Place IDs |
-|---|---|---|
-| 1 · AL · music | Ilúvatar shows the Ainur a vision and gives the world existence. A cosmological account precedes the changing terrestrial landscapes. [AL] (C) | — |
-| 2 · VQ · powers-account | Eldarin lore distinguishes Valar and Maiar. Use this as a reference entry about the Powers. [VQ] (C) | — |
-| 3 · Q1 · lamps-fall | The Lamps fall, Almaren is lost and the Valar establish their dwelling in the West. Yavanna brings forth the Two Trees. [Q1] (C) | almaren, aman |
-| 4 · Q2 · fathers-of-dwarves | Aulë’s making of the Dwarves and Yavanna’s concern for growing things explain two different kinds of life. [Q2] (C) | middle-earth |
-| 5 · Q3 · elves-awaken | The Elves awaken beside Cuiviénen. Oromë finds them and an invitation to Aman follows. [Q3] (C) | cuivienen |
-| 6 · Q4 · elwe-melian | Elwë encounters Melian in Nan Elmoth. His separation from the march has consequences for those who wait for him. [Q4] (C) | nan-elmoth |
-| 7 · Q5 · teleri-haven | The migrations give rise to different settlements in Eldamar. The Teleri’s haven has its own identity. [Q5] (C) | alqualonde |
-| 8 · Q6 · melkor-released | Melkor is released from captivity. The narrative introduces the division within Finwë’s family. [Q6] (C) | aman |
-| 9 · Q7 · jewels-made | Fëanor makes three Silmarils holding the Trees’ light. Their making precedes both the Trees’ loss and the oath. [Q7] (C) | aman |
-| 10 · Q8 · trees-darkened | Melkor and Ungoliant attack the Trees. Give the loss of their light its own gate. [Q8] (C) | aman |
-| 11 · Q9 · ships-and-ice | Fëanor and his sons swear the oath. The seizure at Alqualondë, burning at Losgar and crossing of the ice take different parties along different routes. [Q9] (C) | alqualonde, losgar, helcaraxe |
-| 12 · Q10 · guarded-realm | The account returns to the Sindar. Menegroth is made and Melian later protects the woodland realm after the First Battle. [Q10] (C) | menegroth, doriath |
-| 13 · Q11 · last-bloom | A final fruit and flower of the Trees give rise to the Sun and Moon. The chapter also describes the defences of Aman. [Q11] (C) | aman |
-| 14 · Q12 · men-awaken | Men awaken in Hildórien as the Sun rises. This is earlier than their arrival among the Elves in Beleriand. [Q12, Q17] (C) | hildorien |
-| 15 · Q13 · counsel-of-ulmo | The narrative returns to the arrival of the Noldor. Ulmo’s warnings to Turgon and Finrod lead toward separate refuges. [Q13] (C) | beleriand |
-| 16 · Q14 · realm-survey | Geographic survey of the realms, rivers and northern frontier. Treat this as a reference view within the narrative. [Q14] (C) | — |
-| 17 · Q15 · hidden-city-settled | Turgon’s people leave Nevrast for the hidden city. Depict Vinyamar as their occupied dwelling before the migration and as deserted when Tuor arrives. [Q15] (C) | vinyamar, gondolin |
-| 18 · Q16 · maeglin-arrives | Aredhel returns to Gondolin with Maeglin. Eöl follows them, with fatal consequences for Aredhel and then himself. [Q16] (C) | gondolin |
-| 19 · Q17 · finrod-and-beor | In Ossiriand Finrod meets the people led by Bëor. This is a meeting in Beleriand, separate from the awakening in Q12. [Q17] (C) | ossiriand |
-| 20 · Q18 · northern-siege-broken | The northern siege breaks in the Dagor Bragollach. The plain burns and the tower on Tol Sirion later falls to Sauron. [Q18] (C) | ard-galen, tol-sirion-tower |
-| 21 · Q19 · jewel-recovered | Beren and Lúthien obtain a Silmaril from Morgoth’s crown. Follow the later recovery of the jewel from Carcharoth within the same chapter. [Q19] (C) | angband, doriath |
-| 22 · Q20 · fifth-battle | The alliance fails in the Nirnaeth Arnoediad. Turgon retreats and Húrin is captured. [Q20] (C) | ard-galen, angband |
-| 23 · Q21 · dragon-at-nargothrond | Glaurung enters Nargothrond. Gate the making, retention and use of the bridge with Túrin’s story. [Q21] (C) | nargothrond |
-| 24 · Q22 · doriath-attacks | Thingol dies, Melian leaves and Doriath loses its protection. The attack by the Dwarves and the later assault on Dior are separate events. The narrator also looks ahead to the survival of the grave-site on Tol Morwen. [Q22] (C) | menegroth, doriath |
-| 25 · Q23 · gondolin-falls | Tuor conveys Ulmo’s warning. Turgon stays; the city eventually falls and a remnant escapes. [Q23] (C) | gondolin, sirion-havens |
-| 26 · Q24 · embassy-and-war | Eärendil pleads for the peoples of Middle-earth. The War of Wrath ends Morgoth’s rule and reshapes Beleriand. The chapter gives each Silmaril a different fate. [Q24] (C) | aman, beleriand |
-| 27 · AK · downfall | The fleet of Ar-Pharazôn sails west. The Valar appeal to Ilúvatar, the island sinks and the Faithful escape east. [AK] (C) | numenor |
-| 28 · RP · refuge-founded | The account locates the Grey Havens on the changed coast, describes the making of the Rings in Eregion and recounts Elrond’s founding of Imladris. Reuse Rivendell’s existing place record. Volume 4 Appendix B already dates the foundation to S.A. 1697. [G3] (C) [RP] (C) | eregion, rivendell |
+| Key · locator | Title | Selected claim and narrative function | Place IDs |
+|---|---|---|---|
+| 1 · AL · music | The Music and the vision | Ilúvatar shows the Ainur a vision and gives the world existence. A cosmological account precedes the changing terrestrial landscapes. [AL] (C) | — |
+| 2 · VQ · powers-account | The Powers of Arda | Eldarin lore distinguishes Valar and Maiar. Use this as a reference entry about the Powers. [VQ] (C) | — |
+| 3 · Q1 · lamps-fall | The fall of the Lamps | The Lamps fall, Almaren is lost and the Valar establish their dwelling in the West. Yavanna brings forth the Two Trees. [Q1] (C) | almaren, aman |
+| 4 · Q2 · fathers-of-dwarves | Aulë and Yavanna | Aulë’s making of the Dwarves and Yavanna’s concern for growing things explain two different kinds of life. [Q2] (C) | middle-earth |
+| 5 · Q3 · elves-awaken | The awakening by the water | The Elves awaken beside Cuiviénen. Oromë finds them and an invitation to Aman follows. [Q3] (C) | cuivienen |
+| 6 · Q4 · elwe-melian | Elwë meets Melian | Elwë encounters Melian in Nan Elmoth. His separation from the march has consequences for those who wait for him. [Q4] (C) | nan-elmoth |
+| 7 · Q5 · teleri-haven | The haven of the Teleri | The migrations give rise to different settlements in Eldamar. The Teleri’s haven has its own identity. [Q5] (C) | alqualonde |
+| 8 · Q6 · melkor-released | Melkor’s release | Melkor is released from captivity. The narrative introduces the division within Finwë’s family. [Q6] (C) | aman |
+| 9 · Q7 · jewels-made | The making of the Silmarils | Fëanor makes three Silmarils holding the Trees’ light. Their making precedes both the Trees’ loss and the oath. [Q7] (C) | aman |
+| 10 · Q8 · trees-darkened | The darkening of the Trees | Melkor and Ungoliant attack the Trees. Give the loss of their light its own gate. [Q8] (C) | aman |
+| 11 · Q9 · ships-and-ice | The ships and the crossing of the ice | Fëanor and his sons swear the oath. The seizure at Alqualondë, burning at Losgar and crossing of the ice take different parties along different routes. [Q9] (C) | alqualonde, losgar, helcaraxe |
+| 12 · Q10 · guarded-realm | The guarding of Doriath | The account returns to the Sindar. Menegroth is made and Melian later protects the woodland realm after the First Battle. [Q10] (C) | menegroth, doriath |
+| 13 · Q11 · last-bloom | The last flower and fruit | A final fruit and flower of the Trees give rise to the Sun and Moon. The chapter also describes the defences of Aman. [Q11] (C) | aman |
+| 14 · Q12 · men-awaken | The awakening in Hildórien | Men awaken in Hildórien as the Sun rises. This is earlier than their arrival among the Elves in Beleriand. [Q12, Q17] (C) | hildorien |
+| 15 · Q13 · counsel-of-ulmo | Ulmo’s counsel | The narrative returns to the arrival of the Noldor. Ulmo’s warnings to Turgon and Finrod lead toward separate refuges. [Q13] (C) | beleriand |
+| 16 · Q14 · realm-survey | The realms of Beleriand | Geographic survey of the realms, rivers and northern frontier. Treat this as a reference view within the narrative. [Q14] (C) | — |
+| 17 · Q15 · hidden-city-settled | Turgon’s people enter Gondolin | Turgon’s people leave Nevrast for the hidden city. Depict Vinyamar as their occupied dwelling before the migration and as deserted when Tuor arrives. [Q15] (C) | vinyamar, gondolin |
+| 18 · Q16 · maeglin-arrives | Maeglin comes to Gondolin | Aredhel returns to Gondolin with Maeglin. Eöl follows them, with fatal consequences for Aredhel and then himself. [Q16] (C) | gondolin |
+| 19 · Q17 · finrod-and-beor | Finrod meets Bëor | In Ossiriand Finrod meets the people led by Bëor. This is a meeting in Beleriand, separate from the awakening in Q12. [Q17] (C) | ossiriand |
+| 20 · Q18 · northern-siege-broken | The breaking of the northern siege | The northern siege breaks in the Dagor Bragollach. The plain burns and the tower on Tol Sirion later falls to Sauron. [Q18] (C) | ard-galen, tol-sirion-tower |
+| 21 · Q19 · jewel-recovered | Beren and Lúthien’s quest | Beren and Lúthien obtain a Silmaril from Morgoth’s crown. Follow the later recovery of the jewel from Carcharoth within the same chapter. [Q19] (C) | angband, doriath |
+| 22 · Q20 · fifth-battle | The Battle of Unnumbered Tears | The alliance fails in the Nirnaeth Arnoediad. Turgon retreats and Húrin is captured. [Q20] (C) | ard-galen, angband |
+| 23 · Q21 · dragon-at-nargothrond | The dragon at Nargothrond | Glaurung enters Nargothrond. Gate the making, retention and use of the bridge with Túrin’s story. [Q21] (C) | nargothrond |
+| 24 · Q22 · doriath-attacks | The losses of Doriath | Thingol dies, Melian leaves and Doriath loses its protection. The attack by the Dwarves and the later assault on Dior are separate events. The narrator also looks ahead to the survival of the grave-site on Tol Morwen. [Q22] (C) | menegroth, doriath |
+| 25 · Q23 · gondolin-falls | The fall of Gondolin | Tuor conveys Ulmo’s warning. Turgon stays; the city eventually falls and a remnant escapes. [Q23] (C) | gondolin, sirion-havens |
+| 26 · Q24 · embassy-and-war | The embassy and the War of Wrath | Eärendil pleads for the peoples of Middle-earth. The War of Wrath ends Morgoth’s rule and reshapes Beleriand. The chapter gives each Silmaril a different fate. [Q24] (C) | aman, beleriand |
+| 27 · AK · downfall | The Downfall of Númenor | The fleet of Ar-Pharazôn sails west. The Valar appeal to Ilúvatar, the island sinks and the Faithful escape east. [AK] (C) | numenor |
+| 28 · RP · refuge-founded | Elrond’s refuge | The account locates the Grey Havens on the changed coast, describes the making of the Rings in Eregion and recounts Elrond’s founding of Imladris. Reuse Rivendell’s existing place record. Volume 4 Appendix B already dates the foundation to S.A. 1697. [G3] (C) [RP] (C) | eregion, rivendell |
 
 ### Further scenes in the migration and wars of Beleriand
 
-| ID | Gate | Scene | Place IDs |
-|---|---|---|---|
-| summons-and-division | 5/Q3 | Oromë takes Ingwë, Finwë and Elwë to see Aman. They return and urge the Elves to go west. Some refuse the summons. Later, among those already travelling, Lenwë leads a group south along the Anduin. These decisions produce different groups. [Q3, J10] (C) | cuivienen, anduin |
-| two-sea-crossings | 5/Q5 | Ulmo takes the Vanyar and Noldor across first. Olwë’s people follow on a later crossing, while other Teleri stay in Beleriand. The second crossing ends offshore. The onward voyage to the mainland follows separately. [Q5, J10] (C) | bay-balar, aman, tol-eressea |
-| first-beleriand-battle | 5/Q10 | Before the exiled Noldor arrive, Orcs attack Beleriand in separate forces. Thingol and the people of the east overcome one host, with severe losses for Denethor’s people of Ossiriand. The western force shuts Círdan’s people inside their havens. [Q10, J10] (C) | beleriand, falas |
-| under-stars | 5/Q13 | After landing at Losgar the newcomers camp by Lake Mithrim. Morgoth’s attack begins before the camp is fully prepared. The Noldor win the battle, but Fëanor is mortally wounded during the subsequent pursuit. [Q9, Q13, J10] (C) | lake-mithrim, hithlum |
-| fingon-rescue | 5/Q13 | Fingon finds Maedhros held on Thangorodrim. Thorondor carries Fingon within reach. After Maedhros is freed, the eagle takes both back to Mithrim. [Q13, J10] (C) | thangorodrim, lake-mithrim |
-| glorious-battle | 5/Q13 | Fingolfin and Maedhros strike the force attacking Dorthonion from opposite sides. They defeat it and pursue its remnants across Ard-galen toward Angband. The princes maintain a watch over Angband afterward. This is the third named battle. [Q13, J10] (C) | dorthonion, ard-galen, angband |
-| fingolfin-duel | 5/Q18 | After the breaking of the northern siege, Fingolfin rides from Hithlum and challenges Morgoth at the doors of Angband. He wounds Morgoth and dies. Thorondor recovers his body. [Q18, J10] (C) | hithlum, angband |
-| sirion-assault | 5/Q24 | The surviving sons of Fëanor attack the people at the river mouths over the Silmaril. Elwing escapes to sea with the jewel and reaches Eärendil. Elrond and Elros survive and are taken in by Maglor. [Q24, J10] (C) | sirion-havens |
+| ID | Title | Gate | Scene | Place IDs |
+|---|---|---|---|---|
+| summons-and-division | The summons and the divide at the river | 5/Q3 | Oromë takes Ingwë, Finwë and Elwë to see Aman. They return and urge the Elves to go west. Some refuse the summons. Later, among those already travelling, Lenwë leads a group south along the Anduin. These decisions produce different groups. [Q3, J10] (C) | cuivienen, anduin |
+| two-sea-crossings | The two sea crossings | 5/Q5 | Ulmo takes the Vanyar and Noldor across first. Olwë’s people follow on a later crossing, while other Teleri stay in Beleriand. The second crossing ends offshore. The onward voyage to the mainland follows separately. [Q5, J10] (C) | bay-balar, aman, tol-eressea |
+| first-beleriand-battle | The first battle in Beleriand | 5/Q10 | Before the exiled Noldor arrive, Orcs attack Beleriand in separate forces. Thingol and the people of the east overcome one host, with severe losses for Denethor’s people of Ossiriand. The western force shuts Círdan’s people inside their havens. [Q10, J10] (C) | beleriand, falas |
+| under-stars | The battle under the stars | 5/Q13 | After landing at Losgar the newcomers camp by Lake Mithrim. Morgoth’s attack begins before the camp is fully prepared. The Noldor win the battle, but Fëanor is mortally wounded during the subsequent pursuit. [Q9, Q13, J10] (C) | lake-mithrim, hithlum |
+| fingon-rescue | Fingon seeks Maedhros | 5/Q13 | Fingon finds Maedhros held on Thangorodrim. Thorondor carries Fingon within reach. After Maedhros is freed, the eagle takes both back to Mithrim. [Q13, J10] (C) | thangorodrim, lake-mithrim |
+| glorious-battle | The Glorious Battle | 5/Q13 | Fingolfin and Maedhros strike the force attacking Dorthonion from opposite sides. They defeat it and pursue its remnants across Ard-galen toward Angband. The princes maintain a watch over Angband afterward. This is the third named battle. [Q13, J10] (C) | dorthonion, ard-galen, angband |
+| fingolfin-duel | Fingolfin’s challenge | 5/Q18 | After the breaking of the northern siege, Fingolfin rides from Hithlum and challenges Morgoth at the doors of Angband. He wounds Morgoth and dies. Thorondor recovers his body. [Q18, J10] (C) | hithlum, angband |
+| sirion-assault | The attack at the mouths of Sirion | 5/Q24 | The surviving sons of Fëanor attack the people at the river mouths over the Silmaril. Elwing escapes to sea with the jewel and reaches Eärendil. Elrond and Elros survive and are taken in by Maglor. [Q24, J10] (C) | sirion-havens |
 
 ### Earlier history disclosed in later accounts
 
 These rows use in-world sequence. At an early reader gate, show only the facts attributed to that account. Dates come from the separately selectable Appendix B. The printed dates marked approximate remain approximate. [F2, F14, AK, RP, J9] (C)
 
-| ID | First account and later dating | What happened and when the reader learns it | Place IDs |
-|---|---|---|---|
-| smiths-forge | 2/II.2. Appendix B adds c. S.A. 1500 and c. 1590 | At Rivendell the reader learns that Celebrimbor made the Three. The dated appendix places the start of the great smiths’ ring-making and the completion of the Three in separate approximate years. At 5/RP distinguish Sauron’s teaching from his absence from making the Three. [F14, RP, J9] (C) | eregion |
-| one-forged | 2/I.2, with place explicit in II.2. Appendix B adds c. S.A. 1600 | Gandalf identifies Sauron as maker of the One. Elrond’s account places its making in Orodruin. In 5/RP the reader learns more about what the Elves perceived when Sauron first wore it. Keep the date behind the appendix gate. [F2, F14, RP, J9] (C) | mount-doom |
-| sack-eregion | 4/Appendix B, S.A. 1697 | Eregion is laid waste, Celebrimbor dies and the surviving Elves under Elrond find refuge. The dated entry and later RP narrative support the retreat. Use the separate `refuge-founded` row for the retrospective account. [G3, RP, J9] (C) | eregion, rivendell |
-| nimloth-fruit | 4/VI.5 for lineage, 5/AK for the incident | Gandalf identifies the White Tree’s line in Minas Tirith. AK recounts how Isildur secretly takes a fruit of Nimloth, is wounded in escaping and brings it back to the Faithful before the tree is destroyed. Map the taking in Armenelos and the delivery in Rómenna on the AK layer. [R15, AK, J9] (C) | armenelos, romenna |
-| realms-exile | 2/II.2. Appendix B adds S.A. 3320 | Elrond says Elendil and his sons established northern and southern realms. Later RP distinguishes Elendil’s northern seat from the cities of Isildur and Anárion in the south. Display the two territories separately. [F14, RP, J9] (C) | arnor, gondor |
-| alliance-muster | 2/I.2 for the alliance of the leaders, I.11 for its title, II.2 for its muster. Appendix B adds S.A. 3430–31 | Strider recalls the Last Alliance, and Elrond later locates its muster in Arnor. The appendix distinguishes its formation from the following year’s march to Imladris. [F2, F11, F14, J9] (C) | arnor, rivendell |
-| dagorlad-battle | 2/II.2. Appendix B adds S.A. 3434 | Elrond fought at Dagorlad as Gil-galad’s herald. The allies prevailed there and entered Mordor. The siege of the Dark Tower began in the same year. Keep the plain outside the gate distinct from the tower under siege. [F14, RP, J9] (C) | dagorlad, barad-dur |
-| sauron-overthrown | 2/I.2, with site and sword details at II.2. Appendix B adds S.A. 3441 | Gil-galad and Elendil perish in overcoming Sauron. Isildur cuts the Ring from Sauron’s hand with the broken Narsil. Elrond places the last combat on Orodruin’s slopes. [F2, F14, RP, J9] (C) | mount-doom |
-| isildur-loss | 2/I.2. Appendix B adds T.A. 2 | Orcs attack Isildur’s party near the Gladden Fields. The Ring slips from him while he swims and he dies. At II.2 Elrond identifies Ohtar as the surviving bearer of the shards. Keep this loss in the opening years of the Third Age. [F2, F14, RP, J9] (C) | gladden-fields, anduin |
-| deagol-finds-ring | 2/I.2. Appendix B adds c. T.A. 2463 | On a much later fishing trip, Déagol finds the Ring in the river. Sméagol kills him and takes it. Gandalf tells the story to Frodo at Bag End, far from the river where it happened. [F2, J9] (C) | gladden-fields, anduin |
+| ID | Title | First account and later dating | What happened and when the reader learns it | Place IDs |
+|---|---|---|---|---|
+| smiths-forge | The smiths of Eregion | 2/II.2. Appendix B adds c. S.A. 1500 and c. 1590 | At Rivendell the reader learns that Celebrimbor made the Three. The dated appendix places the start of the great smiths’ ring-making and the completion of the Three in separate approximate years. At 5/RP distinguish Sauron’s teaching from his absence from making the Three. [F14, RP, J9] (C) | eregion |
+| one-forged | The making of the One | 2/I.2, with place explicit in II.2. Appendix B adds c. S.A. 1600 | Gandalf identifies Sauron as maker of the One. Elrond’s account places its making in Orodruin. In 5/RP the reader learns more about what the Elves perceived when Sauron first wore it. Keep the date behind the appendix gate. [F2, F14, RP, J9] (C) | mount-doom |
+| sack-eregion | The fall of Eregion | 4/Appendix B, S.A. 1697 | Eregion is laid waste, Celebrimbor dies and the surviving Elves under Elrond find refuge. The dated entry and later RP narrative support the retreat. Use the separate `refuge-founded` row for the retrospective account. [G3, RP, J9] (C) | eregion, rivendell |
+| nimloth-fruit | The lineage of the White Tree | 4/VI.5 for lineage, 5/AK for the incident | Gandalf identifies the White Tree’s line in Minas Tirith. AK recounts how Isildur secretly takes a fruit of Nimloth, is wounded in escaping and brings it back to the Faithful before the tree is destroyed. Map the taking in Armenelos and the delivery in Rómenna on the AK layer. [R15, AK, J9] (C) | armenelos, romenna |
+| realms-exile | The realms in exile | 2/II.2. Appendix B adds S.A. 3320 | Elrond says Elendil and his sons established northern and southern realms. Later RP distinguishes Elendil’s northern seat from the cities of Isildur and Anárion in the south. Display the two territories separately. [F14, RP, J9] (C) | arnor, gondor |
+| alliance-muster | The gathering of the Alliance | 2/I.2 for the alliance of the leaders, I.11 for its title, II.2 for its muster. Appendix B adds S.A. 3430–31 | Strider recalls the Last Alliance, and Elrond later locates its muster in Arnor. The appendix distinguishes its formation from the following year’s march to Imladris. [F2, F11, F14, J9] (C) | arnor, rivendell |
+| dagorlad-battle | The Battle of Dagorlad | 2/II.2. Appendix B adds S.A. 3434 | Elrond fought at Dagorlad as Gil-galad’s herald. The allies prevailed there and entered Mordor. The siege of the Dark Tower began in the same year. Keep the plain outside the gate distinct from the tower under siege. [F14, RP, J9] (C) | dagorlad, barad-dur |
+| sauron-overthrown | The last combat on Orodruin | 2/I.2, with site and sword details at II.2. Appendix B adds S.A. 3441 | Gil-galad and Elendil perish in overcoming Sauron. Isildur cuts the Ring from Sauron’s hand with the broken Narsil. Elrond places the last combat on Orodruin’s slopes. [F2, F14, RP, J9] (C) | mount-doom |
+| isildur-loss | Isildur at the Gladden Fields | 2/I.2. Appendix B adds T.A. 2 | Orcs attack Isildur’s party near the Gladden Fields. The Ring slips from him while he swims and he dies. At II.2 Elrond identifies Ohtar as the surviving bearer of the shards. Keep this loss in the opening years of the Third Age. [F2, F14, RP, J9] (C) | gladden-fields, anduin |
+| deagol-finds-ring | Déagol’s find | 2/I.2. Appendix B adds c. T.A. 2463 | On a much later fishing trip, Déagol finds the Ring in the river. Sméagol kills him and takes it. Gandalf tells the story to Frodo at Bag End, far from the river where it happened. [F2, J9] (C) | gladden-fields, anduin |
+
+### The northern war and the return of the king
+
+| ID | Title | Gate and date | Event | Place IDs |
+|---|---|---|---|---|
+| northern-dale | The later Battle of Dale | 4/Appendix B, T.A. 3019, Mar. 17 and 27 | The annal for the 17th records the deaths of Brand and Dáin in the fighting at Dale. The survivors shelter in Erebor. On the 27th Bard II and Thorin III drive out the enemy. The date of the old Battle of Five Armies belongs to a different expedition and generation. [G3, J11] (C) | dale, mountain |
+| northern-woods | The war in the northern woods | 4/Appendix B, T.A. 3019, Mar. 11–28 and Apr. 6 | Lórien repels three attacks while Thranduil’s realm faces fighting in Mirkwood. Celeborn crosses the Anduin on Mar. 28 and the destruction of Dol Guldur begins. Galadriel brings down its walls. The two woodland rulers meet on Apr. 6. [J11] (C) | golden-wood, mirkwood, anduin, dol-guldur |
+| wedding | The royal wedding | 4/VI.5. Appendix B dates it to Mid-year’s Day, T.A. 3019 | Arwen arrives at Minas Tirith after Aragorn’s coronation. The two marry on Mid-year’s Day. Use the coronation, finding of the sapling and wedding as separate moments in the city. [R15, J11] (C) | minas-tirith |
 
 ## 5. Journeys
 
@@ -759,13 +785,23 @@ The thirteen dwarves and the nine members of the Fellowship have separate member
 
 ## 7. Open questions and continuation
 
-1. Place gates and parent dispositions now cover 134/134 records. The selected group membership and principal-character check is complete. Selected event gates have been checked against changes of scene. The place-to-event index now includes all selected mapped events. Second Age events now have separate narrative, appendix and Silmarillion disclosures. The Elven migration, northern battles and earlier river history have now been expanded. Check the final presentation fields, remaining major omissions and source claims before handoff.
+1. Each of the 134 locations has a gated place record and a documented parent or reason for independent display. The source register, ordered stops and reverse event links form the selected build inventory. The research self-audit and Claude’s independent build review are separate gates.
 2. Keep LOTR appendices separate from the narrative and from the published *Silmarillion*. Audit names against reader progress, particularly object identities and place names that enter earlier through a map, account or song. The first-edition Hobbit chapter 5 is a separate textual witness. A modern transcription of the 1937 wording presents the ring as an intended prize. When Gollum cannot give it to him, Bilbo asks for help finding the exit. The revised chapter has the dangerous pursuit. The 1937 printed page itself remains unverified. Exclude that variant from the default route. [S9, V1] (C)
-3. Keep exact dates, route lengths, map geometry and evolving place names out until a primary locator establishes each. Rights attribution and the suitability of the eventual public presentation remain open. See the Estate’s stated policy in S7. Nothing here establishes publication clearance.
-4. **Checkpoint only.** The Hobbit inventory comprises 18 places, 21 events, three journeys (11 segments) and eight codex entries. The initial Fellowship inventory added 14 place records (including Moria’s volume 1 mention), 22 events, six route segments, four new codex entries and one update to the existing ring record. Selected chapter evidence exists for 19/19 Hobbit chapters and 22/22 Fellowship chapters, plus the Prologue. Volume 3 adds 12 setting records, 21 chapter events, seven route segments and three codex entries. Selected scenes now cover 21/21 Two Towers chapters. Volume 4 adds nine location records, 19 chapter events, eight journey segments, two codex entries and two updates. Selected scenes cover 19/19 Return of the King chapters. The initial volume 5 inventory added 19 place records, eight route segments, five new codex entries and one update. Its chapter/section table covers 28/28 reading keys, including two opening accounts, the 24 Quenta chapters and two closing retrospectives. This counts selected material, not exhaustive coverage within chapters. The appendix inventory covers 6/6 appendices at the selected scope. Additional records above anchor route stops and events.
+3. Keep exact dates, route lengths, map geometry and evolving place names out until a primary locator establishes each. The rights references in §1 identify the relevant organizations. The suitability of the eventual public presentation remains open. See the Estate’s stated policy in S7. Nothing here establishes publication clearance.
+4. **Original chapter inventory.** The Hobbit chapter inventory comprises 18 places, 21 events, three journeys (11 segments) and eight codex entries. The initial Fellowship inventory added 14 place records (including Moria’s volume 1 mention), 22 events, six route segments, four new codex entries and one update to the existing ring record. Selected chapter evidence exists for 19/19 Hobbit chapters and 22/22 Fellowship chapters, plus the Prologue. Volume 3 adds 12 setting records, 21 chapter events, seven route segments and three codex entries. Selected scenes now cover 21/21 Two Towers chapters. Volume 4 adds nine location records, 19 chapter events, eight journey segments, two codex entries and two updates. Selected scenes cover 19/19 Return of the King chapters. The initial volume 5 inventory added 19 place records, eight route segments, five new codex entries and one update. Its chapter/section table covers 28/28 reading keys, including two opening accounts, the 24 Quenta chapters and two closing retrospectives. This counts selected material, not exhaustive coverage within chapters. The appendix inventory covers 6/6 appendices at the selected scope. Additional records above anchor route stops and events.
 
-5. Cross-reference check of this checkpoint: 134 distinct place IDs. All 175/175 event-to-place links have reciprocal entries in §3, covering 108 places across 128 mapped narrative rows. Those links and all 166/166 listed stops across 52 journey rows resolve to §3. The three reference-only rows in volume 5 carry no map point. The selected hierarchy contains 121 parent–child relationships under 33 parents. All resolve, with no cycle or duplicated child. The 74 distinct codex entries include 32 additions for the principal travelling parties, rulers and adversaries. The selected roster identifies all 13 dwarves and all nine members of the Fellowship. Source tags, including ranges, resolve against 143 distinct source-register entries. A chapter locator and its cross-check can share an entry. These checks establish link integrity. Earliest chapter and source accuracy require separate review.
+5. Build inventory: 134 distinct place IDs. All 182/182 event-to-place links have reciprocal entries in §3, covering 109 places across 131 mapped narrative rows. Those links and all 166/166 listed stops across 52 journey rows resolve to §3. The three reference-only rows in volume 5 carry no map point. The selected hierarchy contains 121 parent–child relationships under 33 parents. All resolve, with no cycle or duplicated child. The 74 distinct codex entries include 32 additions for the principal travelling parties, rulers and adversaries. The selected roster identifies all 13 dwarves and all nine members of the Fellowship. Source tags, including ranges, resolve against 145 distinct source-register entries. A chapter locator and its cross-check can share an entry. These checks establish link integrity. The parallel research audit independently checks factual support and first disclosures.
 
 ## 8. Track A additions
 
 Not applicable to this Track B pack.
+
+## Known gaps
+
+| Gap | Consequence for the atlas | Blocks build? |
+|---|---|---|
+| Coverage is selective within each chapter or section. Minor settlements, every named combatant, individual genealogy and every appendix entry have no canonical inventory here. | Build from the 134 documented locations and 131 mapped events. The three additional reference records have no physical event pin. | No. Omit unresearched additions until sourced. |
+| Bilbo’s tunnel encounter follows the revised text. The original 1937 printed page was unavailable for direct comparison. | The first-edition witness in §7 stays off the main route. | Only the alternate 1937 scene. |
+| The text gives relative positions and a few scales. The Elder Days coastline and Tol Eressëa’s crossings cannot be drawn as fixed modern borders. | Keep separate time layers, schematic geometry and unknown endpoints. For a site revealed before its final name, use the early label in §3, including search and breadcrumbs. | Only unsourced geometry or a later name displayed early. |
+| A reader can know a name from a song or retrospective note before meeting the person or reaching the place. Some appendix dates apply to one activity within a multi-day chapter. | Use separate gates for the name, visit and detailed history. If the interface only supports book selection, withhold later facts at the earlier display and label the later chapter in the event. | Only disclosures the selected view cannot safely gate. |
+| Public presentation and reproduction permissions depend on the proposed use. The Estate and licensing sources give general information. [S7, J12] (C) | Use original schematic art, short paraphrases and an unofficial fan-work notice. Release remains Mckay’s decision. | No for the internal build. No public clearance is claimed. |
