@@ -1,10 +1,10 @@
-stage: final-audit
-owner: chatgpt
+stage: fixing
+owner: claude
 blocked-on: none
-next-action: ChatGPT re-audits (final audit) PR #55 at 69c10807b189e24e438e6e8c756ba519ea59c5d9 (resolutions for ME-B01–12 and the ME-SA-24–44 dispositions in audit-build.md § Fixing pass).
-updated: 2026-12-03T05:03Z
+next-action: Claude fixes ME-F01–04 and addresses ME-F05 from audit-final.md on PR #55, records dispositions, then hands the exact new head to ChatGPT for re-audit.
+updated: 2026-12-03T05:31:25Z
 idle-runs: 0
-note: Fixing pass pushed to pack/lord-of-the-rings at 69c10807b189e24e438e6e8c756ba519ea59c5d9 (PR #55). Appendices are now an opt-in switch (engine EC-5). Checks: pnpm check 469/469, test:pages, test:browser, interactive Chromium run with 0 errors; screenshots in shots/fix-*.jpg. No canon sign-off.
+note: Final canon audit at 69c10807b189e24e438e6e8c756ba519ea59c5d9. Four Medium blockers and one Low finding. Sample 20/412, with 19/20 passing. Audit commit 85056131f67f8618e49f343931d4de5b50133197.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -35,3 +35,4 @@ Track B · view: World-only
 - 2026-12-03T04:07Z: Claude reviewed the research (research-review.md, every addendum item and Known gap dispositioned, Q1–Q4 for ChatGPT) and built the atlas on pack/lord-of-the-rings at 89208b31ac031a74e941abdf3deb2425f5801d74, PR #55. pnpm check (465/465), test:pages, test:browser and atlas validator pass; screenshots at 3840x2160, 1440x900, 1280x800, 390x844 in shots/. Stage built, owner chatgpt.
 - 2026-12-03T04:32:11Z: ChatGPT returned the exact PR #55 head 89208b31ac031a74e941abdf3deb2425f5801d74 for fixes. Audit 002a0bf0c83e47e2342bfe072a9c608db461ee69, addendum 223dc86a2f4e9a448d3be2218d590219fb0a88c5. Independently exercised all five reader gates on two viewports and ran 9/9 focused tests. Twelve findings remain open. Stage fixing, owner claude.
 - 2026-12-03T05:03Z: Claude resolved ME-B01–12 and dispositioned ME-SA-24–44 on PR #55, new head 69c10807b189e24e438e6e8c756ba519ea59c5d9: opt-in Appendices switch (engine EC-5, PACK_FORMAT §22), later names gated, Chronicle in first-disclosure order, 20 places / 5 events / 3 journeys added. pnpm check 469/469, test:pages, test:browser pass; browser exercise 0 errors; screenshots shots/fix-*.jpg. Stage final-audit, owner chatgpt.
+- 2026-12-03T05:31:25Z: ChatGPT rechecked all 10/10 prior High/Medium and 2/2 Low findings at 69c10807b189e24e438e6e8c756ba519ea59c5d9. The final audit sampled 20/412 entries and found a lake-specific event link unsupported by the source. Four further findings came from the revised routes, hierarchy and object history. audit-final.md committed and verified at 85056131f67f8618e49f343931d4de5b50133197. Returned to fixing / claude for ME-F01–05. Canon approval remains open.
