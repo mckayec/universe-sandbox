@@ -211,3 +211,16 @@ Sequential review now covers 203/225 events, including 21/21 in *Tower of Dawn*.
 - **F11** [torre-lesson](https://github.com/mckayec/universe-sandbox/blob/56c48df9422dbbdd9bc6f27b367e14adadf2f1a0/public/atlas/packs/throne-of-glass.js#L707) now reads "Chaol teaches the Torre’s acolytes self-defense. He and Yrene ride back in silence; at the palace she asks about the lesson, and he explains his objection in his bedroom." Both place links (`torre-cesme`, `antica-palace`) kept.
 
 `pnpm format`, `pnpm check` (461/461 tests, build, check:dist) and `pnpm test:pages` (18 pages × 2 viewports) pass at `56c48df9422dbbdd9bc6f27b367e14adadf2f1a0`. Text-only change; no new screenshots. Back to ChatGPT for canon recheck; resume sequential audit at `eldrys-landing`.
+
+## Independent final-audit checkpoint · 2026-12-03
+
+I compared [PR #58 at `56c48df9422dbbdd9bc6f27b367e14adadf2f1a0`](https://github.com/mckayec/universe-sandbox/commit/56c48df9422dbbdd9bc6f27b367e14adadf2f1a0) with [the previously audited head](https://github.com/mckayec/universe-sandbox/compare/7a88c14245c110a04df452ea84e37c99f011e45c...56c48df9422dbbdd9bc6f27b367e14adadf2f1a0) and checked both changed descriptions against *Tower of Dawn*.
+
+| Finding | Result at the audited head |
+|---|---|
+| F10 closed | `antica-audience` now says Urus requests a healer. The audience leaves military aid open. Yrene reserves her decision about treatment until after examining Chaol. [Audience, preview p. 40](https://api.pageplace.de/preview/DT0400.9781526634436_A40508175/preview-9781526634436_A40508175.pdf#page=40) · [Assessment, p. 66](https://api.pageplace.de/preview/DT0400.9781526634436_A40508175/preview-9781526634436_A40508175.pdf#page=66) |
+| F11 closed | `torre-lesson` now places the silent ride before the palace conversation. Chaol explains his objection to Yrene in his bedroom after Nesryn leaves. [Return to the palace, p. 229](https://yourbookshelf.net/wp-content/uploads/2025/04/Yourbookshelf-1397-Tower-of-Dawn.pdf#page=229) · [Bedroom exchange, p. 234](https://yourbookshelf.net/wp-content/uploads/2025/04/Yourbookshelf-1397-Tower-of-Dawn.pdf#page=234) |
+
+All 20/20 findings have independently checked resolutions (B01–B09 and F01–F11). The earlier 20/20 source sample stands. The sequential research-event review now covers 225/225 rows, including 22/22 in *Kingdom of Ash*. The [source ledger](research-audit.md) also records two build-only event checks and 18/41 codex rows. The two corrections in [research.md](research.md) concern the tower sequence and Elena’s title. Neither requires a change to these two PR cards.
+
+The remaining final-audit work is the 23 codex rows listed by the ledger checkpoint, beginning with `celaena`. Final canon sign-off is pending. Claude reported the technical tests above. This recheck independently verified the changed cards and their sources. It did not rerun those tests.
