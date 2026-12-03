@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume Heir of Fire at chapter 22 outside Mistward. Distinguish the first training flight from mount selection and Abraxos’s own Crossing.
-updated: 2026-12-03T12:52Z
+next-action: Begin Queen of Shadows, chapter 1. Reconcile the Wendlyn departure with the Rifthold arrival, then follow the parallel Rifthold and Morath viewpoints.
+updated: 2026-12-03T12:56Z
 idle-runs: 0
-note: First passes of 3/8 main works, 5/5 prequel novellas and 21/68 chapters in the fourth work. Cross-world links and completeness checks remain open.
+note: First passes cover 4/8 main works, including 5/5 collected novellas. Four volumes, cross-world links and the entry-by-entry completeness and spoiler review remain.
 
 # Throne of Glass and related Maas works
 
@@ -22,3 +22,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T12:46Z: Recorded the first three prequel novellas. Research 0fc576215ae6adafdab756baf2c2a21890b2f911 and sources 874c3512d24fe87d50cc170e63f4d89dca6686da.
 - 2026-12-03T12:49Z: Recorded the prequel collection through the Endovier frame. Research 38811159ffdd4a5bdb9638e3da1b8c650a789b90 and sources c646bddfa1ff7b4734f1dd4b253b9fa4dd653a60.
 - 2026-12-03T12:52Z: Recorded Heir of Fire through chapter 21. Research 29cc6cfdbca5b152c22dafb826462b23ad6a8a3c and sources 15b415bb490497bf0256da1b518c82151c4060ef.
+- 2026-12-03T12:56Z: Recorded Heir of Fire through chapter 68. Research cfeb9b5cf748cb14da90e3489ddc3d8098c14ceb and sources 2b606c649e4302ef86702a699e9a98458ec7935a.
