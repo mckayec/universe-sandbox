@@ -6,7 +6,7 @@
 | The Fellowship of the Ring | Selected material from the Prologue and 22/22 narrative chapters. Book I follows the journey to the Ford. Book II follows the company to its division at the Anduin. [F0–F22] (C) |
 | The Two Towers | Selected scenes in 21/21 chapters. The western and eastern routes have independent chapter gates. Three Appendix B dates checked. [T1–T21, A1] (C) |
 | The Return of the King | Selected scenes in 19/19 chapters. The siege and rescue have distinct tracks, with a limited date crosswalk from Appendices B and D. Other appendix topics pending. [R1–R19, A1–A3] (C) |
-| The Silmarillion | Published edition identified. Narrative and changes to geography across ages pending. [S4] (C) |
+| The Silmarillion | Selected material in 5/5 principal sections, including 24/24 Quenta chapters. The realm survey, changed coastlines and reported survivals have separate disclosure gates. [S4, AL, VQ, Q1–Q24, AK, RP] (C) |
 | Exclusions | Screen adaptations, later editorial reconstructions, screen locations and copied map artwork. |
 
 ## 1. Meta
@@ -44,6 +44,15 @@ Tolkien’s Wilderland map and the Shire maps for the later work have different 
 | March 25 | The western force faces the enemy at the Morannon. | The Ring is destroyed at Mount Doom. [R10, R13, R14, A2] (C) |
 
 At Cormallen, Gandalf calls the same day the fourteenth of Gondor’s new year and April 8 by Shire reckoning. Appendix D explains the book’s usual month/day convention. Use dated labels with their reckonings; a date alone cannot establish which events a reader has learned. [R14, A3] (C)
+
+**Volume 5 reading order.** Key 1 is *Ainulindalë*, the creation account. Key 2 is *Valaquenta*, a guide to the Powers as the Eldar tell of them. Keys 3–26 correspond to *Quenta Silmarillion* chapters 1–24. Key 27 is *Akallabêth*. Key 28 is *Of the Rings of Power and the Third Age*. The last account revisits events and places the reader knows from LOTR. Keep its additional history at key 28. These keys denote the order of disclosure, never elapsed time. [AL, VQ, Q1–Q24, AK, RP] (C)
+
+| Landscape to show | Change that justifies a separate view |
+|---|---|
+| Early Arda, then Aman | Almaren belongs to the world illuminated by the Lamps. Their fall destroys that dwelling. In Aman the Valar establish Valinor, where the Two Trees provide light. Aman is the land, Valinor the realm within it. [Q1] (C) |
+| Beleriand before the northern siege breaks | Use Q14 for the relationship of Sirion, Doriath, Nargothrond and the northern lands. This is a survey of realms at a particular period. Q18 changes the northern plain; Q21–Q23 change the status of individual settlements. [Q14, Q18, Q21–Q23] (C) |
+| After the War of Wrath | Q24 describes the breaking of Beleriand. In RP the Blue Mountains have a breach, the western shore has changed and the Grey Havens stand on the Gulf of Lhûn. A Third Age coastline cannot stand in for the territory surveyed in Q14. [Q14, Q24, RP] (C) |
+| Númenor before and after the Downfall | The island is a later, separate loss. AK distinguishes its destruction from the tradition that Meneltarma’s summit might survive. Leave that tradition unplaced. The changed world’s Straight Road is unsuitable for an ordinary measured sea itinerary. [AK] (C) |
 
 ## 3. Places
 
@@ -125,6 +134,32 @@ First visit, outcome and later reconstruction have separate gates. Reuse earlier
 | mount-doom | Mount Doom · volcanic mountain in Mordor, destination identified in the Council’s deliberations. Distinguish the mountain, the road up and the chamber at the end of the quest. [F14, R13] (C) | Destination 2/II.2; outcome 4/VI.3 · ring-ends |
 | cormallen | Field of Cormallen · Ithilien, near Henneth Annûn. The recovered hobbits are honoured here. [R14] (C) | VI.4 · honour |
 | grey-havens | Grey Havens · western harbour. The last chapter follows both the people who sail and the friends who remain ashore. [R19] (C) | Departure 4/VI.9 · havens |
+
+### Volume 5 places by landscape
+
+The locator gates the description in this column. A name or an older tale can be available in an earlier volume. For example, Elrond has already named Gondolin and its destruction while examining the swords in *The Hobbit*. [S3] (C)
+
+| ID | Place and spatial relationship | Change or disclosure |
+|---|---|---|
+| almaren | Island dwelling of the Valar before the Trees. [Q1] (C) | The destruction of the Lamps ends its use. Q1. |
+| aman | Western land containing Valinor. [Q1, Q24, AK] (C) | Q24 gives the landing and embassy. AK changes mortal access. |
+| cuivienen | Waters beside which the Elves awaken in the east. [Q3] (C) | Give the waking and summons at Q3. Leave its position on later maps unknown. |
+| alqualonde | Haven of the Teleri on Aman’s coast. [Q5, Q9] (C) | The ships’ seizure and bloodshed belong to Q9. |
+| losgar | Landing in the Firth of Drengist. [Q9] (C) | Fëanor burns the ships here. |
+| helcaraxe | Northern crossing between Aman and Middle-earth. [Q9] (C) | Fingolfin’s company crosses the ice after being left behind. |
+| beleriand | Western lands described in the realm survey. [Q14, Q24, RP] (C) | Northern plain altered at Q18. Extensive submergence belongs to the war’s end. |
+| ard-galen | Plain north of Dorthonion. [Q14, Q18] (C) | Green before the sudden attack. Use Anfauglith for its devastated state at Q18. |
+| doriath | Woodland realm of Thingol and Melian. [Q10, Q14, Q22] (C) | The loss of its protection and the attacks on its people belong to Q22. |
+| menegroth | Halls of Thingol beside the Esgalduin, within Doriath. [Q10, Q14, Q22] (C) | A settlement inside the realm. Do not use its footprint for the Girdle of Melian. |
+| nargothrond | Finrod’s underground stronghold on the Narog. [Q13–Q15, Q21] (C) | At Q21 the bridge affords the enemy a way in and the city falls. |
+| tol-sirion-tower | First Age Minas Tirith on the island of Tol Sirion. [Q14, Q18, Q19] (C) | Sauron takes it. Beren’s imprisonment and Lúthien’s intervention follow at Q19. Reserve a separate ID for the Gondorian city, formerly Minas Anor. [RP] (C) |
+| vinyamar | Turgon’s dwelling in Nevrast before the move inland. [Q15, Q23] (C) | Tuor comes to the deserted halls and receives Ulmo’s charge. |
+| gondolin | Hidden city in the vale of Tumladen inside the encircling mountains. [S3, Q15, Q23] (C) | Name and earlier report of destruction at 1/3. Construction and settlement in Q15. Tuor’s warning, sack and escape in Q23. |
+| sirion-havens | Refuge by the mouths of Sirion. [Q22–Q24] (C) | Survivors from Doriath and Gondolin converge at different times. The attack on the Havens occurs in Q24. |
+| numenor | Island west of Middle-earth, homeland of Elros’s kingdom. [AK] (C) | Show the island before the Downfall and its loss afterward. |
+| meneltarma | Mountain near Númenor’s centre. [AK] (C) | A surviving summit is a tradition recounted after the Downfall, with no confirmed later location. |
+| lindon | Land west of the Blue Mountains after the First Age. [RP] (C) | Elendil reaches Lindon. The account sends his sons south to the Anduin. |
+| eregion | Elven land near the West-gate of Moria. [F16, RP] (C) | The earlier door inscription remembers cooperation with the Dwarves. RP tells of the smiths, the rings and the realm’s destruction. |
 
 ## 4. Events
 
@@ -230,6 +265,39 @@ Rows follow narrative sequence. Reports delivered at the Council stay separate f
 | bywater | VI.8 | The returning hobbits help the Shire resist its occupiers. A battle at Bywater precedes the final encounter with Saruman at Bag End. [R18] (C) |
 | havens | VI.9 | Frodo and Bilbo sail west with Gandalf and the others aboard. Merry, Pippin and Sam ride home. The narrative follows Sam back to Rose and Elanor. [R19] (C) |
 
+### Volume 5 chapter and section inventory
+
+| Key · locator | Selected claim and narrative function |
+|---|---|
+| 1 · AL | Ilúvatar shows the Ainur a vision and gives the world existence. A cosmological account precedes the changing terrestrial landscapes. [AL] (C) |
+| 2 · VQ | Eldarin lore distinguishes Valar and Maiar. Use this as a reference entry about the Powers. [VQ] (C) |
+| 3 · Q1 | The Lamps fall, Almaren is lost and the Valar establish their dwelling in the West. Yavanna brings forth the Two Trees. [Q1] (C) |
+| 4 · Q2 | Aulë’s making of the Dwarves and Yavanna’s concern for growing things explain two different kinds of life. [Q2] (C) |
+| 5 · Q3 | The Elves awaken beside Cuiviénen. Oromë finds them and an invitation to Aman follows. [Q3] (C) |
+| 6 · Q4 | Elwë encounters Melian in Nan Elmoth. His separation from the march has consequences for those who wait for him. [Q4] (C) |
+| 7 · Q5 | The migrations give rise to different settlements in Eldamar. The Teleri’s haven has its own identity. [Q5] (C) |
+| 8 · Q6 | Melkor is released from captivity. The narrative introduces the division within Finwë’s family. [Q6] (C) |
+| 9 · Q7 | Fëanor makes three Silmarils holding the Trees’ light. Their making precedes both the Trees’ loss and the oath. [Q7] (C) |
+| 10 · Q8 | Melkor and Ungoliant attack the Trees. Give the loss of their light its own gate. [Q8] (C) |
+| 11 · Q9 | Fëanor and his sons swear the oath. The seizure at Alqualondë, burning at Losgar and crossing of the ice take different parties along different routes. [Q9] (C) |
+| 12 · Q10 | The account returns to the Sindar. Menegroth is made and Melian later protects the woodland realm after the First Battle. [Q10] (C) |
+| 13 · Q11 | A final fruit and flower of the Trees give rise to the Sun and Moon. The chapter also describes the defences of Aman. [Q11] (C) |
+| 14 · Q12 | Men awaken in Hildórien as the Sun rises. This is earlier than their arrival among the Elves in Beleriand. [Q12, Q17] (C) |
+| 15 · Q13 | The narrative returns to the arrival of the Noldor. Ulmo’s warnings to Turgon and Finrod lead toward separate refuges. [Q13] (C) |
+| 16 · Q14 | Geographic survey of the realms, rivers and northern frontier. Treat this as a reference view within the narrative. [Q14] (C) |
+| 17 · Q15 | Turgon’s people leave Nevrast for the hidden city. Keep its occupied and abandoned coastal dwelling distinct. [Q15] (C) |
+| 18 · Q16 | Aredhel returns to Gondolin with Maeglin. Eöl follows them, with fatal consequences for Aredhel and then himself. [Q16] (C) |
+| 19 · Q17 | In Ossiriand Finrod meets the people led by Bëor. This is a meeting in Beleriand, separate from the awakening in Q12. [Q17] (C) |
+| 20 · Q18 | The northern siege breaks in the Dagor Bragollach. The plain burns and the tower on Tol Sirion later falls to Sauron. [Q18] (C) |
+| 21 · Q19 | Beren and Lúthien obtain a Silmaril from Morgoth’s crown. Follow the later recovery of the jewel from Carcharoth within the same chapter. [Q19] (C) |
+| 22 · Q20 | The alliance fails in the Nirnaeth Arnoediad. Turgon retreats and Húrin is captured. [Q20] (C) |
+| 23 · Q21 | Glaurung enters Nargothrond. Gate the making, retention and use of the bridge with Túrin’s story. [Q21] (C) |
+| 24 · Q22 | Thingol dies, Melian leaves and Doriath loses its protection. The attack by the Dwarves and the later assault on Dior are separate events. The narrator also looks ahead to the survival of the grave-site on Tol Morwen. [Q22] (C) |
+| 25 · Q23 | Tuor conveys Ulmo’s warning. Turgon stays; the city eventually falls and a remnant escapes. [Q23] (C) |
+| 26 · Q24 | Eärendil pleads for the peoples of Middle-earth. The War of Wrath ends Morgoth’s rule and reshapes Beleriand. The chapter gives each Silmaril a different fate. [Q24] (C) |
+| 27 · AK | The fleet of Ar-Pharazôn sails west. The Valar appeal to Ilúvatar, the island sinks and the Faithful escape east. [AK] (C) |
+| 28 · RP | The account locates the Grey Havens on the changed coast, describes the making of the Rings in Eregion and recounts Elrond’s founding of Imladris. Reuse Rivendell’s existing place record. [RP] (C) |
+
 ## 5. Journeys
 
 | ID and traveller | Gate and leg | Evidence |
@@ -282,6 +350,19 @@ Rows follow narrative sequence. Reports delivered at the Council stay separate f
 | ship-departure · Frodo and departing company | VI.9 · shire → grey-havens → sea | Stated. End at the observed departure. [R19] (C) |
 | sam-home · Sam, initially with Merry and Pippin | VI.9 · grey-havens → shire → bag-end | Stated. Sam continues to his family after the three part. [R19] (C) |
 
+### Volume 5 route segments
+
+| ID and traveller | Gate and ordered stops | Evidence |
+|---|---|---|
+| sea-exile · Fëanor’s party | Q9 · alqualonde → losgar | They seize ships, sail and burn them after landing. The ships cannot return for the people left behind. [Q9] (C) |
+| ice-exile · Fingolfin’s host | Q9 · aman → helcaraxe → beleriand | The ice crossing belongs to the host that goes on after the ships leave. [Q9] (C) |
+| hidden-city · Turgon’s people | Q15 · vinyamar → gondolin | The people leave Nevrast for the concealed city. The relative sequence is stated; keep the secret way schematic. [Q15] (C) |
+| warning · Tuor and Voronwë | Q23 · vinyamar → gondolin | Tuor receives the charge on the coast. Voronwë guides him inland. [Q23] (C) |
+| survivors-doriath · Elwing and others | Q22 · doriath → sirion-havens | Elwing escapes with the jewel. [Q22] (C) |
+| survivors-gondolin · Tuor, Idril and others | Q23 · gondolin → sirion-havens | Survivors escape through the mountains and later reach the settlements at the mouths. [Q23] (C) |
+| embassy · Eärendil; Elwing joins at sea | Q24 · sirion-havens → aman | Elwing brings him the Silmaril at sea. Both go ashore. Eärendil goes on alone to present the plea; the three mariners stay behind. [Q24] (C) |
+| faithful-north · Elendil | AK–RP · numenor → lindon | AK gives the flight east. RP distinguishes Elendil’s northern landfall from his sons’ approach up the Anduin. [AK, RP] (C) |
+
 ## 6. Codex
 
 | ID | Reader-facing information by gate |
@@ -322,12 +403,23 @@ Rows follow narrative sequence. Reports delivered at the Council stay separate f
 | phial (existing) | 3/IV.9 · Frodo uses its light against Shelob. 4/VI.1 · Sam uses it against the Watchers on his way to Frodo. [T20, R11] (C) |
 | ring (existing) | 3/IV.10 · Sam takes it while he believes Frodo dead. 4/VI.1 · He returns it. 4/VI.3 · Gollum takes it from Frodo and falls with it into the fire. [T21, R11, R13] (C) |
 
+### Volume 5 codex and inherited names
+
+| ID | Information to reveal at each gate |
+|---|---|
+| powers | AL introduces the Ainur and Ilúvatar. VQ identifies the Valar and Maiar in the account ascribed to the Eldar. Preserve that framing. [AL, VQ] (C) |
+| two-trees | Q1 gives their origin and role in Valinor. Q8 gives their darkening and Q11 their last flower and fruit. AK calls the White Tree of Tirion an image of Telperion. Nimloth belongs to its line; claiming biological descent from the Two Trees would go beyond the text. [Q1, Q8, Q11, AK] (C) |
+| silmarils | Q7 gives their maker and light, Q9 the oath, Q19 the recovery of one jewel. At Q24 Eärendil bears one in the sky, Maedhros takes another into a fiery chasm and Maglor throws the third into the sea. [Q7, Q9, Q19, Q24] (C) |
+| girdle | Q10 introduces Melian’s protection around Thingol’s realm. Q22 gives the loss of that protection. A site marker for Menegroth cannot represent the entire protected woodland. [Q10, Q14, Q22] (C) |
+| three-rings | At RP distinguish the Three, made by Celebrimbor and untouched by Sauron, from the One, to which their power was subject. Stage the earlier appearances of the Rings according to the LOTR narrative. [F2, F14, RP] (C) |
+| phial (existing) | Keep its Fellowship gift and uses at their earlier gates. Q24 adds the history of the star’s bearer and the Silmaril; let readers open that historical connection from the later volume. [F20, Q24] (C) |
+
 ## 7. Open questions and continuation
 
-1. Next unit: the five sections of the published *Silmarillion*. Identify their distinct geographic and historical scopes. For *Quenta Silmarillion*, begin with Valinor, the crossing into Beleriand, the three great hidden strongholds and their later fates. Give each change in sovereignty or coastline a separate era and reader gate.
+1. Next unit: resolve the route endpoint IDs in volumes 3–4, then audit earlier disclosures of cross-volume names and objects against the published text. Inventory the six LOTR appendices separately and document what the default map actually uses.
 2. Keep LOTR appendices separate from the narrative and from the published *Silmarillion*. Audit names against reader progress, particularly object identities and place names that enter earlier through a map, account or song. The first-edition Hobbit chapter 5 is a separate textual witness. The secondary comparison is open, but a first-edition primary passage has not been verified. [S9] (C)
 3. Keep exact dates, route lengths, map geometry and evolving place names out until a primary locator establishes each. Rights attribution and the suitability of the eventual public presentation remain open. See the Estate’s stated policy in S7. Nothing here establishes publication clearance.
-4. **Checkpoint only.** The Hobbit inventory comprises 18 places, 20 events, three journeys (11 segments) and eight codex entries. The Fellowship volume adds 14 place records (including Moria’s volume 1 mention), 22 events, six route segments, four new codex entries and one update to the existing ring record. Selected chapter evidence exists for 19/19 Hobbit chapters and 22/22 Fellowship chapters, plus the Prologue. Volume 3 adds 12 setting records, 21 chapter events, seven route segments and three codex entries. Selected scenes now cover 21/21 Two Towers chapters. Volume 4 adds nine location records, 19 chapter events, eight journey segments, two codex entries and two updates. Selected scenes cover 19/19 Return of the King chapters. The Silmarillion and a fuller appendix inventory remain pending.
+4. **Checkpoint only.** The Hobbit inventory comprises 18 places, 20 events, three journeys (11 segments) and eight codex entries. The Fellowship volume adds 14 place records (including Moria’s volume 1 mention), 22 events, six route segments, four new codex entries and one update to the existing ring record. Selected chapter evidence exists for 19/19 Hobbit chapters and 22/22 Fellowship chapters, plus the Prologue. Volume 3 adds 12 setting records, 21 chapter events, seven route segments and three codex entries. Selected scenes now cover 21/21 Two Towers chapters. Volume 4 adds nine location records, 19 chapter events, eight journey segments, two codex entries and two updates. Selected scenes cover 19/19 Return of the King chapters. Volume 5 adds 19 place records, eight route segments, five new codex entries and one update. Its chapter/section table covers 28/28 reading keys, including two opening accounts, the 24 Quenta chapters and two closing retrospectives. This counts selected material, not exhaustive coverage within chapters. The appendix inventory and earlier disclosure checks remain open.
 
 ## 8. Track A additions
 
