@@ -198,3 +198,23 @@ test('lotr: build-audit corrections ME-B05..B12 hold', () => {
     assert.match(t, /Laurelin’s last golden fruit (becomes )?the Sun/);
   }
 });
+
+test('lotr: final canon audit corrections ME-F01..F05', () => {
+  const ev = (id: string) => pack.events.find((e: any) => e.id === id);
+  const jr = (id: string) => pack.journeys.find((j: any) => j.id === id);
+  // ME-F01: Bilbo's key and Gandalf open the trolls' cave, not Thorin.
+  const outward = jr('outward');
+  const caveLeg = outward.legs[outward.path.findIndex((k: string) => k.endsWith('/troll-hoard'))];
+  assert.match(caveLeg, /Bilbo/);
+  assert.doesNotMatch(caveLeg, /Thorin/);
+  // ME-F02: Merry meets the three before the ferry.
+  assert.match(jr('east-road').text, /Merry meets them at Ferry Lane/);
+  // ME-F03: the whole river is not contained in Lothlórien.
+  assert.equal(byId.get('silverlode').item.parent, undefined);
+  // ME-F04: the rescue is linked to the region, not the lake.
+  const keys = (e: any) => [e.site, ...(e.places || [])].join(' ');
+  assert.doesNotMatch(keys(ev('fingon-rescue')), /lake-mithrim/);
+  assert.match(keys(ev('under-stars')), /lake-mithrim/);
+  // ME-F05: Sam keeps Sting and the phial, and takes the Ring.
+  assert.match(ev('sam-choice').text, /takes the Ring and keeps Sting and the phial/);
+});
