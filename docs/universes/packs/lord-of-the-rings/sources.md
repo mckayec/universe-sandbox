@@ -151,3 +151,17 @@ J. R. R. Tolkien, edited by Christopher Tolkien. The edit issued in 1977 is the 
 | RP | Of the Rings of Power and the Third Age | the re-formed coasts, the Rings, Elrond’s refuge and the exiles’ realms. [Section guide](https://tolkiengateway.net/wiki/Of_the_Rings_of_Power_and_the_Third_Age) |
 
 For the territorial snapshot, compare [the chapter’s paragraph locator](https://cite.digitaltolkien.com/S/QS.14/) with the primary prose. Exclude the separate expanded publications of the great tales from these chapter claims.
+
+### Appendix and cross-volume checks
+
+For Appendices A–F, the [return-volume reading copy](https://rsd2-alert-durden-reading-room.weebly.com/uploads/6/7/1/6/6716949/03-the-return-of-the-king.pdf) and [Open Library contents](https://openlibrary.org/books/OL3777334M/The_Return_of_The_King) agree on their order. Individual checks below use the text of the appendix. The earlier combined LOTR link was unavailable on a subsequent access attempt. The separate return-volume copy supplied the checks below.
+
+| ID | Primary locator | What was checked |
+|---|---|---|
+| A4 | Appendix A, II, “The House of Eorl”, Cirion’s grant and the subsequent settlement | Calenardhon between the Anduin and Isen, the local name of the Mark and the Gondorian name Rohan. The historical grant can be dated or shown in a retrospective without changing the story-era label. |
+| A5 | Appendix B, “The Great Years”, T.A. 3019, March 1–9 | The sequence between Edoras, the Hornburg and Isengard. Dol Baran is the camp for Pippin’s night with the stone and departure with Gandalf. [Chapter corroboration](https://tolkiengateway.net/wiki/The_Palant%C3%ADr). |
+| A6 | Appendix C, introductory note to the family trees | The selection concentrates on guests at Bilbo’s party and their ancestors, with supplementary genealogical information for Sam. This is a selection, unsuitable for inferring that an absent person did not exist. |
+| A7 | Appendix E, I, “Pronunciation of Words and Names”, entry for DH | Caradhras and Redhorn name the same mountain. Compare the Redhorn Gate pass in II.3. |
+| A8 | Appendix F, II, “On Translation”, opening discussion of Common Speech | Modern English represents Westron in the narrative. Equivalent names do not by themselves establish a change of settlement or of political control. |
+| X1 | *The Hobbit* chs. 1, 3, 18–19; *Fellowship* I.2, II.2, II.3–4 | Thorin already names Moria at Bag End. Glóin gives the Dwarvish name at the Council, long before the party’s underground discoveries. The account of the Necromancer’s expulsion and the explicit identification of his stronghold have separate locators. Bilbo visits Thorin in a tent in Dale. [Hobbit text](https://englishclubmskh.wordpress.com/wp-content/uploads/2014/06/the-hobbit-by-john-ronald-reuel-tolkien.pdf) · [Fellowship text](https://www.mrsmuellersworld.com/uploads/1/3/0/5/13054185/lord-of-the-rings-01-the-fellowship-of-the-ring_full_text.pdf) |
+| X2 | *Fellowship* I.11, II.1–4, II.8, with *The Silmarillion* Q19, Q24, RP | Strider’s account of Beren and Lúthien, Bilbo’s song about Eärendil, the Council’s names for the cities and valley, Celebrimbor’s Three, and Gandalf’s identification of Hollin at its borders. These prevent published-later background from suppressing an earlier disclosure. |
