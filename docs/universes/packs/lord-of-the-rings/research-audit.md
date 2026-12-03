@@ -1,6 +1,6 @@
 # Middle-earth parallel research audit
 
-Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** Passage checks cover 52/52 journey rows and the opening Hobbit tables of 21/21 events and 8/8 codex rows. The addendum contains 23 numbered findings through ME-SA-23. The map, edition and Dale corrections are in `bb71aa82f86514451a30e0b367da5b4ddec083e2`. Contextual verification continues.
+Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** Passage checks cover 52/52 journey rows and the opening Hobbit tables of 21/21 events and 8/8 codex rows. The addendum contains 28 numbered findings through ME-SA-28. The map, edition and Dale corrections are in `bb71aa82f86514451a30e0b367da5b4ddec083e2`. Contextual verification continues.
 
 ## Findings
 
@@ -159,3 +159,16 @@ Compared 10/10 dated event groups in §2 with the dated entries in *The Tale of 
 | May–Nov. 3019 and Sept.–Oct. 3021 | Coronation, sapling, funeral, return stops, Bywater and the Havens dates agree. For the change of Age the Gondorian reckoning, departure over Sea and the next Shire year are separate entries. |
 
 Appendix A II supplies Cirion’s grant, B the chronologies, C the compiler’s selection of relatives and guests, D the thirty-day months and intervening holidays, E the DH/Caradhras example, and F the translation convention for Westron. Refer to the calendar sources and ME-SA-23 in [the addendum](research-addendum.md). A fresh attempt to open a Fonstad atlas reproduction for the travel chronology failed. Its search excerpt was excluded from corroboration.
+
+## Places in the opening two volume tables
+
+Checked the identifying scene, setting, and reader-facing distinctions for **18/18** entries in the opening Hobbit place table. This count excludes the later tables of supporting places. For the 14 entries in the first Fellowship place table, the first mention, actual visit, and events at the site can fall in three different chapters.
+
+| Place rows | What the passages establish |
+|---|---|
+| `bag-end`, `mountain`, `dale`, `west-door` | *Hobbit* 1 describes the house, destination, ruined town and mapped entrance. Chapter 3 supplies Balin’s correction of Bilbo’s mistaken mountain identification, chapter 11 the unlocking and chapter 19 the rebuilding report. The *Fellowship* Prologue explicitly associates Erebor with the Mountain. See ME-SA-19 and ME-SA-22. |
+| `green-dragon`, `troll-hoard`, `rivendell`, `last-homely-house` | Chapters 2–3 distinguish the Bywater rendezvous, the locked cave from the outdoor trolls, Gandalf’s mention of Rivendell from their descent, and Elrond’s home from the whole valley. The two later visits associated with the trolls involve different stops. ME-SA-27. |
+| `goblin-hall`, `underground-lake`, `lower-gate`, `eyrie`, `carrock`, `beorn-house` | Chapters 4–7 and 18 distinguish the capture and underground audience, ring find and island, guards at the exit, multiple eagle perches, the river rock and the separate homestead used again over winter. See ME-SA-07 and ME-SA-21. |
+| `mirkwood`, `elf-halls`, `long-lake`, `lake-town` | Chapters 1, 7–10, 14 and 19 distinguish the forest approach, water crossing, separate captures, barrel trade, arrival at the lake and rebuilding. The *Fellowship* Prologue uses Greenwood the Great. II.2 explicitly names Legolas’s father Thranduil. Appendix B gives the later woodland settlement and name. ME-SA-19, 20 and 24. |
+
+**Fellowship cross-checks.** The birthday field and Bag End have different scenes. Maggot drops the party at Ferry lane and Merry handles the crossing. Strider and Merry enter the old troll-hole on the approach to Rivendell. Glorfindel leaves a token at the Hoarwell bridge and lends Frodo his horse for the later crossing of the Bruinen. See ME-SA-25–28 in the [addendum](research-addendum.md). Continue the remaining Fellowship chapter checks and inherited codex claims before counting their coverage.
