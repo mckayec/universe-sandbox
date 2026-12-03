@@ -135,7 +135,7 @@
       }, lift)),
     S('blue-mountains', 2, 'Blue Mountains', 'Mountains', null, 'Range on the west side of Eriador; dwarves travel to their mines there.', {
       more: [
-        [4, 'Appendix A gives the Elvish name Ered Luin.', 'app'],
+        [4, 'Elvish name: Ered Luin.', 'app', 5],
         [5, 'The migrating Elves cross these mountains into Beleriand.'],
       ],
     }),
@@ -257,10 +257,10 @@
       "Frodo and Sam go down the western arm past the island's southern end, cross the current and hide their boat below the southern slope of Amon Lhaw."),
 
     /* Rohan, Isengard and Fangorn */
-    S('rohan', 2, 'Rohan', 'Realm', null, 'Realm by the White Mountains, crossed by Gandalf after his escape.', {
+    S('rohan', 2, 'Rohan', 'Realm', null, 'Realm by the White Mountains, which Gandalf calls the Riddermark of Rohan; he crosses it after his escape.', {
       more: [
-        [3, 'The hunters cross its grasslands.'],
-        [4, 'Appendix A: Cirion granted the land between the Anduin and the Isen; the newcomers called it the Mark.', 'app'],
+        [3, 'Its riders call it the Mark: Éomer names Théoden Lord of the Mark. The hunters cross its grasslands.'],
+        [4, 'Appendix A: Cirion granted the land between the Anduin and the Isen to the newcomers.', 'app'],
       ],
     }),
     S('edoras', 2, 'Edoras', 'Town', 'rohan', 'Seat of the lord of Rohan.', {
@@ -846,7 +846,7 @@
           [5, 'The Akallabêth tells how Isildur saved a fruit of Nimloth.'],
         ]),
         C('silmarils', 2, 'The Silmarils', "Strider tells how Beren and Lúthien won one of the three jewels from the Enemy's crown, later worn by Eärendil in the sky.", [
-          [4, 'Appendix A names Fëanor as their maker and says they held the light of the Two Trees, Telperion and Laurelin, before the Trees were darkened.', 'app'],
+          [4, 'Appendix A names Fëanor as their maker. Before the Trees were darkened, he captured in them the light of the Two Trees, Telperion and Laurelin.', 'app'],
           [5, 'The Quenta tells of their making, the oath, the quest and the war. One sails the sky, one goes into a fiery chasm and one into the sea.'],
         ]),
         C('black-sword', 5, 'The black sword', 'Anglachel, reforged for Túrin at Nargothrond and named Gurthang; he uses it against Glaurung.'),
@@ -956,7 +956,7 @@
         ]),
         C('music', 5, 'The Music of the Ainur', 'Ilúvatar shows the Ainur a vision and gives the world being.'),
         C('two-trees', 4, 'Telperion', 'On Mount Mindolluin the sapling’s line is traced back to Telperion, Eldest of Trees.', [
-          [4, 'Appendix A names the pair, Telperion and Laurelin, whose light was held in Fëanor’s jewels until the Trees were darkened.', 'app'],
+          [4, 'Appendix A names the pair, Telperion and Laurelin. Before the Trees were darkened, Fëanor captured their light in his jewels.', 'app'],
           [5, 'Telperion and Laurelin light Valinor until darkened. Telperion’s last silver flower becomes the Moon and Laurelin’s last golden fruit the Sun.'],
         ], { names: [[5, 'The Two Trees']] }),
         C('girdle', 5, 'The Girdle of Melian', "Melian's protection around Thingol's realm, lost after his death.", null, {

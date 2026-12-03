@@ -326,3 +326,32 @@ test('lotr: final canon audit corrections ME-F14..F17', () => {
   assert.doesNotMatch(view('powers', 4, on), /Ainur|Ilúvatar/);
   assert.match(view('powers', 5, null), /Ainur/);
 });
+
+test('lotr: final canon audit corrections ME-F18..F20', () => {
+  const at = (k: number) => (g: number) => G.open(g, k);
+  const on = new Set(['app']);
+  const card = (id: string) => pack.codex.flatMap((t: any) => t.list).find((x: any) => x.id === id);
+  const view = (x: any, k: number, sw: Set<string> | null) => {
+    if (!x || !G.open(x.first, k)) return '';
+    const more = (x.more || []).filter((m: unknown[]) => G.moreOk(m, sw, at(k))).map((m: string[]) => m[1]);
+    return [G.nameAt(x, at(k)), x.desc, ...more, x.note || ''].join(' ');
+  };
+  // ME-F18 / ME-SA-53: the light was captured before the darkening, not held only until it.
+  for (const id of ['two-trees', 'silmarils']) {
+    for (const k of [4, 5]) assert.doesNotMatch(view(card(id), k, on), /until the Trees were darkened/);
+    assert.match(view(card(id), 4, on), /Before the Trees were darkened.*captured/);
+  }
+  // ME-F19 / ME-SA-54: Riddermark at 2 and the Mark at 3, independent of the appendices.
+  const rohan = byId.get('rohan').item;
+  assert.match(view(rohan, 2, null), /Riddermark of Rohan/);
+  assert.match(view(rohan, 3, null), /the Mark/);
+  assert.doesNotMatch(view(rohan, 3, null), /Cirion/);
+  assert.match(view(rohan, 4, on), /Cirion/);
+  assert.equal((view(rohan, 4, on).match(/called it the Mark/g) || []).length, 0);
+  // ME-F20 / ME-SA-55: Ered Luin with the appendices at 4 and in either setting at 5.
+  const blue = byId.get('blue-mountains').item;
+  assert.doesNotMatch(view(blue, 4, null), /Ered Luin/);
+  assert.match(view(blue, 4, on), /Ered Luin/);
+  for (const sw of [null, on]) assert.equal((view(blue, 5, sw).match(/Ered Luin/g) || []).length, 1);
+  assert.match(view(blue, 5, null), /Ered Luin.*migrating Elves/);
+});
