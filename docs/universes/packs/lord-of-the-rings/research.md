@@ -7,7 +7,7 @@
 | The Two Towers | Selected scenes in 21/21 chapters. The western and eastern routes have independent chapter gates. Three Appendix B dates checked. [T1–T21, A1] (C) |
 | The Return of the King | Selected scenes in 19/19 chapters. The siege and rescue have distinct tracks, with a limited date crosswalk from Appendices B and D. All six appendices indexed separately below. [R1–R19, A1–A3] (C) |
 | The Silmarillion | Selected material in 5/5 principal sections, including 24/24 Quenta chapters. The realm survey, changed coastlines and reported survivals have separate disclosure gates. [S4, AL, VQ, Q1–Q24, AK, RP] (C) |
-| Remaining research | Six Q19/Q21 route segments now distinguish travellers and reported destinations. All 125 location records now have a reader gate and an explicit parent disposition. Earlier river landmarks and the travellers’ changes of route are indexed below. |
+| Remaining research | Six Q19/Q21 route segments now distinguish travellers and reported destinations. All 134 location records now have a reader gate and an explicit parent disposition. Earlier river landmarks and the travellers’ changes of route are indexed below. |
 | Exclusions | Screen adaptations, later editorial reconstructions, screen locations and copied map artwork. |
 
 ## 1. Meta
@@ -166,20 +166,20 @@ The locator gates the description in this column. A name or an older tale can be
 | ID | Place and spatial relationship | Change or disclosure | Event IDs |
 |---|---|---|---|
 | almaren | Island dwelling of the Valar before the Trees. [Q1] (C) | The destruction of the Lamps ends its use. Q1. | lamps-fall |
-| aman | The western land is known to volume 2 readers through stories of the Blessed Realm. The form Aman is explicit in 4/Appendix A I(i) at Ar-Pharazôn’s landing. Keep the Quenta account of settlement distinct from these earlier disclosures. [F13, J3, Q1, Q24, AK] (C) | Q24 gives the landing and embassy. AK changes mortal access. | lamps-fall, melkor-released, jewels-made, trees-darkened, last-bloom, embassy-and-war |
-| cuivienen | Waters beside which the Elves awaken in the east. [Q3] (C) | Give the waking and summons at Q3. Leave its position on later maps unknown. | elves-awaken |
+| aman | The western land is known to volume 2 readers through stories of the Blessed Realm. The form Aman is explicit in 4/Appendix A I(i) at Ar-Pharazôn’s landing. Keep the Quenta account of settlement distinct from these earlier disclosures. [F13, J3, Q1, Q24, AK] (C) | Q24 gives the landing and embassy. AK changes mortal access. | lamps-fall, melkor-released, jewels-made, trees-darkened, last-bloom, embassy-and-war, two-sea-crossings |
+| cuivienen | Waters beside which the Elves awaken in the east. [Q3] (C) | Give the waking and summons at Q3. Leave its position on later maps unknown. | elves-awaken, summons-and-division |
 | alqualonde | Haven of the Teleri on Aman’s coast. [Q5, Q9] (C) | The ships’ seizure and bloodshed belong to Q9. | teleri-haven, ships-and-ice |
 | losgar | Landing in the Firth of Drengist. [Q9] (C) | Fëanor burns the ships here. | ships-and-ice |
 | helcaraxe | Northern crossing between Aman and Middle-earth. [Q9] (C) | Fingolfin’s company crosses the ice after being left behind. | ships-and-ice |
-| beleriand | Western lands named by Elrond at the Council, later described in the Quenta realm survey. [F14] (C) [Q14, Q24, RP] (C) | Northern plain altered at Q18. Extensive submergence belongs to the war’s end. | counsel-of-ulmo, embassy-and-war |
-| ard-galen | Plain north of Dorthonion. [Q14, Q18] (C) | Green before the sudden attack. Use Anfauglith for its devastated state at Q18. | northern-siege-broken, fifth-battle |
+| beleriand | Western lands named by Elrond at the Council, later described in the Quenta realm survey. [F14] (C) [Q14, Q24, RP] (C) | Northern plain altered at Q18. Extensive submergence belongs to the war’s end. | counsel-of-ulmo, embassy-and-war, first-beleriand-battle |
+| ard-galen | Plain north of Dorthonion. [Q14, Q18] (C) | Green before the sudden attack. Use Anfauglith for its devastated state at Q18. | northern-siege-broken, fifth-battle, glorious-battle |
 | doriath | 2/II.2 Elrond identifies Lúthien with Doriath. Appendix A I(i) names Thingol as its king and Melian as Lúthien’s mother. Q10 develops the woodland realm. [F14, J3] (C) [Q10, Q14, Q22] (C) | The loss of its protection and the attacks on its people belong to Q22. | guarded-realm, jewel-recovered, doriath-attacks |
 | menegroth | Halls of Thingol beside the Esgalduin, within Doriath. [Q10, Q14, Q22] (C) | A settlement inside the realm. Do not use its footprint for the Girdle of Melian. | guarded-realm, doriath-attacks |
 | nargothrond | Finrod’s underground stronghold on the Narog. Gimli’s song in 2/II.4 names it. Galadriel explicitly recalls its fall in 2/II.7. Q14 locates it relative to the rivers. [F16, F19, Q13–Q15, Q21, G5] (C) | At Q21 the bridge affords the enemy a way in and the city falls. | dragon-at-nargothrond |
 | tol-sirion-tower | First Age Minas Tirith on the island of Tol Sirion. [Q14, Q18, Q19] (C) | Sauron takes it. Beren’s imprisonment and Lúthien’s intervention follow at Q19. Reserve a separate ID for the Gondorian city, formerly Minas Anor. [RP] (C) | northern-siege-broken |
 | vinyamar | Turgon’s dwelling in Nevrast before the move inland. [Q15, Q23] (C) | Tuor comes to the deserted halls and receives Ulmo’s charge. | hidden-city-settled |
 | gondolin | Hidden city in the vale of Tumladen inside the encircling mountains. [S3, Q15, Q23] (C) | Name and earlier report of destruction at 1/3. Construction and settlement in Q15. Tuor’s warning, sack and escape in Q23. | hidden-city-settled, maeglin-arrives, gondolin-falls |
-| sirion-havens | Refuge by the mouths of Sirion. [Q22–Q24] (C) | Survivors from Doriath and Gondolin converge at different times. The attack on the Havens occurs in Q24. | gondolin-falls |
+| sirion-havens | Refuge by the mouths of Sirion. [Q22–Q24] (C) | Survivors from Doriath and Gondolin converge at different times. The attack on the Havens occurs in Q24. | gondolin-falls, sirion-assault |
 | numenor | 2/Prologue names Númenor in its archival note and Westernesse as the land from which the kings came over the Sea. At 2/II.2 Elrond names Númenor and recalls its fall. Appendix A I(i) identifies the island and Elros’s kingship. [F0, F14, J3] (C) [AK] (C) | Show the island before the Downfall and its loss afterward. | downfall |
 | meneltarma | 4/Appendix A I(i) names the high mountain in the middle of the island. Reserve its worship practices and the later search for the summit for AK. [J3, AK] (C) | A surviving summit is a tradition recounted after the Downfall, with no confirmed later location. | — |
 | lindon | 4/Appendix A already names Lindon in its northern annals. Appendix B’s Second Age introduction places Lindon west of the Blue Mountains and distinguishes the lands north and south of the Lune. An earlier map label may be edition-specific. [J3, RP] (C) | Elendil reaches Lindon. The account sends his sons south to the Anduin. | — |
@@ -205,7 +205,7 @@ A broad area is an intentional anchor when a passage gives a district or records
 | nan-elmoth | Nan Elmoth · woodland in Beleriand | 5/Q4 Elwë meets Melian there. [Q4] (C) | elwe-melian |
 | hildorien | Hildórien · land in eastern Middle-earth | 5/Q12 gives the awakening of Men in the east. The narrative supplies no position on a Third Age map. [Q12] (C) | men-awaken |
 | ossiriand | Ossiriand · land west of the Blue Mountains | 3/III.4 Treebeard remembers its summer elms and seven rivers. [T4, J1, J3] (C) At 5/Q17 Finrod encounters Bëor’s people after they come west over the mountains. [Q14, Q17] (C) | finrod-and-beor |
-| angband | Angband · Morgoth’s northern fortress | Strider names the fortress in 2/I.11 when telling the story of Beren and Lúthien. The Quenta expands the account, including Morgoth’s captivity of Húrin. [F11, Q19, Q20] (C) | jewel-recovered, fifth-battle |
+| angband | Angband · Morgoth’s northern fortress | Strider names the fortress in 2/I.11 when telling the story of Beren and Lúthien. The Quenta expands the account, including Morgoth’s captivity of Húrin. [F11, Q19, Q20] (C) | jewel-recovered, fifth-battle, glorious-battle, fingolfin-duel |
 | middle-earth | Middle-earth · broad region of the setting | Use as the setting for Bilbo’s volume 1 route. The name is explicit in the volume 2 Prologue. [S1, F0, J3] (C) Only 5/Q2 places Aulë’s making of the Seven Fathers in an unnamed hall below mountains. Attach only the broad region. The text supplies no named mountain or point to plot. [Q2] (C) | fathers-of-dwarves |
 
 ### Regions, rivers and settlements supporting the map
@@ -215,7 +215,7 @@ A broad area is an intentional anchor when a passage gives a district or records
 | eriador | Eriador · western lands between the Blue and Misty Mountains | 2 · Prologue. The southern river limits, Greyflood and Glanduin, are in 4/Appendix A I(iii). The name designates a region broader than the Shire. [F0, G2, G3] (C) | — |
 | misty-mountains | Misty Mountains · mountain chain west of Wilderland | 1 · At ch. 3 Balin distinguishes this range from the company’s ultimate destination. The company attempts a high crossing and escapes through tunnels. In volume 2 the Fellowship tries another route farther south. [S3, S8–S10, F15–F17, G1] (C) | — |
 | wilderland | Wilderland · eastern region on Bilbo’s expedition | 1 · Balin places it beyond the Misty Mountains on the way to the Lonely Mountain. Reuse the sites of the forest, lake and Mountain. The caption of the Estate’s map explains the Edge of the Wild at its western side. [S3, S5, G1] (C) | — |
-| anduin | Great River / Anduin · river east of the Misty Mountains, continuing into Gondor | 1 · Show the Great River and Carrock on Bilbo’s journey. The volume 2 Prologue names Anduin in its account of the upper vales. The Fellowship later descends it by boat. The Gondor route to the Harlond runs upstream. [S11, F0, F20, F21, R6, R9, G4] (C) | isildur-loss, deagol-finds-ring |
+| anduin | Great River / Anduin · river east of the Misty Mountains, continuing into Gondor | 1 · Show the Great River and Carrock on Bilbo’s journey. The volume 2 Prologue names Anduin in its account of the upper vales. The Fellowship later descends it by boat. The Gondor route to the Harlond runs upstream. [S11, F0, F20, F21, R6, R9, G4] (C) | summons-and-division, isildur-loss, deagol-finds-ring |
 | forest-river | Forest River · inland waterway from the woodland realm to Long Lake | 1 · Bilbo travels downstream with the barrels. Its mouth is a separate inflow from the river from Dale. [S13, S14, G1] (C) | — |
 | running-river | Running River · water flowing from the Mountain past Dale into Long Lake | 1 · The lake approach in chapter 10 fixes the direction of flow. The two rivers meet the lake separately. [S14, S15, G1] (C) | — |
 | hobbiton | Hobbiton · settlement containing Bag End | 1 · Bilbo’s home is available from the opening. The auction notice at 1/19 explicitly gives the Hobbiton address. Use the Shire-wide context when the Prologue supplies it. [S1, S23, F0, G2] (C) | — |
@@ -239,7 +239,7 @@ A broad area is an intentional anchor when a passage gives a district or records
 
 | ID | Name and first supported display | Later disclosures | Event IDs |
 |---|---|---|---|
-| dorthonion | Dorthonion · wooded highlands. Treebeard recalls the pines in 3/III.4. [T4, J1] (C) | 5/Q18–19 supplies the war in the north and Beren’s departure. The remembered landscape in Treebeard’s song does not reveal the escape route. [Q18, Q19, J1] (C) | — |
+| dorthonion | Dorthonion · wooded highlands. Treebeard recalls the pines in 3/III.4. [T4, J1] (C) | 5/Q18–19 supplies the war in the north and Beren’s departure. The remembered landscape in Treebeard’s song does not reveal the escape route. [Q18, Q19, J1] (C) | glorious-battle |
 | neldoreth | At 2/I.11 Strider explicitly places Beren’s meeting with Lúthien in the forest of Neldoreth beside the Esgalduin. [F11, J5] (C) | Treebeard recalls the beeches in 3/III.4. The regional survey locates the forest within northern Doriath at 5/Q14. Q19 expands Beren’s route and the encounter. [T4, Q14, Q19, J1] (C) | — |
 | brethil | Brethil · forest in western Beleriand, between Sirion and Teiglin in the 5/Q14 survey. [Q14, J2] (C) | Haleth’s people settle here at Q17. The forest is on Beren and Lúthien’s way at Q19. Túrin lives with its woodmen at Q21. [Q17, Q19, Q21, J1, J2] (C) | — |
 | dor-lomin | Dor-lómin · district of Hithlum in volume 5. Q9 already names the district at the landing in Drengist. Q14 describes its position relative to the mountains. [Q9, Q14, J2, J5] (C) | At Q21 Morwen remains when her son leaves. His return to an empty home happens after Nargothrond falls. [Q21, J2] (C) | — |
@@ -270,7 +270,21 @@ A broad area is an intentional anchor when a passage gives a district or records
 | romenna | Rómenna · eastern harbour on Númenor | 5/AK · The Faithful gather near this harbour after being ordered east. Elendil’s people prepare ships here ahead of the Downfall. Keep their departure separate from the king’s westward expedition. [AK, J9] (C) | nimloth-fruit |
 | ost-in-edhil | Ost-in-Edhil · Elvish city in Eregion | 5/RP · The chapter names the city and describes its road to the western gate of Khazad-dûm. Eregion and its smiths have already appeared in the Council’s account. Give the city a regional placement. The chapter supplies no surveyed coordinates. [F14, RP, J9] (C) | — |
 
-### Reader gates for the 125 place records
+### The westward migration and the northern wars
+
+| ID | Name and setting | Reader gate and later uses | Event IDs |
+|---|---|---|---|
+| blue-mountains | Blue Mountains / Ered Luin · range on the west side of Eriador | 2/I.2 · Dwarven travellers head to their mines in the Blue Mountains. Appendix A supplies the Elvish name. At 5/Q3 the migrating hosts cross into Beleriand. Show the landscape of that age before applying the coastline known in the later narrative. [F2, G3, Q3, Q24, J10] (C) | — |
+| bay-balar | Bay of Balar · bay at the mouth of Sirion | 5/Q3 · The account of the remade north identifies the bay and the river flowing into it. At Q5 Ulmo brings the island ferry to the bay. The Isle of Balar mentioned in that chapter is a separate feature. [Q3, Q5, J10] (C) | two-sea-crossings |
+| tol-eressea | Eressëa / Tol Eressëa · island off Aman | 2/II.2 · Elrond mentions Eressëa in the White Tree’s history. 5/Q5 explains how Ulmo uses an island for two crossings and where it comes to rest in the Bay of Eldamar. Retain a single island with changing position through these scenes. [F14, Q5, AK, J10] (C) | two-sea-crossings |
+| tirion | Tirion · city of the Elves on Túna | 2/II.1 · Bilbo sings of its towers. 5/Q5 places the city on the hill in the pass through the Mountains of Aman. At Q24 Eärendil passes through the silent city seeking the people he came to find. [F13, Q5, Q24, J10] (C) | — |
+| taniquetil | Mount Everwhite / Taniquetil · mountain in Aman | 2/II.8 · Galadriel’s song places Varda on Mount Everwhite. Use the name in the song at this gate. 5/VQ identifies Oiolossë on Taniquetil and the dwelling of Manwë and Varda. [F20, VQ, Q1, J10] (C) | — |
+| falas | Falas · Beleriand’s coastal settlements | 5/Q5 · Some of the Teleri remain on the shores with Círdan. Brithombar and Eglarest are distinct havens in this region. Q20 recounts their fall and the escape of survivors by sea. [Q5, Q20, J10] (C) | first-beleriand-battle |
+| hithlum | Hithlum · northern land enclosed by mountains | 5/Q3 · The changed northern landscape introduces the mountains surrounding Hithlum. Q14 describes Fingolfin and Fingon’s position, the lake of Mithrim, and Dor-lómin to its west. The geography links the regions before Túrin’s story reaches them. [Q3, Q14, Q21, J10] (C) | under-stars, fingolfin-duel |
+| lake-mithrim | Lake Mithrim · lake in Hithlum | 5/Q13 · Fëanor’s people camp beside the lake after crossing by ship. Fingolfin’s people come into the same country after crossing the ice. The two groups initially occupy separate camps. [Q9, Q13, Q14, J10] (C) | under-stars, fingon-rescue |
+| thangorodrim | Thangorodrim · peaks above Angband | 2/II.2 · Elrond recalls the breaking of Thangorodrim. Keep the detail of its destruction for 5/Q24. Q9 explains the position of the three peaks and Q13 describes Maedhros’s captivity there. [F14, Q9, Q13, Q24, J10] (C) | fingon-rescue |
+
+### Reader gates for the 134 place records
 
 Use the earliest supported label or observation in the table. A later arrival, alias, change of ruler or destruction unlocks only at its own locator in the place and event records. Hiding future names also applies to links, search and parent breadcrumbs. Early references in the Prologue’s archival note reveal only the indicated names. When a row lists several chapters, its note assigns the individual gates.
 
@@ -307,6 +321,11 @@ Use the earliest supported label or observation in the table. A later arrival, a
 | 4/Appendix A | `meneltarma`, `lindon` | Mountain in I(i). The northern history in I(iii) names Lindon. Appendix B explains its Second Age geography. Keep retrospective material opt-in. [J3, J5] (C) |
 | 5/Q1–5 | `almaren`, `cuivienen`, `helcaraxe`, `sirion`, `nan-elmoth`, `menegroth`, `alqualonde` | Island in Q1. Awakening waters, northern ice and Sirion in Q3. Nan Elmoth and the name of Thingol’s halls in Q4. Telerin haven in Q5. [Q1, Q3–Q5, J5] (C) |
 | 5/Q9–14 | `losgar`, `dor-lomin`, `hildorien`, `ard-galen`, `vinyamar`, `tol-sirion-tower`, `brethil` | Losgar and Dor-lómin at Q9. Hildórien at Q12. Plain and Vinyamar at Q13. Island named at Q13, tower and its name Minas Tirith at Q14. Brethil forest at Q14. Nimbrethil in Bilbo’s song names a different wood. [Q9, Q12–Q14, J5] (C) |
+| 2/I.2 | `blue-mountains` | Dwarves travel toward the mines. [F2] (C) |
+| 2/II.1–2 | `tirion`, `tol-eressea`, `thangorodrim` | Bilbo names Tirion in II.1. Elrond names Eressëa and Thangorodrim in II.2. The fuller histories belong to the later book. [F13, F14, J10] (C) |
+| 2/II.8 | `taniquetil` | Mount Everwhite in the translated song. Save the geographic identification for VQ. [F20, VQ] (C) |
+| 5/Q3–5 | `bay-balar`, `hithlum`, `falas` | Bay and mountains of Hithlum in Q3. Named coastal community in Q5. [Q3, Q5] (C) |
+| 5/Q13 | `lake-mithrim` | Camp on the lake’s shore. [Q13] (C) |
 | 5/Q21–23 | `amon-rudh`, `sirion-havens` | Mîm’s hill at Q21. The river mouths are known at Q5, but Elwing reaches them in Q22 and the havens are named in Q23. Keep the refuge distinct from the much earlier estuary. [Q5, Q21–Q23, J1, J2, J5] (C) |
 
 ### Selected parent relationships
@@ -315,7 +334,7 @@ These groups describe physical location. Political ownership, an army’s destin
 
 | Parent ID | Child IDs | Basis and scope |
 |---|---|---|
-| `middle-earth` | eriador, misty-mountains, wilderland, anduin, gondor, rohan, mordor, beleriand, lindon, fangorn, golden-wood, emyn-muil, dead-marshes, isengard, dol-baran, hildorien, angband, ard-galen, dorthonion, dor-lomin, vinyamar, cuivienen, losgar, dagorlad, gladden-fields | Broad groups from the settings of their own eras. Beleriand’s former extent and Lindon’s later coastline require separate views. [S3, F0, F14, Q14, Q24, RP, G2–G4] (C) |
+| `middle-earth` | eriador, misty-mountains, wilderland, anduin, gondor, rohan, mordor, beleriand, lindon, fangorn, golden-wood, emyn-muil, dead-marshes, isengard, dol-baran, hildorien, angband, ard-galen, dorthonion, hithlum, blue-mountains, thangorodrim, vinyamar, cuivienen, losgar, dagorlad, gladden-fields | Broad groups from the settings of their own eras. Beleriand’s former extent and Lindon’s later coastline require separate views. [S3, F0, F14, Q14, Q24, RP, G2–G4] (C) |
 | `eriador` | shire, bree, weathertop, rivendell, eregion, troll-hoard, crickhollow, old-forest, tom-house, barrow, bruinen-ford, arnor | The Shire and road east lie west of the Misty Mountains. Eregion lies near the western approach to Moria. [F0, F9–F16, G2, G3] (C) |
 | `shire` | hobbiton, bywater, maggot-farm, ivy-bush | Three settlement or farm records in the Shire. Do not move Crickhollow from Buckland into one of the four Farthings. [S2, S23, F0, F4, F5] (C) |
 | `hobbiton` | bag-end | The auction notice gives the address. [S23] (C) |
@@ -335,9 +354,9 @@ These groups describe physical location. Political ownership, an army’s destin
 | `minas-tirith` | healing-houses | The wounded are treated within the city. [R8] (C) |
 | `ithilien` | henneth-annun, crossroads, cormallen | The refuge, road junction and field of celebration remain distinct. [T16, T18, R14] (C) |
 | `mordor` | mount-doom, barad-dur, cirith-tower, morannon | The mountain is the destination. The Dark Tower is seen from afar. Sam enters another tower to rescue Frodo. [F14, F22, R11, R13] (C) |
-| `beleriand` | doriath, nargothrond, gondolin, sirion-havens, nan-elmoth, ossiriand, sirion, brethil, amon-rudh | First Age frame. Use Q14’s river geography for a period view and Q21–Q24 for the later destruction and refuges. [Q4, Q14, Q17, Q21–Q24] (C) |
+| `beleriand` | doriath, nargothrond, gondolin, sirion-havens, nan-elmoth, ossiriand, sirion, brethil, amon-rudh, bay-balar, falas | First Age frame. Use Q14’s river geography for a period view and Q21–Q24 for the later destruction and refuges. [Q4, Q14, Q17, Q21–Q24] (C) |
 | `doriath` | menegroth, neldoreth | Thingol’s halls and the northern forest lie within the realm. [Q10, Q14, J1] (C) |
-| `aman` | valinor, alqualonde | The western realm and the Telerin harbour are separate records within Aman. [Q1, Q5, Q9, Q24] (C) |
+| `aman` | valinor, alqualonde, tirion, taniquetil | The western realm and the Telerin harbour are separate records within Aman. [Q1, Q5, Q9, Q24] (C) |
 | `numenor` | meneltarma, armenelos, romenna, andunie | The mountain and royal city stand inland. Andúnië is in the west and Rómenna in the east. [AK, J9] (C) |
 | `lindon` | grey-havens | The harbour is on the Gulf of Lune. Keep it available at its Prologue gate before the later description of Lindon. [F0, A5, J3, J4] (C) |
 | `dimrill-dale` | mirrormere | The lake lies below the mountains in the valley east of Moria. [F15, F18] (C) |
@@ -346,13 +365,14 @@ These groups describe physical location. Political ownership, an army’s destin
 | `amon-hen` | parth-galen | The lawn runs from the foot of the hill to the west shore. [F22] (C) |
 | `arnor` | annuminas | Northern realm at the time of Elendil. The lakeside city is later in ruins. [F14, RP] (C) |
 | `eregion` | ost-in-edhil | The city is linked by road to Moria across the regional boundary. [RP] (C) |
+| `hithlum` | lake-mithrim, dor-lomin | The valley of the great lake and Dor-lómin belong to separate parts of Hithlum. [Q13, Q14] (C) |
 | `sirion` | tol-sirion-tower | The tower is on an island in the river. At Q18 its occupation and name change. [Q14, Q18, J1] (C) |
 
 **How to use the broad parents.** Eriador groups the western road from the Shire towards Rivendell. Crickhollow is in Buckland, across the Brandywine. Old Forest, Tom’s house, the Barrow-downs and the ford are successive settings rather than rooms of a single settlement. The mountain exit and eyrie are distinct from the lower Carrock in the river. The two rivers flowing into Long Lake are regional waterways. The river itself never becomes a child of its destination. [S2, S9–S14, F0, F5–F8, F12, G1–G3, J4] (C)
 
 The Harlond is a river port beside the outer defences on the southern side of the Pelennor. Keep it outside the seven city levels. Ithilien’s position east of the Anduin does not establish who controls every part at every date. Broad Middle-earth parents identify settings without assigning borderlands to a particular kingdom. Dol Baran remains a camp near Isengard. Dor-lómin can display Hithlum as a named region in its text without inventing another plotted site. [R1, R2, R6, T11, F14, Q14, J2, J4] (C)
 
-**Entries with no single mapped parent.** The regional roots are Middle-earth, Aman and Númenor. Almaren belongs to the earlier landscape of the Lamps. Helcaraxë connects two landmasses. The paired figures at the Argonath face the river from opposite sides. The east-bank landing, Paths of the Dead, Minas Morgul and the western ascent and thresholds of Cirith Ungol retain their relative descriptions. A landing beside a river is not inside the water, and a passage into Mordor crosses a boundary. Display these entries independently until a narrower region is represented. [F21–F22, R2, F14, T19–T21, Q1, Q9, AK, J4] (C)
+**Entries with no single mapped parent.** The regional roots are Middle-earth, Aman and Númenor. Almaren belongs to the earlier landscape of the Lamps. Helcaraxë connects two landmasses. The paired figures at the Argonath face the river from opposite sides. Tol Eressëa moves between shores in Q5 and remains a separate island. The east-bank landing, Paths of the Dead, Minas Morgul and the western ascent and thresholds of Cirith Ungol retain their relative descriptions. A landing beside a river is not inside the water, and a passage into Mordor crosses a boundary. Display these entries independently until a narrower region is represented. [F21–F22, R2, F14, T19–T21, Q1, Q9, AK, J4] (C)
 
 ## 4. Events
 
@@ -496,6 +516,19 @@ AL, VQ and Q14 are reference records. Their place fields are empty. Other rows n
 | 27 · AK · downfall | The fleet of Ar-Pharazôn sails west. The Valar appeal to Ilúvatar, the island sinks and the Faithful escape east. [AK] (C) | numenor |
 | 28 · RP · refuge-founded | The account locates the Grey Havens on the changed coast, describes the making of the Rings in Eregion and recounts Elrond’s founding of Imladris. Reuse Rivendell’s existing place record. Volume 4 Appendix B already dates the foundation to S.A. 1697. [G3] (C) [RP] (C) | eregion, rivendell |
 
+### Further scenes in the migration and wars of Beleriand
+
+| ID | Gate | Scene | Place IDs |
+|---|---|---|---|
+| summons-and-division | 5/Q3 | Oromë takes Ingwë, Finwë and Elwë to see Aman. They return and urge the Elves to go west. Some refuse the summons. Later, among those already travelling, Lenwë leads a group south along the Anduin. These decisions produce different groups. [Q3, J10] (C) | cuivienen, anduin |
+| two-sea-crossings | 5/Q5 | Ulmo takes the Vanyar and Noldor across first. Olwë’s people follow on a later crossing, while other Teleri stay in Beleriand. The second crossing ends offshore. The onward voyage to the mainland follows separately. [Q5, J10] (C) | bay-balar, aman, tol-eressea |
+| first-beleriand-battle | 5/Q10 | Before the exiled Noldor arrive, Orcs attack Beleriand in separate forces. Thingol and the people of the east overcome one host, with severe losses for Denethor’s people of Ossiriand. The western force shuts Círdan’s people inside their havens. [Q10, J10] (C) | beleriand, falas |
+| under-stars | 5/Q13 | After landing at Losgar the newcomers camp by Lake Mithrim. Morgoth’s attack begins before the camp is fully prepared. The Noldor win the battle, but Fëanor is mortally wounded during the subsequent pursuit. [Q9, Q13, J10] (C) | lake-mithrim, hithlum |
+| fingon-rescue | 5/Q13 | Fingon finds Maedhros held on Thangorodrim. Thorondor carries Fingon within reach. After Maedhros is freed, the eagle takes both back to Mithrim. [Q13, J10] (C) | thangorodrim, lake-mithrim |
+| glorious-battle | 5/Q13 | Fingolfin and Maedhros strike the force attacking Dorthonion from opposite sides. They defeat it and pursue its remnants across Ard-galen toward Angband. The princes maintain a watch over Angband afterward. This is the third named battle. [Q13, J10] (C) | dorthonion, ard-galen, angband |
+| fingolfin-duel | 5/Q18 | After the breaking of the northern siege, Fingolfin rides from Hithlum and challenges Morgoth at the doors of Angband. He wounds Morgoth and dies. Thorondor recovers his body. [Q18, J10] (C) | hithlum, angband |
+| sirion-assault | 5/Q24 | The surviving sons of Fëanor attack the people at the river mouths over the Silmaril. Elwing escapes to sea with the jewel and reaches Eärendil. Elrond and Elros survive and are taken in by Maglor. [Q24, J10] (C) | sirion-havens |
+
 ### Earlier history disclosed in later accounts
 
 These rows use in-world sequence. At an early reader gate, show only the facts attributed to that account. Dates come from the separately selectable Appendix B. The printed dates marked approximate remain approximate. [F2, F14, AK, RP, J9] (C)
@@ -584,6 +617,17 @@ These rows use in-world sequence. At an early reader gate, show only the facts a
 | turin-return · Túrin | Q21 · nargothrond → dor-lomin → brethil | Deceived by Glaurung, he goes north seeking his family. They have already gone to Doriath. Túrin turns south in search of Finduilas, learns her fate from the woodmen and stays in Brethil. Doriath is a reported destination for his mother and sister, not a stop on his return. [Q21, J2] (C) |
 | faithful-north · Elendil | AK–RP · romenna → lindon | AK gives the flight east. RP distinguishes Elendil’s northern landfall from his sons’ approach up the Anduin. [AK, RP] (C) |
 | faithful-south · Isildur and Anárion | AK–RP · romenna → anduin → gondor | The two brothers’ ships reach Middle-earth separately from their father’s party. They go up the Anduin. The first chief city of their southern realm is Osgiliath. The text establishes the river approach but gives no continuous coastal track from the island. [F14, AK, RP] (C) |
+
+### Eldar on the Great Journey
+
+Lenwë leads a group south along the Anduin. Show a direction at the river fork. The source gives no shared destination for this party, so the record `summons-and-division` carries its departure. [Q3, J10] (C)
+
+| ID and travellers | Gate and ordered stops | Evidence |
+|---|---|---|
+| western-march · Vanyar and Noldor | Q3–5 · cuivienen → anduin → misty-mountains → eriador → blue-mountains → beleriand → bay-balar | The hosts cross the river and mountains with Oromë’s guidance. Q3 relates the overland sequence, and Q5 locates their embarkation near Sirion. The line represents a many-year migration. [Q3, Q5, J10] (C) |
+| teleri-west · Elwë and Olwë’s people who continue | Q3–5 · anduin → misty-mountains → eriador → blue-mountains → beleriand | These travellers reach eastern Beleriand later. Elwë’s disappearance delays his followers, and some stay to seek him. Others under Olwë come to the coast. [Q3–Q5, J10] (C) |
+| first-crossing · Vanyar and Noldor | Q5 · bay-balar → aman | Ulmo draws the island ferry to Aman. Its passengers disembark. The haven of Alqualondë has yet to be built. [Q5, J10] (C) |
+| later-crossing · Olwë’s Teleri | Q5 · beleriand → tol-eressea → alqualonde | A later passage takes Olwë’s people to the bay off Aman. They dwell for a time on the island, then build ships with Ossë’s instruction and cross the remaining water. Keep Círdan and Elwë’s followers on the eastern shore. [Q4, Q5, J10] (C) |
 
 ### March of the Last Alliance
 
@@ -715,12 +759,12 @@ The thirteen dwarves and the nine members of the Fellowship have separate member
 
 ## 7. Open questions and continuation
 
-1. Place gates and parent dispositions now cover 125/125 records. The selected group membership and principal-character check is complete. Selected event gates have been checked against changes of scene. The place-to-event index now includes all selected mapped events. Second Age events now have separate narrative, appendix and Silmarillion disclosures. Check major First Age journey and battle omissions, then perform the final template and source review.
+1. Place gates and parent dispositions now cover 134/134 records. The selected group membership and principal-character check is complete. Selected event gates have been checked against changes of scene. The place-to-event index now includes all selected mapped events. Second Age events now have separate narrative, appendix and Silmarillion disclosures. The Elven migration, northern battles and earlier river history have now been expanded. Check the final presentation fields, remaining major omissions and source claims before handoff.
 2. Keep LOTR appendices separate from the narrative and from the published *Silmarillion*. Audit names against reader progress, particularly object identities and place names that enter earlier through a map, account or song. The first-edition Hobbit chapter 5 is a separate textual witness. A modern transcription of the 1937 wording presents the ring as an intended prize. When Gollum cannot give it to him, Bilbo asks for help finding the exit. The revised chapter has the dangerous pursuit. The 1937 printed page itself remains unverified. Exclude that variant from the default route. [S9, V1] (C)
 3. Keep exact dates, route lengths, map geometry and evolving place names out until a primary locator establishes each. Rights attribution and the suitability of the eventual public presentation remain open. See the Estate’s stated policy in S7. Nothing here establishes publication clearance.
 4. **Checkpoint only.** The Hobbit inventory comprises 18 places, 21 events, three journeys (11 segments) and eight codex entries. The initial Fellowship inventory added 14 place records (including Moria’s volume 1 mention), 22 events, six route segments, four new codex entries and one update to the existing ring record. Selected chapter evidence exists for 19/19 Hobbit chapters and 22/22 Fellowship chapters, plus the Prologue. Volume 3 adds 12 setting records, 21 chapter events, seven route segments and three codex entries. Selected scenes now cover 21/21 Two Towers chapters. Volume 4 adds nine location records, 19 chapter events, eight journey segments, two codex entries and two updates. Selected scenes cover 19/19 Return of the King chapters. The initial volume 5 inventory added 19 place records, eight route segments, five new codex entries and one update. Its chapter/section table covers 28/28 reading keys, including two opening accounts, the 24 Quenta chapters and two closing retrospectives. This counts selected material, not exhaustive coverage within chapters. The appendix inventory covers 6/6 appendices at the selected scope. Additional records above anchor route stops and events.
 
-5. Cross-reference check of this checkpoint: 125 distinct place IDs. All 158/158 event-to-place links have reciprocal entries in §3, covering 101 places across 120 mapped narrative rows. Those links and all 149/149 listed stops across 48 journey rows resolve to §3. The three reference-only rows in volume 5 carry no map point. The selected hierarchy contains 113 parent–child relationships under 32 parents. All resolve, with no cycle or duplicated child. The 74 distinct codex entries include 32 additions for the principal travelling parties, rulers and adversaries. The selected roster identifies all 13 dwarves and all nine members of the Fellowship. Source tags, including ranges, resolve against 142 distinct source-register entries. A chapter locator and its cross-check can share an entry. These checks establish link integrity. Earliest chapter and source accuracy require separate review.
+5. Cross-reference check of this checkpoint: 134 distinct place IDs. All 175/175 event-to-place links have reciprocal entries in §3, covering 108 places across 128 mapped narrative rows. Those links and all 166/166 listed stops across 52 journey rows resolve to §3. The three reference-only rows in volume 5 carry no map point. The selected hierarchy contains 121 parent–child relationships under 33 parents. All resolve, with no cycle or duplicated child. The 74 distinct codex entries include 32 additions for the principal travelling parties, rulers and adversaries. The selected roster identifies all 13 dwarves and all nine members of the Fellowship. Source tags, including ranges, resolve against 143 distinct source-register entries. A chapter locator and its cross-check can share an entry. These checks establish link integrity. Earliest chapter and source accuracy require separate review.
 
 ## 8. Track A additions
 
