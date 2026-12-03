@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue Empire of Storms at chapter 40. Trace the Eyllwe coast, marsh expedition and the converging traveling parties.
-updated: 2026-12-03T13:24Z
+next-action: Begin Tower of Dawn in Antica. Check the palace, Torre Cesme and concurrent northern news before moving inland.
+updated: 2026-12-03T13:27Z
 idle-runs: 0
-note: 5/8 works have a first pass. Volume 6 covers Nightfall and 39/75 numbered chapters. 162/162 events mapped across 76 places. 204/204 reciprocal links resolve. Cross-world work remains open.
+note: 6/8 works have a first pass. Empire of Storms covers Nightfall and 75/75 chapters. 171/171 events mapped across 79 places. 215/215 reciprocal links resolve. Cross-world work remains open.
 
 # Throne of Glass and related Maas works
 
@@ -28,3 +28,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T13:19Z: Recorded Queen of Shadows chapters 11–30. Research 5ac67c0455e5cc430824ad7a39aa0e6ad5801866 and sources ce1881540b617466c473403d26b2318be0f103a8. Continue Queen of Shadows at chapter 31 with the Morath restrictions and the next Rifthold encounters.
 - 2026-12-03T13:22Z: Recorded Queen of Shadows chapters 31–89. Research b14306d19ceef161786990f09ee1ee1d7b50a7ae and sources 18ac358389f1747319eadffbe2187aaf4fa74fe1. Begin Empire of Storms with Elide’s route, the Terrasen court and the separate Rifthold storyline.
 - 2026-12-03T13:24Z: Recorded Empire of Storms through chapter 39. Research 9ba0419c4a12c0c9002e71f79425477eb6c31e8b and sources d90d7ee4c9dcb2fa56938735cd78e5fcf41d1437. Continue Empire of Storms at chapter 40. Trace the Eyllwe coast, marsh expedition and the converging traveling parties.
+- 2026-12-03T13:27Z: Recorded Empire of Storms chapters 40–75. Research af7ebdc1f80312dbb3d8285b6c8db0a5b7bb10bc and sources 539d503c4484cbd26dcc2feeeb45263d541abe1e. Begin Tower of Dawn in Antica. Check the palace, Torre Cesme and concurrent northern news before moving inland.
