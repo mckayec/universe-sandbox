@@ -81,3 +81,20 @@ Reviewed the six Fellowship and seven Two Towers rows for party, sequence, direc
 **Source disagreements.** The [Great River summary](https://tolkiengateway.net/wiki/The_Great_River) associates the scouts’ bypass with Rauros. In II.9 the portage is at Sarn Gebir, upstream of the Argonath. The [rapids entry](https://tolkiengateway.net/wiki/Sarn_Gebir) agrees with the chapter. The [Departure of Boromir summary](https://tolkiengateway.net/wiki/The_Departure_of_Boromir) describes the camp broadly as attacked. Aragorn’s explicit track inspection in III.1 rules out the lawn as the Orcs’ path. Neither summary overrides the primary scene.
 
 **Checkpoint.** 24/52 journey rows examined. Of the 13 newly reviewed, five receive a route or party qualification (13, 14, 17, 18, 19). Next are eight Return rows, beginning with `gondor-ride`, then twenty volume 5 rows. Contextual checks for the other inventory categories remain open.
+
+## Journey ledger · Return of the King
+
+All eight Return records were compared with the [book text](https://manuals.plus/m/4e2fdba27a4dbc444e182bf10d25cfb6731294fd4215b449e38a190391ebf465). Addendum commit `265a057125f1e92c0c1d38009e7b173d6f710a2a` records three findings.
+
+| Row | Result and passage |
+|---|---|
+| 25 · `gondor-ride` | III.11 gives the departure from the camp under Dol Baran. In V.1 Gandalf takes Pippin through the Rammas onto the Pelennor and into Minas Tirith. Retain the two-volume gate. |
+| 26 · `southern-host` | V.2 gives the Paths, the assembly at Erech and Aragorn’s stated destination. V.6 shows him arriving by ship. V.9 explains what happened at Pelargir and who came upriver. The Dead are released there. Retain separate disclosure gates. |
+| 27 · `rohan-ride` | V.3, V.5–6. Merry rides with Dernhelm from Edoras. Ghân and his people guide the host through the Stonewain Valley before the charge. Keep the forest guide's participation local to that leg. |
+| 28 · `west-host` | V.9–10. Merry watches the departure and needs the Healers, while Pippin goes to the Black Gate. The march crosses the Anduin at Osgiliath and turns north at the crossroads. ME-SA-13. |
+| 29 · `mountain-quest` | VI.1–3. The under-gate and the Watchers’ gate require separate treatment. The pair escape into the Morgai, are forced to march with Orcs and escape at a road junction. Sauron’s road later takes them up Orodruin. ME-SA-11, ME-SA-13. |
+| 30 · `return-company` | VI.4–8. The Field of Cormallen and the royal city precede the funeral in Rohan. The return runs via Isengard, Rivendell and Bree before the Shire. The company changes along the way. [Many Partings](https://tolkiengateway.net/wiki/Many_Partings) |
+| 31 · `ship-departure` | VI.9. Gandalf is waiting at the quay. The narrative follows Frodo beyond the haven, then returns to Sam on shore. Preserve both even if the sea passage is shown only in a caption. ME-SA-12. |
+| 32 · `sam-home` | VI.9, final paragraph. Three companions ride back to the Shire. The road divides their destinations, with Sam turning to Bywater on the way home. ME-SA-12. |
+
+**Checkpoint.** 32/52 journey rows examined. Four of the eight Return rows receive clarifications (28, 29, 31, 32). Twenty volume 5 rows remain, beginning with `sea-exile` and `ice-exile`. The other inventory categories still await their contextual claim review.
