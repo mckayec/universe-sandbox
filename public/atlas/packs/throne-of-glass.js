@@ -310,7 +310,7 @@
     S('xandria', 1, 'Xandria', 'City', null, 'Desert city.', {
       more: [[3, 'Lord Berick’s city, where Celaena explores the market.']], src: 'T7, A3',
     }),
-    S('desert-cleaver', 3, 'Desert Cleaver', 'Rock fissure', null, 'Rock wall split by a fissure, on the route from Xandria.', { src: 'A3' }),
+    S('desert-cleaver', 3, 'Desert Cleaver', 'Rock wall', null, 'Named rock wall with a passage through it, near the route between Xandria and the fortress.', { src: 'A3' }),
   ];
 
   const WENDLYN = [
@@ -539,7 +539,7 @@
     E('healer-gift', 3, 'Healer 6', "The healer's gift", ['white-pig'], 'Yrene finds money and an unsigned note that let her travel on, and leaves the inn.'),
     E('desert-admission', 3, 'Desert 1–3', 'The Silent Assassins', ['silent-fortress'], 'Celaena seeks training and the Master’s written approval.'),
     E('xandria-market', 3, 'Desert 4–5', 'Market in Xandria', ['xandria'], 'Ansel carries a message to Xandria; a merchant gives Celaena a sample of spidersilk.'),
-    E('cleaver-crossing', 3, 'Desert 6', 'The Desert Cleaver', ['desert-cleaver'], 'Ansel and Celaena cross the fissure on their way back.'),
+    E('cleaver-crossing', 3, 'Desert 6', 'The Desert Cleaver', ['desert-cleaver'], 'On the way back, Ansel and Celaena ride through the Cleaver and jump a ravine.'),
     E('fortress-defense', 3, 'Desert 10–12', "Ansel's betrayal", ['silent-fortress'],
       'Celaena finds her letter of dismissal blank, turns back and lets Ansel go. The Master gives her a real letter and gold.'),
     E('harvest-moon-party', 3, 'Underworld 4–5', 'The Harvest Moon party', ['bardingale-house'],
@@ -806,7 +806,7 @@
     J('desert-training-journey', 3, 'To the Red Desert', ['Celaena'], ['innish', 'yurpa', 'singing-sands', 'silent-fortress'],
       'By sea to Yurpa, then across the sands with a guide and on foot to the fortress.', 'Healer 6; Desert 1, 10'),
     J('xandria-excursion', 3, 'Ride to Xandria', ['Ansel', 'Celaena'], ['silent-fortress', 'xandria', 'desert-cleaver', 'silent-fortress'],
-      'Out to the city and back across the Cleaver.', 'Desert 4–7'),
+      'Out to the city around the Cleaver; back through it.', 'Desert 4–7'),
     J('prison-wagon', 3, 'The prison wagon', ['Celaena'], ['rifthold', 'oakwald', 'endovier'],
       'About two weeks in transit; this comes before the first book in story time.', 'Empire 12, ending'),
     J('wendlyn-inland', 4, 'Into Wendlyn', ['Celaena', 'Rowan'], ['rifthold-docks', 'wendlyn-port', 'varese', 'wendlyn-forest', 'mistward'],
