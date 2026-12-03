@@ -63,3 +63,14 @@ Future production work: source-map-guided bundle splitting, real-device thermal 
 - [x] New exhibit "Collide Two Galaxies"; a galaxy built near another is set on an off-centre, prograde encounter course.
 
 Acceptance: disks hold their plane and shear like orbiting gas at every time speed; nothing larger than a planet vanishes in one frame when it falls into a compact object; two galaxies that meet visibly tear each other apart and merge, with every star still on screen.
+
+## Phase 7 — Believable explosions, lasting disks, visible spin
+
+- [x] Supernovae are drawn from camera-facing shader layers (visuals/supernova.ts) instead of displaced sphere meshes, so there are no polygon facets or red mesh creases: a blue-white breakout flash, a fireball that cools from white to deep red, a lumpy filamentary blast shell that ages from white-hot to hydrogen red with oxygen teal inside and lingers as a fading remnant, and soft ejecta clumps that cool as they fly. The petal-shaped lobes and remnant cloud sprites are gone.
+- [x] High-speed planetary fragmentation adds a cooling impact fireball; impact sparks are soft round points instead of square pixels.
+- [x] A transfer disk outlives its stream: it brightens with the feed at once and drains over about 25 simulated seconds once the feed stops or the donor has been swallowed, settling inward as it fades. One leftover disk per receiver (merged into any stream still feeding it), and a swallowed donor no longer truncates it.
+- [x] A protostar's disk is fed directly (no second transfer disk at a different tilt) and, at ignition, clears over several seconds around the new star instead of vanishing.
+- [x] Protostar visuals no longer tumble about a tilted axis (the source of the nebula "wobble"); the core spins about its disk's axis.
+- [x] Faster, per-body spin rates (±25% by kind) and an axial tilt for every world and star, matched to the ring plane on ringed worlds, so rotation reads clearly at 1×.
+
+Acceptance: an explosion shows no mesh facets at any zoom; no disk disappears in a single frame; every non-compact body visibly turns within a few seconds at 1×.
