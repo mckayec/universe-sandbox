@@ -1,6 +1,6 @@
 # Throne of Glass parallel research audit
 
-**Latest continuation, 2026-12-03.** Research `9819e2029ba7fb93b13c632ee2df66d1b00518a9`. Events 182/225. See the gate-6 table at the end for the latest coverage and three corrections.
+**Latest continuation, 2026-12-03.** Events 203/225, full codex rows 3/41. The gate-7 table below records two open card corrections at PR #58 head `7a88c14245c110a04df452ea84e37c99f011e45c`.
 
 
 **Current research revision for this continuation:** `20780978d7bd4229bad8cc76eec047c0a99f7891` (2026-12-03). The single changed research row, `pits-encounter`, was rechecked below. Previous dated audit entries identify the earlier research revisions they tested. Sequential event coverage is 156/225. The full codex disclosure review is outstanding.
@@ -310,3 +310,35 @@ Research revision `9819e2029ba7fb93b13c632ee2df66d1b00518a9`, PR #58 `ed2dc5d3ce
 **Codex disclosure fields.** Two complete research rows reviewed in this pass. For `lord-darrow`, Aedion identifies Orlon’s relationship in chapter 2 and Darrow names the opposing lords in chapter 4. The single gate-6 card supports the refusal without assigning a vote to Ren. [Relationship](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=41) · [Vote](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=67). For `traveling-mirror`, the discovery, joint activation and historical memory have independent passages. The build needs F09 on the identification field. [Discovery and uncertainty](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=518) · [Activation](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=553) · [Memory vessel](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=582). A partial check on `the-yielding` established the earlier mention in chapter 7. The chapter 44 explanation and book 8 outcome need to stay distinct. The book 8 field is outside this batch.
 
 **Continuation.** Sequential coverage 182/225. The remaining 43 start at gate 7, `antica-audience`. Of 41 research codex rows, 2 received a complete field review in this pass, leaving 39 on the complete-row checklist. Prior targeted checks still apply to their recorded fields. The [addendum](research-addendum.md) has three builder findings covering four cards.
+
+## Tower of Dawn · reader gate 7
+
+Compared the 21 research event rows with the 21 built cards at [PR #58, audited head](https://github.com/mckayec/universe-sandbox/blob/7a88c14245c110a04df452ea84e37c99f011e45c/public/atlas/packs/throne-of-glass.js#L700) and the corresponding passages in Maas’s novel. The chapter labels below locate the evidence. The opening was also available in a [Bloomsbury edition preview](https://api.pageplace.de/preview/DT0400.9781526634436_A40508175/preview-9781526634436_A40508175.pdf). Later chapters were checked in a [searchable copy of the novel](https://yourbookshelf.net/wp-content/uploads/2025/04/Yourbookshelf-1397-Tower-of-Dawn.pdf#page=229). A separate online chapter-15 page was inaccessible. The return ride and bedroom exchange were both available in the searchable copy.
+
+| Research and build event | Chapter or scene | What the reader knows there |
+|---|---|---|
+| `antica-audience` | 1–2, khagan’s audience | Urus requests a healer during mourning. Yrene reserves her decision in chapter 4. F10. |
+| `rifthold-news-in-antica` | 2, Arghun speaks | News of the city's fall reaches Chaol and Nesryn at court. |
+| `hafiza-assigns-yrene` | 4–5, Torre then palace | Hafiza asks Yrene to see Chaol. Yrene meets her prospective patient at the palace. |
+| `faliq-family-news` | 6–7 and 17, Antica relatives | Nesryn seeks news and discusses danger with her aunt and uncle. The reunion with her northern family comes later, in chapter 66. |
+| `torre-library-attack` | 10–11, library stacks | Yrene encounters the slain healer. The later identification of the attacker belongs to a separate event. |
+| `first-kadara-flight` | 12, local flight | Sartaq takes Nesryn up on Kadara before the mountain expedition. |
+| `torre-lesson` | 14–15, Torre and palace | Chaol instructs the acolytes. The return ride is silent. He explains his anger in his palace bedroom. F11. |
+| `tahome-feast` | 21, court feast | Chaol supplies Skull’s Bay to Yrene as a guess. |
+| `sartaq-leaves-capital` | 24–25, minaret to first halt | Nesryn writes to her relatives and Chaol before mounting Kadara. The mountain stop precedes the aerie. |
+| `torre-stacks-search` | 25, Nousha’s desk and the stacks | Yrene asks where the librarian found the Eyllwe texts and scrolls. |
+| `eridun-welcome` | 29–31, Eridun | Sartaq introduces Borte. Houlun tells the story of the opening through which the kharankui entered. |
+| `eidolon-search` | 33–35, watchtower | Falkan's rescue and change of shape disclose his identity to the travelers. |
+| `skulls-bay-news` | 36, palace dinner | Arghun reports the two rulers’ appearance. Hasar names the port. This confirms the earlier guess. |
+| `aksara-tombs` | 43–46, oasis burial site | Chaol and Yrene identify the Fae site and consider its connection to the healers. |
+| `dagul-testimony` | 41–42 and 47–51, Dagul Fells | The spider describes Maeve’s origins and the Fae sisters’ altered memories. Nesryn hears the account while captive. |
+| `return-to-eridun` | 57, Council of Clans | Sartaq leaves the decision with the assembled clans. |
+| `duva-revealed` | 60–62, under the Torre | Hafiza is a captive. The being in Duva explains the hidden stone in her ring. |
+| `chaol-life-bond` | 63–64, after the healers intervene | The bond ties Chaol’s mobility to Yrene’s available strength. The subsequent palace scene shows him using his chair. |
+| `duva-freed` | 64–65, palace | Yrene frees Duva. Sartaq confirms the riders and Hasar offers the ships she can bring. |
+| `antica-departure` | 67–68, departure and shipboard note | Chaol recognizes the handwriting aboard the ship. |
+| `fireheart-enclosure` | Fireheart | The final viewpoint returns to the iron coffin. |
+
+**Codex.** Checked the complete `rukhin` research row and its gate-7 card. The court identifies Sartaq’s command in chapter 2, Nesryn rides his individual mount in chapter 12, and the Eridun arrival in chapter 29 locates the mountain hearth separately from the palace roost. [Chapter 2, preview p. 29](https://api.pageplace.de/preview/DT0400.9781526634436_A40508175/preview-9781526634436_A40508175.pdf#page=29) · [Chapters 12 and 29](https://yourbookshelf.net/wp-content/uploads/2025/04/Yourbookshelf-1397-Tower-of-Dawn.pdf#page=227)
+
+**Continuation.** 203/225 sequential events reviewed, including 21/21 at gate 7. Two gate-7 cards need correction. Three of 41 codex rows have a complete field review. After Claude returns F10–F11, verify both at the new head, then begin gate 8 at `eldrys-landing` (22 rows) and resume the remaining 38 codex rows. The revised [research](research.md) and [addendum](research-addendum.md) distinguish the places and decisions in both disputed scenes.
