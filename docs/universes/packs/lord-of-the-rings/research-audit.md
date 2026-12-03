@@ -1,6 +1,6 @@
 # Middle-earth parallel research audit
 
-Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** This checkpoint records one correction and three additions for Claude. The remaining prominent claims and proper nouns still require review. Addendum commit `2946a07086b3dc5cac776a6b3e060ecab7cbc318`.
+Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` on 2026-12-03 UTC. Source register `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. **Self-audit in progress.** All 52/52 research journey rows now have a passage check in the ledgers below. The addendum contains 18 numbered findings through ME-SA-18. The latest journey corrections are in `9c0dcc05ab35f07758378ca6b0fb311926cb5871`. Contextual verification of places, events and codex claims continues.
 
 ## Findings
 
@@ -98,3 +98,32 @@ All eight Return records were compared with the [book text](https://manuals.plus
 | 32 · `sam-home` | VI.9, final paragraph. Three companions ride back to the Shire. The road divides their destinations, with Sam turning to Bywater on the way home. ME-SA-12. |
 
 **Checkpoint.** 32/52 journey rows examined. Four of the eight Return rows receive clarifications (28, 29, 31, 32). Twenty volume 5 rows remain, beginning with `sea-exile` and `ice-exile`. The other inventory categories still await their contextual claim review.
+
+## Journey ledger · The Silmarillion and the Last Alliance
+
+Reviewed all twenty remaining rows using the [published narrative in transcription](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/) and the [combined LOTR text](https://manuals.plus/m/4e2fdba27a4dbc444e182bf10d25cfb6731294fd4215b449e38a190391ebf465) for cross-volume gates. The previously registered AE Library, Altair and Luminist links did not reopen on this pass. A second PDF served the relevant printed passages for Araman and Ivrin. Agreement between reproductions of the same book establishes a reading, not independent corroboration.
+
+| Row | Primary disposition |
+|---|---|
+| 33 · `sea-exile` | Q9. Ship seizure and final embarkation happen at different points. Insert Araman before Losgar. ME-SA-14. |
+| 34 · `ice-exile` | Q9. Fingolfin’s people are left in Araman and cross the ice, with losses. Q13 supplies the subsequent camp. ME-SA-14. |
+| 35 · `hidden-city` | Q15. The people leave Nevrast in groups and Turgon follows last with his household. The inland destination is Gondolin. |
+| 36 · `warning` | Q23. At Vinyamar Tuor receives Ulmo’s charge and later meets Voronwë. They pass Ivrin and enter Gondolin. Add the encounter at the pools. ME-SA-16. |
+| 37 · `survivors-doriath` | Q22 ends with Elwing and a remnant reaching the river mouths with the jewel. The attack on that refuge belongs to Q24. |
+| 38 · `survivors-gondolin` | Q23. Idril’s escape way leads north out of the city. After the mountains the refugees turn south, rest in Nan-tathren and continue to the river mouths. Two different groups converge there. |
+| 39 · `embassy` | Q24. Elwing joins Eärendil at sea. They pass Tol Eressëa without landing. Elwing comes ashore after him, but he alone goes inland to present the plea. ME-SA-17. |
+| 40 · `beren-outward` | Q19. Beren’s passage from Dorthonion, meeting in Neldoreth, challenge in Menegroth and appeal in Nargothrond precede capture on the northward journey. Finrod joins at his own stronghold. |
+| 41 · `luthien-rescue` | Q19. Huan encounters Lúthien before her confinement at Nargothrond, then helps her escape. She reaches the island after Finrod dies. |
+| 42 · `jewel-quest` | Q19. Between Brethil and Angband the text records the pair back at Doriath, Beren’s departure alone and Lúthien following. Eagles carry them to the border on the return. ME-SA-15. |
+| 43 · `turin-fostering` | Q21. Two older servants accompany the child from Dor-lómin. His adult flight from Doriath and Mîm’s guidance to Amon Rûdh belong to later episodes. |
+| 44 · `turin-exile` | Q21. The Orcs carry Túrin north from Amon Rûdh. After the rescue, Gwindor guides him to Ivrin and south along the Narog to Nargothrond. ME-SA-16. |
+| 45 · `turin-return` | Q21. Túrin revisits the damaged pools on the northward journey. The news in Dor-lómin sends him south. The woodmen tell him Finduilas’s fate before he lives in Brethil. ME-SA-16. |
+| 46 · `faithful-north` | AK. Elendil already waits offshore when the wave strikes. RP gives his landfall in Lindon. Four of the nine ships are his. |
+| 47 · `faithful-south` | AK allocates three ships to Isildur and two to Anárion. RP gives the river approach and distinguishes Osgiliath, chief city, from the brothers’ individual seats. |
+| 48 · `western-march` | Q3 gives the route around Helcar, over the mountains and to the coast. Q5 fixes the Bay of Balar as the place of embarkation. ME-SA-17. |
+| 49 · `teleri-west` | Q3 distinguishes Lenwë’s southward departure from the later crossing into eastern Beleriand. Q4–5 separate Elwë’s disappearance from Olwë’s onward party. |
+| 50 · `first-crossing` | Q5. The Vanyar and Noldor embark on Ulmo’s island and disembark in Aman. A later haven or city is unsuitable as an arrival marker. |
+| 51 · `later-crossing` | Q5. Olwë’s travellers remain on the island when it is fixed offshore. Their own ships make the final crossing with the swans. ME-SA-17. |
+| 52 · `last-alliance` | Fellowship II.2, Return Appendix B, then RP. The Appendix supplies the intervening march before the final volume gives its multiple passes and river course. ME-SA-18. |
+
+**Route checkpoint.** 52/52 rows examined (11 Hobbit, 6 Fellowship, 7 Two Towers, 8 Return, 20 Silmarillion/cross-volume). This is full coverage of the research route list. It establishes neither a complete list of all journeys in the books nor a canon sign-off. Resume the contextual sweep with the opening Hobbit place/event records and the edition-specific gate for the ring story. Carry forward all 18 findings into Claude’s reconciliation. Keep the whole-pack confirmation percentage open.
