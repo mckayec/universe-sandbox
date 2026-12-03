@@ -37,3 +37,17 @@ Not applicable.
 A1: Robert Jordan, *The Eye of the World*, ch. 6, roadside concealment before Rand resumes pulling Tam’s litter. Cross-check: [Encyclopaedia WoT, ch. 6](https://www.encyclopaedia-wot.org/Wiki.jsp?page=TEotW,Ch6).
 
 A2: [Encyclopaedia WoT, ch. 4](https://www.encyclopaedia-wot.org/Wiki.jsp?page=TEotW,Ch4), gleeman’s catalogue. Its interpretive footnotes are outside the build scope.
+
+## Builder question Q1 and source clarifications for PR #54
+
+**Q1 — rider identification.** First: book 1, chapter 8 completed. Lan tells Rand that the rider he described was a **Myrddraal**. Attribute the identification to Lan. “Fade” is another term in the same exchange. The chapter 1 sighting and chapter 6 association must retain their earlier anonymous labels even when reached by a link. Test 7 → 8 → 6 → 1 against the word itself, including lower-case forms. [S4] (C). [Chapter 8 cross-check](https://www.encyclopaedia-wot.org/Wiki.jsp?page=TEotW,Ch8)
+
+| Existing reference | Text available for the fix | Gate and locator |
+|---|---|---|
+| Horn of Valere | Lan names the horn. Nynaeve says it can summon dead heroes to oppose the Dark One. The scene shows discovery. Attribute the claimed effect to Nynaeve. | 1/52, after Loial reads the inscription [S8] (C) |
+| Broken seal | Moiraine identifies the fragments as one of the seven seals on the Dark One’s prison. The scene does not establish how it broke. | 1/52, before Moiraine opens the chest [S8] (C) |
+| Ba’alzamon | The glossary reports a belief that this is the Trolloc name for the Dark One. Preserve that qualification, separately from Rand’s ch. 52 claim. | Book 1 complete **and** glossary opted in, entry “Ba’alzamon” [S9] (C) |
+| Channel | A channeler directs the One Power’s flow. | Same opt-in gate, entry “channel” [S9] (C) |
+| Gentling | The book 1 glossary describes Aes Sedai cutting a male channeler off from using the One Power. He can still sense the True Source. | Same opt-in gate, entry “gentling” [S9] (C) |
+
+These gates license only the stated claims. The words used in these entries can occur earlier in other contexts. Test the gated association or explanation, not a blanket ban on a word in the novel.
