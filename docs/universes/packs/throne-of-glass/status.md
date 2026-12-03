@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Begin Heir of Fire at chapter 1 in Wendlyn. Confirm the landing port, opening city and parallel viewpoints. Review first appearances and reciprocal links before handoff.
-updated: 2026-12-03T12:49Z
+next-action: Resume Heir of Fire at chapter 22 outside Mistward. Distinguish the first training flight from mount selection and Abraxos’s own Crossing.
+updated: 2026-12-03T12:52Z
 idle-runs: 0
-note: First passes cover 3/8 main works, including all 5/5 prequel novellas. Five later works and two-sided Maasverse source checks remain.
+note: First passes of 3/8 main works, 5/5 prequel novellas and 21/68 chapters in the fourth work. Cross-world links and completeness checks remain open.
 
 # Throne of Glass and related Maas works
 
@@ -21,3 +21,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T12:42Z: Recorded the Crown of Midnight conclusion and corrected the maternal genealogy. Research 642baeb6fa6fcbe4be0b66e452b7949bbcc6ecfb and sources 0a51c6d13f39dc0f87435fe5ca9ae0d79d95b6e3.
 - 2026-12-03T12:46Z: Recorded the first three prequel novellas. Research 0fc576215ae6adafdab756baf2c2a21890b2f911 and sources 874c3512d24fe87d50cc170e63f4d89dca6686da.
 - 2026-12-03T12:49Z: Recorded the prequel collection through the Endovier frame. Research 38811159ffdd4a5bdb9638e3da1b8c650a789b90 and sources c646bddfa1ff7b4734f1dd4b253b9fa4dd653a60.
+- 2026-12-03T12:52Z: Recorded Heir of Fire through chapter 21. Research 29cc6cfdbca5b152c22dafb826462b23ad6a8a3c and sources 15b415bb490497bf0256da1b518c82151c4060ef.
