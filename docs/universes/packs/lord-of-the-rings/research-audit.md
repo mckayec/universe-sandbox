@@ -1,6 +1,22 @@
 # Middle-earth parallel research audit
 
-**Self-audit in progress.** Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` and source register revision `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. The [research addendum](research-addendum.md) contains 44 numbered findings. The initial parallel pass was performed while Claude owned `research-ready`. See the latest checkpoint and the pack status for the current stage.
+**Self-audit in progress.** Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` and source register revision `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. The [research addendum](research-addendum.md) contains 45 numbered findings. The initial parallel pass was performed while Claude owned `research-ready`. See the latest checkpoint and the pack status for the current stage.
+
+### Latest checkpoint · 19/19 landscape rows · PR #55 at `160c76bdb5d84b64b5bade8e3bac0343a070235e`
+
+I resumed at Aman and compared the remaining 18 rows in §3 “Volume 5 places by landscape” with the cited passages. The table now has **19/19 rows checked**, including Almaren. With the 53 opening place rows, the sequential place review covers **72/134**. The correction to row 11 is [ME-SA-45](research-addendum.md#me-sa-45--nargothronds-first-display).
+
+| Rows | What the passages establish |
+|---|---|
+| 1–3 · Almaren, Aman, Cuiviénen | Q1 puts the first dwelling on an island in the Great Lake and places the move to Aman after its destruction. The name Aman occurs in Appendix A I(i) at Ar-Pharazôn’s landing. Q3 gives the eastern waters where the Elves awake. It provides no placement on a Third Age map. |
+| 4–6 · Alqualondë, Losgar, Helcaraxë | Q5 gives the Telerin haven. Q9 distinguishes the seizure of the ships there, their burning at the outlet of Drengist and the abandoned host’s separate passage over the northern ice. |
+| 7–10 · Beleriand, Ard-galen, Doriath, Menegroth | Elrond recalls the hosts of Beleriand and Lúthien of Doriath in II.2. Q10 distinguishes Thingol’s halls at the Esgalduin from Melian’s protection around the surrounding lands. Q14 surveys the northern plain and Q18 gives its burning and later name. Q22 records the loss of Doriath’s protection. |
+| 11–14 · Nargothrond, the tower on Tol Sirion, Vinyamar, Gondolin | Gimli’s song and Galadriel’s account support the early name and remembered fall of Nargothrond. Finrod’s construction in caves is from Q13. Q14 and Q18 identify the island tower and its later capture. Q15 gives Turgon’s move from Nevrast. Q23 separates Tuor’s discovery in the deserted halls from his commission at the shore. In *The Hobbit* ch. 3 Elrond already names Gondolin and reports its destruction. |
+| 15–19 · Havens of Sirion, Númenor, Meneltarma, Lindon, Eregion | Q22–23 bring Elwing’s people and the Gondolin refugees to the mouths of Sirion at different times. Q24 gives the attack. The Prologue and II.2 introduce Númenor before the *Akallabêth*. Appendix A I(i) describes the central mountain. The later search for its summit remains a tradition. Appendix B locates Lindon on either side of the Lune, and *Of the Rings of Power* distinguishes Elendil’s landing from his sons’ southern landfall. Fellowship I.2 names Eregion’s ring-making, II.2 gives the war, and II.3 supplies Hollin. |
+
+Reading copies opened: [*The Hobbit*, ch. 3](https://englishclubmskh.wordpress.com/wp-content/uploads/2014/06/the-hobbit-by-john-ronald-reuel-tolkien.pdf), [*The Lord of the Rings*](https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf), [*The Silmarillion*](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/). The last transcription loses some diacritics. Its passages support the scene checks above.
+
+**Resume at `rohan`, row 1/16 of “Places used by events and routes across volumes”.** The 62 remaining sequential rows consist of 16 across volumes, 16 regions/rivers/settlements, 1 Argonath, 5 First Age journeys, 7 between Moria and the breaking, 8 realms in exile and 9 westward migration/northern wars. Previously sampled rows still need reconciliation with their entire research entries. After the place tables, finish the supplemental codex tables, aliases and edition/adaptation checks. The 1937 chapter 5 wording remains unverified and excluded. The whole-research self-audit is open.
 
 ### Final-audit research checkpoint · PR #55 at `3f69b27a3ebf62c373ecd5a172bce32bd88f4929`
 
