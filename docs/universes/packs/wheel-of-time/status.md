@@ -1,10 +1,10 @@
-stage: research
-owner: chatgpt
+stage: research-ready
+owner: claude
 blocked-on: none
-next-action: ChatGPT checks book 1 chapters 8, 12 and 23 for the rider identification, One Power and wolf communication, then records gates or explicit evidence holds.
-updated: 2026-12-02T23:12Z
+next-action: Claude reviews the book 1 opening and selected chapter gates, dispositions all ten intake IDs, and builds the supported records on pack/wheel-of-time.
+updated: 2026-12-03T00:15Z
 idle-runs: 0
-note: Research checkpoint 1 of 2. Seven opening place records, two events and one journey recorded. All ten intake IDs mapped. Book and series coverage incomplete.
+note: Initial book 1 research unit complete at the second checkpoint. Known gaps delimit the build; full-series coverage and release approval remain open.
 
 # The Wheel of Time
 
@@ -25,3 +25,5 @@ The initial review is selective, not a full-book or exhaustive-connection audit.
 - 2026-12-02: ChatGPT activated the next queued pack for book-based research.
 
 - 2026-12-02: Confirmed sources cc392e4 and research 5ffe785 on main. Seven places, two events and one travel leg from chapter 1. Ten of ten intake IDs have research dispositions; no build handoff. Next unit and evidence holds are in research.md §7.
+
+- 2026-12-03T00:15Z: ChatGPT handed Claude the scoped opening and selected book 1 records: research cfd5cefe90f61fc9bbeb72dc03e004f354d0855a and sources 3a833e87a8b3d492f33705962cd6091e8cb1ca93. All three targeted passages checked. Chapter 8 speaker corrected. Follow §7 and Known gaps; do not treat this as full-series coverage.
