@@ -86,7 +86,7 @@
       more: [[4, 'The returning hobbits visit Butterbur here.']],
     }),
     S('weathertop', 2, 'Weathertop', 'Hill', 'eriador',
-      'Hill that Strider names as a destination in Bree. Strider calls it Amon Sûl, an old watchtower whose summit is now a ruin. The attack comes in the dell below the summit, while only three of the travellers climb to the crown.'),
+      'Hill that Strider names as a destination in Bree. Strider calls it Amon Sûl; a ring of fallen stone on its crown marks the old watchtower. The attack comes in the dell below the summit, while only three of the travellers climb to the crown.'),
     S('last-bridge', 2, 'Last Bridge', 'Road bridge', 'eriador',
       'Bridge carrying the road over the Hoarwell (Mitheithel) before the Ford. Strider finds a beryl on it; Glorfindel later says he left it as a token.'),
     S('troll-clearing', 1, "Trolls' clearing", 'Clearing', 'eriador',
@@ -153,7 +153,7 @@
       'Water deep in the tunnels where Bilbo meets Gollum. He has already picked up a ring in a passage.',
       { more: [[2, 'A different passage from the mines near Caradhras.']] }),
     S('lower-gate', 1, "Goblins' back door", 'Mountain exit', 'misty-mountains', 'A watched exit; Bilbo squeezes out past the guards.'),
-    S('eyrie', 1, "Eagles' eyrie", 'Mountain refuge', 'misty-mountains', 'Rocky perch where the eagles bring the party for the night.'),
+    S('eyrie', 1, "Eagles' eyrie", 'Mountain refuge', 'misty-mountains', 'Rocky perch where Bilbo first drops from Dori’s legs. An eagle then carries him on to the great shelf where the others are gathered; supper is cooked there and he sleeps the night.'),
     S('dimrill-dale', 2, 'Dimrill Dale', 'Valley', 'misty-mountains',
       'Eastern mountain valley named by Gimli, the intended descent from the Redhorn pass. The company escapes Moria on this side instead.'),
     S('mirrormere', 2, 'Mirrormere', 'Lake', 'dimrill-dale',
@@ -266,8 +266,8 @@
     S('meduseld', 3, 'Meduseld', 'Hall', 'edoras', "Théoden's hall. Háma meets the visitors at the door."),
     S('hornburg', 3, 'Hornburg', 'Fortress', 'rohan',
       "Stronghold at Helm's Gate. Helm's Deep is the ravine; the Hornburg and the wall are distinct features."),
-    S('glittering-caves', 3, 'Glittering Caves', 'Caves', 'hornburg',
-      "Caves behind Helm's Deep where the people, provisions and beasts shelter during the battle. Gimli describes them and Gandalf calls them Aglarond.", {
+    S('glittering-caves', 3, 'Glittering Caves', 'Caves', 'rohan',
+      "Caves in the gorge of Helm's Deep, behind the Hornburg and its wall, where the people, provisions and beasts shelter during the battle. Gimli describes them and Gandalf calls them Aglarond.", {
         more: [
           [4, 'Legolas visits them with Gimli after the war.'],
           [4, 'Appendix A: Gimli later becomes lord of the caves, and his people make new gates for Minas Tirith.', 'app'],
@@ -594,7 +594,7 @@
     EV('entmoot', 3, L('III', 4), 'The gathering of the Ents', 'The hobbits meet Treebeard and spend the night at Wellinghall. After the Ents confer at Derndingle, they march on Isengard.', ['derndingle', 'wellinghall', 'fangorn'], ['Treebeard', 'Merry', 'Pippin', 'the Ents']),
     EV('white-rider', 3, L('III', 5), 'The white rider', 'In Fangorn the three hunters recognize Gandalf, returned in white.', ['fangorn'], ['Gandalf', 'Aragorn', 'Legolas', 'Gimli']),
     EV('king-rides', 3, L('III', 6), 'Théoden rides from Edoras', 'Gandalf counsels Théoden, who takes up command again and rides out.', ['meduseld'], ['Théoden', 'Gandalf']),
-    EV('siege-hornburg', 3, L('III', 7), 'The battle at the Hornburg', 'The defenders hold the fortress while the people shelter in the caves behind; Gandalf returns at dawn with Erkenbrand and the men of the Westfold.', ['hornburg', 'glittering-caves'], ['Théoden', 'Gandalf', 'Erkenbrand']),
+    EV('siege-hornburg', 3, L('III', 7), 'The battle at the Hornburg', 'The defenders hold the fortress while the people shelter in the caves of the Deep behind them; Gandalf returns at dawn with Erkenbrand and the men of the Westfold.', ['hornburg', 'glittering-caves'], ['Théoden', 'Gandalf', 'Erkenbrand']),
     EV('isengard-gate', 3, L('III', 8), 'The gate of Isengard', 'The riders find Merry and Pippin at the gate, with Orthanc standing above the ruin.', ['isengard'], ['Merry', 'Pippin', 'the riders']),
     EV('ents-report', 3, L('III', 9), 'The hobbits recount the assault', 'Merry and Pippin tell of the Ents’ attack and the flooding of Isengard.', ['isengard'], ['Merry', 'Pippin']),
     EV('parley', 3, L('III', 10), 'The parley at Orthanc', 'Saruman speaks to the visitors; Gandalf breaks his staff. A globe is thrown down from above.', ['orthanc'], ['Saruman', 'Gandalf']),

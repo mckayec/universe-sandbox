@@ -218,3 +218,16 @@ test('lotr: final canon audit corrections ME-F01..F05', () => {
   // ME-F05: Sam keeps Sting and the phial, and takes the Ring.
   assert.match(ev('sam-choice').text, /takes the Ring and keeps Sting and the phial/);
 });
+
+test('lotr: final canon audit corrections ME-F06..F08', () => {
+  // ME-F06: the caves lie in the gorge, not inside the fortress.
+  const caves = byId.get('glittering-caves').item;
+  assert.equal(caves.parent, 'rohan');
+  assert.match(caves.desc, /gorge of Helm's Deep, behind the Hornburg/);
+  // ME-F07: first landing and the overnight shelf are distinguished.
+  const eyrie = byId.get('eyrie').item.desc;
+  assert.match(eyrie, /first drops from Dori’s legs/);
+  assert.match(eyrie, /great shelf/);
+  // ME-F08: the hill is not itself the watchtower.
+  assert.match(byId.get('weathertop').item.desc, /ring of fallen stone on its crown marks the old watchtower/);
+});
