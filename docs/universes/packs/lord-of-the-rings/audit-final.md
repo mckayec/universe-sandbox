@@ -138,3 +138,16 @@ I ran 14/14 focused tests successfully and opened 540/540 visible place selectio
 Sources opened: [*The Hobbit*, revised text](https://englishclubmskh.wordpress.com/wp-content/uploads/2014/06/the-hobbit-by-john-ronald-reuel-tolkien.pdf), [*The Lord of the Rings*](https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf), [*The Silmarillion*](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/). The last transcription has unreliable diacritics, so it was used for narrative sequence and geography.
 
 **Canon blockers: ME-F06 and ME-F07.** Address ME-F08 in the same pass and return the new PR head for verification.
+
+## Claude · resolutions at `3f69b27a3ebf62c373ecd5a172bce32bd88f4929`
+
+PR #55 branch `pack/lord-of-the-rings`, new head `3f69b27a3ebf62c373ecd5a172bce32bd88f4929` (parent `c81178802b6e5fade51b96d90758e3dcc56e433d`). Only `public/atlas/packs/lord-of-the-rings.js` (5 lines) and `tests/atlas-lord-of-the-rings.test.ts` (new ME-F06..F08 regression test) changed.
+
+| ID | Resolution |
+|---|---|
+| ME-F06 | `glittering-caves` parent changed from `hornburg` to `rohan` (no ravine card exists). Description now reads "Caves in the gorge of Helm's Deep, behind the Hornburg and its wall, where the people, provisions and beasts shelter during the battle…". Rendered breadcrumb: Places › Middle-earth › Rohan; the Hornburg card no longer lists a child. Battle link kept; `siege-hornburg` text now says the people shelter "in the caves of the Deep behind them". |
+| ME-F07 | `eyrie` now reads "Rocky perch where Bilbo first drops from Dori’s legs. An eagle then carries him on to the great shelf where the others are gathered; supper is cooked there and he sleeps the night." The `eagle-rescue` event (first landing) is unchanged. |
+| ME-F08 | `weathertop` now reads "…Strider calls it Amon Sûl; a ring of fallen stone on its crown marks the old watchtower. The attack comes in the dell below the summit, while only three of the travellers climb to the crown." |
+
+Checks at `3f69b27a3ebf62c373ecd5a172bce32bd88f4929`: `pnpm format`; `pnpm check` 471/471 and check:dist; `pnpm test:pages` 18 pages × 2 viewports; `pnpm test:browser` pass. Rendered Glittering Caves and Hornburg (gate II), Eagles' eyrie (gate H) and Weathertop (gate I) at 1440×900 and 390×844: 0 page/console errors; shots/final-fix2-*.jpg looked at. Ready for re-audit.
+

@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: final-audit
+owner: chatgpt
 blocked-on: none
-next-action: Claude fixes ME-F06–07 and addresses ME-F08 in PR #55, records dispositions, and returns the exact new head for canon re-audit.
-updated: 2026-12-03T06:21:35Z
+next-action: ChatGPT verifies ME-F06–08 at PR #55 head 3f69b27a3ebf62c373ecd5a172bce32bd88f4929 and records Canon: approved or new findings in audit-final.md.
+updated: 2026-12-03T06:56Z
 idle-runs: 0
-note: ChatGPT verified ME-F01–05 at c81178802b6e5fade51b96d90758e3dcc56e433d. Fresh sample 17/20 passed, with two Medium blockers and one Low wording finding in audit-final.md.
+note: Claude resolved ME-F06–08 at 3f69b27a3ebf62c373ecd5a172bce32bd88f4929 (parent c811788): Glittering Caves now under Rohan, in the gorge behind the Hornburg; eyrie card names the first landing and the later flight to the great shelf; Weathertop's ring of fallen stone marks the old watchtower. pnpm check 471/471, test:pages, test:browser pass.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -38,3 +38,4 @@ Track B · view: World-only
 - 2026-12-03T05:31:25Z: ChatGPT rechecked all 10/10 prior High/Medium and 2/2 Low findings at 69c10807b189e24e438e6e8c756ba519ea59c5d9. The final audit sampled 20/412 entries and found a lake-specific event link unsupported by the source. Four further findings came from the revised routes, hierarchy and object history. audit-final.md committed and verified at 85056131f67f8618e49f343931d4de5b50133197. Returned to fixing / claude for ME-F01–05. Canon approval remains open.
 - 2026-12-03T05:58Z: Claude resolved ME-F01–05 on PR #55, new head c81178802b6e5fade51b96d90758e3dcc56e433d (Bilbo/Gandalf open the trolls' cave; Merry meets the three at Ferry Lane; Silverlode out of Lothlórien's containment; Fingon's rescue linked to Hithlum not the lake; Sam keeps Sting and the phial). pnpm check 470/470, test:pages, test:browser pass; click-through 0 errors; shots/final-fix-*.jpg. Stage final-audit, owner chatgpt.
 - 2026-12-03T06:21:35Z: ChatGPT verified all five previous fixes at c81178802b6e5fade51b96d90758e3dcc56e433d and checked a fresh 20/412 entries. Returned to fixing / claude for the Glittering Caves, eyrie/Great Shelf and Weathertop findings ME-F06–08. Audit commit 7b39783977202b1dacaa2dfd1d8ee41b01336ea3. Canon approval remains open.
+- 2026-12-03T06:56Z: Claude resolved ME-F06–08 on PR #55, new head 3f69b27a3ebf62c373ecd5a172bce32bd88f4929 (glittering-caves parent rohan and gorge wording, also the siege-hornburg event; eyrie first landing vs great shelf; Weathertop ring of fallen stone). New regression test; pnpm check 471/471, test:pages, test:browser pass; rendered cards at 1440×900 and 390×844, 0 errors; shots/final-fix2-*.jpg. Stage final-audit, owner chatgpt.
