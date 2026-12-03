@@ -7,7 +7,7 @@
 | 1 | Throne of Glass (2012) | First pass through all 55 chapters and the opening map. Major scenes and routes inventoried. Earliest-name and reciprocal-link audit still pending. |
 | 2 | Crown of Midnight (2013) | First pass through 56/56 chapters, including Calaculla, the Rifthold investigations and the Wendlyn departure. Link and completeness audit pending. |
 | 3 | The Assassin’s Blade (2014 collection) | First pass through 5/5 novellas, including the prologue and two closing sections of Empire. Prequel events retain gate 3. |
-| 4 | Heir of Fire (2014) | Pending |
+| 4 | Heir of Fire (2014) | First pass through 21/68 chapters. Wendlyn, Rifthold and the Ironteeth storyline tracked separately. |
 | 5 | Queen of Shadows (2015) | Pending |
 | 6 | Empire of Storms (2016) | Pending |
 | 7 | Tower of Dawn (2017) | Pending |
@@ -58,7 +58,7 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 | `the-vaults` · 2/35 scene | Underground establishment, Rifthold | Celaena asks the barkeep where to find Grave. She finds him elsewhere. `grave-inquiry`. [C6] (C) |
 | `mausoleum-graves` · 2/37 scene | Burial ground behind Rifthold’s royal mausoleum | Nehemia’s temporary grave is outside the building. Keep this surface cemetery and Elena’s underground tomb separate. `mourning-song`, `oath-at-grave`. [C6, C9] (C) |
 | `portal-hall` · 2/46 identified | Passage one level above Elena’s tomb | The hall offers Celaena room for a different working. `nehemia-farewell`, `archer-admission`, `otherworld-return`. [C7, C8] (C) |
-| `wendlyn` · 1, map points east | Land across the sea | At 2/53 its coastal reefs figure in the king’s proposed campaign. `wendlyn-orders`, `wendlyn-departure`. [T7, C9] (C) |
+| `wendlyn` · 1, map points east | Land across the sea | At 2/53 its coastal reefs figure in the king’s proposed campaign. `wendlyn-orders`, `wendlyn-departure`, `wendlyn-landfall`. [T7, C9, H1] (C) |
 | `florine-estate` · 2/56 recorded location | Country estate on the River Florine, Terrasen | The chronicle places Rhoe and Evalin here on the night it places Orlon in Orynth. `terrasen-chronicle`. [C9] (C) |
 | `dead-islands` · 1, front map | Archipelago off Eyllwe | Skull’s Bay is an island port within this group. `rolfe-commission`. [T7, A1] (C) |
 | `skulls-bay` · 1, front map and finals reference | Port, Dead Islands | Renault is identified as coming from here in the first book. The gate 3 story visits the harbour. `rolfe-commission`, `bay-liberation`. [T7, T14, A1] (C) |
@@ -73,6 +73,13 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 | `doneval-house` · 3, Underworld ch. 4 | Rented residence, Rifthold | Doneval stays here during the delegation’s visit. The sewer and cellar provide access to the house. `doneval-papers`. [A4] (C) |
 | `rifthold-flat` · 3, Underworld and Empire | Private residence, Rifthold | Celaena’s home outside the Keep becomes a shared home with Sam. This is where Arobynn brings the news about Sam. `departure-plans`, `sam-at-keep`. [A4, A5] (C) |
 | `jayne-house` · 3, Empire | Rifthold residence | Celaena goes here seeking retribution and is captured. `jayne-trap`. [A5] (C) |
+| `wendlyn-port` · 4/1 recollection | Unnamed landing port, Wendlyn | Refugees arrive through the coastal reef. The chapter describes the port as the kingdom’s largest. `wendlyn-landfall`. [H1] (C) |
+| `varese` · 4/1 | Capital, Wendlyn foothills | The palace, markets and surrounding streets lie inland. `rowan-summons`. [H1] (C) |
+| `mistward` · 4/7 arrival | Mountain fortress, Wendlyn storyline | Rowan takes Celaena to this outpost. Maeve receives her here and requires training before admission to Doranelle. `outpost-audience`, `elentiya-kitchen`. [H2] (C) |
+| `wendlyn-barrows` · 4/13 | Burial field beyond the outpost’s wards | The grassy mounds have iron doors. `barrow-encounter`. [H3] (C) |
+| `ferian-gap` · 1, map, 4/9 rendezvous ordered | Mountain pass, Erilea | The Omega at the end of the Ruhnn Mountains and the Northern Fang at the end of the White Fangs face one another across the pass. `clans-assemble`, `first-wyvern-flight`. [T7, H2, H3] (C) |
+| `omega` · 1, map, 4/12 occupied | Mountain at the Ferian Gap | The witches lodge in the carved halls of this peak. `clans-assemble`. [T7, H2] (C) |
+| `northern-fang` · 1, map, 4/12 facilities | Opposite peak, Ferian Gap | The king’s men house the wyverns here. The creatures can be heard from the Omega. `clans-assemble`, `first-wyvern-flight`. [T7, H2, H3] (C) |
 
 ## 4. Events
 
@@ -156,6 +163,16 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 | `sam-at-keep` · 3, Empire chs. 7–8 | Arobynn brings news to the flat. Celaena sees Sam’s body at the Keep. The Keep is the place of discovery in this scene. Book 1 already remembers his loss. [T9, A5] (C) |
 | `jayne-trap`, `endovier-sentence` · 3, Empire chs. 9–12 | From the Keep to Jayne’s house, then into custody. The king sentences Celaena to labour at Endovier. A separate rooftop scene discloses Arobynn’s dealings with Farran. [A5] (C) |
 | `stag-on-road` · 3, Empire, “After” and “Beginning” at the end | Oakwald on the prison journey. Celaena sees a white stag from the wagon. The final approach to Endovier precedes the first novel’s opening by her year there. [T1, A5] (C) |
+| `wendlyn-landfall`, `rowan-summons` · 4/1–2 | The landing and inland trek are recalled from Varese. In the city Rowan finds Celaena and summons her on Maeve’s behalf. [H1] (C) |
+| `aedion-at-court` · 4/3 | Rifthold castle. Aedion appears with Orynth’s sword and a black ring. Chaol interprets the ring as proof of control, an inference revised in chapter 19. [H1, H3] (C) |
+| `manon-fenharrow` · 4/4 | Fenharrow. Manon’s encounter near a village introduces the Blackbeak viewpoint. The summons in chapter 9 refers back to this field. [H1, H2] (C) |
+| `sorscha-heals` · 4/6, 15, 18 | Rifthold castle. Sorscha tends Dorian and eventually learns of his magic. Her earlier service in the castle is recalled in this volume. [H2, H3] (C) |
+| `outpost-audience`, `elentiya-kitchen` · 4/7–8, 11 | Mountain outpost. Maeve sets terms for access to Doranelle. Celaena uses Nehemia’s name for her, Elentiya, when she meets Emrys and Luca in the kitchen. [T13, H2] (C) |
+| `clans-assemble` · 4/9, 12 | The summons is issued near the Fenharrow–Adarlan border. The three Ironteeth clans subsequently gather at the Ferian Gap and encounter the wyverns. [H2] (C) |
+| `barrow-encounter` · 4/13–14 | Barrow field. A presence confronts Celaena during Rowan’s test. Keep its identity unresolved at this point. [H3] (C) |
+| `first-wyvern-flight` · 4/16 | At the Gap, Manon and the Thirteen make their training flight. This precedes selection of their personal mounts. [H3] (C) |
+| `aedion-ring` · 4/18–19 | Rifthold rebel meeting. After following Aedion, Chaol learns that the general wears a replica and hears from Ren and Murtaugh’s circle. His early assessment of the ring must stay in the earlier layer. [H1, H3] (C) |
+| `training-fire` · 4/20–21 | Wendlyn forest. Celaena shifts during training, releases fire, and Rowan contains it. She leaves the outpost. [H3] (C) |
 
 ## 5. Journeys
 
@@ -195,6 +212,10 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 
 **`prison-wagon` · 3, Empire ch. 12 and ending.** Rifthold → Oakwald → Endovier. The wagon enters the forest on its first day. The ending marks roughly two weeks in transit. Plot this before `endovier-to-rifthold` in story time and unlock the fuller account at gate 3. [T1, T4, A5] (C)
 
+**`wendlyn-inland` · 2/55–56 and 4/1–8.** Rifthold → sea → Wendlyn’s largest port (name unspecified here) → Varese → mountain outpost with Rowan. Four days pass before Celaena sees Varese on her walk inland. Doranelle is a goal beyond this stop. [C9, H1, H2] (C)
+
+**`ironteeth-summons` · 4/4, 9, 12.** Manon leaves Fenharrow, meets her grandmother in Adarlan and joins the gathering at the Ferian Gap. Treat these chapters as a separate path from the Wendlyn voyage. [H1, H2] (C)
+
 ## 6. Codex
 
 - **`celaena` · 1/1.** Imprisoned assassin. She has spent a year at Endovier when Chaol arrives. [T1] (C)
@@ -228,6 +249,9 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 
 - **`arobynn-hamel` · 1, prequel layer 3.** Celaena’s former master is known in the first novel. The prequels disclose what his agreements with Rolfe, Leighfer and Farran meant for her. [T8, A1, A4, A5] (C)
 - **`sam-cortland` · 1, prequel layer 3.** Keep the earlier memories and the later reader’s knowledge of the alliance, relationship and death under one identity. [T9, A1, A4, A5] (C)
+
+- **`rowan-whitethorn` · 4/2 encounter.** Fae warrior in Maeve’s service. The relationship with Celaena develops after the Varese summons. [H1, H2] (C)
+- **`manon-blackbeak` and `thirteen` · 4/4 and 4/9.** Manon is a Blackbeak heir and leads a coven of thirteen. The Blackbeak, Blueblood and Yellowlegs clans are separate groups. [H1, H2] (C)
 
 ## 7. Open questions
 
