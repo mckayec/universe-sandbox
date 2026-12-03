@@ -4,7 +4,7 @@
 
 | Reader gate | Work and publication year [M1, M2] (C) | Coverage |
 |---|---|---|
-| 1 | Throne of Glass (2012) | Selected scenes through chapter 24 of 55 checked, plus the opening map. Resume at chapter 25. |
+| 1 | Throne of Glass (2012) | First pass through all 55 chapters and the opening map. Major scenes and routes inventoried. Earliest-name and reciprocal-link audit still pending. |
 | 2 | Crown of Midnight (2013) | Pending |
 | 3 | The Assassin’s Blade (2014 collection) | Pending. Keep novella chronology separate from the reader’s gate. |
 | 4 | Heir of Fire (2014) | Pending |
@@ -45,6 +45,12 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 | `eyllwe` · 1, front map | Country, southern Erilea | The map locates Eyllwe. In chapter 13 its princess meets Celaena in Rifthold. The meeting belongs to the castle. [T7, T8] (C) |
 | `castle-passage` · 1/24 | Passage network, stone castle | Accessible from Celaena’s room. The water gate and the overlook into the Great Hall lie on different branches. `samhuinn-exploration`. [T10] (C) |
 
+| `royal-tomb` · 1/25 | Tomb beneath Rifthold castle | The effigies identify Elena and Gavin. Their tomb holds Gavin’s sword Damaris. See `elena-warning`, `ridderak-pursuit`. [T11, T13] (C) |
+| `summoning-chamber` · 1/41–42 | Underground chamber, palace | Celaena encounters Cain above the tomb level. Treat the chamber and the tomb as two sites connected by stairs. `ridderak-pursuit`. [T13] (C) |
+| `duel-veranda` · 1/47, finals | Open-air palace venue | Finalists compete in a marked ring here. It is distinct from the indoor training hall and the room where the contract is signed. `champion-duel`. [T14] (C) |
+| `orynth` · 1, front map | City, Terrasen | The printed map locates Orynth in the north. Chapter 30 identifies it as the capital and Celaena’s birthplace while she is reading in Rifthold. [T7, T12] (C) |
+| `calaculla` · 1, front map | Labour camp, Eyllwe | Chapter 12 calls it Endovier’s southern counterpart. Celaena speculates about competitors having worked there. That inference supplies no route for those competitors. [T6, T7] (C) |
+
 ## 4. Events
 
 | ID · reader locator | Place, participants and story order |
@@ -70,6 +76,20 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 | `name-wyrdmark` · 1/23 | Clock garden on Samhuinn. Cain has cleared dirt from an existing inscription. Nehemia names it a Wyrdmark. The earlier unexplained paving mark remains a chapter 8 disclosure. [T5, T10] (C) |
 | `samhuinn-exploration` · 1/24 | Stone rooms and hidden passages. Celaena looks down at the feast in the Great Hall, then returns. She does not attend the feast by this route. [T10] (C) |
 
+| `elena-warning` · 1/25–26 | Royal tomb. Elena charges Celaena with opposing an evil in the castle. Celaena wakes wearing an amulet and returns to inspect the tomb. Keep the nocturnal encounter and the subsequent inspection distinct. [T11] (C) |
+| `xavier-report` · 1/26 | Castle. Xavier’s death cancels a scheduled Test. Later Celaena sees the body and markings on the way to the library. [T11] (C) |
+| `gate-theories` · 1/27 | Library. Celaena discusses competing theories about the Wyrd. The creation account she has read is an in-world theory. [T11] (C) |
+| `verin-test`, `verin-inquiry` · 1/29–30 | Training, then a separate crime scene in the castle. Celaena beats Verin in a match. Chaol subsequently investigates his death with her. [T12] (C) |
+| `pelor-test` · 1/31 | Castle competition. Pelor’s expertise helps Celaena in an identification Test. His later elimination belongs to the obstacle course reported in chapter 35. [T12] (C) |
+| `eyllwe-news` · 1/33 | Celaena’s rooms. Nehemia receives news of the killing of Eyllwe rebels. Keep the location of the conversation separate from the reported attack. [T12] (C) |
+| `eye-identified` · 1/35 | Palace grounds, then stone rooms. Dorian supplies the name Eye of Elena. Later Celaena finds chalk markings under her bed. Their purpose is explained in chapter 51. [T12, T14] (C) |
+| `yulemas-ball` · 1/36–40 | Rifthold castle. Dorian gives Celaena a puppy, whom she later names Fleetfoot. She attends the Yulemas ball in person. At Samhuinn she had watched a different celebration from behind a grate. [T10, T12, T13] (C) |
+| `ridderak-pursuit` · 1/41–43 | Summoning chamber → royal tomb → stone rooms. Cain summons the creature. Celaena reaches Damaris in the tomb and defeats it. Nehemia tends her and subsequently names her Elentiya. [T13] (C) |
+| `nox-leaves` · 1/45 | Rifthold castle. After Celaena’s warning, news comes that Nox has left. The last scheduled Test is canceled. His next destination remains unverified. [T14] (C) |
+| `champion-duel` · 1/47–50 | Palace veranda. Cain defeats Renault and Celaena defeats Grave. Kaltain supplies the poisoned ceremonial wine before the deciding bout. Celaena wins. Chaol kills Cain when he attacks her after the result. [T14] (C) |
+| `nehemia-explains` · 1/51 | Recovery in the castle. Nehemia attributes Elena’s intervention to a portal she opened, and explains the protective marks. Give her explanation after the observed duel. [T14] (C) |
+| `champion-contract` · 1/55 | Royal audience chamber, Rifthold. The king imposes the four-year term and threatens those close to Celaena if she fails him. The signing is separate from her selection as the victor. [T14] (C) |
+
 ## 5. Journeys
 
 **`endovier-escort` · 1/1.** Celaena, Chaol and guards. Endovier mine shaft → officials’ building → `endovier-audience`. The deliberately circuitous walk is stated. No floor plan is established. [T1] (C)
@@ -81,6 +101,10 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 **`castle-tour` · 1/8.** Chaol and Celaena: `rifthold-castle` → `clock-garden` → `castle-library`. These are attested stops. Intermediate corridors have no plotted coordinates. [T5] (C)
 
 **`samhuinn-passages` · 1/24.** Celaena goes from her bedroom behind the tapestry into `castle-passage`. One branch leads to boats and a water gate. She returns to the junction and investigates another branch, reaching a high grate overlooking the Great Hall. The feast is visible from there. Leave the stream’s downstream course and the builders’ intended use undrawn. [T10] (C)
+
+**`tomb-and-pursuit` · 1/25–26, 41–43.** The Samhuinn experience introduces the royal tomb. Celaena returns by the passage the next morning. On the later descent she hears Cain in the separate chamber and is chased downstairs to the tomb. Her return to her rooms and Nehemia’s help follow. These are separate trips through the underground network. [T11, T13] (C)
+
+**Reported journey · 1/44.** The king returns. Chaol considers the loss of his travelling party and the mention of the White Fang Mountains. The text explicitly leaves his precise itinerary unclear. Give it no drawn route. [T13] (C)
 
 ## 6. Codex
 
@@ -97,9 +121,15 @@ Oakwald surrounds Endovier. The escort reaches a viewpoint outside Rifthold befo
 - **`wyrdmarks` · 1/8 observed, 1/23 named in the garden.** The paving marks and what the characters can read from them are separate disclosures. [T5, T10] (C)
 - **`nox` · 1/12–14, competitors and training.** A fellow competitor who practises with Celaena. She saves him during the wall Test. [T6, T8, T10] (C)
 
+- **`elena`, `gavin` · 1/25, tomb disclosure.** Elena is Brannon’s daughter, a Terrasen princess who became Gavin’s queen in Adarlan. Gavin is identified as Adarlan’s first king. Her royal title in Adarlan is explicit in chapter 51. [T11, T14] (C)
+- **`damaris` · 1/25.** Gavin’s sword in the tomb. Its later use against the ridderak is a separate chapter 42 fact. [T11, T13] (C)
+- **`eye-of-elena` · 1/25 object, 1/35 name.** The amulet Celaena has after the encounter receives its historical name from Dorian. [T11, T12] (C)
+- **`wyrdgate` · 1/27 discussion, 1/41–42 and 51 evidence.** A theory about travel between worlds, an observed summoning, and Nehemia’s later account describe different degrees of knowledge. No named ACOTAR or Crescent City destination is established by these chapters. [T11, T13, T14] (C)
+- **`elentiya` · 1/43.** A name Nehemia gives Celaena. Keep distinct from the alias Lillian devised for the competition. [T5, T13] (C)
+
 ## 7. Open questions
 
-Resume at chapter 25. Trace the next branch of the passage, its chamber and the identity and claims of anyone Celaena encounters. Distinguish the earlier Samhuinn overlook from each later destination. Reconcile the remaining competition Tests and eliminations separately from reported murders. Track each character’s knowledge separately from later reveals. Confirm geography against the relevant edition’s map before assigning parents beyond those established above. Cross-world links need independent reader settings when their two source works differ. Screen differences have not been researched. Research remains in progress.
+Next unit: Crown of Midnight, beginning with its opening mission. Check the series’ earliest names against the first volume’s dialogue and map before introducing later revelations. The first-volume scene inventory is selective. A subsequent audit should check coverage of omitted secondary scenes and reconcile links before build. Track each character’s knowledge separately from later reveals. Confirm geography against the relevant edition’s map before assigning parents beyond those established above. Cross-world links need independent reader settings when their two source works differ. Screen differences have not been researched. Research remains in progress.
 
 ## 8. Track A additions
 
