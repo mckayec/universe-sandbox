@@ -14,6 +14,8 @@
 | 8 | Kingdom of Ash (2018) | First pass through both opening frames, 121/121 numbered chapters and A Better World. The last campaign, Endovier return, distinct Orynth sites and the final seasonal change are indexed. The chapter 99 viewpoints and proposed names are distinguished in §7. |
 | Cross-world links | Related Maas works specified in PLAN.md | Two sightings checked against counterpart passages. One family legend is separately documented. Attribution for the river-city identification remains open. |
 
+**Evidence behind the counts.** A first pass covers the narrative span through the ending using the novel, excerpts and chapter guides. A chapter count measures that span. The primary passages checked are identified in `sources.md`. Individual entries still need review for omissions and earliest reader gates.
+
 ## 1. Meta
 
 `throne-of-glass` · **Throne of Glass**. Celaena Sardothien accepts a prince’s offer to compete for a way out of Endovier. [T1, T3] (C)
@@ -326,7 +328,7 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `terrasen-party-sails` · 6/24, 26–27 | `ilium`, `sea-dragon-inn` | Aelin’s group sails separately from Ilium and reaches Rolfe’s office. Lysandra helps Aelin disclose her identity there. [E3, E4] (C) |
 | `gavriel-meets-aedion` · 6/32 | `skulls-bay` | Aedion meets his father in person. The reader and both men learned the relationship at earlier, different times. [Q4, E3, E4] (C) |
 | `battle-of-skulls-bay` · 6/33–38 | `skulls-bay` | Three distinct roles share a name here. Rolfe’s ship is the Sea Dragon, his tavern bears the same name, and Lysandra assumes a sea dragon’s form in the harbor. [A1, E4] (C) |
-| `elena-marsh-direction` · 6/39 | `skulls-bay` | Elena tells the group to seek a submerged city. This is a direction given in the islands. The marsh expedition follows. [E4] (C) |
+| `elena-marsh-direction` · 6/39 | `skulls-bay` | Aelin asks Elena where in the Stone Marshes to look. Elena describes a temple inside a partly submerged city. The conversation occurs at Skull’s Bay before the party departs, and supplies a destination. [E4, E8] (C) |
 | `wyvern-at-sea` · 6/39 | `southbound-ship` | Three days after departure, Dorian sees Abraxos and Manon approach the ship near the outer islands. Aelin tells the crew to hold fire. Manon falls into the water. [V2] (C) |
 | `manon-aboard` · 6/42 | `southbound-ship` | In her cabin at sea, Manon asks Dorian to tell Aelin that Elide is alive and looking for her. [V2] (C) |
 | `bloodhound-in-cabin` · 6/45–46 | `southbound-ship` | Manon recognizes an impostor wearing Fenrys’s shape. Dorian ends the confrontation in the cabin. [E5, V2] (C) |
@@ -599,6 +601,14 @@ Waypoints · Aelin — `anielle` → `endovier` → `theralis-plain` → `orynth
 Both reader settings must permit the linked material before names appear in titles, previews, search results or reverse links. Where only whole-book gates are available, require completion of both cited books. The account of Bryce’s crossing in the TIME interview concerns Bryce’s journey. [X3] (C)
 
 **Next unit.** The four mixed accounts at the mines, forest pool, mirror and landing have been separated into reports, memories and present-day scenes. Next check the early *Empire of Storms* events against the novel, starting with `rifthold-attacked` (chs. 6–8), `asterin-sentenced` (chs. 11, 17–18) and `return-to-sea-dragon` (chs. 20–23). Verify chapter boundaries, who witnesses each event and the earliest site names. Then review the equivalent secondary-only passages in *Tower of Dawn* and *Kingdom of Ash*, remaining character and place coverage, and the withheld river-city attribution.
+
+**Primary-text verification queue.** Ten of 224 event rows cite only chapter-guide entries in the source register. The denominator below is the number of timeline rows for that book. Mixed-source rows may also contain details that need direct verification. These counts measure citation coverage, not canon approval.
+
+| Book | Guide-only rows / indexed events | Event IDs to revisit |
+|---|---:|---|
+| Empire of Storms | 6 / 26 | `rifthold-attacked`, `asterin-sentenced`, `ilium-vision`, `return-to-sea-dragon`, `terrasen-party-sails`, `elide-delivers` |
+| Tower of Dawn | 2 / 20 | `tahome-feast`, `sartaq-leaves-capital` |
+| Kingdom of Ash | 2 / 22 | `passage-to-sea`, `witches-at-gap` |
 
 **Screen differences.** The 2016 development announcement concerned a proposed pilot. No released adaptation was verified for scene comparison. The atlas uses the books for geography and events. [M3] (C)
 
