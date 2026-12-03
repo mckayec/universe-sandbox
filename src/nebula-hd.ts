@@ -12,7 +12,7 @@ import * as THREE from 'three';
 //
 // Every texture and shader fades to zero well before its quad/volume edge.
 
-export type NebulaTier = 'performance' | 'balanced' | 'mobile';
+export type NebulaTier = 'performance' | 'balanced' | 'mobile' | 'lite';
 export interface NebulaBuildOptions {
   tier: NebulaTier;
   compact: boolean;
@@ -60,7 +60,7 @@ export function setNebulaRenderer(renderer: THREE.WebGLRenderer, tier: NebulaTie
 
 /** Scales raymarch step counts with the adaptive/user quality setting (shared by all nebulae). */
 export function setNebulaQuality(scale: number) {
-  const base = currentTier === 'performance' ? 72 : currentTier === 'balanced' ? 52 : 28;
+  const base = currentTier === 'performance' ? 72 : currentTier === 'balanced' ? 52 : currentTier === 'lite' ? 20 : 28;
   stepUniform.value = Math.max(16, Math.round(base * THREE.MathUtils.clamp(scale, 0.5, 1)));
   raymarchEnabled = scale >= RAYMARCH_MIN_QUALITY;
   for (const volume of raymarchVolumes) volume.visible = raymarchEnabled;
@@ -821,7 +821,7 @@ export function buildNebulaVisual(group: THREE.Group, seed: number, opts: Nebula
   group.userData.nebulaBakeKeys = bakeKeys;
 
   // 1. Raymarched volume (desktop tiers). Same name/uniforms as before so gameplay updates still drive it.
-  if (tier !== 'mobile') {
+  if (tier === 'performance' || tier === 'balanced') {
     const volume = new THREE.Mesh(new THREE.BoxGeometry(2, 2, 2), raymarchMaterial(seed, kind, sub, palette, tier));
     volume.scale.set(7.7, kind === 2 ? 4.2 : 3.05, 7.1);
     volume.rotation.y = seeded(seed, 89) * Math.PI;
@@ -858,8 +858,8 @@ export function buildNebulaVisual(group: THREE.Group, seed: number, opts: Nebula
   }
 
   // 3. Baked high-resolution sheets.
-  const mainSize = tier === 'performance' ? 1536 : tier === 'balanced' ? 1024 : 768;
-  const haloSize = Math.max(512, mainSize / 2);
+  const mainSize = tier === 'performance' ? 1536 : tier === 'balanced' ? 1024 : tier === 'lite' ? 512 : 768;
+  const haloSize = Math.max(tier === 'lite' ? 256 : 512, mainSize / 2);
   const halo = bakedTexture(kind, sub, 1, haloSize, palette),
     main = bakedTexture(kind, sub, 0, mainSize, palette);
   if (halo) bakeKeys.push(`${kind}:${sub}:1:${haloSize}`);
@@ -896,7 +896,7 @@ export function buildNebulaVisual(group: THREE.Group, seed: number, opts: Nebula
     main,
     17.5 * sheetScale,
     1,
-    (tier === 'mobile' ? 1.1 : 0.9) * (kind === 1 ? 0.8 : 1),
+    (tier === 'mobile' || tier === 'lite' ? 1.1 : 0.9) * (kind === 1 ? 0.8 : 1),
     3,
     new THREE.Vector3(0, 0.2, 0),
     flip,
