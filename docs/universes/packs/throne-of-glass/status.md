@@ -1,10 +1,10 @@
-stage: research
-owner: chatgpt
+stage: research-ready
+owner: claude
 blocked-on: none
-next-action: Check the buildable scope against the template, separate remaining omissions and unsupported identifications, then apply the signed research-cap handoff.
-updated: 2026-12-03T14:21:53Z
+next-action: Claude: review the sourced inventory and build the eligible records under Known gaps.
+updated: 2026-12-03T14:23:08Z
 idle-runs: 0
-note: 10/10 follow-up rows now checked directly. The Torre library and the western cove each have their own scene anchor.
+note: 115 places, 225/225 mapped events, 287/287 reciprocal links, 32/32 indexed journeys. Research-ready for scoped build. Canon approval pending.
 
 # Throne of Glass and related Maas works
 
@@ -42,3 +42,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T14:01Z: Recorded Throne of Glass primary-evidence follow-up list. Research 0708a33ef0768acb83bb2c813dac225b1dcf42a6 and sources 39b7317412135ea9436da697c40df02295f1769d. Start the 10-row primary-text verification list in section 7 with Empire of Storms chapters 6–8, 11, 17–18 and 20–23. Then check mixed-source claims, remaining site and character omissions, and the unresolved river-city attribution.
 - 2026-12-03T14:19:20Z: Verify six Empire of Storms timeline records. Sources 76915677cab11f4b5e4b8ff43106e6cd684a33ad and research 38df1040e219521a8178729f7333594990bf5b53. Check Tower of Dawn 21 and 24–25 and Kingdom of Ash 35–43 against the novel.
 - 2026-12-03T14:21:53Z: Resolve remaining primary-source timeline checks. Sources 6a4e4c88cc766f8d5e9a4c69ed51b9ecde67df4a and research 6c4cf785c13a60347e627d71eb054faab99ebd32. Check the buildable scope against the template, separate remaining omissions and unsupported identifications, then apply the signed research-cap handoff.
+- 2026-12-03T14:23:08Z: Hand off the eight-work Throne of Glass research inventory with known gaps. Sources 6a4e4c88cc766f8d5e9a4c69ed51b9ecde67df4a and research c8106fd8b749e440b19f6dbcff6ad3e9fdda4ad8. Claude: review the sourced inventory and build the eligible records under Known gaps.
