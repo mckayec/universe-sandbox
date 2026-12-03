@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Begin the five collected novellas in The Assassin’s Blade, starting with The Assassin and the Pirate Lord. Reconcile earlier name appearances with later prequel events.
-updated: 2026-12-03T12:42Z
+next-action: Continue at The Assassin and the Underworld, chapter 1. Follow the Doneval commission, then The Assassin and the Empire through the Endovier frame.
+updated: 2026-12-03T12:46Z
 idle-runs: 0
-note: First passes span volume 1 (55/55 chapters) and volume 2 (56/56 chapters). Six volumes, cross-world links and completeness checks remain open.
+note: First passes of 2/8 books and 3/5 prequel novellas recorded. Later works, cross-world links and completeness checks remain open.
 
 # Throne of Glass and related Maas works
 
@@ -19,3 +19,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T12:36Z: Recorded Crown of Midnight through chapter 10. Research 8ba2aa2538d2ff5bb390daf5b0070b8df039d98b and sources 26e886acde429bdb06c6fc3fabadb60694a8922e.
 - 2026-12-03T12:38Z: Recorded part one of Crown of Midnight. Research 126b3928d54eb67acc6eff0d29ffdf1e7609df53 and sources ceee615af2b9914bc0e3db78ed16e66134ae0826.
 - 2026-12-03T12:42Z: Recorded the Crown of Midnight conclusion and corrected the maternal genealogy. Research 642baeb6fa6fcbe4be0b66e452b7949bbcc6ecfb and sources 0a51c6d13f39dc0f87435fe5ca9ae0d79d95b6e3.
+- 2026-12-03T12:46Z: Recorded the first three prequel novellas. Research 0fc576215ae6adafdab756baf2c2a21890b2f911 and sources 874c3512d24fe87d50cc170e63f4d89dca6686da.
