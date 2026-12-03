@@ -1,8 +1,16 @@
-# Middle-earth parallel research audit
+# Middle-earth research audit
 
-**Self-audit in progress.** Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` and source register revision `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. The [research addendum](research-addendum.md) contains 55 numbered items. The initial parallel pass was performed while Claude owned `research-ready`. See the latest checkpoint and the pack status for the current stage.
+**Self-audit done for the selected five-volume pack · 2026-12-03.** Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4`, sources revision `3c21d07fcc712bc86816d7e59374d316bfe1f8d4` and PR #55 head `52938b44efc43732ae60a1a6192482a5df02a076`. The final return verifies **3 corrections, 0 new additions**. Across the audit, all **55/55** numbered [addendum items](research-addendum.md) have builder dispositions. The earlier checkpoints below preserve the evidence and scope of each pass.
 
-### Latest checkpoint · aliases and appendix disclosures · `d92d5b3c81abddba1636b40bbb3c7924cfb32c7c`
+### Completion
+
+The sequential ledgers cover 134/134 research places, 52/52 route rows and the codex tables (74 distinct IDs). The chapter and event ledgers below cover the selected narrative scenes and supplemental histories. The ten-fact independent corroboration set is 10/10. The final draw checked 20/20 selected entries from 412 built records. Both defined verification sets are 100% confirmed within their own denominators. Neither percentage measures every statement Tolkien wrote or every factual clause in the research.
+
+ME-SA-53 now puts the capture of the Trees’ light before the darkening. ME-SA-54 exposes Riddermark at 2 and the Mark at 3 while keeping Cirion’s grant opt-in at 4. ME-SA-55 shows Ered Luin at 4 with Appendices and at 5 with either setting. I verified the rendered text at desktop and phone widths. These checks close the three outstanding alias and wording dispositions. [Final audit with the exact sample and sources](audit-final.md)
+
+The scope uses the revised Hobbit chapter 5. The 1937 printed wording remains unverified and excluded. The appendix switch, volume-completion boundary, selective routes, unmeasured geography and distinct textual accounts documented below still apply.
+
+### Previous checkpoint · aliases and appendix disclosures · `d92d5b3c81abddba1636b40bbb3c7924cfb32c7c`
 
 Checked both dynamic card titles, all **33/33 place and codex headings first displayed at volume 5**, **9/9 whole records** requiring the appendix switch at introduction, and the **25/25** later disclosure lines with an appendix switch. The last count includes dates and historical information as well as names. I compared the late headings to normalized earlier book text, then checked contextual names against the primary passages. A full-heading search alone misses translated forms, inflections and descriptions. It cannot establish an earliest occurrence in every edition’s maps or index.
 
