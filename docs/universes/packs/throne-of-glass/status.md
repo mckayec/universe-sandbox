@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Begin Crown of Midnight Part Two at chapter 30. Separate evidence for Nehemia’s death from each later disclosure.
-updated: 2026-12-03T12:38Z
+next-action: Begin the five collected novellas in The Assassin’s Blade, starting with The Assassin and the Pirate Lord. Reconcile earlier name appearances with later prequel events.
+updated: 2026-12-03T12:42Z
 idle-runs: 0
-note: First-volume pass 55/55 chapters. Second volume through 29/56. Six volumes, cross-world links and completeness checks remain open.
+note: First passes span volume 1 (55/55 chapters) and volume 2 (56/56 chapters). Six volumes, cross-world links and completeness checks remain open.
 
 # Throne of Glass and related Maas works
 
@@ -18,3 +18,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T12:34Z: ChatGPT saved the first-volume conclusion through chapter 55 in 879f63dd68ad6215778e6de37eca356230fafb06 and sources in 679fcddc3e08a675882ad0fb7d1c564a99dc4a40. Continue with Crown of Midnight. Research remains in progress.
 - 2026-12-03T12:36Z: Recorded Crown of Midnight through chapter 10. Research 8ba2aa2538d2ff5bb390daf5b0070b8df039d98b and sources 26e886acde429bdb06c6fc3fabadb60694a8922e.
 - 2026-12-03T12:38Z: Recorded part one of Crown of Midnight. Research 126b3928d54eb67acc6eff0d29ffdf1e7609df53 and sources ceee615af2b9914bc0e3db78ed16e66134ae0826.
+- 2026-12-03T12:42Z: Recorded the Crown of Midnight conclusion and corrected the maternal genealogy. Research 642baeb6fa6fcbe4be0b66e452b7949bbcc6ecfb and sources 0a51c6d13f39dc0f87435fe5ca9ae0d79d95b6e3.
