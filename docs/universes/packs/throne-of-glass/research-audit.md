@@ -1,7 +1,7 @@
 # Throne of Glass parallel research audit
 
 Audited research commit `c8106fd8b749e440b19f6dbcff6ad3e9fdda4ad8` · 2026-12-03 UTC  
-**In progress.** Three corrections and five additions are ready in [the addendum](research-addendum.md). No Claude question file existed at the input check. This audit belongs to the research handoff and does not approve a build.
+**In progress.** Twelve corrections and nine additions are ready in [the addendum](research-addendum.md). No Claude question file existed at the input check. This audit belongs to the research handoff and does not approve a build.
 
 ## Findings
 
@@ -15,6 +15,19 @@ Audited research commit `c8106fd8b749e440b19f6dbcff6ad3e9fdda4ad8` · 2026-12-03
 | A03 | Medium | §§3–4 Orynth | The Florine and its supply to the city explain Lysandra’s river sortie. | 2023 eastern map [M4], *Kingdom of Ash* [K4]. | Add river with gate 1 name and gate 8 sortie. |
 | A04 | Medium | §§4, 6 Rowan and Aelin | The handoff omits the marriage disclosure, a reason Rowan’s position changes. | *Empire of Storms* 74–75 [E8]. | Gate wife disclosure to 74, ceremony details to 75. |
 | A05 | Medium | §4, Orynth’s final battle | The arrival of the missing Terrasen Fae and the Wolf Tribe is absent. | *Kingdom of Ash* 114 [K5]. | Add the portal arrival at the battlefield and keep the glen unplaced. |
+| C04 | Medium | §4 two Antica dinner records | Both the event ID and a later recollection use *Tahome*. The novel spells her name *Tehome*. | *Tower of Dawn*, invitation, harbor observance and feast [D3, D7]. | Correct display/search spelling in both records. |
+| C05 | Medium | §3 Doranelle | Elena already names this destination in book 2. | *Crown* 53 [C9]. | Expose the place name at 2/53. |
+| C06 | Medium | §6 Maeve | Yellowlegs names the queen in a story before her first on-page audience. | *Crown* 40 [C7]. | Credit Yellowlegs at 2/40, retain later origin gate. |
+| C07 | Medium | §6 Crochans | Dorian knows the dynasty’s name before Manon’s storyline. | *Crown* 19 [C4]. | Gate the history to 2/19 and the family links separately. |
+| C08 | Medium | §6 Elide | Ren and Aedion’s conversation names the missing girl before Morath. | *Heir* 24 [H4]. | Allow the 4/24 name, keep her location and survival out of that entry. |
+| C09 | Medium | §3 Theralis | Darrow identifies the plain in ch. 5. Ch. 24 revisits that conversation. | *Empire* 5 [E2]. | Introduce the named historical site at 6/5. |
+| C10 | Medium | §5 Last march | Its path drops Oakwald and the Perranth Mountains. Chapter 106 explicitly names both. | *Kingdom* 87, 105–106 [K4, K5]. | Restore the actual mountain approach. |
+| C11 | Medium | §6 Erawan | The Damaris passage names the old enemy four books before the codex gate. | *Throne* 25 [T11]. | Distinguish the early legend from what readers learn of his fate. |
+| C12 | Low | §6 Brannon | Celaena names the Fae king during the escort. | *Throne* 5 [T4]. | Add his early name and Oakwald lore before Elena’s family connection. |
+| A06 | Medium | §3 Orynth | Orynth’s Great Library is missing. It is discussed while the characters visit another library. | *Throne* 8 [T5]. | Add the remembered site without moving the tour. |
+| A07 | Medium | §3 western Erilea | The former Witch Kingdom/Western Wastes has no regional record for its history. | *Throne* 4, 45 and *Desert* [T4, T13, A3]. | Add the region and gate the two names and later eras. |
+| A08 | Medium | §4 witches’ ending | The flower from the Wastes establishes the change in the curse. | *Kingdom* 118 [K5]. | Record the tower conversation, then Manon’s flight to the plain. |
+| A09 | Medium | §3 approach to Orynth | The city and the mountain range at Perranth serve different roles in the northern campaign. | *Kingdom* 87, 106 [K4, K5]. | Add a mountain region to the final march. |
 
 The addendum provides the page and chapter links for each finding. The new IDs are proposals against the pinned research inventory.
 
@@ -35,4 +48,21 @@ The addendum provides the page and chapter links for each finding. The new IDs a
 
 **Confidence and crossover:** 0 literal low-confidence `(L)` entries. The sole explicitly uncertain city identification stays excluded. Aelin’s account in 8/99 and the red-star report in *Silver Flames* 62 were reopened. A chapter guide calls the city Crescent City, but neither Aelin’s account nor the city’s own opening chapter makes that identification. [K5, X1, X2]
 
-**Continuation:** Check route and label evidence against each work, distinguish endpoint support from evidence for intervening legs, complete the independent ten-fact table and record any unresolved names or chronology. Keep this audit open until its coverage is explicit.
+## Independent checks of ten consequential facts
+
+Selected for their effect on reader identity, royal succession, travel, liberation, alliances or the two final battles. Each pair consists of the novel and a separately written account. Reproductions of the same novel count as one narrative source. **10/10** corroborate the bounded claim in the middle column. That figure does not apply to every detail on either linked page.
+
+| Work | Fact supported by both readings | Novel | Independent account |
+|---|---|---|---|
+| Throne of Glass | Dorian offers Celaena the chance to earn freedom by competing as his candidate. | [Chs. 2–3](https://media.bloomsbury.com/rep/files/throne-of-glass-extract.pdf) | [SuperSummary, 1–5](https://www.supersummary.com/throne-of-glass/chapters-1-5-summary/) |
+| Crown of Midnight | Chaol uses the Terrasen chronicle and genealogy to identify Celaena as Aelin. One detail in the guide’s family tree is wrong: the primary names Mab as the great-grandmother. | [Ch. 56](https://bookrenzo.com/chapter/crown-of-midnight-chapter-56) | [SuperSummary, 56](https://www.supersummary.com/crown-of-midnight/part-2-chapters-51-56-summary/) |
+| The Assassin’s Blade | Two vessels carrying captives escape Skull’s Bay after the harbor barrier gives way. | [Pirate Lord, escape and aftermath](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=54) | [SuperSummary, Pirate Lord](https://www.supersummary.com/the-assassins-blade/book-1-summary/) |
+| Heir of Fire | At Doranelle, Rowan’s oath to Maeve ends and he swears to Aelin. | [Chs. 59–60](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/heir-of-fire-pdf.pdf#page=433) | [SuperSummary, 56–68](https://www.supersummary.com/heir-of-fire/part-2-chapters-56-68-summary/) |
+| Queen of Shadows | Lysandra helps get Aedion away from the castle by carriage. | [Ch. 19](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=140) | [The Literary Journey, ch. 19](https://www.theliteraryjourney.com/post/summary-queen-shadows) |
+| Empire of Storms | A staged letter brings Dorian and Rowan to a meeting with Rolfe. | [Ch. 26](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=229) | [SuperSummary, 26–39](https://www.supersummary.com/empire-of-storms/part-1-chapters-26-39-summary/) |
+| Empire of Storms | Rowan reveals that Aelin is his wife after she is taken. | [Ch. 74](https://bookrenzo.com/chapter/empire-of-storms-chapter-no-74) | [SuperSummary, 61–75](https://www.supersummary.com/empire-of-storms/part-2-chapters-61-75-summary/) |
+| Tower of Dawn | Yrene leaves Antica with the fleet bound across the Narrow Sea. This closing scene supplies a departure. | [Ch. 67](https://readfreebooksonline.org/tower-of-dawn-chapter-67/) | [The Literary Journey, ch. 67](https://www.theliteraryjourney.com/post/summary-tower-dawn) |
+| Kingdom of Ash | Aelin opens portals, bringing wolf-riding reinforcements onto the field. The novel distinguishes the Fae from their human allies. | [Ch. 114](https://pdfs.api-turbo.ai/a48fe74e-ac3a-4ea9-a661-073c6a85bd79/books/045dd090-405e-4e38-965d-b69db45b4432/full-book/20250912_222045.pdf#page=824) | [SuperSummary, 114](https://www.supersummary.com/kingdom-of-ash/part-2-chapter-96-epilogue-summary/) |
+| Kingdom of Ash | Aelin’s coronation includes a separate presentation of Mab’s crown by the Little Folk. | [Chs. 119–120](https://pdfs.api-turbo.ai/a48fe74e-ac3a-4ea9-a661-073c6a85bd79/books/045dd090-405e-4e38-965d-b69db45b4432/full-book/20250912_222045.pdf#page=866) | [SuperSummary, 119–120](https://www.supersummary.com/kingdom-of-ash/part-2-chapter-96-epilogue-summary/) |
+
+**Continuation:** Check route and label evidence against each work, distinguish endpoint support from evidence for intervening legs, record any unresolved names or chronology. Keep this audit open until its coverage is explicit.
