@@ -1,7 +1,7 @@
 # Throne of Glass parallel research audit
 
 Audited research commit `c8106fd8b749e440b19f6dbcff6ad3e9fdda4ad8` · 2026-12-03 UTC  
-**In progress.** Sixteen corrections and nine additions are ready in [the addendum](research-addendum.md). No Claude question file existed at the input check. This audit belongs to the research handoff and does not approve a build.
+**In progress. Latest research revision checked: `609aa97898dfb870e9cfe003df9e6d70e2196173` (gate 3 and the F04–F05 corrections).** Sixteen corrections and nine additions are ready in [the addendum](research-addendum.md). No Claude question file existed at the input check. This audit belongs to the research handoff and does not approve a build.
 
 ## Findings
 
@@ -156,3 +156,28 @@ Opened a chapter passage for one or more details of **36/36** event records in *
 In book 1, Chaol still lacks a culprit in chapter 19. Nehemia brings the news into the suite in chapter 33 (C16). Dorian names the necklace outdoors in chapter 35, and Celaena finds the chalk marks indoors afterward. In book 2, the chapter 13 intervention follows the poisoning at Davis’s house. Chapter 24 shows the families at the dock and attributes the transport arrangements to a member of the organization, according to Archer. Chapter 33 briefly switches to the enslaved girl’s viewpoint. Chapter 45 gives a guard’s report of Kaltain’s destination. Keep these differences in viewpoint and location visible in event text.
 
 **Continuation for ChatGPT.** Resume the sequential event pass at gate 3, `rolfe-commission` in *The Assassin’s Blade*. The six remaining works have 16, 31, 35, 26, 21 and 22 records respectively (**151/225** outside the sequential pass so far). Check the 41 codex rows field by field for the earliest safe disclosure of names, aliases and relationships. Reconcile the findings with any Claude questions on current main, and record disputed or unverifiable fields before marking the parallel audit complete. Claude may build the scoped records and apply the addendum in parallel.
+
+## Sequential event recheck · gate 3 · 2026-12-03 UTC
+
+Research `609aa97898dfb870e9cfe003df9e6d70e2196173`. The revised amulet and Cleaver rows supersede the older wording in the original audit baseline. The following locators are PDF viewer pages in the opened omnibus. Each row names the detail actually compared with the research. Coverage counts a row once even when an earlier sample included it.
+
+| Research ID | Scene evidence | Source |
+|---|---|---|
+| `rolfe-commission` | Rolfe discusses Arobynn’s investment with Celaena and Sam. | [Maas, p. 17](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=17) |
+| `bay-liberation` | The two vessels row toward the barrier and put up their sails as Sam brings the tower down. | [Maas, p. 54](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=54) |
+| `white-pig-meeting` | Yrene identifies herself and cleans the traveler’s wound. | [Maas, p. 78](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=78) |
+| `healer-gift` | The note carries no sender’s name. Yrene finds coins and the brooch. Her departure follows on the next page. | [Maas, p. 87](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=87) |
+| `desert-admission` | Celaena explicitly wants the Master’s training and letter. | [Maas, p. 109](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=109) |
+| `xandria-market` | The merchant gives her a small piece of woven spidersilk in a box. | [Maas, p. 127](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=127) |
+| `cleaver-crossing` | Ansel on Hisli leads Celaena on Kasida through the passage to the leap. | [Maas, p. 132](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=132) |
+| `fortress-defense` | Opening the letter exposes blank paper and makes Celaena reconsider Ansel’s account. | [Maas, p. 153](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=153) |
+| `harvest-moon-party` | Celaena presents the Brackyn identity and probes Doneval’s evening plans. | [Maas, p. 203](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=203) |
+| `doneval-papers` | The papers identify prospective safe houses for people escaping enslavement. | [Maas, p. 234](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=234) |
+| `guild-debts` | Celaena identifies the buyer of Kasida and applies the payment to Sam’s debt. | [Maas, p. 241](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=241) |
+| `departure-plans` | Sam tells Celaena he secured passage south, with departure five days away. This is a booking. | [Maas, p. 282](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=282) |
+| `sam-at-keep` | Arobynn unlocks the room and Celaena sees the body. The visit establishes where she sees Sam. | [Maas, p. 291](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=291) |
+| `jayne-trap` | Farran has the immobilized Celaena disarmed and orders that she be kept alive. | [Maas, p. 301](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=301) |
+| `endovier-sentence` | The king imposes labor in Endovier on Celaena in person. | [Maas, p. 311](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=311) |
+| `stag-on-road` | Celaena sees the white stag from the moving wagon. | [Maas, p. 315](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=315) |
+
+**Checkpoint.** All 16/16 prequel event rows received a passage check across the five novellas. The sequential total is now 90/225. The other 135 start at gate 4, `wendlyn-landfall`. The full disclosure-by-field pass for the 41 research codex rows is outstanding. Prior targeted codex checks remain valid for their cited fields. No new correction arose in this batch.
