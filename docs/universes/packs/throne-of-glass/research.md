@@ -609,3 +609,12 @@ Both reader settings must permit the linked material before names appear in titl
 ## 8. Track A additions
 
 Not applicable to this Track B pack.
+
+## Known gaps
+
+| Gap | Impact on the atlas | Blocks build? |
+|---|---|---|
+| Aelin’s chapter 99 river city has no verified name in the sources opened. The snowy mountain scene has a strong counterpart but neither passage names the traveler and witnesses together. [K5, X1–X4] | Use the observed scenes and clearly attributed parallels from §7. Withhold the river-city identification and exact mountain. | Only the named destinations and any cross-series link that cannot enforce both reader gates. |
+| Some sites have an early map label, a later visit and a still later name or revelation. Examples include the lower library, the Sandrian temple and the two Ferian peaks. [T5, C3, E6–E8, V5] | Use the earliest safe description. Hide later names in search, map labels and links until the reader qualifies. | Only fields whose disclosures cannot be gated. |
+| The routes through the marshes and the caves have attested endpoints but unnamed stretches. [E6, E8, K6] | Show the documented stops schematically. Leave exact tracks and distances unspecified. | Only precise geometry. |
+| Mixed-source entries and less prominent sites still need an independent omission and spoiler review. | The buildable inventory covers all eight core works. The parallel research audit can add or correct individual records. | No for sourced, gated records. Hold a specific field if its claim cannot be supported. |
