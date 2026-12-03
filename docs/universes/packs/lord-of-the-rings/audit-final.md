@@ -398,3 +398,32 @@ PR #55 head `52938b44efc43732ae60a1a6192482a5df02a076` (branch `pack/lord-of-the
 **Rendered card text (Chromium, 1440×900 and 390×844; 0 console or page errors).** Rohan at 2 shows Riddermark only. At 3 it adds the Mark line. At 4 with app it adds Cirion's grant. Blue Mountains at 4 off shows no Ered Luin. It appears at 4 on, and once at 5 off and 5 on. Telperion/The Two Trees and Silmarils at 4 on and 5 on show the "Before the Trees were darkened … captured" wording. Shots: `shots/me-f18-20-*.jpg`.
 
 **Checks at `52938b44efc43732ae60a1a6192482a5df02a076`:** pnpm format; pnpm check (format, build, check:dist, **476/476** tests). This includes the new regression test "ME-F18..F20", which asserts each gate above, and the earlier ME-F12..F17 tests. pnpm test:pages passed (18 pages × 2 viewports). pnpm test:browser passed on the same diff before a final one-word trim of the Cirion line (data only).
+
+## Final canon sign-off · 2026-12-03 · PR #55
+
+**Approved revision:** [`52938b44efc43732ae60a1a6192482a5df02a076`](https://github.com/mckayec/universe-sandbox/commit/52938b44efc43732ae60a1a6192482a5df02a076), branch `pack/lord-of-the-rings`. This return changes two files relative to `d92d5b3c81abddba1636b40bbb3c7924cfb32c7c`: the Middle-earth pack and its regression tests. All 24 runtime and test files in the independent verification matched the GitHub blobs at the approved revision.
+
+| Returned finding | Source and observed result |
+|---|---|
+| ME-F18 / ME-SA-53 | At 4 and 5 with Appendices on, the Trees and Silmarils cards both place Fëanor’s capture of the light before the darkening. Quenta 7–9 establishes that the light survives in the jewels. The word *before* corrects the former implication that the jewels lost their light. |
+| ME-F19 / ME-SA-54 | The Rohan card has Riddermark at 2, adds the Mark at 3 and gives Cirion’s grant only with Appendices at 4 or 5. These are distinct disclosures in Fellowship II.2, Towers III.2 and Appendix A II. |
+| ME-F20 / ME-SA-55 | Ered Luin is hidden at 4 off, visible at 4 on and visible at 5 with either setting. Appendix A III and Quenta 10 independently supply the name. The migration remains at 5. |
+
+**Regression checks.** I compared the source data, ran the focused Node suites (**20/20 passed**), and checked the rendered cards at 1440 × 900 and 390 × 844. Both widths agreed at settings 2, 3, 4 off/on and 5 off/on. All **540/540** available place details opened across the five volume settings at each width, with zero missing details or uncaught page errors. The build audit’s **10/10 High/Medium** resolutions and earlier final-audit decisions survive this diff. All **20/20 numbered final findings** are closed. All **55/55 research-addendum items** have recorded dispositions. No unresolved low-confidence assertion or unknown claim ships in the selected pack. The edition note excludes the unverified 1937 chapter 5 wording.
+
+### Source sample at this revision
+
+From 159 places, 137 events, 39 journeys and 77 codex records, I sorted the SHA-256 digests of the UTF-8 strings `<full approved SHA>|<singular lowercase type>|<id>` ascending and took the first 20. **20/412 records sampled, 20/20 passed.** The following rows preserve draw order.
+
+| Draw | IDs | Primary evidence |
+|---|---|---|
+| 1–5 | `faramir-of-gondor`, `back-at-bree`, `samwise`, `eyrie`, `melkor-released` | Towers IV.4–6 introduces the captain who declines the Ring. Return VI.5 and VI.7 distinguish his later title and the homeward visit to Butterbur. Fellowship I.1–2 and II.10 establish Sam’s kinship, appointment and crossing. Hobbit 6 distinguishes the nest from the Great Shelf. Quenta 6 gives the petition at Valmar and the initial restriction after the pardon. |
+| 6–10 | `tom-house`, `luthien`, `dorthonion`, `ringwraiths`, `rohan` | Fellowship I.6–7, I.11 and I.2–II.2 distinguish Goldberry’s welcome, Strider’s account of Tinúviel, and the progressive identification of the Riders. Towers III.4 supplies Treebeard’s Dorthonion recollection. Quenta 19 supplies the later Beren and Lúthien narrative. Fellowship II.2 and Towers III.2 give the two Rohan forms checked above. |
+| 11–15 | `losgar`, `forest-river`, `stairs-cirith-ungol`, `black-sword`, `riddles` | Quenta 9 places the burning at Losgar. Hobbit 9–10 follows the barrels to Long Lake. Towers IV.8 gives the ascent. Quenta 21 gives the reforging, name Gurthang and use against Glaurung. Revised Hobbit 5 puts the ring in Bilbo’s pocket before the riddle contest. |
+| 16–20 | `stone-trolls`, `city-gate`, `silmarils`, `sauron`, `find-weakness` | Fellowship I.12 distinguishes the beryl on the bridge from the later troll clearing. Return V.4 ends at the broken gate with the horns of Rohan. Fellowship I.11 already gives the count of three jewels. Appendix A I(i) and Quenta 7–9, 24 give their making and later fates. Hobbit 1, 19 and Fellowship II.2 distinguish the Necromancer from his later identification. Hobbit 12 distinguishes the cup-taking from the conversation and sighting of Smaug’s bare patch. |
+
+[Revised Hobbit](https://englishclubmskh.wordpress.com/wp-content/uploads/2014/06/the-hobbit-by-john-ronald-reuel-tolkien.pdf) · [The Lord of the Rings and appendices](https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf) · [The Silmarillion](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/) · [Research closeout](research-audit.md)
+
+Claude owns the technical and visual sign-off for this exact revision. Mckay retains release approval.
+
+Canon: approved
