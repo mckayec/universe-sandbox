@@ -2,6 +2,23 @@
 
 **Self-audit in progress.** Audited research commit `219fdfb3d39b028822cb00a48ab49e695a0f46f4` and source register revision `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`. The [research addendum](research-addendum.md) contains 43 numbered findings. Claude retains ownership at `research-ready`.
 
+### Final-audit research checkpoint · PR #55 at `3f69b27a3ebf62c373ecd5a172bce32bd88f4929`
+
+The parallel-pass ownership and counts below are historical. This pass verified the remaining **20/20** chapter-inventory rows, bringing that table to **28/28** including AL and VQ. It also checked **21/21 supplemental event rows** in §4 (8 Beleriand scenes, 10 historical records and 3 later war/wedding records). The entire research self-audit remains open. The reader uses volume gates; the chapter references below distinguish the scope of each passage from an earlier mention or a later update.
+
+| Research rows | Primary passage check and consequence |
+|---|---|
+| 9–12 · Q7–10 | Three jewels preserve the Trees’ light before the darkening. Distinguish the oath, the seizure at Alqualondë, burning at Losgar and the abandoned host’s ice crossing. Q10 returns to the Sindar: the making of Menegroth precedes Melian’s protection of the wider woods. |
+| 13–16 · Q11–14 | Telperion’s silver flower belongs to the Moon, Laurelin’s golden fruit to the Sun. The first rising marks the awakening in eastern Hildórien. Ulmo warns the two princes, whose later refuges are separate. Q14 surveys northern lands and rivers and warrants a reference card without an event pin. |
+| 17–20 · Q15–18 | Vinyamar is occupied before the move to Gondolin. The later visit to its deserted halls is Q23. Aredhel enters with Maeglin, Eöl follows, and the poisoned wound precedes Eöl’s death. Finrod’s meeting with Bëor is in Ossiriand. Burning the plain precedes Sauron taking the tower on Tol Sirion. |
+| 21–24 · Q19–22 | Distinguish cutting the jewel from the crown and recovering it after the wolf dies. Turgon retreats and Húrin is taken to Angband. The standing bridge lets Glaurung cross to Nargothrond. Q22 distinguishes Thingol’s death and Melian’s departure from the assault on Dior. Its Tol Morwen reference looks forward to the changed coastline. |
+| 25–28 · Q23–24, Akallabêth, Of the Rings of Power | Tuor’s warning precedes the fall and the survivors’ eventual arrival at the river mouths. Eärendil’s plea, the changing coast and the three jewels’ different ends are separate parts of Q24. The Downfall account distinguishes the king’s western fleet from the Faithful escaping east. RP names Elrond as founder of Imladris. Appendix B already gives the S.A. 1697 chronology. |
+| 8/8 further Beleriand scenes | Rechecked the refusal of the summons versus Lenwë’s later departure (Q3), two island crossings (Q5), eastern and western outcomes of the First Battle (Q10), the lakeshore camp, Fingon’s rescue and the third battle (Q13), Fingolfin’s challenge (Q18) and the assault on Sirion (Q24). Preserve ME-F04: the rescue row’s lake link in historical research is over-specific. The current build correctly uses Hithlum. |
+| 10/10 earlier-history rows | Fellowship I.2, I.11 and II.2 establish distinct disclosure points for Eregion’s smiths, the One, the Alliance, the realms, Dagorlad and the loss and rediscovery of the Ring. Appendix B distinguishes approximate S.A. 1500/1590/1600 from the dated 1697, 3320, 3430–31, 3434 and 3441 entries. T.A. 2 and approximately 2463 are distinct. Return VI.5 gives the White Tree lineage; the Akallabêth gives Isildur’s taking of the fruit. Keep the correction to the smiths’ earliest mention in ME-SA-01. |
+| 3/3 northern-war and wedding rows | Appendix B distinguishes the deaths at Dale on March 17 from the counterattack on March 27 and locates Celeborn’s crossing on March 28 and his meeting with Thranduil on April 6. The marriage is in Return VI.5 and separately dated in the annal. The two northern war cards remain appendix-only. |
+
+Sources opened: [*The Silmarillion*](https://www.ebookscape.com/middle-earth/the-silmarillion-j-r-r-tolkien/) and [*The Lord of the Rings*](https://go2train.co/wp-content/uploads/2025/11/The-Lord-of-the-Rings-by-J.R.R.-Tolkien.pdf). The *Silmarillion* transcription has damaged diacritics. The passage comparisons establish the events, not a spelling audit. The remaining unit begins at §3 “Volume 5 places by landscape”, followed by supplemental place and codex tables, first-safe names and the edition/adaptation comparisons. The separate ten-fact corroboration check also needs a coverage reconciliation before whole-research certification.
+
 ### Current checkpoint · 2026-12-03 UTC
 
 | Table or check | Passage checks completed |
