@@ -1,5 +1,8 @@
 # Throne of Glass parallel research audit
 
+**Latest continuation, 2026-12-03.** Research `9819e2029ba7fb93b13c632ee2df66d1b00518a9`. Events 182/225. See the gate-6 table at the end for the latest coverage and three corrections.
+
+
 **Current research revision for this continuation:** `20780978d7bd4229bad8cc76eec047c0a99f7891` (2026-12-03). The single changed research row, `pits-encounter`, was rechecked below. Previous dated audit entries identify the earlier research revisions they tested. Sequential event coverage is 156/225. The full codex disclosure review is outstanding.
 
 
@@ -270,3 +273,40 @@ Reopened the primary text for all 31 event rows. Each locator below identifies t
 **F06 · Medium, viewpoint attribution.** The commander addresses Aelin. Chaol makes the deduction about the missing prisoners. Corrected in the [research](https://github.com/mckayec/universe-sandbox/commit/20780978d7bd4229bad8cc76eec047c0a99f7891) and [addendum](https://github.com/mckayec/universe-sandbox/commit/3830dd09dd1559224f1e15f0bb3182fdaa1d6668). Claude owns the corresponding event-card correction on PR #58. [Chapter 24](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=175)
 
 **Continuation.** 156/225 event rows checked in sequence. The 69 remaining start at `nightfall-council` in *Empire of Storms*. Preserve the separate 41-row codex task. The source correction above changes one row. No other research claims were changed in that revision.
+
+### Empire of Storms · sequential passage audit
+
+Research revision `9819e2029ba7fb93b13c632ee2df66d1b00518a9`, PR #58 `ed2dc5d3cef1d9f67b9e43aa2314d992abfabd23`, 2026-12-03. Checked one or more named disclosures in each of 26/26 gate-6 event rows against the novel and the corresponding PR cards. Links use one-based PDF viewer pages. A locator supports the stated check within a compound row.
+
+| Event | Disclosure checked | Passage |
+|---|---|---|
+| `nightfall-council` | Decision shared with Gavin | [20](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=20) |
+| `elide-in-oakwald` | Opposite stream banks (F07) | [101](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=101) |
+| `morath-council-orders` | Rifthold as target | [52](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=52) |
+| `darrow-refuses` | Four votes against recognition | [67](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=67) |
+| `rifthold-attacked` | Flight above Dorian’s boat (F08) | [98](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=98) |
+| `asterin-sentenced` | Matron identifies father | [167](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=167) |
+| `ilium-vision` | Brannon’s destination | [149](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=149) |
+| `return-to-sea-dragon` | Dockside tavern sign | [192](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=192) |
+| `terrasen-party-sails` | Departure from Ilium | [217](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=217) |
+| `gavriel-meets-aedion` | Father sees son | [284](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=284) |
+| `battle-of-skulls-bay` | Lysandra’s form | [296](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=296) |
+| `elena-marsh-direction` | Temple direction | [346](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=346) |
+| `wyvern-at-sea` | Fire withheld | [352](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=352) |
+| `manon-aboard` | Message for Aelin | [377](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=377) |
+| `bloodhound-in-cabin` | Intruder’s stated target | [415](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=415) |
+| `crochan-disclosure` | Parentage retold | [433](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=433) |
+| `fires-of-eyllwe` | Coastal fires seen | [438](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=438) |
+| `marsh-temple-found` | Chest located | [483](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=483) |
+| `elide-delivers` | Key changes hands | [512](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=512) |
+| `mirror-uncovered` | Manon’s assessment (F09) | [518](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=518) |
+| `ansel-returns` | Fleet from Melisande | [526](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=526) |
+| `mirror-witness` | Joint touch | [553](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=553) |
+| `elena-lock-memory` | Imprisonment remembered | [562](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=562) |
+| `nehemia-sandrian-memory` | Nehemia identified | [567](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=567) |
+| `maeve-at-shore` | Dorian receives keys | [632](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=632) |
+| `parties-divide` | Ilias arrives | [637](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=637) |
+
+**Codex disclosure fields.** Two complete research rows reviewed in this pass. For `lord-darrow`, Aedion identifies Orlon’s relationship in chapter 2 and Darrow names the opposing lords in chapter 4. The single gate-6 card supports the refusal without assigning a vote to Ren. [Relationship](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=41) · [Vote](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=67). For `traveling-mirror`, the discovery, joint activation and historical memory have independent passages. The build needs F09 on the identification field. [Discovery and uncertainty](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=518) · [Activation](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=553) · [Memory vessel](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=582). A partial check on `the-yielding` established the earlier mention in chapter 7. The chapter 44 explanation and book 8 outcome need to stay distinct. The book 8 field is outside this batch.
+
+**Continuation.** Sequential coverage 182/225. The remaining 43 start at gate 7, `antica-audience`. Of 41 research codex rows, 2 received a complete field review in this pass, leaving 39 on the complete-row checklist. Prior targeted checks still apply to their recorded fields. The [addendum](research-addendum.md) has three builder findings covering four cards.
