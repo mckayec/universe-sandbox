@@ -214,11 +214,21 @@
     return n;
   }
 
+  /* the display kind at a gate: `types:[[book, type], ...]` replaces `type` (or `status`) once that book is open */
+  function typeAt(x, isOpen) {
+    let t = x && (x.type || x.status);
+    ARR(x && x.types).forEach(r => {
+      if (r && isOpen(r[0])) t = r[1];
+    });
+    return t;
+  }
+
   const api = {
     normExtras,
     extraOk,
     moreOk,
     nameAt,
+    typeAt,
     normSpoilers,
     validBook,
     resolveBook,

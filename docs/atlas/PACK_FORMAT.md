@@ -965,7 +965,8 @@ address). A place, event, journey or codex entry with `layer:"<id>"` is shown on
 switch as an optional third element, `[4, "Annal text", "<id>"]`. A lifted or ordinary child of a hidden place is
 listed under its nearest shown ancestor. The Chronicle names the switch where it hides cards in an open book
 (`hidden` overrides that note), and the About tab lists each switch with its `tip`. A display name may change with
-the gate: `names:[[3, "Later name"]]` on a place or codex entry replaces `name` once that book is open.
+the gate: `names:[[3, "Later name"]]` on a place or codex entry replaces `name` once that book is open, and
+`types:[[3, "Later kind"]]` on a place replaces its `type` the same way (use it when the kind itself is a later disclosure).
 
 **Strings.** `ui.bookLabel` (default "Completed through"), `ui.booksAria`, `ui.allTitle`, `ui.tabs:{places, chron,
 journeys, codex, about}`, `ui.placesTitle`, `ui.gateTitle`, `ui.gateText`, `ui.gateAbout`, `ui.moreNote`,

@@ -319,7 +319,7 @@
     S('pelargir', 4, 'Pelargir', 'Harbour', 'gondor', 'Harbour on the Anduin that Aragorn names as his destination. The account of the captured fleet comes later.'),
     S('erech', 4, 'Stone of Erech', 'Meeting place', 'gondor', 'Meeting place beyond the mountain passage, where Aragorn summons the oathbreakers.'),
     S('druadan-forest', 4, 'Drúadan Forest', 'Wooded hills', 'gondor', 'Wooded hills of East Anórien, where the riders camp and hear drums.'),
-    S('stonewain-valley', 4, 'Stonewain Valley', 'Old cart road', 'druadan-forest',
+    S('stonewain-valley', 4, 'Stonewain Valley', 'Valley', 'druadan-forest',
       'Valley of an old cart road that Ghân-buri-Ghân describes and guides the riders through, past the blocked main road.'),
     S('ithilien', 2, 'Ithilien', 'Region', 'gondor', "Gondor's eastern lands across the Anduin, under pressure from the enemy in Boromir's account.", {
       more: [[3, "Frodo and Sam meet Faramir's Rangers here."]],
@@ -383,9 +383,10 @@
         [5, 'The Quenta places it in northern Doriath.'],
       ],
     }),
-    S('nargothrond', 2, 'Nargothrond', 'Stronghold', 'beleriand',
-      "Underground stronghold named in Gimli's song in Moria; Galadriel recalls its fall.", {
-        more: [[5, "Finrod's city on the west side of the Narog gorge. The dragon enters by its bridge."]],
+    S('nargothrond', 2, 'Nargothrond', 'Place of the Elder Days', 'beleriand',
+      "Place of the Elder Days named in Gimli's song in Moria; Galadriel recalls its fall.", {
+        types: [[5, 'Underground stronghold']],
+        more: [[5, "Finrod's halls, delved in caves on the west side of the Narog gorge. The dragon enters by its bridge."]],
       }),
     S('gondolin', 1, 'Gondolin', 'City', 'beleriand', 'Old city that Elrond names while identifying the blades; he says it was destroyed.', Object.assign({
       more: [[5, "Hidden city in the vale of Tumladen within encircling mountains, built and settled by Turgon's people."]],

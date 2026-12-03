@@ -139,6 +139,7 @@
     const xOn = () => new Set(K.extras.filter(x => S.extras.has(x.id) && openGate(x.from)).map(x => x.id));
     const xOk = x => Gt.extraOk(x, xOn(), openGate);
     const nm = x => Gt.nameAt(x, openGate);
+    const ty = x => Gt.typeAt(x, openGate);
     const placeSeen = key => !!IDX.by[key] && openGate(IDX.by[key].gate) && xOk(IDX.by[key].item);
     const evSeen = e => openGate(e.book) && xOk(e) && Gt.eventPlaces(e).every(placeSeen);
     const jrSeen = j => S.book != null && xOk(j) && Gt.journeyOpen(IDX, j, k()) && ARR(j.path).every(p => placeSeen(Gt.placeKey(p)));
@@ -370,9 +371,7 @@
               '"><span>' +
               ESC(nm(e.item)) +
               '</span>' +
-              (e.item.type || e.item.status
-                ? '<em>' + ESC(e.item.type || e.item.status) + '</em>'
-                : '') +
+              (ty(e.item) ? '<em>' + ESC(ty(e.item)) + '</em>' : '') +
               '</button>' +
               treeHtml(e.key, depth + 1) +
               '</li>',
@@ -409,7 +408,7 @@
               '"><span>' +
               ESC(nm(e.item)) +
               '</span>' +
-              (e.item.type || e.item.status ? '<em>' + ESC(e.item.type || e.item.status) + '</em>' : '') +
+              (ty(e.item) ? '<em>' + ESC(ty(e.item)) + '</em>' : '') +
               '</button>' +
               treeHtml(e.key, 1) +
               '</li>',
@@ -433,7 +432,7 @@
         '</nav>';
       h +=
         '<p class="ca-eyebrow">' +
-        ESC(x.type || x.status || (e.kind === 'world' ? 'World' : 'Place')) +
+        ESC(ty(x) || (e.kind === 'world' ? 'World' : 'Place')) +
         editorial(x) +
         '</p><h2 class="ca-h" tabindex="-1" id="caDetailT">' +
         ESC(nm(x)) +

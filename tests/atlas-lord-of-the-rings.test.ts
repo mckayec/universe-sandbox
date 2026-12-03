@@ -244,3 +244,18 @@ test('lotr: final canon audit correction ME-F09', () => {
   assert.match(lamps.text, /Almaren is lost\. The Valar make their home in the West/);
   assert.equal(lamps.world, 'almaren');
 });
+
+test('lotr: final canon audit corrections ME-F10..F11', () => {
+  // ME-F10 / ME-SA-45: Nargothrond opens neutrally; the underground stronghold waits for volume 5.
+  const narg = byId.get('nargothrond').item;
+  const at = (k: number) => (g: number) => G.open(g, k);
+  assert.equal(narg.first, 2);
+  assert.doesNotMatch(narg.desc, /underground|stronghold|halls/i);
+  assert.doesNotMatch(G.typeAt(narg, at(4)), /underground|stronghold/i);
+  assert.equal(G.typeAt(narg, at(5)), 'Underground stronghold');
+  assert.doesNotMatch(baseText(4, true), /Underground stronghold/);
+  // ME-F11: the valley is a valley, not the old wain-road.
+  const valley = byId.get('stonewain-valley').item;
+  assert.equal(G.typeAt(valley, at(4)), 'Valley');
+  assert.match(valley.desc, /old cart road/);
+});
