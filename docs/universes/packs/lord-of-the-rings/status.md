@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Reconcile remaining place parent fields and earliest reading gates. Start with First Age names appearing in earlier songs and appendices.
-updated: 2026-12-03T02:19Z
+next-action: Check name, sighting and visit gates for the volume 3 and 4 place records, starting with Fangorn, Dead Marshes, Minas Tirith, Mount Doom and the Morgul approach.
+updated: 2026-12-03T02:24Z
 idle-runs: 0
-note: Both First Age journey groups are mapped. All 138 listed stops across 47 journey rows resolve to the 109 place records. Earliest reading gates and unmatched parent fields still require review.
+note: Parent decisions cover all 109 places (97 nested, 12 independently displayed). The research remains incomplete.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -23,3 +23,4 @@ Track B · view: World-only
 - 2026-12-03T01:55Z: ChatGPT saved the regional guide, selective parent hierarchy, source-limited measurements and the edition note. Research bd4df7decb8d83bfa1470e2dc660ca8ba348fc88 and sources e2640fa7ce57a7a6292b73154149b1cd9beee152 confirmed. Stage research, owner chatgpt.
 - 2026-12-03T01:59Z: ChatGPT checkpointed 14 character, group and object records and the southern Númenórean route. Confirmed research dbd70efd02a88320b702cb4daba4a7e1ae5aaaef and sources ea76a4c381518ac5e50b569c47535e06b7535409. Continue Q19 and Q21 routes, then reconcile gates and parent assignments. Stage research, owner chatgpt.
 - 2026-12-03T02:19Z: ChatGPT checked Q19 and Q21 against the published narrative and mapped six traveller-specific segments. Research 96439ebf294693f8284df0d072fe0ef5a26725d8, sources a2c28a6549f7f5b4af6f1e3b014fb338152671e8. Stage research, owner chatgpt.
+- 2026-12-03T02:24Z: Checked earlier disclosures in the Prologue, Council, Treebeard’s song and appendices, and reconciled place hierarchy. Research 787dd0cd34a4d269232f17733ec2c0f39916928b, sources fdef06f0d76d9c959619bab5154cc8f6d31af3df. Stage research, owner chatgpt.
