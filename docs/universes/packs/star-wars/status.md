@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Verify the Episode I underwater journey, Tatooine departure encounter and Theed duel site. Independently check Episode IX’s wayfinder transfer, broadcast and final Lars farm scene against licensed scene-level evidence.
-updated: 2026-12-04T01:35:07Z
+next-action: Check the Episode IV Jundland encounter, Obi-Wan’s home and Yavin briefing. Continue with the Episode V fleet rendezvous and the Episode VI Ewok village.
+updated: 2026-12-04T01:39:56Z
 idle-runs: 0
-note: 9/9 numbered films have partial route coverage. 86 places, 117 events, 39 journeys and 44 codex entries cite 154 source IDs. Scene-level verification and scope outside the numbered films remain open.
+note: 9/9 numbered films have partial coverage. 88 places, 119 events, 40 journeys and 44 codex entries cite 164 sources. The Episode IX broadcast now has direct licensed-panel evidence.
 
 # Star Wars
 
@@ -28,3 +28,5 @@ Track C · view: Galaxy
 - 2026-12-04T01:31:44Z: Saved Episode VIII with 9 places, 13 events, 4 journeys and 5 codex entries. The packet distinguishes 2/2 participants’ missions aboard the Supremacy from Luke’s projection on Crait. Sources dca018c752260f39701c1920ce3c6bab6d97f249 and research c72e55fd14a0279adace0192c5dda76a6c820036.
 
 - 2026-12-04T01:35:07Z: Saved Episode IX, including both wayfinders, distinct Endor moons, and separate approaches to Exegol. Four new system rows are traceable to S48. This closes the initial nine-film traversal only. Sources 2d879bafb0f7130e17641eaec584d06e22764dd9 and research 291783af965a41ed7df625492bec4077ce340bc1.
+
+- 2026-12-04T01:39:56Z: Verified 3/3 targeted Episode I scene anchors and the Episode IX broadcast and homestead epilogue. The surviving wayfinder’s hardware transfer still relies on the secondary synopsis. Added the Episode VI version distinction for Naboo. Sources 1c6c9b5cea8cf0b9b627ff463aa270689e2e0649 and research 90d4414b9119e8150163e760449bbf343d02044d.
