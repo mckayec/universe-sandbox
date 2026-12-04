@@ -14,6 +14,11 @@
 | 8 | VIII · The Last Jedi (2017) | D’Qar evacuation, Cantonica detour, two Supremacy parties, Ahch-To and Crait checked. [S119–S135] (C) |
 | 9 | IX · The Rise of Skywalker (2019) | Both wayfinders, the separate arrivals at Exegol and the Tatooine coda are documented. Several travel transitions rely on a secondary synopsis. [S110–S114, S135, S137–S154] (C) |
 
+| Separate work or branch | Coverage and disclosure |
+|---|---|
+| *Rogue One: A Star Wars Story* (2016) | In progress. Principal locations, intelligence trail and delivery of the plans. Use a separate *Rogue One* selection for all four tables. The release falls between VII and VIII, while its ending leads into IV. Its backstory stays hidden from a reader selecting only IV. [S2, S182, S186, S205] (C) |
+| Other standalone films, television, books and comics | No narrative coverage claimed here. Licensed adaptation excerpts are identified as evidence for individual film scenes. |
+
 ## 1. Meta
 
 - **ID and view.** `star-wars`, Star Wars, Track C galaxy view. Explore the planets, bases and moving ships visited by the three generations in the numbered films. At the first release gate, follow the stolen plans from the encounter above Tatooine to the Rebel base on Yavin 4. [S3, S9, S13, S14, S181] (C)
@@ -113,6 +118,21 @@ Ilum also appears at G-7 on viewer page 47 of S47. Naboo and D’Qar share O-17 
 **Episode IX systems.** The 61-page appendix identifies Ajan Kloss (Outer Rim, L-5, p. 1), Pasaana (Expansion Region, O-13, p. 41), Kijimi (Mid Rim, R-8, p. 28) and Exegol (Unknown Regions, F-7, p. 17). None of those four names returned a match in the older PDF. Kef Bir is a local moon in the Endor system at H-16. The other Endor moon in the atlas is the forest moon. Neither moon receives a separate galaxy grid cell. [S47, S48, S37, S149, S150] (C)
 
 **Wayfinder custody.** The two devices supply a route to one destination. The opening find on Mustafar and the later find in the wreckage on Kef Bir belong to different artifacts. The dagger points the party to the latter device. Keep its inscription separate from the navigational data in the wayfinders themselves. [S110, S138, S139, S145, S154] (C)
+
+### Rogue One map and transmission
+
+| Site or world | Sector and region [S187] | Grid [S48] | 61-page PDF viewer page |
+|---|---|---|---:|
+| Lah’mu | Raioballo, Outer Rim | L-3 | 30 |
+| Ring of Kafrene | Thand, Expansion Region | J-15 | 45 |
+| Wobani | Bryx, Mid Rim | R-8 | 59 |
+| Jedha | Terrabe, Mid Rim | H-10 | 25 |
+| Eadu | Bheriz, Outer Rim | U-10 | 16 |
+| Scarif | Abrion, Outer Rim | S-15 | 47 |
+
+All six index entries match the atlas tour’s regions. The cell indexed under Jedha locates the system containing the moon. Inside it, NaJedha is the parent planet, Jedha the moon and NiJedha the city. The named lanes in the tour are suggestions to the article’s reader. The film routes in §5 use narrative stops only. [S48, S187, S190, S191] (C)
+
+The Scarif plans change medium. Jyn takes the archive cartridge, transmits its data from the Citadel to the Profundity and remains on the surface. A copy reaches the Tantive IV and then R2-D2 in Episode IV. Depict the uplink as a signal and the later handoff as movement of a copy. The original cartridge has no verified journey to Tatooine. [S3, S13, S195, S201] (C)
 
 ## 3. Places
 
@@ -267,6 +287,23 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `throne-room-wreck` | Ruined throne tower · wreck site · Kef Bir | Rey searches the surviving Death Star wreckage for the Emperor’s wayfinder. Link to the station’s earlier history at gate 3. `second-wayfinder`. [S38, S110, S145, S149, S150] (C) |
 
 **Object continuity.** The original Death Star II marker is appropriate for Episode VI. Use the local wreck marker in gate 9 and preserve the different moon parents. [S37, S38, S149, S150] (C)
+
+### Rogue One · Places · standalone film
+
+| ID | Name, type and parent | Description and event IDs |
+|---|---|---|
+| `lahmu` | Lah’mu · planet · Outer Rim | The Ersos live on a remote farm. Krennic finds them there in the prologue. `ersos-found`. [S188, S196, S200] (C) |
+| `ring-kafrene` | Ring of Kafrene · trading post · Kafrene asteroid belt | Structures connect two asteroids at a trading post in the Expansion Region. Cassian meets an informant here in `tivik-report`. [S187, S200] (C) |
+| `wobani` | Wobani · planet · Mid Rim | An Imperial labor camp holds Jyn under the name Liana Hallik. The rebels intercept her prisoner transport in `wobani-release`. [S189] (C) |
+| `jedha` | Jedha · moon · NaJedha | The cold desert moon draws pilgrims despite the occupation. Its Holy City and Saw’s base are distinct sites. `jedha-test`. [S187, S190, S191] (C) |
+| `jedha-holy-city` | Holy City · city · Jedha | Also called NiJedha or Jedha City. The occupation and the dispute over kyber place the city at the center of the conflict. `jedha-test`. [S190, S191, S196, S199] (C) |
+| `cadera` | Catacombs of Cadera · partisan base · Jedha | The catacombs lie across the desert from the Holy City. Saw uses them as a base. `galen-message`. [S191, S201] (C) |
+| `eadu` | Eadu · planet and research facility · Outer Rim | Imperial researchers work on a weapons project on this rain-swept world. `eadu-raid`. [S192, S196] (C) |
+| `scarif` | Scarif · planet · Outer Rim | A shield protects the Imperial installation. Record the orbiting gate separately from its surface archive. `scarif-entry`, `scarif-strike`. [S187, S193, S198, S199] (C) |
+| `scarif-citadel` | Citadel Tower · archive and transmitter · Scarif | The archive stores the station plans. Jyn’s group must reach the file and send its contents out. `scarif-archive`, `scarif-uplink`. [S187, S195, S196] (C) |
+| `scarif-gate` | Shield gate · orbital installation · above Scarif | The shield is an obstacle to communication from the surface. A collision opens the way for the transmission. `scarif-gate-falls`. [S193, S198, S201] (C) |
+| `profundity` | Profundity · moving rebel flagship · Scarif orbit for this battle | The flagship receives the plans. It is a separate vessel from Leia’s escaping corvette. `scarif-uplink`, `plans-to-leia`. [S3, S194, S195, S201] (C) |
+| `vader-fortress` | Vader’s fortress · stronghold · Mustafar | Vader summons Krennic after the raid on Eadu. Restrict this site to the standalone film layer. `krennic-summons`. [S196] (C) |
 
 ## 4. Events
 
@@ -450,6 +487,27 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `citadel-confrontation` | sith-citadel · separate confrontation | Rey faces Palpatine with help from the Jedi who came before her. Ben gives his life to restore hers after she defeats Palpatine. [S110, S114, S140, S141] (C) |
 | `tatooine-tribute` | lars-farm · epilogue | Rey buries Luke and Leia’s lightsabers at the abandoned homestead. She gives her name as Skywalker. The studio’s discussion identifies the homestead and both lightsabers. [S11, S110, S154, S160] (C) |
 
+### Rogue One · Events · standalone film
+
+| ID | Place and film locator | Action |
+|---|---|---|
+| `ersos-found` | lahmu · prologue | Krennic finds the Erso family and forces Galen back into Imperial service. Jyn is still a child. [S188, S196, S200] (C) |
+| `tivik-report` | ring-kafrene · intelligence lead | Tivik tells Cassian of the defecting pilot and a weapon capable of destroying a planet. He gives Cassian a lead, not the plans. [S200, S201] (C) |
+| `wobani-release` | wobani · prisoner transport | Alliance Pathfinders free Jyn while she is in Imperial custody. [S189] (C) |
+| `jyn-briefing` | base-one · initial briefing | The Alliance wants Jyn’s help reaching Saw on Jedha and learning what Galen knows. The order concerning Galen is withheld from Jyn. [S201] (C, secondary) |
+| `galen-message` | cadera · partisan base | Saw shows Jyn the message brought by Bodhi. It identifies a flaw and directs the rebels toward the plans. This message and the Scarif design archive are separate records. [S191, S195, S201, S204] (C) |
+| `jedha-test` | jedha-holy-city, cadera, death-star-1 · weapons test | The first Death Star fires on the Holy City. The party escapes the expanding devastation. Saw stays behind. The target is a city on the moon. [S190, S191, S196, S199, S201] (C) |
+| `eadu-raid` | eadu · Imperial installation | Krennic confronts Galen before the rebel raid. Jyn reaches her father, who dies there. The survivors leave aboard an Imperial shuttle. [S192, S196, S197, S201] (C) |
+| `krennic-summons` | vader-fortress, mustafar · Imperial branch | Vader calls Krennic to Mustafar over the security of the project. Jyn’s group does not make this visit. [S196] (C) |
+| `scarif-volunteers` | base-one · council and departure | The council does not give Jyn the support she seeks. Cassian and the volunteers leave with her. Bodhi supplies the call sign. [S197, S199, S201] (C) |
+| `scarif-entry` | scarif-gate, scarif · infiltration | The volunteers pass through the shield in the captured shuttle. Jyn, Cassian and K-2SO head for the archive. [S193, S197, S201] (C) |
+| `scarif-archive` | scarif-citadel · data vault | K-2SO holds off pursuit while Jyn and Cassian recover the design data. The cartridge holds the plans for the station. [S195, S199, S201] (C) |
+| `scarif-relay` | scarif · communications on the ground | Chirrut reaches the master switch. Bodhi can then request support from the fleet. The file itself travels through a separate uplink. [S195, S201] (C, switch and request from secondary account) |
+| `scarif-gate-falls` | scarif-gate · battle in orbit | A rebel Hammerhead drives a disabled Star Destroyer into another. The collision takes down the shield gate, allowing transmission. [S198, S201] (C) |
+| `scarif-uplink` | scarif-citadel, profundity · transmission | Jyn sends the plans to the fleet. The Profundity receives them while Jyn and Cassian remain on Scarif. [S195, S196, S199] (C) |
+| `scarif-strike` | scarif, death-star-1 · Imperial strike | The station fires on Scarif. Jyn and Cassian die there after sending the data. [S196, S199, S205] (C) |
+| `plans-to-leia` | profundity, tantive-iv · evacuation | Rebel crew carry a copy to Leia’s ship. The Tantive IV escapes. Its capture above Tatooine belongs to the opening of Episode IV. [S3, S195, S201, S205] (C) |
+
 ## 5. Journeys
 
 | ID · gate | Travelers and ordered places | What each leg establishes |
@@ -543,6 +601,15 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `rey-from-wreck` | Rey · throne-room-wreck → ahch-to → exegol | She takes Kylo’s ship to the island, then uses Luke’s X-wing and the surviving wayfinder to reach Exegol. Two craft and two device histories are involved. [S32, S110, S138, S139, S154] (C) |
 | `ben-returns-to-exegol` | Ben Solo · kef-bir → exegol → sith-citadel | After Rey leaves him on Kef Bir, Ben chooses to help her. His arrival is a separate leg from her X-wing journey. An intermediate stop or vehicle is not established here. [S110, S114, S154] (C) |
 | `resistance-exegol` | Resistance fleet · ajan-kloss → exegol | Poe and the Resistance follow Rey’s route to the Sith fleet. Lando and Chewbacca arrive later with ships they gathered separately. Their individual recruitment stops are unknown. [S112, S135, S142, S153, S154] (C) |
+
+### Rogue One · Journeys · standalone film
+
+| ID | Travelers and stops | Evidence for each leg |
+|---|---|---|
+| `jyn-to-saw` | Jyn · wobani → base-one → jedha-holy-city → cadera | Freed from the prison transport, she is taken to Yavin. She travels with Cassian’s party to Jedha and reaches Saw after the fighting in the city. S201 supplies the connections. [S189, S191, S201] (C) |
+| `eadu-to-yavin` | Jyn and companions · cadera → eadu → base-one | The group escapes Jedha in the U-wing. After the raid they leave Eadu in the stolen SW-0608 and return to the Alliance. [S192, S197, S199, S201] (C) |
+| `rogue-one-insertion` | Jyn, Cassian and K-2SO with the volunteers · base-one → scarif-gate → scarif → scarif-citadel | Bodhi pilots the captured shuttle to Scarif. Jyn, Cassian and K-2SO continue into the tower while the other volunteers stay outside. [S193, S195, S197, S199, S201] (C) |
+| `krennic-investigates` | Krennic · eadu → vader-fortress → scarif | Krennic escapes the raid, answers Vader’s summons on Mustafar and investigates Galen’s communications at Scarif. [S196] (C) |
 
 ## 6. Codex
 
@@ -641,12 +708,27 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `jannah` | Jannah · former stormtrooper | She meets Finn on Kef Bir and joins the fight at Exegol. [S111, S149, S152] (C) |
 | `citizens-fleet` | Citizens’ fleet · civilian reinforcements | Lando and Chewbacca bring ships from across the galaxy. This contingent joins the Resistance already fighting at Exegol. [S112, S135, S153] (C) |
 
+### Rogue One · Codex · standalone film
+
+| ID | Entry | Role in this film |
+|---|---|---|
+| `jyn-erso` | Jyn Erso · rebel volunteer | Galen’s daughter urges the Alliance to act on the weakness he disclosed. She helps obtain the plans at Scarif. [S195, S199, S204, S207] (C) |
+| `cassian-andor` | Cassian Andor · Alliance intelligence officer | An informant’s lead brings Cassian into the mission. He volunteers to accompany Jyn after her appeal. [S199, S200, S207] (C) |
+| `bodhi-rook` | Bodhi Rook · defecting cargo pilot | Bodhi brings Galen’s message and later flies the stolen shuttle. [S197, S200, S201, S207] (C) |
+| `k2so` | K-2SO · reprogrammed Imperial droid | Cassian’s companion helps take the shuttle on Eadu and protects the team in the archive. [S197, S199, S201, S207] (C) |
+| `chirrut-imwe` | Chirrut Îmwe · warrior monk | Chirrut is blind and trusts in the Force. His training and faith shape how he acts on Jedha and Scarif. [S201, S202] (C) |
+| `baze-malbus` | Baze Malbus · soldier | Baze fights beside his friend Chirrut. They join the rebels who leave Jedha. [S201, S203] (C) |
+| `galen-erso` | Galen Erso · scientist | Coerced into the Death Star project, Galen tries to give its enemies a way to destroy it. [S195, S196, S204] (C) |
+| `orson-krennic` | Orson Krennic · Imperial research director | Krennic oversees weapons research and tries to keep control of the Death Star project. [S196] (C) |
+| `admiral-raddus` | Admiral Raddus · Rebel commander | The Mon Calamari admiral commands the fleet during the Scarif operation. [S194, S201, S206] (C) |
+
 ## 7. Open questions
 
-- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level support for the numerical dates before calling them licensed-reference dates. Record the first standalone film as a separate viewing choice. Keep physical recovery of the wayfinder on Ahch-To secondary-only pending a licensed scene.
+- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level source evidence for the numerical dates. Check the remaining standalone-film inventory and retain separate work visibility. The Ahch-To wayfinder recovery has secondary evidence only.
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
+- **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** Twenty system cells agree across the two PDFs in §2. Eleven sequel systems have rows only in the newer index, and Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Standalone films, television, current-continuity books and comics remain unassessed. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Rogue One has a partial standalone pass. Other standalone films, television, current-continuity books and comics remain unassessed as independent works. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ## 8. Track A additions
 
