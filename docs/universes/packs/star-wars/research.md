@@ -1,6 +1,6 @@
 # Star Wars galaxy atlas research
 
-**In progress.** All nine numbered films have partial coverage. The tables index verified principal routes and identify secondary evidence and remaining gaps. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Rogue One has its own partial route. As of 2026-12-04 UTC, 10/13 released films in Lucasfilm’s catalogue have narrative rows here. [S1, S2, S16, S208] (C)
+**In progress.** All nine numbered films have partial coverage. The tables index verified principal routes and identify secondary evidence and remaining gaps. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Rogue One and the 2008 Clone Wars film each have a separate partial route. As of 2026-12-04 UTC, 11/13 released films in Lucasfilm’s catalogue have narrative rows here. [S1, S2, S16, S208] (C)
 
 | Gate | Work and release year [S2] (C) | Coverage |
 |---|---|---|
@@ -17,7 +17,7 @@
 | Separate work or branch | Coverage and disclosure |
 |---|---|
 | *Rogue One: A Star Wars Story* (2016) | In progress. Principal locations, intelligence trail and delivery of the plans. Use a separate *Rogue One* selection for all four tables. The release falls between VII and VIII, while its ending leads into IV. Its backstory stays hidden from a reader selecting only IV. [S2, S182, S186, S205] (C) |
-| *The Clone Wars* (2008 animated feature) | Not started. The feature has its own catalogue entry and its own rescue story. Research it separately from episodes of the series. [S209] (C) |
+| *The Clone Wars* (2008 animated feature) | In progress. Christophsis, the Teth rescue, the Tatooine return and Padmé’s separate investigation are indexed. In Lucasfilm’s story order the film falls after “Cat and Mouse” and “Hidden Enemy” and before “Clone Cadets.” Selecting the film does not reveal its neighboring TV episodes. [S209, S213–S216] (C) |
 | *Solo: A Star Wars Story* (2018) | Not started. Its early Han, Chewbacca and Lando story belongs to a separate selection. [S210] (C) |
 | *The Mandalorian and Grogu* (2026) | Not started. The film and its television background require distinct coverage. [S208, S211] (C) |
 | Other media | Television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
@@ -138,6 +138,10 @@ Ilum also appears at G-7 on viewer page 47 of S47. Naboo and D’Qar share O-17 
 All six index entries match the atlas tour’s regions. The cell indexed under Jedha locates the system containing the moon. Inside it, NaJedha is the parent planet, Jedha the moon and NiJedha the city. The named lanes in the tour are suggestions to the article’s reader. The film routes in §5 use narrative stops only. [S48, S187, S190, S191] (C)
 
 The Scarif plans change medium. Jyn takes the archive cartridge, transmits its data from the Citadel to the Profundity and remains on the surface. A copy reaches the Tantive IV and then R2-D2 in Episode IV. Depict the uplink as a signal and the later handoff as movement of a copy. The original cartridge has no verified journey to Tatooine. [S3, S13, S195, S201] (C)
+
+### The Clone Wars film geography
+
+The systems indexes agree on Christophsis (Savareen sector, Q-16, viewer pp. 19 and 10) and Teth (Baxel sector, U-12, viewer pp. 104 and 52), in older/newer PDF order. Both are in the Outer Rim. The Teth entry also describes Hutt influence there. Political control, galactic region and the site’s position on a mesa describe different things. The return to Tatooine and Padmé’s intervention from Coruscant use existing system records. [S47, S48, S215–S218, S221] (C)
 
 ## 3. Places
 
@@ -311,6 +315,15 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `scarif-gate` | Shield gate · orbital installation · above Scarif | The shield is an obstacle to communication from the surface. A collision opens the way for the transmission. `scarif-gate-falls`. [S193, S198, S201] (C) |
 | `profundity` | Profundity · moving rebel flagship · Scarif orbit for this battle | The flagship receives the plans. It is a separate vessel from Leia’s escaping corvette. `scarif-uplink`, `plans-to-leia`. [S3, S194, S195, S201] (C) |
 | `vader-fortress` | Vader’s fortress · stronghold · Mustafar | Vader summons Krennic after the raid on Eadu. Restrict this site to the standalone film layer. `krennic-summons`. [S196] (C) |
+
+### The Clone Wars · 2008 film only
+
+| ID | Location and parent | Event and context |
+|---|---|---|
+| `christophsis` | Christophsis · planet · Outer Rim | Crystalline formations rise around the battlefield. Ahsoka brings Anakin orders here during the Republic defense. `ahsoka-arrives`, `shield-on-christophsis`. [S214, S217] (C) |
+| `teth` | Teth · jungle world · Outer Rim | Mesas rise above the canopy. One supports the monastery that is the objective of the rescue. `teth-ascent`. [S47, S48, S215, S218] (C) |
+| `teth-monastery` | Teth monastery · stronghold · Teth | Separatists occupy a former B’omarr sanctuary high above the jungle. The Jedi find Jabba’s missing child here. `rotta-located`, `teth-escape`. [S215, S218] (C) |
+| `ziro-palace` | Ziro’s palace · Hutt stronghold · Coruscant | Padmé confronts Ziro and becomes his prisoner here. Her investigation proceeds on Coruscant while the rescuers travel to Tatooine. `padme-investigates`. [S216, S221] (C) |
 
 ## 4. Events
 
@@ -515,6 +528,20 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `scarif-strike` | scarif, death-star-1 · Imperial strike | The station fires on Scarif. Jyn and Cassian die there after sending the data. [S196, S199, S205] (C) |
 | `plans-to-leia` | profundity, tantive-iv · evacuation | Rebel crew carry a copy to Leia’s ship. The Tantive IV escapes. Its capture above Tatooine belongs to the opening of Episode IV. [S3, S195, S201, S205] (C) |
 
+### The Clone Wars · 2008 film only
+
+| ID | Place and film locator | Action |
+|---|---|---|
+| `ahsoka-arrives` | christophsis · opening battle | Ahsoka joins Anakin as his assigned Padawan and brings the Council’s message. Earlier fighting on this world belongs to other works. [S213, S214, S217] (C) |
+| `shield-on-christophsis` | christophsis · ground battle | Anakin and Ahsoka get behind the Separatist lines to disable the shield protecting the droids. [S217] (C) |
+| `jabba-negotiations` | jabba-palace · parallel mission | Obi-Wan meets Jabba on Tatooine while Anakin and Ahsoka pursue the missing Huttlet. Access to Hutt-controlled routes is at stake. [S215, S221, S223] (C) |
+| `teth-ascent` | teth, teth-monastery · cliff assault | The Jedi and their troops climb the mesa to reach the monastery. The height matters to the action, though no measured height is established here. [S215, S218] (C) |
+| `rotta-located` | teth-monastery · rescue | Ahsoka and Anakin take charge of the sick Rotta. A recording of them with him becomes part of Dooku’s case against the Jedi. [S215, S220–S222] (C) |
+| `teth-escape` | teth-monastery, teth · departure | Obi-Wan engages Ventress while the rescuers leave with Rotta in the Twilight. [S215, S219, S222] (C) |
+| `padme-investigates` | ziro-palace, coruscant · parallel investigation | Padmé’s visit to Ziro exposes his role alongside Dooku. Her subsequent intervention reaches Jabba while she is still on Coruscant. [S216, S221, S223] (C) |
+| `tatooine-decoy` | tatooine · after the crash | Anakin engages Dooku while Ahsoka carries Rotta toward Jabba. She faces Dooku’s guards on her route. [S216, S219] (C) |
+| `rotta-returned` | jabba-palace · resolution | Rotta is reunited with his father. Padmé’s evidence breaks the accusation against the Jedi, and Jabba agrees to let the Republic use the routes. [S216, S221, S223] (C) |
+
 ## 5. Journeys
 
 | ID · gate | Travelers and ordered places | What each leg establishes |
@@ -617,6 +644,13 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `eadu-to-yavin` | Jyn and companions · cadera → eadu → base-one | The group escapes Jedha in the U-wing. After the raid they leave Eadu in the stolen SW-0608 and return to the Alliance. [S192, S197, S199, S201] (C) |
 | `rogue-one-insertion` | Jyn, Cassian and K-2SO with the volunteers · base-one → scarif-gate → scarif → scarif-citadel | Bodhi pilots the captured shuttle to Scarif. Jyn, Cassian and K-2SO continue into the tower while the other volunteers stay outside. [S193, S195, S197, S199, S201] (C) |
 | `krennic-investigates` | Krennic · eadu → vader-fortress → scarif | Krennic escapes the raid, answers Vader’s summons on Mustafar and investigates Galen’s communications at Scarif. [S196] (C) |
+
+### The Clone Wars · 2008 film only
+
+| ID | Travelers and stops | Leg evidence |
+|---|---|---|
+| `clone-wars-rescue` | Anakin and Ahsoka · christophsis → teth → teth-monastery → tatooine → jabba-palace | They receive the assignment on Christophsis, climb to the monastery, then escape in the Twilight. After the crash their local paths diverge. Ahsoka escorts Rotta while Anakin encounters Dooku. [S209, S214–S216, S219, S223] (C) |
+| `kenobi-hutt-mission` | Obi-Wan · christophsis → jabba-palace → teth | He leaves the Christophsis story for an audience with Jabba, then helps cover the rescuers’ escape on Teth. The sources establish these stops without identifying the transit lanes. [S214, S215] (C) |
 
 ## 6. Codex
 
@@ -729,13 +763,23 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `orson-krennic` | Orson Krennic · Imperial research director | Krennic oversees weapons research and tries to keep control of the Death Star project. [S196] (C) |
 | `admiral-raddus` | Admiral Raddus · Rebel commander | The Mon Calamari admiral commands the fleet during the Scarif operation. [S194, S201, S206] (C) |
 
+### The Clone Wars · 2008 film only
+
+| ID | Entry | Role in this film |
+|---|---|---|
+| `ahsoka-tano` | Ahsoka Tano · Jedi Padawan | Yoda assigns Ahsoka to Anakin. Her role carrying Rotta belongs to the film, while her subsequent service requires later work selections. [S209, S214–S216] (C) |
+| `rotta` | Rotta · Jabba’s son | The missing Huttlet is the object of both the rescue and the attempt to frame the Jedi. Withhold his later history in a film-only view. [S209, S220] (C) |
+| `ziro` | Ziro · Hutt conspirator | Jabba’s uncle works with Dooku in hope of taking over Jabba’s interests. [S221] (C) |
+| `asajj-ventress` | Asajj Ventress · Separatist agent | Dooku’s assassin pursues the rescuers and fights Obi-Wan. [S209, S215, S222] (C) |
+| `twilight-freighter` | Twilight · spice freighter | Anakin and Ahsoka use the battered ship to get Rotta away from Teth. It crash-lands on Tatooine. [S219] (C) |
+
 ## 7. Open questions
 
-- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level source evidence for the numerical dates. Research the 2008 Clone Wars feature, Solo and The Mandalorian and Grogu under separate viewing options. The Ahch-To wayfinder recovery has secondary evidence only.
+- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level source evidence for the numerical dates. Continue with Solo and The Mandalorian and Grogu under separate viewing options. For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only.
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** Twenty system cells agree across the two PDFs in §2. Eleven sequel systems have rows only in the newer index, and Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Rogue One has a partial standalone pass. Other standalone films, television, current-continuity books and comics remain unassessed as independent works. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Rogue One and the 2008 Clone Wars film have partial standalone passes. Solo and The Mandalorian and Grogu, television, current-continuity books and comics remain unassessed as independent works. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ## 8. Track A additions
 
