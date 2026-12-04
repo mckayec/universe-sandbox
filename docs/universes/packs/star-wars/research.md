@@ -1,6 +1,6 @@
 # Star Wars galaxy atlas research
 
-**In progress.** The packet currently covers principal routes through Episode VIII. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Other screen and publishing branches still need separate coverage decisions. [S1, S2, S16] (C)
+**In progress.** All nine numbered films have partial coverage. The tables index verified principal routes and identify secondary evidence and remaining gaps. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Other screen and publishing branches still need separate coverage decisions. [S1, S2, S16] (C)
 
 | Gate | Work and release year [S2] (C) | Coverage |
 |---|---|---|
@@ -12,7 +12,7 @@
 | 6 | III · Revenge of the Sith (2005) | Principal missions, four Order 66 cutaways, the Mustafar parties and the twins’ separate destinations checked. [S78, S83–S94, S96] (C) |
 | 7 | VII · The Force Awakens (2015) | Jakku escape, Takodana split, Hosnian destruction, two Starkiller parties and Ahch-To coda checked. [S99–S118] (C) |
 | 8 | VIII · The Last Jedi (2017) | D’Qar evacuation, Cantonica detour, two Supremacy parties, Ahch-To and Crait checked. [S119–S135] (C) |
-| 9 | IX · The Rise of Skywalker (2019) | Pending |
+| 9 | IX · The Rise of Skywalker (2019) | Both wayfinders, the separate arrivals at Exegol and the Tatooine coda are documented. Several travel transitions rely on a secondary synopsis. [S110–S114, S135, S137–S154] (C) |
 
 ## 1. Meta
 
@@ -91,6 +91,10 @@ Kamino is an ocean planet beyond the Outer Rim. Dex places it twelve parsecs sou
 Ilum also appears at G-7 on viewer page 47 of S47. Naboo and D’Qar share O-17 on S48 but belong to different regions. Grid cells do not double as region identifiers. [S47, S48] (C)
 
 **Episode VIII systems.** S48 lists Cantonica at S-4 (viewer page 9, Corporate Sector, Outer Rim) and Crait at N-17 (page 11, Outer Rim). Neither name returned a match in the searchable 2015 appendix. The Raddus and Supremacy are mobile ships involved in the pursuit. Give Cantonica and Crait system markers, and place the ships only at sourced encounters. [S47, S48, S120, S122, S130, S131] (C)
+
+**Episode IX systems.** The 61-page appendix identifies Ajan Kloss (Outer Rim, L-5, p. 1), Pasaana (Expansion Region, O-13, p. 41), Kijimi (Mid Rim, R-8, p. 28) and Exegol (Unknown Regions, F-7, p. 17). None of those four names returned a match in the older PDF. Kef Bir is a local moon in the Endor system at H-16. The other Endor moon in the atlas is the forest moon. Neither moon receives a separate galaxy grid cell. [S47, S48, S37, S149, S150] (C)
+
+**Wayfinder custody.** The two devices supply a route to one destination. The opening find on Mustafar and the later find in the wreckage on Kef Bir belong to different artifacts. The dagger points the party to the latter device. Keep its inscription separate from the navigational data in the wayfinders themselves. [S110, S138, S139, S145, S154] (C)
 
 ## 3. Places
 
@@ -220,6 +224,22 @@ Gate 4 marks the first sustained story role of Coruscant in this pass. The city 
 | `crait-base` | Crait outpost · former mine and Rebel base · Crait | Leia kept the old base’s coordinates. Resistance survivors take shelter here before escaping aboard the Falcon. `crait-defense`, `falcon-rescue`. [S110, S132, S135] (C) |
 
 **Returning world.** Ahch-To was introduced at gate 7. The island teaching scenes and Luke’s final projection belong here. S134 identifies the island temple and meditation ledge. [S32, S109, S110, S134] (C)
+
+### Episode IX places · gate 9
+
+| ID | Name, type and parent | Story role and events |
+|---|---|---|
+| `corvax-fen` | Corvax Fen · bog · Mustafar | Kylo recovers a wayfinder that belonged to his grandfather near the ruins of Vader’s castle. This terrain is a new era for the world seen in Episode III. `first-wayfinder`. [S88, S138, S139] (C) |
+| `exegol` | Exegol · world · Unknown Regions | The Sith redoubt contains a citadel and an armada. Kylo reaches it before Rey and the Resistance. `palpatine-offer`, `exegol-fleet`. [S114, S139–S141, S151] (C) |
+| `sith-citadel` | Sith Citadel · structure · Exegol | The stronghold rises above underground spaces. Rey’s confrontation with Palpatine is distinct from the fleet engagement. `citadel-confrontation`. [S110, S140, S141, S154] (C) |
+| `ajan-kloss` | Ajan Kloss · Resistance base world · Outer Rim | Rey trains at the Resistance outpost. The party sets out from here to trace the wayfinder. `resistance-intelligence`. [S48, S110, S142, S154] (C) |
+| `pasaana` | Pasaana · desert world · Expansion Region | Ochi’s abandoned ship and the clue to the lost wayfinder draw the party here. `pasaana-clue`, `chewbacca-captured`. [S48, S143–S145, S153, S154] (C) |
+| `kijimi` | Kijimi · world · Mid Rim | The party seeks help reading the Sith inscription. Chewbacca is held aboard a ship above the world. `kijimi-translation`, `chewbacca-rescue`. [S48, S112, S146–S148, S154] (C) |
+| `kijimi-city` | Kijimi City · mountain city · Kijimi | Zorii and Babu Frik help the travellers during the First Order occupation. The city and the ship above it are separate stops. `kijimi-translation`. [S112, S146, S147, S154] (C) |
+| `kef-bir` | Kef Bir · ocean moon · Endor system | Debris from the second Death Star lies in the sea. Jannah and her company live on this moon. `kef-bir-duel`. [S38, S149, S150, S152] (C) |
+| `throne-room-wreck` | Ruined throne tower · wreck site · Kef Bir | Rey searches the surviving Death Star wreckage for the Emperor’s wayfinder. Link to the station’s earlier history at gate 3. `second-wayfinder`. [S38, S110, S145, S149, S150] (C) |
+
+**Object continuity.** The original Death Star II marker is appropriate for Episode VI. Use the local wreck marker in gate 9 and preserve the different moon parents. [S37, S38, S149, S150] (C)
 
 ## 4. Events
 
@@ -373,6 +393,26 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `crait-projection` | ahch-to and crait · confrontation | Luke projects an image of himself from Ahch-To to face Kylo on Crait. He buys time for the survivors and subsequently passes into the Force. [S32, S114] (C) |
 | `falcon-rescue` | crait-base, crait · escape | Rey helps Leia and the remaining fighters escape. Chewbacca and the Falcon carry the survivors away. [S10, S110, S114, S135] (C) |
 
+### Episode IX events · gate 9
+
+| ID | Scene and places | Participants and result |
+|---|---|---|
+| `first-wayfinder` | corvax-fen · opening search | Kylo claims Vader’s device on Mustafar and follows it to Exegol. [S114, S138–S140, S154] (C) |
+| `palpatine-offer` | sith-citadel · first audience | Palpatine offers Kylo control of a fleet if he kills Rey. Kylo learns how Palpatine manipulated him through Snoke. [S114, S140, S141, S151, S154] (C) |
+| `resistance-intelligence` | ajan-kloss · Resistance briefing | Poe, Finn and Chewbacca bring word of the Emperor. Rey and her party set out to follow clues to a wayfinder. [S110–S112, S142, S154] (C) |
+| `pasaana-clue` | pasaana · Ochi search | The party finds the dagger connected to Ochi. C-3PO recognizes the Sith writing but cannot provide its translation under his existing programming. [S143–S145, S148, S154] (C) |
+| `chewbacca-captured` | pasaana · separation | The Knights of Ren capture Chewbacca. He survives the apparent destruction of his transport, though his friends initially believe him dead. [S135, S154] (C) |
+| `kijimi-translation` | kijimi-city · droidsmith | C-3PO consents to the memory operation needed for Babu Frik to recover the inscription. It gives the location of the lost wayfinder. [S145, S148, S154] (C) |
+| `chewbacca-rescue` | kijimi (ship overhead) · rescue | Zorii’s data-medallion gives Poe access to the ship. Poe and Finn recover Chewbacca. Rey learns her family’s connection to Palpatine during this part of the quest. [S110, S112, S135, S147, S154] (C) |
+| `second-wayfinder` | throne-room-wreck · search | Rey finds the second device in the wreckage. Kylo destroys it. The device from Mustafar still exists. [S110, S138, S139, S150, S154] (C) |
+| `kef-bir-duel` | kef-bir · duel | Leia reaches out to her son. Rey wounds him and then heals him. She leaves the moon, while Ben discards his Sith weapon. [S110, S114] (C) |
+| `kijimi-destroyed` | kijimi · demonstration | Palpatine sends a Sith warship to destroy Kijimi. The travelling party has already left. [S151, S154] (C) |
+| `rey-returns-to-ahch-to` | ahch-to · retreat | Rey returns to Luke’s island. His spirit encourages her to face Palpatine, and she takes his X-wing on the next leg. [S32, S110, S154] (C) |
+| `exegol-path` | ahch-to → exegol · navigation | Rey uses the surviving device from Ben’s ship and transmits a course the Resistance can follow. The transfer and transmission are checked against the secondary synopsis. [S110, S139, S154] (C) |
+| `exegol-fleet` | exegol · fleet engagement | Poe leads the Resistance attack. Finn and Jannah act against a command ship. Lando and Chewbacca bring civilian reinforcements. [S111, S112, S135, S151–S153] (C) |
+| `citadel-confrontation` | sith-citadel · separate confrontation | Rey faces Palpatine with help from the Jedi who came before her. Ben gives his life to restore hers after she defeats Palpatine. [S110, S114, S140, S141] (C) |
+| `tatooine-tribute` | lars-farm · epilogue | Rey buries Luke and Leia’s lightsabers at the abandoned homestead. She gives her name as Skywalker. [S11, S110, S154] (C) |
+
 ## 5. Journeys
 
 | ID · gate | Travelers and ordered places | What each leg establishes |
@@ -452,6 +492,16 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `crait-survivors` | Resistance survivors · crait-base → crait (Falcon departure) | The survivors leave the old outpost with help from Rey and escape on the Falcon. Their next base is a later disclosure. [S10, S110, S114, S135] (C) |
 
 **Projection.** Luke’s body stays on Ahch-To. A connection to the Crait event can represent his appearance there. A travel leg would put him on the wrong world. [S32, S114] (C)
+
+### Episode IX journeys · gate 9
+
+| ID | Party and ordered places | Leg evidence |
+|---|---|---|
+| `kylo-to-exegol` | Kylo · corvax-fen → exegol → sith-citadel | Vader’s wayfinder gives him access to the redoubt. This is his first visit in the film. [S114, S138–S141, S154] (C) |
+| `wayfinder-search` | Rey, Poe, Finn and companions · ajan-kloss → pasaana → kijimi-city → kef-bir | The lead on Ochi takes them to Pasaana. Reading the dagger requires help on Kijimi. The translation directs them to the Endor system. Chewbacca is separated and rescued before the moon visit. [S110–S112, S135, S142–S149, S154] (C) |
+| `rey-from-wreck` | Rey · throne-room-wreck → ahch-to → exegol | She takes Kylo’s ship to the island, then uses Luke’s X-wing and the surviving wayfinder to reach Exegol. Two craft and two device histories are involved. [S32, S110, S138, S139, S154] (C) |
+| `ben-returns-to-exegol` | Ben Solo · kef-bir → exegol → sith-citadel | After Rey leaves him on Kef Bir, Ben chooses to help her. His arrival is a separate leg from her X-wing journey. An intermediate stop or vehicle is not established here. [S110, S114, S154] (C) |
+| `resistance-exegol` | Resistance fleet · ajan-kloss → exegol | Poe and the Resistance follow Rey’s route to the Sith fleet. Lando and Chewbacca arrive later with ships they gathered separately. Their individual recruitment stops are unknown. [S112, S135, S142, S153, S154] (C) |
 
 ## 6. Codex
 
@@ -533,11 +583,20 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `master-codebreaker` | Master Codebreaker · intended contact | Maz describes how to recognize him. He does not accompany Finn, Rose and DJ aboard the Supremacy. [S126–S128] (C) |
 | `paige-tico` | Paige Tico · Resistance bomber gunner | Rose’s sister serves on the bomber Cobalt Hammer during the evacuation. [S112, S126, S136] (C) |
 
+### Episode IX codex · gate 9
+
+| ID | Entry | Scope and disclosure |
+|---|---|---|
+| `sith-wayfinder` | Sith wayfinder · navigation artifact | Two wayfinders preserve the route to Exegol. Track Vader’s device separately from the Emperor’s device. [S138, S139, S150, S154] (C) |
+| `ochi-blade` | Ochi’s dagger · clue | The Sith writing identifies the Emperor’s wayfinder location. C-3PO’s interpretation is essential to finding it. [S145, S148] (C) |
+| `jannah` | Jannah · former stormtrooper | She meets Finn on Kef Bir and joins the fight at Exegol. [S111, S149, S152] (C) |
+| `citizens-fleet` | Citizens’ fleet · civilian reinforcements | Lando and Chewbacca bring ships from across the galaxy. This contingent joins the Resistance already fighting at Exegol. [S112, S135, S153] (C) |
+
 ## 7. Open questions
 
-- **Resume at Episode IX (gate 9).** Trace the wayfinders and the party from Ajan Kloss to Pasaana, Kijimi, Kef Bir and Exegol. Separate Rey’s Ahch-To return, the Resistance and civilian fleets, and the Tatooine epilogue.
+- **Resume at the Episode I scene checks in §7.** Resolve the underwater trip, the Tatooine departure encounter and the Theed duel site. Then verify the Episode IX transfer of the surviving wayfinder against a scene-level or licensed primary source.
 - **Remaining detail from gates 1–4.** Check Episode IV secondary sites, Episode V’s fleet rendezvous, smaller Endor stops, the Episode I underwater passage, Tatooine departure encounter and the interior duel route. Verify what the film names on screen. The studio accounts supply scene anchors but the films were not screened for dialogue or frame order.
-- **Map precision.** Twenty system cells agree across the two PDFs in §2. Seven sequel systems have rows only in the newer index, and Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
+- **Map precision.** Twenty system cells agree across the two PDFs in §2. Eleven sequel systems have rows only in the newer index, and Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
 - **Coverage boundary.** Standalone films, television, current-continuity books and comics remain unassessed. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ## 8. Track A additions
