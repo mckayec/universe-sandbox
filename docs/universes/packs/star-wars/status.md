@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Research the 2008 Clone Wars film as a separate selection, then Solo and The Mandalorian and Grogu. Preserve §7 evidence holds and confirm interleaved TV stories do not leak into film layers.
-updated: 2026-12-04T01:56:20Z
+next-action: Research Solo’s principal stops under a separate film selection, then The Mandalorian and Grogu. Reconcile outstanding scene and source coverage in §7 before research-ready.
+updated: 2026-12-04T01:59:17Z
 idle-runs: 0
-note: 10/13 released catalogue films have partial narrative coverage. 185/185 event location references, 130/130 journey stops and 145/145 place-to-event references resolve. The packet cites 212/212 registered source IDs.
+note: 11/13 released films have partial narrative coverage. 113 places, 152 events, 47 journeys and 66 codex entries cite 223 registered sources. 197/197 event locations and 138/138 journey stops resolve.
 
 # Star Wars
 
@@ -38,3 +38,5 @@ Track C · view: Galaxy
 - 2026-12-04T01:54:12Z: Saved the standalone Rogue One unit. Its twelve new places, sixteen events, four routes and nine codex entries distinguish the physical plans cartridge, the uplink and the copy carried to Leia. Six of six new map entries checked. The VI–VII interval discrepancy is recorded in §7. Sources 628887e8871bccc2ec046a17a010544064c9f2be and research a2e1a33ed1e7f0aec0180fdb89a75392d80d38eb.
 
 - 2026-12-04T01:56:20Z: Reconciled the catalogue denominator and established separate locations for the Naboo parley and Kijimi rescue ships. Checked all 358 record rows for source and confidence tags, all declared source IDs and the location and event references. These checks establish structure only. Sources 3baf5ad01b0819b4c0d18fa078894e23b4cafd69 and research f576cd22604ac09d9c39a654969f418f3d20a9a9.
+
+- 2026-12-04T01:59:17Z: Saved the 2008 feature’s Teth rescue, Rotta’s return and the parallel investigation on Coruscant. Added four places, nine events, two journeys and five codex entries. Two of two additional map cells agree in the two indexes. The surrounding television episodes remain separate. Sources 298d9ac053d480011a10cef9909d43f755b0bf38 and research 785291293ed85b2ed9921a1a41a1ce2fc8611528.
