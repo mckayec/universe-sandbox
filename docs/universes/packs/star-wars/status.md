@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Check the Episode IV Jundland encounter, Obi-Wan’s home and Yavin briefing. Continue with the Episode V fleet rendezvous and the Episode VI Ewok village.
-updated: 2026-12-04T01:39:56Z
+next-action: Check the nine films’ chronology against a named licensed reference. Seek scene-level evidence for the Episode IX wayfinder transfer, and keep standalone releases distinct from numbered-film gates.
+updated: 2026-12-04T01:43:24Z
 idle-runs: 0
-note: 9/9 numbered films have partial coverage. 88 places, 119 events, 40 journeys and 44 codex entries cite 164 sources. The Episode IX broadcast now has direct licensed-panel evidence.
+note: 9/9 numbered films have partial coverage. 95 places, 127 events, 41 journeys and 52 codex entries cite 180 source IDs. The fleet rendezvous has verified ship positions but no verified system cell.
 
 # Star Wars
 
@@ -30,3 +30,5 @@ Track C · view: Galaxy
 - 2026-12-04T01:35:07Z: Saved Episode IX, including both wayfinders, distinct Endor moons, and separate approaches to Exegol. Four new system rows are traceable to S48. This closes the initial nine-film traversal only. Sources 2d879bafb0f7130e17641eaec584d06e22764dd9 and research 291783af965a41ed7df625492bec4077ce340bc1.
 
 - 2026-12-04T01:39:56Z: Verified 3/3 targeted Episode I scene anchors and the Episode IX broadcast and homestead epilogue. The surviving wayfinder’s hardware transfer still relies on the secondary synopsis. Added the Episode VI version distinction for Naboo. Sources 1c6c9b5cea8cf0b9b627ff463aa270689e2e0649 and research 90d4414b9119e8150163e760449bbf343d02044d.
+
+- 2026-12-04T01:43:24Z: Saved all five original-trilogy follow-ups: the Jundland encounter, Kenobi’s home, Yavin briefing, Episode V fleet rendezvous and Bright Tree Village. Expanded the compactor, carbon chamber and Executor entries and the opening-gate codex. Sources 3bf9771a794a3eb6f059232a365c8bee64d44343 and research d0d935293e4304d0bd389e3b118bbe2988da2d3a.
