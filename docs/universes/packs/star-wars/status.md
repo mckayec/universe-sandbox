@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Check the closing flight and any licensed locator for Shakari’s orbital parent, then the BBY/ABY and wayfinder gaps in §7.
-updated: 2026-12-04T02:18:13Z
+next-action: Continue The Clone Wars with Rising Malevolence, Shadow of Malevolence and Destroy Malevolence. Keep the film chronology and scene-source gaps in research §7 open.
+updated: 2026-12-04T02:24:56Z
 idle-runs: 0
-note: 13/13 released films have partial coverage. The 2026 feature has 7 places, 7 events, 2 journeys and 2 codex records. Shakari is mapped as a moon with an unresolved parent. The opening base has no verified world name.
+note: 13/13 released films have partial coverage. The Clone Wars has 5/133 television episodes indexed in Lucasfilm story order. Episode disclosures and the 2008 feature remain independently gated.
 
 # Star Wars
 
@@ -48,3 +48,5 @@ Track C · view: Galaxy
 - 2026-12-04T02:16:45Z: Added 14/14 sourced and confidence-tagged rows under a separate 2026 feature gate. Recorded the Shakari classification discrepancy. Sources 3862900bf6b0715f6b93d947f06d7d074c65fa06 and research 5b52692be2e6c81ae2b365e028c1b0b88d04b282.
 
 - 2026-12-04T02:18:13Z: Separated two trips to Nal Hutta. Checked the opening pursuit and identified two official moon references while retaining the conflicting planet description. Sources ae38bf033911c28b19abbc3b0f44d7ec50195723 and research ff070539737c8bee98f63a14d19e68f26566f296.
+
+- 2026-12-04T02:24:56Z: Added the first five episode gates in Lucasfilm story order. Distinguished the Ryloth defenders, the diplomats on Toydaria and the later meeting on Rugosa. Sources a8b318f4bd55a26e34b0d1357e64f5b1ffae2e14 and research 638d9aa20a2f2df98909333e10891e45603eb820.
