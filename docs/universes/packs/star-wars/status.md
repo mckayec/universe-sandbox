@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue Clone Wars S1E5–7, and verify the nine named DK spreads and the reported Expanded Edition p. 189 locator when a readable edition is available.
-updated: 2026-12-04T02:39:14Z
+next-action: Continue Clone Wars S1E8 through S1E10 in story order. Confirm the nine DK spreads and the Expanded Edition p. 189 locator when readable pages are available.
+updated: 2026-12-04T02:50:28Z
 idle-runs: 0
-note: 13/13 released films and 8/133 Clone Wars TV episodes have partial coverage. Nine DK page locators are recorded, with 0/9 relevant spreads directly checked.
+note: 13/13 released films and 11/133 Clone Wars TV episodes have partial coverage. Nine DK page locators are recorded, with 0/9 relevant spreads directly checked.
 
 # Star Wars
 
@@ -54,3 +54,5 @@ Track C · view: Galaxy
 - 2026-12-04T02:26:03Z: Completed the three-episode Malevolence pass. Kept the rescue system, fixed hospital and moving cruiser distinct. Sources bffd75c83dd05e1f022d0500c2613561245e01f7 and research 9ea3d0e243a6bc8b0460a94ae57dab8f2ba8a482.
 
 - 2026-12-04T02:39:14Z: Added the targeted chronology and wayfinder lookup pages and official evidence for Maul’s base. The summons does not establish arrival. Sources 9c77cda4cbc53127314732fa9c438bd146fa5533 and research f490cfb89fc96396625893724cbb986da35d8af4.
+
+- 2026-12-04T02:50:28Z: Added Rishi Station, the Bothawui encounter and the two-episode R2-D2 transfer. Marked the Skytop moon identification as script evidence. Sources 59d2287c1f6bf5820ff3dd7d57cbbe7be59ea5bb and research 1d398f27239ed48bde408d68066964591b6a4071.
