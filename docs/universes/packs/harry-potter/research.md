@@ -107,6 +107,8 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `hogwarts-kitchens` · School kitchens | Rooms below the Great Hall | Ch. 21. The entrance is concealed by a painting of fruit. [G4, G8] (C) | `kitchen-reunion` |
 | `prefects-bathroom` · Prefects’ bathroom | Room at Hogwarts | Ch. 25. Harry takes the golden egg here to solve its clue. This is a different room from Myrtle’s own bathroom. [G4] (L) | `egg-underwater` |
 | `triwizard-maze` · Third-task maze | Temporary overlay on the Quidditch pitch | Ch. 28 introduces the site. Ch. 31 reveals the obstacles and what happens at the Cup. [G4, G6, G10] (C) | `maze-cup` |
+| `sirius-mountain-cave` · Sirius’s mountain refuge | Above Hogsmeade | Ch. 27. The three friends follow Sirius from a stile to a fissure in the rock. Buckbeak shelters inside. [G13] (C) | `sirius-outside-village` |
+| `moody-office` · Moody’s office | Hogwarts | Ch. 35. The impostor takes Harry to this office after the final task. [G14] (C) | `impostor-identified` |
 | `hangleton-graveyard` · Little Hangleton graveyard | Burial ground in Little Hangleton | Ch. 1 refers to the family burials. Harry’s own arrival is a ch. 32 disclosure. [G1, G6, G11] (C) | `graveyard-arrival`, `followers-summoned`, `cup-escape` |
 | `st-mungos` · St Mungo’s Hospital | London hospital, reported location | Book 4, ch. 30. Dumbledore tells Harry that Neville’s parents live here. The later visit has its own event gate. [G4, O4] (C) | `longbottom-report` |
 
@@ -137,7 +139,7 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `brockdale-bridge` · Brockdale Bridge | Bridge, exact site unresolved | Ch. 1. Its collapse is reported in the opening. The official discussion guide locates the meeting in London. It supplies no matching location for the bridge. [H1, H3] (L) | `bridge-report` |
 | `spinners-end` · Spinner’s End | Street and Snape family home, Cokeworth | Ch. 2. The two sisters visit Snape. Rowling identifies the town in a later account. Keep the connection to the Railview Hotel behind this disclosure. [H2] (C) | `sisters-visit`, `snape-vow` |
 | `budleigh-babberton` · Budleigh Babberton | Village, precise position unresolved | Ch. 4. Dumbledore brings Harry here on the way to the Weasleys. [H4] (L) | `slughorn-recruitment` |
-| `slughorn-lodging` · Slughorn’s borrowed house | Temporary residence in Budleigh Babberton | Ch. 4. The absent owners are on holiday. Slughorn is using their house while avoiding attention. [H4] (L) | `slughorn-recruitment` |
+| `slughorn-lodging` · Slughorn’s borrowed house | Temporary residence in Budleigh Babberton | Ch. 4. The absent owners are on holiday. Slughorn says the owners are in the Canary Islands. The interview with him takes place at the borrowed house in England. [H4, H16] (C) | `slughorn-recruitment` |
 | `wizard-wheezes` · Weasleys’ Wizard Wheezes | Shop in Diagon Alley | Ch. 6. The family visits the twins’ busy shop on a shopping trip through an otherwise subdued district. [H5, H6] (C) | `twins-shop-visit` |
 | `gaunt-home` · Gaunt family home | House near Little Hangleton, represented in memory | Ch. 10. Bob Ogden calls on the Gaunts in his official capacity. Harry experiences the visit through the Pensieve at Hogwarts. [H9, H12] (C) | `ogden-visit`, `morfin-recollection` |
 | `riddle-orphanage` · Tom Riddle’s orphanage | Residential institution, seen in memory | Ch. 13. Dumbledore remembers meeting Tom as a child. The atlas has no verified street address. [H9, H10] (L) | `orphanage-invitation` |
@@ -295,7 +297,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `bagman-offer` | `hogsmeade` | Ch. 24. In the village Bagman offers Harry help with the tournament. Harry declines. [G4] (L) |
 | `egg-underwater` | `prefects-bathroom` | Ch. 25. Harry works out how to hear the golden egg’s clue in water. His encounter with the map comes afterward. [G4, G7] (C) |
 | `lake-hostages` | `hogwarts-lake` | Ch. 26. On 24 February Harry uses gillyweed provided by Dobby and brings Ron and Gabrielle to the surface. [G4, G6–G8] (C) |
-| `sirius-outside-village` | `hogsmeade` | Ch. 27. The friends meet Sirius outside the village. He offers his account of the Crouch family. Mark this as testimony. [G4] (L) |
+| `sirius-outside-village` | `sirius-mountain-cave` | Ch. 27. Harry, Ron and Hermione meet Sirius in dog form at a stile outside Hogsmeade. He leads them uphill on a stony path. They hear his account of the Crouch family inside the cave. [G4, G13] (C) |
 | `crouch-disappears` | `hogwarts-castle` | Ch. 28. Harry and Krum encounter a disoriented Crouch on the grounds. Harry seeks Dumbledore. Crouch is gone when help arrives. [G4] (L) |
 | `fourth-year-vision` | `hogwarts-castle` | Ch. 29. Harry dreams in Divination and takes his concerns to Dumbledore. His body remains at school. [G4] (L) |
 | `pensieve-trials` | `headmaster-office` | Ch. 30. Harry views past hearings through the Pensieve while in the office. Give each recollection its own time and viewpoint. [G4, G12] (C) |
@@ -303,9 +305,10 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `maze-cup` | `triwizard-maze` | Ch. 31. The maze occupies the pitch. Harry and Cedric agree to take the Cup together. [G4, G6, G10] (C) |
 | `graveyard-arrival` | `hangleton-graveyard` | Ch. 32. The Cup carries both champions to the graveyard. Pettigrew kills Cedric and restores Voldemort to a body. [G4, G6, G11] (C) |
 | `followers-summoned` | `hangleton-graveyard` | Ch. 33. Voldemort calls his followers and addresses them at the place of his return. [G4] (L) |
-| `cup-escape` | `hangleton-graveyard` | Ch. 34. After the duel Harry reaches the Cup with Cedric’s body and returns to the tournament grounds. [G4, G6] (C) |
-| `impostor-identified` | `hogwarts-castle` | Ch. 35. After Harry returns, the supposed Moody is exposed as Barty Crouch Jr. The real teacher is found in the trunk. [G4] (L) |
-| `minister-dispute` | `hospital-wing` | Ch. 36. Fudge disputes Dumbledore’s account while Harry recovers. The Ministry’s position and Harry’s account remain distinct. [G4] (L) |
+| `cup-escape` | `hangleton-graveyard` → `triwizard-maze` | Ch. 34–35. Harry summons the Cup and returns with Cedric’s body to grass at the edge of the maze, in sight of the stands. [G4, G6, G13] (C) |
+| `impostor-identified` | `moody-office` | Ch. 35. Dumbledore, McGonagall and Snape interrupt the impostor. Crouch gives his account in the office where the real Moody was imprisoned in the trunk. [G4, G14] (C) |
+| `graveyard-testimony` | `headmaster-office` | Ch. 36. Harry tells Dumbledore and Sirius what happened after he touched the Cup. His memories of the graveyard do not move this conversation away from Hogwarts. [G14] (C) |
+| `minister-dispute` | `hospital-wing` | Ch. 36. McGonagall reports the Dementor’s Kiss when Fudge arrives at the ward. Harry hears what happened to Crouch in Moody’s office. [G14] (C) |
 | `cedric-remembered` | `great-hall` | Ch. 37. At the leaving feast Dumbledore tells the students about Cedric and Voldemort’s return. [G4] (L) |
 
 ### Gate 5 · Order of the Phoenix
@@ -321,7 +324,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `ministry-arrival` | `ministry-phone-box` · Arthur and Harry | Ch. 7. Their visit begins through the visitor entrance. The changed time and venue prompt a hurried trip downstairs. [O3] (C) |
 | `underage-hearing` | `courtroom-ten` · Harry, Dumbledore and Mrs Figg | Ch. 8. Dumbledore assists the defense. Figg testifies about the dementors. Harry is cleared. [O3] (C) |
 | `order-photo` | `number-twelve` · Moody and Harry | Ch. 9. Moody shows Harry an old group photograph. Its subjects belong to the earlier Order. [O4] (C) |
-| `fifth-year-train` | `hogwarts-express` · Harry and Luna | Ch. 10. Sirius accompanies Harry to the platform in dog form. Harry meets Luna on the train. By the carriages he sees animals where he previously saw none. [O2, P28] (L) |
+| `fifth-year-train` | `hogwarts-express` → Hogsmeade station | Ch. 10. Harry meets Luna on the train. Outside Hogsmeade station he sees the animals in the carriage shafts. Keep the later classroom identification separate. [O2, O15] (C) |
 | `umbridge-at-feast` | `great-hall` · Umbridge and the students | Ch. 11. The new Defence teacher speaks at the opening feast. [O2] (L) |
 | `quill-detention` | `hogwarts-castle` · Harry and Umbridge | Ch. 12–13. A disagreement in class leads to detention. Writing with Umbridge’s quill cuts Harry’s hand. [O2, O5] (C) |
 | `fireplace-contact` | `gryffindor-common-room` · Harry and Sirius | Ch. 14 and 17. Sirius uses the fire to speak from elsewhere. On the later occasion someone almost catches him. These are remote conversations. [O2] (L) |
@@ -329,7 +332,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `village-signup` | `hogs-head` · Hermione, Harry and interested students | Ch. 16. Students meet to discuss the group before regular practice begins. [O2, O6] (C) |
 | `defence-practice` | `room-of-requirement` · Dobby, Harry and students | Ch. 18. Dobby points Harry to the room. Harry teaches the students there. Dobby supplies the lead in the novel. [O2, O6, O7] (C) |
 | `match-and-ban` | `quidditch-pitch` · Gryffindor and Slytherin | Ch. 19. Gryffindor wins the match. The subsequent fight prompts Umbridge to bar players from the sport. [O2] (L) |
-| `giants-report` | `hagrids-hut` · Hagrid and his visitors | Ch. 20. Hagrid describes his and Madame Maxime’s attempt to win over the giants. Harry hears the story at Hogwarts. The giants’ camp has no verified coordinate. [O2, O7] (L) |
+| `giants-report` | `hagrids-hut` | Ch. 20. Hagrid tells the trio about descending with Madame Maxime to a lake in a valley enclosed by four mountains. This is testimony given at the hut. No exact valley is established. [O2, O7, O15] (C) |
 | `arthur-warning` | `hogwarts-castle` · Harry | Ch. 21. Harry perceives the snake attacking Arthur from the snake’s viewpoint while Harry himself is at school. The following chapter corroborates Arthur’s injury. [O2, O8] (C) |
 | `first-hospital-visit` | `hospital-shopfront`, `st-mungos` · Harry and the Weasleys | Ch. 22. After going to headquarters, Harry and the family visit Arthur. His transport as a patient is a separate journey. [O8] (C) |
 | `christmas-ward` | `st-mungos`, `closed-ward` · Harry, Neville and family | Ch. 23. On a later visit Harry sees Neville with his grandmother and his parents. The fourth-book disclosure preceded this meeting. [O2, O4, O8] (C) |
@@ -355,11 +358,11 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | ID | Place and participants | Scene |
 |---|---|---|
 | `two-ministers` | `prime-minister-office` · Prime Minister, Fudge and Scrimgeour | Ch. 1. Memories of previous encounters give way to Fudge introducing his successor. Harry is absent from the scene. [H1] (C) |
-| `bridge-report` | `prime-minister-office` · Prime Minister and Fudge | Ch. 1. The explanation for the collapse links it to Voldemort’s campaign. Place the discussion at the office. The disaster itself is earlier and reported. [H1, H3] (L) |
+| `bridge-report` | `prime-minister-office` · Prime Minister and Fudge | Ch. 1. The explanation for the collapse links it to Voldemort’s campaign. Place the discussion at the office. Fudge attributes the earlier destruction to Voldemort. The scene gives no coordinates. [H1, H3, H16] (C) |
 | `sisters-visit` | `spinners-end` · Narcissa and Bellatrix | Ch. 2. The sisters reach the riverside neighbourhood and call at Snape’s home. The change in viewpoint gives no travel leg from the Prime Minister’s office. [H2] (C) |
 | `snape-vow` | `spinners-end` · Snape, Narcissa and Bellatrix | Ch. 2. Narcissa secures a binding promise about Draco, with Bellatrix as witness and Bonder. Leave the precise task undisclosed here. [H2] (L) |
 | `dumbledore-pickup` | `four-privet-drive` · Dumbledore, Harry and the Dursleys | Ch. 3. Dumbledore comes to collect Harry and discusses Sirius’s estate before they leave. The ownership question concerns another house. [H4] (L) |
-| `slughorn-recruitment` | `budleigh-babberton`, `slughorn-lodging` · Dumbledore, Harry and Slughorn | Ch. 4. The apparent wreckage in the house is a ruse. Dumbledore seeks Slughorn’s return to teaching. [H4] (L) |
+| `slughorn-recruitment` | `budleigh-babberton`, `slughorn-lodging` · Dumbledore, Harry and Slughorn | Ch. 4. The apparent wreckage in the house is a ruse. Dumbledore seeks Slughorn’s return to teaching. [H4, H16] (C) |
 | `burrow-arrival-six` | `the-burrow` · Dumbledore and Harry | Ch. 4. They reach the Weasleys’ property after leaving the village. Dumbledore tells Harry he will receive private lessons. [H4] (L) |
 | `exam-results` | `the-burrow` · Harry, Ron and Hermione | Ch. 5. The O.W.L. results arrive while the friends are staying at the Burrow. [H6] (L) |
 | `twins-shop-visit` | `diagon-alley`, `wizard-wheezes` · Harry, Ron and the Weasleys | Ch. 6. The robe-shop encounter with Draco and Narcissa precedes the visit to the twins. Draco’s later disappearance from sight prompts the trio to follow him. [H5, H6] (C) |
@@ -375,7 +378,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `feigned-luck` | `quidditch-pitch` · Ron and Harry | Ch. 14. Ron plays believing he received liquid luck. Harry retained the potion. [H10, H11] (C) |
 | `after-slughorn-party` | `hogwarts-castle` · Harry, Draco and Snape | Ch. 15. After the Christmas party Harry overhears Snape offering Draco help in a classroom. The conversation still leaves Draco’s task unspecified. [H7, H11] (L) |
 | `minister-at-burrow` | `the-burrow` · Harry and Scrimgeour | Ch. 16. Percy arrives with the Minister. Harry declines to lend the Ministry his public support. [H11] (L) |
-| `morfin-recollection` | `headmaster-office` · Harry and Dumbledore | Ch. 17. Morfin’s memory places young Riddle at the Gaunt home. The Riddle murders and Morfin’s false confession are explained separately. Keep them out of the witnessed portion of the memory. [H9, H10] (C) |
+| `morfin-recollection` | `headmaster-office` · Harry and Dumbledore | Ch. 17. Morfin’s memory places young Riddle at the Gaunt home. The Riddle murders and Morfin’s false confession are explained separately. Dumbledore attributes the passage across the valley, the murders and the return to the hut to Riddle. His explanation follows the end of the memory. [H9, H10, H17] (C) |
 | `altered-slughorn-memory` | `headmaster-office` · Harry and Dumbledore | Ch. 17. Slughorn’s edited recollection interrupts the account of a conversation with Riddle. Dumbledore asks Harry to secure the unaltered memory. [H9, H10] (C) |
 | `ron-poisoned` | `hogwarts-castle` | Ch. 18. Harry brings Ron to Slughorn after he eats chocolates containing a love potion. The mead Ron drinks afterward is poisoned. Harry uses a bezoar. [H13] (L) |
 | `elf-assignment` | `hospital-wing` | Ch. 19. Recovering after the match, Harry summons Dobby and Kreacher and asks them to follow Draco. [H11] (L) |
@@ -481,7 +484,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 - **`world-cup-outward` · chapters 6–7.** `the-burrow` → `stoatshead-hill` on foot, then Portkey to the arrival area and onward to `world-cup-camp`. The boot’s landing point and the campsite are separate stops. [G1, G4] (C)
 
-- **`tournament-cup-round-trip` · chapters 31–35.** The outbound trip carries two living champions from `triwizard-maze` to `hangleton-graveyard`. Harry brings Cedric’s body back to the tournament grounds using the same object. The two directions carry different narrative consequences. [G4, G6, G10, G11] (C)
+- **`tournament-cup-round-trip` · chapters 31–35.** The outbound trip carries two living champions from `triwizard-maze` to `hangleton-graveyard`. The same Cup returns Harry and Cedric’s body to the edge of the maze. They do not return to the point where the Cup originally stood. [G4, G6, G10, G11, G13] (C)
 
 
 ### Gate 5 · Order of the Phoenix
@@ -489,7 +492,9 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`advance-guard-flight` · chapters 3–4.** `four-privet-drive` → `grimmauld-square` by broom → `number-twelve` on foot. The residence only appears to Harry after the address is shared. Use schematic air travel. [O1] (C)
 - **`hearing-visit` · chapters 7–8.** Harry and Arthur travel from `number-twelve` to `ministry-phone-box`. The hearing takes place at `courtroom-ten`. Do not draw a trip to the office where it had originally been scheduled. [O2, O3] (C)
 - **`arthur-hospital-visit` · chapter 22.** Harry and the Weasley children leave `hogwarts-castle` for `number-twelve`. Later the visitors take the Underground and reach `hospital-shopfront`, then `st-mungos`. Use the named endpoints and omit speculative stations. [O2, O8] (C)
+- **`christmas-knight-bus` · chapter 24.** From outside `number-twelve`, the group boards the Knight Bus for the school gates. Harry sees discontinuous road segments, including a motorway at Birmingham. Lupin and Tonks help the students unload at Hogwarts. [O15] (C)
 - **`thestral-journey` · chapters 33–35.** Harry, Ron, Hermione, Ginny, Neville and Luna travel from the `forbidden-forest` to London. They enter by `ministry-phone-box`, reach `mysteries-department` and search `prophecy-hall`. The fight splits the group. Draw the shared route only to the split. Sirius arrives later with the Order. His route and means of travel are unverified here. [O2, O10, O12, O13] (C)
+- **`mysteries-pursuit` · chapter 35.** Harry, Neville and Hermione emerge from the Time Room. In the circular hall they meet Ron, Ginny and Luna. Luna reports that her group was chased through a dark room containing planets. Only that group supplies testimony for the planet room. [O16] (C)
 
 ### Gate 6 · Half-Blood Prince
 
@@ -572,7 +577,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 ## 7. Open questions and continuation
 
-Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Direct text checks cover the clipping, tower handoff, lake crossing, second-year detentions, Slytherin interview, Chamber return and third-year rescue [P29, C22, C23, A11]. The book gives no street route between the lake and train. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. All 198 numbered chapters and the epilogue now have an initial pass. The fourth-year Portkey and interview rooms are next for direct text checks. Check the boundary between what Morfin remembers and what Dumbledore reconstructs before mapping the Riddle murders. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Check the later arrivals after the seven flights before drawing any additional Portkey legs. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Direct text checks cover the clipping, tower handoff, lake crossing, second-year detentions, Slytherin interview, Chamber return and third-year rescue [P29, C22, C23, A11]. The book gives no street route between the lake and train. Book four’s cave approach, maze-edge landing and three interview sites have direct text checks [G13, G14]. Book five’s station, giants’ valley, Christmas bus and Ministry party division are checked [O15, O16]. All 198 numbered chapters and the epilogue now have an initial pass. The next pass must check scene and character coverage against the agreed scope and give returning locations explicit book-by-book eras. The limits of Morfin’s recollection and the opening sixth-year sites are documented [H16, H17]. Check the later arrivals after the seven flights before drawing any additional Portkey legs. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
