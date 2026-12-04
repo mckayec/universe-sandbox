@@ -20,7 +20,7 @@
 | *The Clone Wars* (2008 animated feature) | In progress. Christophsis, the Teth rescue, the Tatooine return and Padmé’s separate investigation are indexed. In Lucasfilm’s story order the film falls after “Cat and Mouse” and “Hidden Enemy” and before “Clone Cadets.” Selecting the film does not reveal its neighboring TV episodes. [S209, S213–S216] (C) |
 | *Solo: A Star Wars Story* (2018) | In progress. Corellia, Mimban, the Vandor rail heist, Kessel, Savareen and the Numidian Prime rematch are indexed. Film-specific disclosures stay inside this selection. [S33, S153, S210, S224–S236] (C) |
 | *The Mandalorian and Grogu* (2026) | Partial. Adelphi briefing, Shakari arena and Nal Hutta rescue. Keep the film’s outcomes behind its own selection. [S208, S211, S242–S246] (C) |
-| *The Clone Wars* television series | 5/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S255] (C) |
+| *The Clone Wars* television series | 8/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S255] (C) |
 | Other media | Other television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -370,6 +370,9 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 
 | ID | Location and episode | Visible evidence |
 |---|---|---|
+| `abregado-system` | Abregado system · S1E2 | Plo Koon’s fleet encounters the Separatist cruiser here. The rescue occurs in space. `abregado-rescue`. [S256] (C) |
+| `malevolence` | Malevolence · mobile Separatist cruiser · S1E2 | Anchor the ship to individual encounters. Its later damage and loss belong to later episodes. [S256–S258] (C) |
+| `kaliida-station` | Kaliida Shoals medical station · S1E3 | Outer Rim hospital threatened by Grievous. `kaliida-defense`. [S257] (C) |
 | `ryloth` | Ryloth · S3E3, Supply Lines | Di and Cham are on the besieged planet while the aid negotiations take place elsewhere. `ryloth-rearguard`. [S254] (C) |
 | `toydaria` | Toydaria · S3E3, Supply Lines | Bail Organa and Jar Jar seek aid from King Katuunko. `toydarian-aid`. [S254] (C) |
 | `rugosa` | Rugosa · S1E1, Ambush | Coral moon where Yoda seeks a meeting with the king. The negotiations concern Toydaria. `rugosa-wager`. [S255] (C) |
@@ -624,6 +627,9 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 
 | ID | Location · episode | Action |
 |---|---|---|
+| `abregado-rescue` | abregado-system · S1E2 | Plo Koon and surviving clones hold out in an escape pod after losing their ships. Ahsoka and Anakin recover them. [S256] (C) |
+| `kaliida-defense` | kaliida-station, malevolence · S1E3 | Shadow Squadron crosses the nebula by the Balmorra Run. Anakin redirects the attack to the ion cannon, saving the medical station. [S257] (C) |
+| `malevolence-evacuation` | malevolence · S1E4 | Padmé and C-3PO evade capture inside the cruiser. Anakin alters its course. The rescuers leave before it strikes a moon. [S258] (C) |
 | `trench-blockade` | christophsis · S2E16 | Anakin and Admiral Yularen take a stealth ship against the blockade on a mission to bring relief supplies to the surface. [S251] (C) |
 | `slick-betrayal` | christophsis · S1E16 | Republic troops retreat after an ambush. Rex and Cody investigate the leak from their ranks and identify Slick. [S252] (C) |
 | `domino-retest` | kamino · S3E1 | After 99 encourages Hevy to stay, the five cadets overcome a setback and pass their assessment together. [S253] (C) |
@@ -907,7 +913,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Four additional feature films have partial standalone passes. The first five Clone Wars episodes in Lucasfilm story order have a separate pass. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. The first eight Clone Wars episodes in Lucasfilm story order have a separate pass. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
