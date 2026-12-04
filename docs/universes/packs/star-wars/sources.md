@@ -522,3 +522,19 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S358 | [Lucasfilm, Missing in Action](https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide) | [gregor](https://www.starwars.com/databank/gregor) names Pons Ora and the commando. |
 | S359 | [Lucasfilm, Point of No Return](https://www.starwars.com/series/clone-wars/point-of-no-return-episode-guide) | Story order 100. The episode guide supports the scene at sabotaged Republic cruiser. |
 | S360 | [Lucasfilm, Revival](https://www.starwars.com/series/clone-wars/revival-episode-guide) | Story order 101. The episode guide supports the scene at Hondo’s pirates. |
+| S361 | [Lucasfilm, Eminence](https://www.starwars.com/series/clone-wars/eminence-episode-guide) | Story order 102. The episode guide supports the scene at Maul, Savage and Death Watch. |
+| S362 | [Lucasfilm, Shades of Reason](https://www.starwars.com/series/clone-wars/shades-of-reason-episode-guide) | [maul](https://www.starwars.com/databank/maul) confirms the succession. |
+| S363 | [Lucasfilm, The Lawless](https://www.starwars.com/series/clone-wars/the-lawless-episode-guide) | [sundari](https://www.starwars.com/databank/sundari) locates Satine’s death in the capital. |
+| S364 | [Lucasfilm, Sabotage](https://www.starwars.com/series/clone-wars/sabotage-episode-guide) | Story order 105. The episode guide supports the scene at jedi-temple. |
+| S365 | [Lucasfilm, The Jedi Who Knew Too Much](https://www.starwars.com/series/clone-wars/the-jedi-who-knew-too-much-episode-guide) | Story order 106. The episode guide supports the scene at coruscant. |
+| S366 | [Lucasfilm, To Catch a Jedi](https://www.starwars.com/series/clone-wars/to-catch-a-jedi-episode-guide) | Story order 107. The episode guide supports the scene at coruscant. |
+| S367 | [Lucasfilm, The Wrong Jedi](https://www.starwars.com/series/clone-wars/the-wrong-jedi-episode-guide) | [ahsoka-tano](https://www.starwars.com/databank/ahsoka-tano) identifies Barriss and confirms Ahsoka’s acquittal. |
+| S368 | [Lucasfilm, The Unknown](https://www.starwars.com/series/clone-wars/the-unknown-episode-guide) | [ringo-vinda](https://www.starwars.com/databank/ringo-vinda) distinguishes the battle station from the planetary surface. |
+| S369 | [Lucasfilm, Conspiracy](https://www.starwars.com/series/clone-wars/conspiracy-episode-guide) | Story order 110. The episode guide supports the scene at kamino. |
+| S370 | [Lucasfilm, Fugitive](https://www.starwars.com/series/clone-wars/fugitive-episode-guide) | Story order 111. The episode guide supports the scene at kamino. |
+| S371 | [Lucasfilm, Orders](https://www.starwars.com/series/clone-wars/orders-episode-guide) | Story order 112. The episode guide supports the scene at coruscant. |
+| S372 | [Lucasfilm, An Old Friend](https://www.starwars.com/series/clone-wars/an-old-friend-episode-guide) | Story order 113. The episode guide supports the scene at scipio. |
+| S373 | [Lucasfilm, The Rise of Clovis](https://www.starwars.com/series/clone-wars/the-rise-of-clovis-episode-guide) | Story order 114. The episode guide supports the scene at coruscant. |
+| S374 | [Lucasfilm, Crisis at the Heart](https://www.starwars.com/series/clone-wars/crisis-at-the-heart-episode-guide) | [scipio](https://www.starwars.com/databank/scipio) identifies the outcome of the battle and change of banking control. |
+| S375 | [Lucasfilm, The Disappeared](https://www.starwars.com/series/clone-wars/the-disappeared-part-i-episode-guide) | [bardotta](https://www.starwars.com/databank/bardotta) explains the diplomatic reason for calling Jar Jar. |
+| S376 | [Lucasfilm, The Disappeared: Pt. II](https://www.starwars.com/series/clone-wars/the-disappeared-part-ii-episode-guide) | Story order 117. The episode guide supports the scene at Bardottan royal rescue party. |
