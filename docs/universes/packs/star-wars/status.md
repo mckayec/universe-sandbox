@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue with Rebels season four. Retain unresolved film geography, timeline spread and wider TV/publication checks.
-updated: 2026-12-04T05:54:02Z
+next-action: Begin a separate Ahsoka season-one branch with its eight episode gates and independently source the later Peridea arrival. Continue the unresolved time, film-scene and publishing checks in research section 7.
+updated: 2026-12-04T05:58:09Z
 idle-runs: 0
-note: Rebels season three initial pass saved for 22/22 episodes across 19 official guides.
+note: Rebels has an initial pass across 4/4 seasons and 4/4 introductory shorts.
 
 # Star Wars
 
@@ -104,3 +104,5 @@ Track C · view: Galaxy
 - 2026-12-04T05:46:05Z: Season two adds 22 events, twelve places, four journeys and four codex entries. The first two seasons now have 37/37 streaming episodes indexed, alongside four separately counted introductory shorts. Research 27e6c2c7fb64b8b988df5ba473953564aab82bce. Sources 521da0c90e6ca185a02f273e4d19f267a43ab02d.
 
 - 2026-12-04T05:54:02Z: Added 6 location records, 22 numbered events, 4 journeys and 4 codex entries. Rebels now covers 59/59 numbered slots across seasons one through three plus 4/4 introductory shorts. Secondary scene evidence and combined-guide boundaries are labeled. Research e0effd995f4f8a80a8f48c0e676ecfdb470a98ad. Sources 0e62263489c9e4fca3491d021beecf020d03e7e8.
+
+- 2026-12-04T05:58:09Z: Added 5 places, 15 season-four events, 3 journeys and 3 codex entries. Rebels now covers 74/74 viewing slots (15 + 22 + 22 + 15), plus 4/4 introductory shorts. The 42-minute finale counts once and spans production slots 415 and 416. Secondary scene evidence is labeled. Research 120ada579753b8f7ed539e4de4f222fd61f447eb. Sources 5b0082f45e0f9ac3a0c5112c07057c34e3950ea1.
