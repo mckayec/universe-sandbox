@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue the next uncovered screen series with episode-specific evidence. Check the three unnamed Tales of the Jedi map sites against licensed sources. Retain the secondary palace pickup and Ahch-To recovery flags pending direct evidence. Eight DK date spreads remain.
-updated: 2026-12-04T04:57:17Z
+next-action: Start a bounded episode pass for the next uncovered screen series. Outstanding source checks include eight DK battle-date spreads, Shakari’s parent, the final palace pickup and the surviving Ahch-To wayfinder.
+updated: 2026-12-04T05:04:31Z
 idle-runs: 0
-note: Initial event coverage is 13/13 films, 133/133 Clone Wars episodes and 6/6 Tales of the Jedi shorts.
+note: 133/133 Clone Wars episodes have numbered and titled events. Separate initial coverage is 13/13 films and 6/6 Tales of the Jedi shorts.
 
 # Star Wars
 
@@ -90,3 +90,5 @@ Track C · view: Galaxy
 - 2026-12-04T04:52:39Z: Separated the named travelers at four points in the 2026 film. Official evidence supports the first landing and Rotta’s departure craft. The final three-passenger pickup is explicitly secondary. DK date evidence remains 1/9 directly inspected. Research 218c5a6580c4d0f6710efd35a32901f0c55d72e1. Sources 4dfafbd7cf59e4c41b4378509ef4a5959b9accd1.
 
 - 2026-12-04T04:57:17Z: Added the complete six-short anthology to its own selection with 6 location rows, 8 events, 2 journeys and 3 codex entries. Retained the limits on three planetary identifications and kept the later cruiser scene separate from the training site. Research 0eedde67781bf8dc0d18fa4d00bfcdff8ec32c7f. Sources 8329dbd31b106274c0c1e75b038ad2e99d9bfbcb.
+
+- 2026-12-04T05:04:31Z: Filled the 30 remaining episode titles across 38 event rows using individual Lucasfilm guides. Corrected index variants including Heroes on Both Sides, Counterattack and both parts of The Disappeared. Research 960b3b1d2df8f09f50b33f29684e6bbbf1f320da. Sources f2e2832a7747e181f2ed8d5a305b8b18c05fb173.
