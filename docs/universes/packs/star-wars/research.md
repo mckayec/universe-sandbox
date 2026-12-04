@@ -1,12 +1,12 @@
 # Star Wars galaxy atlas research
 
-**In progress.** All nine numbered films have partial coverage. The tables index verified principal routes and identify secondary evidence and remaining gaps. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Other screen and publishing branches still need separate coverage decisions. [S1, S2, S16] (C)
+**In progress.** All nine numbered films have partial coverage. The tables index verified principal routes and identify secondary evidence and remaining gaps. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Rogue One has its own partial route. As of 2026-12-04 UTC, 10/13 released films in Lucasfilm’s catalogue have narrative rows here. [S1, S2, S16, S208] (C)
 
 | Gate | Work and release year [S2] (C) | Coverage |
 |---|---|---|
-| 1 | IV · A New Hope (1977) | Tatooine local route, detention and compactor, Yavin briefing and battle checked. System cells in §2. Scene-level names remain open. |
-| 2 | V · The Empire Strikes Back (1980) | Hoth, Dagobah, Bespin and the two ships at the closing rendezvous checked. The fleet’s exact coordinates remain open. |
-| 3 | VI · Return of the Jedi (1983) | Tatooine rescue, Dagobah return, Endor village and ground/space split checked. Local distances remain open. |
+| 1 | IV · A New Hope (1977) | Tatooine local route, detention and compactor, Yavin briefing and battle checked. System cells in §2. Some scene-level names remain open. [S1, S3, S13, S14] (C) |
+| 2 | V · The Empire Strikes Back (1980) | Hoth, Dagobah, Bespin and the two ships at the closing rendezvous checked. The fleet’s exact coordinates remain open. [S20, S22, S25–S32] (C) |
+| 3 | VI · Return of the Jedi (1983) | Tatooine rescue, Dagobah return, Endor village and ground/space split checked. Local distances remain open. [S35, S37–S44] (C) |
 | 4 | I · The Phantom Menace (1999) | Blockade, underwater leg, Tatooine stop, Senate and Council audiences and return battles covered. The underwater leg’s endpoints also use a secondary synopsis. [S49, S53, S60, S61, S65] (C) |
 | 5 | II · Attack of the Clones (2002) | Investigation and protection parties traced separately through their reunion on Geonosis. Their return to Naboo is gated here. [S60, S65, S68, S73–S80] (C) |
 | 6 | III · Revenge of the Sith (2005) | Principal missions, four Order 66 cutaways, the Mustafar parties and the twins’ separate destinations checked. [S78, S83–S94, S96] (C) |
@@ -17,7 +17,12 @@
 | Separate work or branch | Coverage and disclosure |
 |---|---|
 | *Rogue One: A Star Wars Story* (2016) | In progress. Principal locations, intelligence trail and delivery of the plans. Use a separate *Rogue One* selection for all four tables. The release falls between VII and VIII, while its ending leads into IV. Its backstory stays hidden from a reader selecting only IV. [S2, S182, S186, S205] (C) |
-| Other standalone films, television, books and comics | No narrative coverage claimed here. Licensed adaptation excerpts are identified as evidence for individual film scenes. |
+| *The Clone Wars* (2008 animated feature) | Not started. The feature has its own catalogue entry and its own rescue story. Research it separately from episodes of the series. [S209] (C) |
+| *Solo: A Star Wars Story* (2018) | Not started. Its early Han, Chewbacca and Lando story belongs to a separate selection. [S210] (C) |
+| *The Mandalorian and Grogu* (2026) | Not started. The film and its television background require distinct coverage. [S208, S211] (C) |
+| Other media | Television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
+
+The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
 
 ## 1. Meta
 
@@ -205,7 +210,8 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `coruscant` | Coruscant · city-planet · Core Worlds | The queen’s political mission and Qui-Gon’s approach to the Council share this destination. `senate-appeal`, `council-hearing`. [S48, S57, S60, S61] (C) |
 | `senate-rotunda` | Senate rotunda · assembly chamber · Coruscant | Delegations gather in the Galactic Senate Building. Padmé takes her case to the Senate. `senate-appeal`. [S57, S58, S60] (C) |
 | `jedi-temple` | Jedi Temple · Order headquarters · Coruscant | The Temple houses the Jedi. Qui-Gon presents Anakin to the Council on this world. `council-hearing`. [S57, S59, S61, S65] (C) |
-| `naboo-control-ship` | Droid Control Ship · mobile vessel · above Naboo during the final battle | Target of the Naboo fighters. Use its battle position for `control-ship-loss`. The opening negotiation has its own scene locator. [S60, S64, S65] (C) |
+| `naboo-parley-ship` | Saak’ak · Trade Federation vessel · in orbit over Naboo at the opening | TC-14 receives the ambassadors in a conference room aboard this ship. The Databank supplies its proper name. `naboo-parley`. [S64] (C) |
+| `naboo-control-ship` | Droid Control Ship · mobile vessel · above Naboo during the final battle | Target of the Naboo fighters. Use its battle position for `control-ship-loss`. Dofine dies aboard the target. Keep its final-battle evidence separate from the name used for the opening mission. [S60, S64, S65, S212] (C) |
 
 ### Episode II places · first: 5
 
@@ -282,6 +288,7 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `ajan-kloss` | Ajan Kloss · Resistance base world · Outer Rim | Rey trains at the Resistance outpost. The party sets out from here to trace the wayfinder. `resistance-intelligence`. [S48, S110, S142, S154] (C) |
 | `pasaana` | Pasaana · desert world · Expansion Region | Ochi’s abandoned ship and the clue to the lost wayfinder draw the party here. `pasaana-clue`, `chewbacca-captured`. [S48, S143–S145, S153, S154] (C) |
 | `kijimi` | Kijimi · world · Mid Rim | The party seeks help reading the Sith inscription. Chewbacca is held aboard a ship above the world. `kijimi-translation`, `chewbacca-rescue`. [S48, S112, S146–S148, S154] (C) |
+| `kijimi-destroyer` | First Order Star Destroyer · mobile vessel · above Kijimi during the rescue | Poe and Finn board to free Chewbacca. This places the rescue in orbit and the droidsmith on the surface. `chewbacca-rescue`. [S110, S112, S135, S154] (C) |
 | `kijimi-city` | Kijimi City · mountain city · Kijimi | Zorii and Babu Frik help the travellers during the First Order occupation. The city and the ship above it are separate stops. `kijimi-translation`. [S112, S146, S147, S154] (C) |
 | `kef-bir` | Kef Bir · ocean moon · Endor system | Debris from the second Death Star lies in the sea. Jannah and her company live on this moon. `kef-bir-duel`. [S38, S149, S150, S152] (C) |
 | `throne-room-wreck` | Ruined throne tower · wreck site · Kef Bir | Rey searches the surviving Death Star wreckage for the Emperor’s wayfinder. Link to the station’s earlier history at gate 3. `second-wayfinder`. [S38, S110, S145, S149, S150] (C) |
@@ -367,7 +374,7 @@ The Hoth evacuation separates three parties. Subsequent Dagobah and Falcon scene
 
 | ID and film locator | Place IDs | Participants and result |
 |---|---|---|
-| `naboo-parley` · opening mission | naboo (blockade above) | TC-14 receives Qui-Gon and Obi-Wan aboard a Trade Federation ship. Negotiations collapse and the Jedi escape to the planet. [S60, S64] (C) |
+| `naboo-parley` · opening mission | naboo-parley-ship · in orbit above Naboo | TC-14 receives Qui-Gon and Obi-Wan aboard a Trade Federation ship. Negotiations collapse and the Jedi escape to the planet. [S60, S64] (C) |
 | `first-nass-audience` · after the invasion | otoh-gunga | Jar Jar brings the Jedi before Nass. Nass initially dismisses the danger to the underwater city. [S63] (C) |
 | `core-passage` · after the Gungan audience | otoh-gunga, theed | Jar Jar guides the Jedi to Theed. The studio clip places the submarine amid creatures in the flooded core. The secondary synopsis supplies the destination of the leg. [S52, S63, S155, S156, S161] (C) |
 | `royal-escape` · departure from Naboo | naboo, tatooine | Ric Olié flies the queen’s party through the blockade. Damage to the hyperdrive forces a repair stop on Tatooine. [S53, S60] (C) |
@@ -377,7 +384,7 @@ The Hoth evacuation separates three parties. Subsequent Dagobah and Falcon scene
 | `senate-appeal` · delegation on Coruscant | senate-rotunda | At Palpatine’s urging Padmé moves for a vote of no confidence in Chancellor Valorum. She chooses to return to Naboo. [S58, S60] (C) |
 | `council-hearing` · Jedi audience on Coruscant | coruscant, jedi-temple | Qui-Gon presents Anakin. The Council initially declines to train him. [S59, S61, S65] (C) |
 | `naboo-alliance` · return to the Gungans | gungan-sacred-place | Padmé appeals to Nass in person. He agrees to help liberate the planet. [S60, S63] (C) |
-| `gungan-field-battle` · surface battle | naboo (surface) | The Gungan army engages the invading droids while the queen and pilots pursue their own objectives. [S60, S63, S67] (C) |
+| `gungan-field-battle` · surface battle | naboo · surface | The Gungan army engages the invading droids while the queen and pilots pursue their own objectives. [S60, S63, S67] (C) |
 | `palace-recapture` · royal party | theed-palace | Padmé and her party retake the palace and capture Viceroy Gunray. [S51, S60, S64] (C) |
 | `naboo-duel` · Jedi party | naboo-reactor | Maul mortally wounds Qui-Gon. Obi-Wan defeats Maul at the melting pit and promises the dying Qui-Gon to train Anakin. Hold detailed corridors and barriers for a scene check. [S61, S65, S78, S158] (C) |
 | `control-ship-loss` · orbital battle | naboo-control-ship | Anakin joins the fighting in a Naboo starfighter and destroys the droid control ship. [S60, S65, S66] (C) |
@@ -427,7 +434,7 @@ The investigation and protection assignment run concurrently after the pursuit o
 | `mustafar-confrontation` | mustafar · later arrival | Padmé confronts Anakin. Obi-Wan emerges from her ship. Anakin injures Padmé, duels Obi-Wan and is left on the lava bank. [S60, S65, S78, S88] (C) |
 | `yoda-sidious` | coruscant · separate confrontation | Yoda confronts the new Emperor and withdraws. His encounter occurs separately from Obi-Wan’s duel. [S34, S78, S98] (C) |
 | `birth-of-twins` | polis-massa-outpost · medical facility | Padmé gives birth to Luke and Leia, names them and dies. Their relationship was already disclosed at gate 3. This gate supplies the circumstances and birthplace. [S14, S60, S89] (C) |
-| `twins-separated` | alderaan and lars-farm · separate endpoints | Bail takes Leia to Alderaan, where he and Breha raise her. Obi-Wan takes Luke to his relatives on Tatooine. [S11, S78, S89, S90] (C) |
+| `twins-separated` | alderaan, lars-farm · separate endpoints | Bail takes Leia to Alderaan, where he and Breha raise her. Obi-Wan takes Luke to his relatives on Tatooine. [S11, S78, S89, S90] (C) |
 
 The Order 66 entries identify concurrent deployments. The list does not assert a strict shooting order among the four cutaways.
 
@@ -464,7 +471,7 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `transport-evacuation` | raddus → crait · evacuation | Resistance personnel board transports for Crait. The First Order detects the evacuation and destroys many of the ships. [S129, S131–S133] (C) |
 | `holdo-collision` | raddus, supremacy · fleet action | Holdo stays aboard the Raddus and sends it into the pursuing flagship. The collision breaks the Supremacy apart and gives the transports time to escape. [S120, S129, S130] (C) |
 | `crait-defense` | crait-base, crait · surface battle | Finn and Rose reach Crait and join the defense. Poe orders the speeders back, and Rose intervenes to save Finn. [S112, S126] (C) |
-| `crait-projection` | ahch-to and crait · confrontation | Luke projects an image of himself from Ahch-To to face Kylo on Crait. He buys time for the survivors and subsequently passes into the Force. [S32, S114] (C) |
+| `crait-projection` | ahch-to, crait · confrontation | Luke projects an image of himself from Ahch-To to face Kylo on Crait. He buys time for the survivors and subsequently passes into the Force. [S32, S114] (C) |
 | `falcon-rescue` | crait-base, crait · escape | Rey helps Leia and the remaining fighters escape. Chewbacca and the Falcon carry the survivors away. [S10, S110, S114, S135] (C) |
 
 ### Episode IX events · gate 9
@@ -477,7 +484,7 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `pasaana-clue` | pasaana · Ochi search | The party finds the dagger connected to Ochi. C-3PO recognizes the Sith writing but cannot provide its translation under his existing programming. [S143–S145, S148, S154] (C) |
 | `chewbacca-captured` | pasaana · separation | The Knights of Ren capture Chewbacca. He survives the apparent destruction of his transport, though his friends initially believe him dead. [S135, S154] (C) |
 | `kijimi-translation` | kijimi-city · droidsmith | C-3PO consents to the memory operation needed for Babu Frik to recover the inscription. It gives the location of the lost wayfinder. [S145, S148, S154] (C) |
-| `chewbacca-rescue` | kijimi (ship overhead) · rescue | Zorii’s data-medallion gives Poe access to the ship. Poe and Finn recover Chewbacca. Rey learns her family’s connection to Palpatine during this part of the quest. [S110, S112, S135, S147, S154] (C) |
+| `chewbacca-rescue` | kijimi-destroyer · rescue | Zorii’s data-medallion gives Poe access to the ship. Poe and Finn recover Chewbacca. Rey learns her family’s connection to Palpatine during this part of the quest. [S110, S112, S135, S147, S154] (C) |
 | `second-wayfinder` | throne-room-wreck · search | The dagger identifies the wreck on the Endor moon. Rey finds the second device there. Kylo destroys it. The device from Mustafar still exists. [S110, S138, S139, S150, S154, S164] (C) |
 | `kef-bir-duel` | kef-bir · duel | Leia reaches out to her son. Rey wounds him and then heals him. She leaves the moon, while Ben discards his Sith weapon. [S110, S114] (C) |
 | `kijimi-destroyed` | kijimi · demonstration | Palpatine sends a Sith warship to destroy Kijimi. The travelling party has already left. [S151, S154] (C) |
@@ -597,7 +604,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | ID | Party and ordered places | Leg evidence |
 |---|---|---|
 | `kylo-to-exegol` | Kylo · corvax-fen → exegol → sith-citadel | Vader’s wayfinder gives him access to the redoubt. This is his first visit in the film. [S114, S138–S141, S154] (C) |
-| `wayfinder-search` | Rey, Poe, Finn and companions · ajan-kloss → pasaana → kijimi-city → kef-bir | The lead on Ochi takes them to Pasaana. Reading the dagger requires help on Kijimi. The translation directs them to the Endor system. Chewbacca is separated and rescued before the moon visit. [S110–S112, S135, S142–S149, S154] (C) |
+| `wayfinder-search` | Rey, Poe, Finn and companions · ajan-kloss → pasaana → kijimi-city → kijimi-destroyer → kef-bir | The team follows Ochi’s trail to Pasaana and seeks a translator on Kijimi. Poe and Finn board the ship for Chewbacca. The translation points to the destination on Kef Bir. [S110–S112, S135, S142–S149, S154] (C) |
 | `rey-from-wreck` | Rey · throne-room-wreck → ahch-to → exegol | She takes Kylo’s ship to the island, then uses Luke’s X-wing and the surviving wayfinder to reach Exegol. Two craft and two device histories are involved. [S32, S110, S138, S139, S154] (C) |
 | `ben-returns-to-exegol` | Ben Solo · kef-bir → exegol → sith-citadel | After Rey leaves him on Kef Bir, Ben chooses to help her. His arrival is a separate leg from her X-wing journey. An intermediate stop or vehicle is not established here. [S110, S114, S154] (C) |
 | `resistance-exegol` | Resistance fleet · ajan-kloss → exegol | Poe and the Resistance follow Rey’s route to the Sith fleet. Lando and Chewbacca arrive later with ships they gathered separately. Their individual recruitment stops are unknown. [S112, S135, S142, S153, S154] (C) |
@@ -724,7 +731,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 
 ## 7. Open questions
 
-- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level source evidence for the numerical dates. Check the remaining standalone-film inventory and retain separate work visibility. The Ahch-To wayfinder recovery has secondary evidence only.
+- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level source evidence for the numerical dates. Research the 2008 Clone Wars feature, Solo and The Mandalorian and Grogu under separate viewing options. The Ahch-To wayfinder recovery has secondary evidence only.
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** Twenty system cells agree across the two PDFs in §2. Eleven sequel systems have rows only in the newer index, and Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
