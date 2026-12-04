@@ -21,7 +21,8 @@
 | *Solo: A Star Wars Story* (2018) | In progress. Corellia, Mimban, the Vandor rail heist, Kessel, Savareen and the Numidian Prime rematch are indexed. Film-specific disclosures stay inside this selection. [S33, S153, S210, S224–S236] (C) |
 | *The Mandalorian and Grogu* (2026) | Partial. Adelphi briefing, Shakari arena and Nal Hutta rescue. Keep the film’s outcomes behind its own selection. [S208, S211, S242–S246] (C) |
 | *The Clone Wars* television series | 133/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S287] (C) |
-| Other media | Other television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
+| *Tales of the Jedi* (2022) | All six animated shorts have an initial event entry. Select each by title and anthology episode number. Ahsoka’s and Dooku’s stories cross different periods. [S397, S398] (C) |
+| Other media | Remaining television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
 
@@ -447,6 +448,17 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `skako-minor` | Techno Union detention site on Skako Minor · S7E2 | The Republic party finds Echo physically held here. `echo-located`. [S386] (C) |
 | `anaxes` | Campaign world · S7E1–4 | Enemy anticipation of clone tactics leads Rex to investigate. `anaxes-counterplan`. [S385–S388] (C) |
 
+### Tales of the Jedi · separate episode selection
+
+| ID | Place and disclosure | Evidence |
+|---|---|---|
+| `pav-ti-village` | Ahsoka’s childhood village · episode 1 | Pav-ti introduces her daughter here. The hunting grounds are in the surrounding woods. Keep the village schematic pending independent confirmation of its planetary placement. [S398, S399] (C) |
+| `dagonet-village` | Settlement in Senator Dagonet’s constituency · episode 2 | Dooku and Qui-Gon question the locals in a cantina. The inquiry establishes their reason for taking the senator’s son. World name unverified. [S398, S400] (C) |
+| `katri-investigation-site` | Forest on Raxus Secundus · episode 3 | Windu and Dooku investigate the site of Master Katri’s death. The funeral takes place later on Coruscant. [S398] (C) |
+| `totj-jedi-archives` | Jedi Archives · Jedi Temple, Coruscant · episode 4 | Dooku changes the archive record here. Kamino is the subject of that record. [S398, S400] (C) |
+| `yaddle-confrontation-site` | Outskirts of Coruscant · episode 4 | Yaddle follows Dooku here. A blast door features in their duel. No floor plan or precise coordinates. [S398] (C) |
+| `resolve-farming-village` | Ahsoka’s later settlement · episode 6 | An Inquisitor burns the village. Bail reaches the survivors here. The farm-world name needs series-specific evidence. [S398, S401] (C) |
+
 ## 4. Events
 
 Gate 1, Episode IV. The ordered scene locators below avoid assigning dates or elapsed travel times unsupported by the sources. Tarkin’s interrogation and the port departure follow separate parties.
@@ -839,6 +851,19 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `order-aboard-ship` | Republic cruiser · S7E11 · Shattered | Order 66 reaches Rex aboard ship. The order threatens Ahsoka despite her departure from the Jedi Order. [S391] (C) |
 | `ahsoka-rex-survive` | Republic cruiser and crash aftermath · S7E12 · Victory and Death | Ahsoka and Rex escape in a Y-wing after the cruiser loses its hyperdrive. The cruiser strikes a moon. The two survivors bury the dead there. Keep the later Vader scene in a separate time layer. [S392, S393] (C) |
 
+### Tales of the Jedi · separate episode selection
+
+| ID | Episode and location | Event |
+|---|---|---|
+| `totj-first-hunt` | 1 · Life and Death · pav-ti-village and nearby woods | Ahsoka is carried away during her first hunt with Pav-ti. She calms the animal and returns to the village on its back. [S398, S399] (C) |
+| `totj-dagonet-confrontation` | 2 · Justice · dagonet-village | Dooku and Qui-Gon find the missing boy alive. When his father confronts the villagers, Dooku turns on the senator. Keep Qui-Gon’s response at this episode. [S398, S400] (C) |
+| `totj-katri-inquiry` | 3 · Choices · katri-investigation-site → coruscant | Windu and Dooku encounter armed opposition while investigating the death. Later they attend Katri’s funeral and Windu takes the vacant Council seat. [S398] (C) |
+| `totj-kamino-record` | 4 · The Sith Lord · totj-jedi-archives | Dooku uses Sifo-Dyas’s credentials to remove Kamino’s record. This short supplies an identity withheld in the Episode II investigation. [S398, S400] (C) |
+| `totj-yaddle-duel` | 4 · The Sith Lord · yaddle-confrontation-site | Yaddle confronts Dooku in Sidious’s presence and dies in the encounter. [S398] (C) |
+| `totj-training-and-cruiser` | 5 · Practice Makes Perfect · jedi-temple and Republic cruiser | After the Temple exercise, Anakin has Rex’s troopers drill Ahsoka repeatedly. The short jumps ahead to the cruiser during Order 66. The scenes span years. [S398] (C) |
+| `totj-funeral-contact` | 6 · Resolve · naboo | Ahsoka attends Padmé’s funeral under cover. Bail catches up with her and gives her a means of contacting him. [S401] (C) |
+| `totj-village-rescue` | 6 · Resolve · resolve-farming-village | Ahsoka overcomes the Inquisitor and calls Bail. He comes for the surviving villagers. His pickup establishes an arrival, with no destination for an onward line. [S398, S401] (C) |
+
 ## 5. Journeys
 
 | ID · gate | Travelers and ordered places | What each leg establishes |
@@ -983,6 +1008,13 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `citadel-extraction` | freed prisoners and rescue party · lola-citadel → lola-sayu → coruscant | The first shuttle fails. Plo Koon’s subsequent rescue brings survivors home. Piell dies before the return. [S320–S322] (C) |
 | `martez-spice-journey` | Ahsoka, Rafa and Trace · coruscant → kessel → oba-diah | The job draws the travelers to Kessel. The imprisonment belongs to the Pyke world. Show the itinerary separately from the Clone Force 99 episodes that aired earlier. [S381–S384] (C) |
 | `echo-rescue` | Republic search party · anaxes → skako-minor → anaxes | Separate the intercepted signal, physical discovery, escape and Echo’s subsequent plan. The rescuers’ confirmation of survival belongs to S7E2. [S385–S388] (C) |
+
+### Tales of the Jedi · separate episode selection
+
+| ID | Travelers and stops | Evidence |
+|---|---|---|
+| `totj-hunt-return` | Ahsoka with Pav-ti outbound, with the animal on return · pav-ti-village → forest → pav-ti-village | The mother and daughter leave together. After being carried away, Ahsoka returns riding the creature. The two legs have different companions. [S398, S399] (C) |
+| `totj-katri-return` | Windu and Dooku · katri-investigation-site on Raxus Secundus → coruscant | They investigate together before returning for the funeral. Use the two endpoints without inventing intermediate systems. [S398] (C) |
 
 ## 6. Codex
 
@@ -1133,13 +1165,21 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `numa-at-nabat` | Numa · S1E20 | Introduce her through her encounter with Waxer and Boil. Her work with an older Cham belongs to Rebels and needs its own gate. [S280] (C) |
 | `ropal-crystal` | Jedi records · S2E1–2 | The holocron stolen at the Temple gives Bane access to data carried by Ropal’s crystal. Opening the holocron requires a Jedi. [S282, S283] (C) |
 
+### Tales of the Jedi · separate episode selection
+
+| ID | Person or object | First applicable disclosure |
+|---|---|---|
+| `totj-pav-ti` | Pav-ti · episode 1 | Ahsoka’s mother takes her daughter hunting. Gantika is the village elder present at her naming. [S398, S399] (C) |
+| `totj-katri` | Master Katri · episode 3 | Her death motivates the mission to Raxus Secundus and opens a Council seat. [S398] (C) |
+| `totj-bail-comlink` | Bail’s comlink · episode 6 | Introduce it at the funeral. The later call brings help to the survivors. [S398, S401] (C) |
+
 ## 7. Open questions
 
 - **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain direct DK page evidence for the remaining eight dates. The Yavin reference has been checked [S288]. The 2026 film’s first landing party and Rotta’s separate Nevarro departure now have official support. The passengers at Zeb’s later palace pickup have secondary scene support [S394–S396]. Seek direct footage for that pickup and an independent reference for Shakari’s orbital parent. The opening sabacc venue and the final summons in Solo are indexed. Lucasfilm confirms that Maul invites Qi’ra to Dathomir. Retain it as a summons, with no completed travel leg. [S266] (C) For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only. The reported p. 189 locator for Carson’s expanded edition is a starting point for checking the prose adaptation. [S261] (L)
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 133 of Lucasfilm’s Clone Wars story order. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 133 of Lucasfilm’s Clone Wars story order. All six shorts in the 2022 Tales of the Jedi anthology now have initial episode entries [S397–S401]. Other television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
