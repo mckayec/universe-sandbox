@@ -7,7 +7,7 @@
 | 1 | Harry Potter and the Philosopher’s Stone | 1997 | 17/17 chapters have partial coverage. Later chapters mix official editorial and secondary scene evidence. |
 | 2 | Harry Potter and the Chamber of Secrets | 1998 | 18/18 chapters have partial coverage. Direct text and exact room evidence remain uneven. |
 | 3 | Harry Potter and the Prisoner of Azkaban | 1999 | 22/22 chapters have partial coverage. Chapters 1–3 checked against Scholastic’s excerpt. |
-| 4 | Harry Potter and the Goblet of Fire | 2000 | Chapters 1–26 of 37 have partial coverage. Publisher excerpt for chapters 1–6. |
+| 4 | Harry Potter and the Goblet of Fire | 2000 | 37/37 chapters have partial coverage. Publisher excerpt for chapters 1–6. |
 | 5 | Harry Potter and the Order of the Phoenix | 2003 | Not started |
 | 6 | Harry Potter and the Half-Blood Prince | 2005 | Not started |
 | 7 | Harry Potter and the Deathly Hallows | 2007 | Not started |
@@ -103,6 +103,9 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `dragon-arena` · First-task enclosure | Temporary arena on school grounds | Ch. 20. One nesting dragon and its clutch face each champion. Keep the arena schematic. [G4, G6, G7] (C) | `golden-egg` |
 | `hogwarts-kitchens` · School kitchens | Rooms below the Great Hall | Ch. 21. The entrance is concealed by a painting of fruit. [G4, G8] (C) | `kitchen-reunion` |
 | `prefects-bathroom` · Prefects’ bathroom | Room at Hogwarts | Ch. 25. Harry takes the golden egg here to solve its clue. This is a different room from Myrtle’s own bathroom. [G4] (L) | `egg-underwater` |
+| `headmaster-office` · Dumbledore’s office | Room in Hogwarts | Already visited in book 2, ch. 12. Book 4, ch. 30 adds the Pensieve scene. [C12, G4, G12] (C) | `pensieve-trials` |
+| `triwizard-maze` · Third-task maze | Temporary overlay on the Quidditch pitch | Ch. 28 introduces the site. Ch. 31 reveals the obstacles and what happens at the Cup. [G4, G6, G10] (C) | `maze-cup` |
+| `hangleton-graveyard` · Little Hangleton graveyard | Burial ground in Little Hangleton | Ch. 1 refers to the family burials. Harry’s own arrival is a ch. 32 disclosure. [G1, G6, G11] (C) | `graveyard-arrival`, `followers-summoned`, `cup-escape` |
 
 ## 4. Events
 
@@ -236,6 +239,17 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `bagman-offer` | `hogsmeade` | Ch. 24. In the village Bagman offers Harry help with the tournament. Harry declines. [G4] (L) |
 | `egg-underwater` | `prefects-bathroom` | Ch. 25. Harry works out how to hear the golden egg’s clue in water. His encounter with the map comes afterward. [G4, G7] (C) |
 | `lake-hostages` | `hogwarts-lake` | Ch. 26. On 24 February Harry uses gillyweed provided by Dobby and brings Ron and Gabrielle to the surface. [G4, G6–G8] (C) |
+| `sirius-outside-village` | `hogsmeade` | Ch. 27. The friends meet Sirius outside the village. He offers his account of the Crouch family. Mark this as testimony. [G4] (L) |
+| `crouch-disappears` | `hogwarts-castle` | Ch. 28. Harry and Krum encounter a disoriented Crouch on the grounds. Harry seeks Dumbledore. Crouch is gone when help arrives. [G4] (L) |
+| `fourth-year-vision` | `hogwarts-castle` | Ch. 29. Harry dreams in Divination and takes his concerns to Dumbledore. His body remains at school. [G4] (L) |
+| `pensieve-trials` | `headmaster-office` | Ch. 30. Harry views past hearings through the Pensieve while in the office. Give each recollection its own time and viewpoint. [G4, G12] (C) |
+| `maze-cup` | `triwizard-maze` | Ch. 31. The maze occupies the pitch. Harry and Cedric agree to take the Cup together. [G4, G6, G10] (C) |
+| `graveyard-arrival` | `hangleton-graveyard` | Ch. 32. The Cup carries both champions to the graveyard. Pettigrew kills Cedric and restores Voldemort to a body. [G4, G6, G11] (C) |
+| `followers-summoned` | `hangleton-graveyard` | Ch. 33. Voldemort calls his followers and addresses them at the place of his return. [G4] (L) |
+| `cup-escape` | `hangleton-graveyard` | Ch. 34. After the duel Harry reaches the Cup with Cedric’s body and returns to the tournament grounds. [G4, G6] (C) |
+| `impostor-identified` | `hogwarts-castle` | Ch. 35. After Harry returns, the supposed Moody is exposed as Barty Crouch Jr. The real teacher is found in the trunk. [G4] (L) |
+| `minister-dispute` | `hospital-wing` | Ch. 36. Fudge disputes Dumbledore’s account while Harry recovers. The Ministry’s position and Harry’s account remain distinct. [G4] (L) |
+| `cedric-remembered` | `great-hall` | Ch. 37. At the leaving feast Dumbledore tells the students about Cedric and Voldemort’s return. [G4] (L) |
 
 ## 5. Journeys
 
@@ -279,6 +293,9 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 - **`world-cup-outward` · chapters 6–7.** `the-burrow` → `stoatshead-hill` on foot, then Portkey to the arrival area and onward to `world-cup-camp`. The boot’s landing point and the campsite are separate stops. [G1, G4] (C)
 
+- **`tournament-cup-round-trip` · chapters 31–35.** The outbound trip carries two living champions from `triwizard-maze` to `hangleton-graveyard`. Harry brings Cedric’s body back to the tournament grounds using the same object. The two directions carry different narrative consequences. [G4, G6, G10, G11] (C)
+
+
 ## 6. Codex
 
 - **`hagrid` · gate 1, chapter 1.** Dumbledore entrusts Harry’s transport to Hagrid. Sirius Black is identified as the lender of the motorcycle. Pin the journey to Hagrid. [P2] (C)
@@ -315,9 +332,12 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`golden-egg-clue` · chapters 20 and 25.** The first task yields a golden egg. Its message only becomes intelligible to Harry later, when he listens underwater. [G4, G6, G7] (C)
 
 
+- **`pensieve` · chapter 30.** The viewer experiences stored memories while the device remains at Hogwarts. Preserve the difference between a remembered witness and Harry in the present. [G4, G12] (C)
+
+
 ## 7. Open questions and continuation
 
-Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. Continue book 4 at chapter 27 with the Hogsmeade meeting, then distinguish physical travel from Pensieve memories. Books 5–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Books 5–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
