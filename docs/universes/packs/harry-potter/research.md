@@ -1,6 +1,6 @@
 # Harry Potter atlas research
 
-**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, and principal scenes throughout books 3–5. The sixth-book pass covers its first eight chapters. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
+**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, and principal scenes throughout books 3–5. The sixth-book pass covers its first seventeen chapters. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
 
 | Gate | Work | Year | Scene coverage |
 |---|---|---|---|
@@ -9,7 +9,7 @@
 | 3 | Harry Potter and the Prisoner of Azkaban | 1999 | 22/22 chapters have partial coverage. Chapters 1–3 checked against Scholastic’s excerpt. |
 | 4 | Harry Potter and the Goblet of Fire | 2000 | 37/37 chapters have partial coverage. Publisher excerpt for chapters 1–6. |
 | 5 | Harry Potter and the Order of the Phoenix | 2003 | 38/38 chapters have partial coverage, with chapters 1–4 checked against the publisher excerpt. |
-| 6 | Harry Potter and the Half-Blood Prince | 2005 | 8/30 chapters have partial coverage. Publisher guides and selected extracts supplement the chapter locators. |
+| 6 | Harry Potter and the Half-Blood Prince | 2005 | 17/30 chapters have partial coverage. Publisher guides and selected extracts supplement the chapter locators. |
 | 7 | Harry Potter and the Deathly Hallows | 2007 | Not started |
 
 Title and year evidence for all seven rows: [B1, B2] (C). Scope for this pass excludes the stage play, companion volumes, screenplays, games and filming locations.
@@ -137,6 +137,8 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `budleigh-babberton` · Budleigh Babberton | Village, precise position unresolved | Ch. 4. Dumbledore brings Harry here on the way to the Weasleys. [H4] (L) | `slughorn-recruitment` |
 | `slughorn-lodging` · Slughorn’s borrowed house | Temporary residence in Budleigh Babberton | Ch. 4. The absent owners are on holiday. Slughorn is using their house while avoiding attention. [H4] (L) | `slughorn-recruitment` |
 | `wizard-wheezes` · Weasleys’ Wizard Wheezes | Shop in Diagon Alley | Ch. 6. The family visits the twins’ busy shop on a shopping trip through an otherwise subdued district. [H5, H6] (C) | `twins-shop-visit` |
+| `gaunt-home` · Gaunt family home | House near Little Hangleton, represented in memory | Ch. 10. Bob Ogden calls on the Gaunts in his official capacity. Harry experiences the visit through the Pensieve at Hogwarts. [H9] (L) | `ogden-visit`, `morfin-recollection` |
+| `riddle-orphanage` · Tom Riddle’s orphanage | Residential institution, seen in memory | Ch. 13. Dumbledore remembers meeting Tom as a child. The atlas has no verified street address. [H9, H10] (L) | `orphanage-invitation` |
 
 ## 4. Events
 
@@ -343,6 +345,16 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `sixth-year-compartment` | `hogwarts-express` · Harry and Draco | Ch. 7. Harry later conceals himself alone in a compartment. Draco immobilises him and leaves him behind when the train stops. [H7] (C) |
 | `tonks-recovery` | `hogwarts-express`, `hogsmeade-station` · Tonks and Harry | Ch. 8. Tonks finds Harry and accompanies him toward the castle. Snape takes over for the final approach to the feast. [H7] (L) |
 | `sixth-year-feast` | `great-hall` · Dumbledore and the students | Ch. 8. The announcements place Slughorn in Potions and Snape in Defence. These assignments become known to the school at the feast. [H7] (L) |
+| `prince-textbook` | `potions-classroom` · Harry and Slughorn | Ch. 9. Harry follows marginal instructions in a borrowed textbook and wins the vial of Felix Felicis. Its previous owner’s identity remains open. [H8, H10] (C) |
+| `ogden-visit` | `headmaster-office` · Harry and Dumbledore | Ch. 10. Ogden’s memory shows him meeting Morfin, Marvolo and Merope at their home. Dumbledore’s account of how Merope later won Tom’s father is a reconstruction beyond Ogden’s visit. [H9] (L) |
+| `captains-tryouts` | `quidditch-pitch` · Harry and team hopefuls | Ch. 11. Harry holds trials for the Gryffindor side. Hermione’s interference emerges later in conversation. [H8] (L) |
+| `necklace-injury` | `hogsmeade` · Katie, Leanne and the returning students | Ch. 12. Katie touches the necklace on the return walk from the village. Harry reports a suspicion about Draco. Leave the handoff and the roadside injury distinct. [H8] (L) |
+| `orphanage-invitation` | `headmaster-office` · Harry and Dumbledore | Ch. 13. In Dumbledore’s own memory a younger Dumbledore invites Riddle to attend Hogwarts. Harry observes the orphanage through the Pensieve. [H9, H10] (C) |
+| `feigned-luck` | `quidditch-pitch` · Ron and Harry | Ch. 14. Ron plays believing he received liquid luck. Harry retained the potion. [H10, H11] (C) |
+| `after-slughorn-party` | `hogwarts-castle` · Harry, Draco and Snape | Ch. 15. After the Christmas party Harry overhears Snape offering Draco help in a classroom. The conversation still leaves Draco’s task unspecified. [H7, H11] (L) |
+| `minister-at-burrow` | `the-burrow` · Harry and Scrimgeour | Ch. 16. Percy arrives with the Minister. Harry declines to lend the Ministry his public support. [H11] (L) |
+| `morfin-recollection` | `headmaster-office` · Harry and Dumbledore | Ch. 17. Morfin’s memory places young Riddle at the Gaunt home. The Riddle murders and Morfin’s false confession are explained separately. Keep them out of the witnessed portion of the memory. [H9, H10] (C) |
+| `altered-slughorn-memory` | `headmaster-office` · Harry and Dumbledore | Ch. 17. Slughorn’s edited recollection interrupts the account of a conversation with Riddle. Dumbledore asks Harry to secure the unaltered memory. [H9, H10] (C) |
 
 ## 5. Journeys
 
@@ -452,10 +464,11 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 - **`spinners-end-vow` · chapter 2.** Only the participants and the reader witness this exchange. Harry starts his own sixth-year narrative at Privet Drive in the following chapter. [H2, H4] (L)
 
+- **`pensieve-witnesses` · book 6, chapters 10, 13 and 17.** Ogden, Dumbledore, Morfin and Slughorn contribute different perspectives. Show each witness and the location represented. The viewer remains in the headmaster’s office. [H9, H10] (C)
 
 ## 7. Open questions and continuation
 
-Chapters 8–17 have partial coverage. The first Potions questions have an official extract. Check the full newspaper scene, tower handoff and transfer from the first-year boats to the train against the novel before adding a detailed route. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Continue book 6 from chapter 9. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Book 7 has no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Chapters 8–17 have partial coverage. The first Potions questions have an official extract. Check the full newspaper scene, tower handoff and transfer from the first-year boats to the train against the novel before adding a detailed route. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Continue book 6 from chapter 18. Check the boundary between what Morfin remembers and what Dumbledore reconstructs before mapping the Riddle murders. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Book 7 has no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
