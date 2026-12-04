@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume at official story-order entry 31, S2E4 Senate Spy, then S2E5–8. Verify Cato Neimoidia and the Geonosis campaign separately. Direct DK map pages and Ahch-To recovery evidence remain open.
-updated: 2026-12-04T04:22:56Z
+next-action: Continue at story-order entry 31, Senate Spy. Seek the remaining eight battle-date spreads and direct Ahch-To recovery evidence.
+updated: 2026-12-04T04:27:03Z
 idle-runs: 0
-note: 13/13 films and 30/133 Clone Wars episodes have initial coverage. DK spreads directly checked 0/9.
+note: 13/13 films and 30/133 Clone Wars episodes have initial coverage. DK battle-date spreads directly checked 1/9.
 
 # Star Wars
 
@@ -68,3 +68,5 @@ Track C · view: Galaxy
 - 2026-12-04T04:19:26Z: Added story-order entries 20–24, S1E17–21. The Ryloth blockade, Nabat tunnels and Lessu capital campaign have separate gates. Research d84ed491cfd032b80586d540ad766aa765d147cb. Sources ae6079d1c86307ddb3bd375d998ce5829252bda9.
 
 - 2026-12-04T04:22:56Z: Added six episodes in story order 25–30. Verified the Devaron system, separated Bane’s hideout from Mustafar and traced the Zillo Beast’s transfer. Research e01c929b7efc5741bccb49a68bb5d71a8d940bdf. Sources 0adb2eaebf0eee751e86eeb1c8b4a8d72eb45c8e.
+
+- 2026-12-04T04:27:03Z: Verified the Battle of Yavin spread on printed pages 194–195. The DK page check concerns chronology. Eight numerical film dates still lack a direct DK spread check. Research 6698c9b9fe9617117650da81e0307aa04acd9a18. Sources 4f234403e44e1e17eae52c41931199b7ccc7014a.
