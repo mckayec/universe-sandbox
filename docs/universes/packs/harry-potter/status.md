@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Check missing named sites, starting with Paddington and Nurmengard. Distinguish travel, historical reference and memory at each book gate. Then check major magic concepts and remaining evidence gaps.
-updated: 2026-12-04T04:08:18Z
+next-action: Inventory further missing named sites and compare the seven book gates for magic concepts. Start with Patronus, Dementors and the distinction between Apparition and Side-Along Apparition.
+updated: 2026-12-04T04:21:17Z
 idle-runs: 0
-note: 7/7 novels have chapter-level coverage. All 253 explicit event-to-place references resolve across 236 events. The chapter 35 encounter stays off the physical map.
+note: 7/7 novels have chapter-level coverage. The research now indexes 106 places and 238 events.
 
 # The Wizarding World (Harry Potter)
 
@@ -71,3 +71,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T04:07:09Z: Reconciled 104 place IDs, 236 event IDs and 36 journey IDs across seven books. All explicit journey stops, event-to-place and place-to-event references resolve. Of 236 events, 235 have geographic references and one is intentionally off-map. The primary text locates Ron’s departure camp in Wales and distinguishes Mary’s courtroom from Harry’s. No stage advance. Sources 3ce957738d3e535787ca2d735e102a68420ac977. Research 80df2b3237ea519d6ef9e2319c37391fc8beb2a9.
 
 - 2026-12-04T04:08:18Z: Confirmed 139 distinct source IDs. The commission courtroom now cites D19 and the three campsites cite D20. Sources 797be8a9caa579a1a5cf194bedeab7f5a5f8a4c1. Research b4e66fa81966cdc1f3313bd30f2f0975c503d8e3. Continue with Paddington and Nurmengard as above.
+
+- 2026-12-04T04:21:17Z: Added two named locations with linked events. Paddington is an observed return stop. Nurmengard is introduced in reported history before becoming a remote viewpoint. Added the book-six Horcrux explanation. Research f4d4ca35314212541ce0cd405fb8f06fa726d1d9. Sources 662852a73839a2ee49048285429bfc710f8b08a2.
