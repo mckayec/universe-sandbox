@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume Deathly Hallows at chapter 10. Trace Kreacher and Regulus separately from the trio, then the Ministry entry and interrupted return. Keep epilogue coverage separate.
-updated: 2026-12-04T03:27:33Z
+next-action: Resume Deathly Hallows at chapter 20 with Xenophilius, distinguish the embedded tale, then locate the capture and Shell Cottage arrivals.
+updated: 2026-12-04T03:39:01Z
 idle-runs: 0
-note: Seven of seven books started. Partial chapter counts: 17/17, 18/18, 22/22, 37/37, 38/38, 30/30 and 9/36. Epilogue pending.
+note: Initial coverage of 7/7 books, through 19/36 numbered chapters of book seven. Epilogue pending.
 
 # The Wizarding World (Harry Potter)
 
@@ -53,3 +53,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T03:23:51Z: Completed initial sixth-year scene coverage through the funeral, with separate coastal, cave, village and tower legs. Sources ea1b52eec60780793eb152b60ebba33a2e50dc59. Research 3e4d5bccb0b61870d586f947cf397cacc8485985.
 
 - 2026-12-04T03:27:33Z: Mapped seven evacuation pairs and two onward routes, with chapter-specific novel-text locators. Sources c71b6d5907d517e08c448dc386daf848e0dc85bf. Research a41991d7d05e06e082e9fac6e0bd71983fa8916c.
+
+- 2026-12-04T03:39:01Z: Recorded chapters 10–19, including the two cave visits and the distinct World Cup woods and Forest of Dean camps. Sources 0afa4667ffcf649d5abbd80b77a6dd3bcd782112. Research e938af93d20318013b57546965bfbd3e3bf0bd65.
