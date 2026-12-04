@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue Half-Blood Prince at chapter 5. Check chapters 1–4 against an accessible edition and keep the Brockdale Bridge location open. Revisit the secondary-only details and earlier route gaps listed in research §7.
-updated: 2026-12-04T02:57:19Z
+next-action: Resume Half-Blood Prince at chapter 9, the first Potions lesson and the annotated textbook. Check incomplete primary-text locators and travel details in research §7 before any handoff.
+updated: 2026-12-04T03:01:47Z
 idle-runs: 0
-note: Six of seven books started. Chapters with partial coverage by book: 17/17, 18/18, 22/22, 37/37, 38/38, 4/30. Book 7 pending.
+note: Six of seven novels started. Partial chapter counts in order: 17/17, 18/18, 22/22, 37/37, 38/38 and 8/30. Deathly Hallows pending.
 
 # The Wizarding World (Harry Potter)
 
@@ -45,3 +45,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T02:55:25Z: Started book 6 by separating the ministerial meeting, the sisters’ visit and Harry’s trip with Dumbledore. Used the publisher discussion guide, Rowling’s Cokeworth note and secondary chapter guides. A full publisher excerpt for these chapters was unavailable. Sources 40883a95ae5ce7624d3188dc2b3f134e0e40e8e5 and research c0e8b413198428549b7406978b7f24ad1c9482b0.
 
 - 2026-12-04T02:57:19Z: Added an official first-lesson extract and a cross-reference for the tallest tower. Located both the lake departure and King’s Cross terminus on the first-year return, retaining uncertainty about the intermediate transfer. Sources cdd588d59273c0e614d1fc33151d045a9509d515 and research 236de17f5cf236655192ff4b4b508a2c98daade8.
+
+- 2026-12-04T03:01:47Z: Added the Burrow exam results, the twins’ shop and the separate eavesdropping scenes in Knockturn Alley and on the train. Located the change of escort between the station and the feast. Sources de8cf5e31de7c1a442f966863aef24b6d2a376af and research cccc32a86bf08d30e56fec65d387e557f1d68c0d.
