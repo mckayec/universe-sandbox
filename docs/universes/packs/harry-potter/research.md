@@ -44,6 +44,7 @@ Use the earliest supported layer for the base card. Reveal each later row only w
 | `hogs-head` | Book 5 atlas visit · students meet to discuss defence. [O6] (C) | Book 7 · Aberforth shelters Harry’s party and Neville guides them through a passage to the school [D13] (C). |
 | `number-twelve` | Book 5 · Order headquarters. [O2] (C) | Book 7 · refuge after the café, Kreacher’s account of the locket and abandonment of the address after the Ministry escape [D4–D6] (C). |
 | `great-hall` | Book 1 · Sorting and feast. [P8] (C) | Book 4 · selection of the champions and Yule Ball [G4] (C). Book 6 · staff changes announced [H7] (C). Book 7 · final confrontation in the novel [D16] (C). |
+| `lockhart-office` | Book 2 · Lockhart receives Harry here for detention [C22] (C). | Book 5, ch. 13 explicitly identifies the same room under Lockhart, Lupin, the impostor Moody and Umbridge. Treat `moody-office` as the book 4 name for this room. Use the current occupant for the displayed label. Introduce the cross-book identification at book 5. [G14, O18] (C) |
 
 ## 3. Places
 
@@ -108,6 +109,7 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `mcgonagall-office` · McGonagall’s office | Hogwarts | Ch. 17–18. Fawkes leads the party here from the bathroom. [C23] (C) | `chamber-reunion` |
 | `greenhouse-three` · Greenhouse three | Within `greenhouses` | Ch. 6. Sprout brings the class into this greenhouse for Mandrakes. [B12] (C) | `mandrake-lesson` |
 | `inscription-corridor` · Corridor with the first inscription | Second floor of Hogwarts | Ch. 8. The writing is on a wall between windows. The corridor is a separate scene from the interview inside Myrtle’s bathroom. [B12] (C) | `first-inscription` |
+| `snape-private-office` · Snape’s office | Hogwarts dungeons | Ch. 5. Snape questions Harry and Ron about the flying car in his office. This room has a desk, shelves and fireplace. [O19] (C) | `car-inquiry` |
 
 ### Gate 3 · Prisoner of Azkaban
 
@@ -175,6 +177,8 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `brain-room` · Brain room | Within `mysteries-department` | Ch. 34. Hermione identifies the objects in a tank. Ron interacts with one during the later pursuit. [O17] (C) | `brain-tank-encounter` |
 | `time-room` · Time Room | Within `mysteries-department` | Ch. 35. Harry’s group returns from this interior to the entrance room. [O16] (C) | `mysteries-reunion` |
 | `planet-room` · Room containing planets | Within `mysteries-department` | Ch. 35. Luna describes the room after her party rejoins Harry. Interior coordinates unknown. [O16, O17] (C) | `planet-room-pursuit` |
+| `number-twelve-kitchen` · Basement kitchen | Number Twelve, Grimmauld Place | Ch. 5. Members of the Order use the long table. Later Floo conversations reach the kitchen hearth. [O18, O19, O20] (C) | `headquarters-briefing`, `floo-consultation`, `floo-check` |
+| `black-drawing-room` · First-floor drawing room | Number Twelve, Grimmauld Place | Ch. 6. Harry sees gaps in the Black family tapestry while cleaning this room. Sirius explains his removal from the tree. [O18] (C) | `black-tapestry` |
 
 ### Gate 6 · Half-Blood Prince
 
@@ -293,6 +297,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `dobby-freed` | `hogwarts-castle` | Ch. 18. At the top of the stairs Harry hands Lucius the diary inside a sock. Lucius pulls off the sock and throws it. Dobby catches it and is freed. Keep the outcome hidden at the summer warning. [C18, C25] (C) |
 | `lockhart-signing` | `flourish-blotts` · Lockhart and Harry | Ch. 4. Lockhart draws Harry into his publicity appearance and announces his appointment at Hogwarts. [B13] (C) |
 | `history-chamber-lesson` | `history-classroom` · Hermione, Professor Binns and the class | Ch. 9. Hermione interrupts the lecture to ask about the Chamber. Binns recounts the legend. What the students hear here precedes their investigation in Myrtle’s bathroom. [A14] (C) |
+| `car-inquiry` | `snape-private-office` · Snape, Harry and Ron | Ch. 5. After the car crashes, Snape takes the two boys to his office and confronts them with the report of the flying car. McGonagall comes to the office. [O19] (C) |
 
 ### Gate 3 · Prisoner of Azkaban
 
@@ -380,39 +385,39 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `notices-at-home` | `four-privet-drive` · Harry | Ch. 2. The Ministry’s notices and the adults’ questions reach Harry after the attack. Neither takes place in the alley. [O1] (C) |
 | `order-landing` | `grimmauld-square` · Harry and the escort | Ch. 3. The escort brings Harry by broom to a square. He is shown a written address. [O1] (C) |
 | `headquarters-entry` | `number-twelve` · Harry and the Order | Ch. 4. Once Harry recalls the address he can see the house and follow the escort inside. [O1] (C) |
-| `headquarters-briefing` | `number-twelve` · Harry, Sirius and Molly | Ch. 5. Sirius and Molly differ over how much information Harry should receive. [O2] (L) |
-| `black-tapestry` | `number-twelve` · Sirius and Harry | Ch. 6. Harry learns family relationships from the Black family tree during the stay at headquarters. [O2] (L) |
+| `headquarters-briefing` | `number-twelve-kitchen` · Harry, Sirius and Molly | Ch. 5. Sirius and Molly differ over how much information Harry should receive. [O2, O18] (C) |
+| `black-tapestry` | `black-drawing-room` · Sirius and Harry | Ch. 6. Harry learns family relationships from the Black family tree during the stay at headquarters. [O2, O18] (C) |
 | `ministry-arrival` | `ministry-phone-box` · Arthur and Harry | Ch. 7. Their visit begins through the visitor entrance. The changed time and venue prompt a hurried trip downstairs. [O3] (C) |
 | `underage-hearing` | `courtroom-ten` · Harry, Dumbledore and Mrs Figg | Ch. 8. Dumbledore assists the defense. Figg testifies about the dementors. Harry is cleared. [O3] (C) |
 | `order-photo` | `number-twelve` · Moody and Harry | Ch. 9. Moody shows Harry an old group photograph. Its subjects belong to the earlier Order. [O4] (C) |
 | `fifth-year-train` | `hogwarts-express` → `hogsmeade-station` | Ch. 10. Harry meets Luna on the train. Outside Hogsmeade station he sees the animals in the carriage shafts. Keep the later classroom identification separate. [O2, O15] (C) |
-| `umbridge-at-feast` | `great-hall` · Umbridge and the students | Ch. 11. The new Defence teacher speaks at the opening feast. [O2] (L) |
-| `quill-detention` | `hogwarts-castle` · Harry and Umbridge | Ch. 12–13. A disagreement in class leads to detention. Writing with Umbridge’s quill cuts Harry’s hand. [O2, O5] (C) |
-| `fireplace-contact` | `gryffindor-common-room` · Harry and Sirius | Ch. 14 and 17. Sirius uses the fire to speak from elsewhere. On the later occasion someone almost catches him. These are remote conversations. [O2] (L) |
-| `defence-proposal` | `hogwarts-castle` · Hermione, Ron and Harry | Ch. 15. As Umbridge inspects classes, Hermione and Ron ask Harry to teach practical defence. [O2, O6] (L) |
+| `umbridge-at-feast` | `great-hall` · Umbridge and the students | Ch. 11. The new Defence teacher speaks at the opening feast. [O2, O18] (C) |
+| `quill-detention` | `lockhart-office` (Umbridge’s tenure) · Harry and Umbridge | Ch. 12–13. A disagreement in class leads to detention. Writing with Umbridge’s quill cuts Harry’s hand. [O2, O5, O18] (C) |
+| `fireplace-contact` | `gryffindor-common-room` · Harry and Sirius | Ch. 14 and 17. Sirius uses the fire to speak from elsewhere. On the later occasion someone almost catches him. These are remote conversations. [O2, O18] (C) |
+| `defence-proposal` | `gryffindor-common-room` · Hermione, Ron and Harry | Ch. 15. After Harry returns from detention, Hermione proposes that he teach them practical defence. Ron supports her. [O2, O6, O18] (C) |
 | `village-signup` | `hogs-head` · Hermione, Harry and interested students | Ch. 16. Students meet to discuss the group before regular practice begins. [O2, O6] (C) |
 | `defence-practice` | `room-of-requirement` · Dobby, Harry and students | Ch. 18. Dobby points Harry to the room. Harry teaches the students there. Dobby supplies the lead in the novel. [O2, O6, O7] (C) |
-| `match-and-ban` | `quidditch-pitch` · Gryffindor and Slytherin | Ch. 19. Gryffindor wins the match. The subsequent fight prompts Umbridge to bar players from the sport. [O2] (L) |
+| `match-and-ban` | `quidditch-pitch` → `mcgonagall-office` · Gryffindor and Slytherin | Ch. 19. Gryffindor wins the match. After the pitch fight, Harry and George face McGonagall in her office. Umbridge comes in and bans both of them and the absent Fred. [O2, O18] (C) |
 | `giants-report` | `hagrids-hut` | Ch. 20. Hagrid tells the trio about descending with Madame Maxime to a lake in a valley enclosed by four mountains. This is testimony given at the hut. No exact valley is established. [O2, O7, O15] (C) |
 | `arthur-warning` | `hogwarts-castle` · Harry | Ch. 21. Harry perceives the snake attacking Arthur from the snake’s viewpoint while Harry himself is at school. The following chapter corroborates Arthur’s injury. [O2, O8] (C) |
 | `first-hospital-visit` | `hospital-shopfront`, `st-mungos` · Harry and the Weasleys | Ch. 22. After going to headquarters, Harry and the family visit Arthur. His transport as a patient is a separate journey. [O8] (C) |
 | `christmas-ward` | `st-mungos`, `closed-ward` · Harry, Neville and family | Ch. 23. On a later visit Harry sees Neville with his grandmother and his parents. The fourth-book disclosure preceded this meeting. [O2, O4, O8] (C) |
-| `corridor-recognition` | `hogwarts-castle` · Harry and Snape | Ch. 24. During Occlumency practice Harry recognises the corridor from his dreams. His body stays at school. [O2, O11] (L) |
+| `corridor-recognition` | `snape-private-office` · Harry and Snape | Ch. 24. During Occlumency practice Harry recognises the corridor from his dreams. His body stays at school. [O2, O11, O19] (C) |
 | `village-date` | `puddifoots` · Harry and Cho | Ch. 25. A date at the tea shop ends unhappily. [O2, O9] (C) |
 | `skeeter-interview` | `three-broomsticks` · Harry, Rita, Hermione and Luna | Ch. 25. Harry gives his account for The Quibbler at the pub. Ch. 26 brings publication and Umbridge’s attempt to suppress the issue at school. [O2, O9] (C) |
-| `army-discovered` | `room-of-requirement`, `headmaster-office` · Dobby, Harry and Dumbledore | Ch. 27. Dobby warns the students after Marietta informs. Dumbledore subsequently claims responsibility in his office. [O2, O6] (L) |
-| `snape-school-memory` | `hogwarts-castle` · Harry and Snape | Ch. 28. Harry enters a stored memory of his father and Snape. The younger characters belong to the remembered school day. [O2, G12] (L) |
-| `floo-consultation` | `hogwarts-castle` · Harry and Sirius | Ch. 29. Harry uses Umbridge’s fire to reach Sirius for a conversation about James. The twins’ departure that day is a separate event. [O2] (L) |
+| `army-discovered` | `room-of-requirement`, `headmaster-office` · Dobby, Harry and Dumbledore | Ch. 27. Dobby warns the students after Marietta informs. Dumbledore subsequently claims responsibility in his office. [O2, O6, O19] (C) |
+| `snape-school-memory` | `snape-private-office` · Harry and Snape | Ch. 28. Harry enters a stored memory of his father and Snape. Harry looks into the Pensieve on Snape’s desk. The exam in the Great Hall and the scene by the lake belong to Snape’s remembered school day. [O2, G12, O19] (C) |
+| `floo-consultation` | `lockhart-office` (Umbridge’s tenure) ↔ `number-twelve-kitchen` · Harry and Sirius | Ch. 29. Harry uses Umbridge’s fire to reach Sirius for a conversation about James. Only his head appears at headquarters. Lupin answers, then summons Sirius. [O2, O19] (C) |
 | `grawp-introduced` | `forbidden-forest` · Hagrid, Harry and Hermione | Ch. 30. Hagrid asks the two students to look after his half-brother in the forest. Ron is playing Quidditch. [O2, O10] (C) |
 | `sirius-image` | `hogwarts-castle` · Harry | Ch. 31. During an exam Harry sees what appears to be an attack on Sirius. Store it as an image experienced at school. Reveal its origin with the later confrontation. [O2, O11] (C) |
-| `floo-check` | `hogwarts-castle`, `number-twelve` · Harry and Kreacher | Ch. 32. Trying to check the vision, Harry contacts headquarters from Umbridge’s fire. Kreacher’s reply misleads him. It supplies no sighting of Sirius in London’s Ministry. [O2, O11] (L) |
-| `forest-departure` | `forbidden-forest` · six students | Ch. 32–33. After the confrontation with Umbridge and the centaurs, Ron, Ginny, Neville and Luna rejoin Harry and Hermione. Luna proposes a way to London. [O2, O10] (L) |
+| `floo-check` | `lockhart-office` (Umbridge’s tenure) ↔ `number-twelve-kitchen` · Harry and Kreacher | Ch. 32. Trying to check the vision, Harry contacts headquarters from Umbridge’s fire. Kreacher’s reply misleads him. It supplies no sighting of Sirius in London’s Ministry. [O2, O11, O20] (C) |
+| `forest-departure` | `forbidden-forest` · six students | Ch. 32–33. After the confrontation with Umbridge and the centaurs, Ron, Ginny, Neville and Luna rejoin Harry and Hermione. Luna proposes a way to London. [O2, O10, O20] (C) |
 | `ministry-entry` | `ministry-phone-box`, `mysteries-department` · six students | Ch. 34. The students reach London by thestral and use the visitors’ entrance. They are seeking Sirius. [O2, O10] (C) |
 | `prophecy-taken` | `prophecy-hall` · Harry and the other students | Ch. 34–35. Harry finds the labelled sphere. Death Eaters demand it, revealing the trap. Sirius was not being held here as the vision suggested. [O10–O13] (C) |
 | `veil-fall` | `death-chamber` · Sirius, Bellatrix and Harry | Ch. 35. Sirius arrives with the rescuers. In his duel with Bellatrix he falls through the veil. Keep this later arrival distinct from Harry’s earlier vision. [O12, O13] (C) |
 | `atrium-witnesses` | `ministry-atrium` · Harry, Dumbledore, Voldemort and Fudge | Ch. 36. Dumbledore confronts Voldemort. The Minister sees him before he leaves. [O2, O3, O13] (C) |
 | `prophecy-explained` | `headmaster-office` · Dumbledore and Harry | Ch. 37. Back at Hogwarts, Dumbledore explains the prediction and how Voldemort acted on it. Harry hears the account here after leaving the Ministry. [O14] (C) |
-| `fifth-year-reception` | `kings-cross` · Harry, members of the Order and the Dursleys | Ch. 38. The school train returns to London. Order members meet the Dursleys at the station. [O14] (L) |
+| `fifth-year-reception` | `kings-cross` · Harry, members of the Order and the Dursleys | Ch. 38. The school train returns to London. Order members meet the Dursleys at the station. [O14, O20] (C) |
 | `planet-room-pursuit` | `planet-room` · Luna, Ron and Ginny | Ch. 35. Luna recounts this branch of the pursuit. Display it as her report. [O16, O17] (C) |
 | `mysteries-reunion` | `time-room` → `mysteries-entrance` · Harry, Neville and Hermione | Ch. 35. The three emerge and find the other group. Harry learns what happened to Ginny from Luna. [O16] (C) |
 | `brain-tank-encounter` | `brain-room` · Ron and the other students | Ch. 35. Ron summons a brain during the pursuit. Its tendrils seize him. The tank had already been seen before the ambush. [O17] (C) |
@@ -674,7 +679,7 @@ The first column gives a stable ID. The opening description belongs to the earli
 
 ## 7. Open questions and continuation
 
-Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Direct text checks cover the clipping, tower handoff, lake crossing, second-year detentions, Slytherin interview, Chamber return and third-year rescue [P29, C22, C23, A11]. The book gives no street route between the lake and train. Book four’s cave approach, maze-edge landing and three interview sites have direct text checks [G13, G14]. Book five’s station, giants’ valley, Christmas bus and Ministry party division are checked [O15, O16]. All 198 numbered chapters and the epilogue now have an initial pass. Six recurring places have era entries in §2. Nine principal figures have spoiler-gated entries in §6. The explicit location, event and journey IDs were reconciled across all seven books. Continue checking omitted sites and concepts against the chapter inventories. Little Hangleton, the Riddle House and the graveyard already have distinct entries [G1, G6, G11]. The limits of Morfin’s recollection and the opening sixth-year sites are documented [H16, H17]. The actual order of the six arriving pairs is recorded in §5. Leave the intermediate safe houses unnamed except where chapter 5 identifies them [D18]. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Direct text checks cover the clipping, tower handoff, lake crossing, second-year detentions, Slytherin interview, Chamber return and third-year rescue [P29, C22, C23, A11]. The book gives no street route between the lake and train. Book four’s cave approach, maze-edge landing and three interview sites have direct text checks [G13, G14]. Book five’s station, giants’ valley, Christmas bus and Ministry party division are checked [O15, O16]. All 198 numbered chapters and the epilogue now have an initial pass. Seven recurring places have era entries in §2. Nine principal figures have spoiler-gated entries in §6. The explicit location, event and journey IDs were reconciled across all seven books. Continue checking omitted sites and concepts against the chapter inventories. Little Hangleton, the Riddle House and the graveyard already have distinct entries [G1, G6, G11]. The limits of Morfin’s recollection and the opening sixth-year sites are documented [H16, H17]. The actual order of the six arriving pairs is recorded in §5. Leave the intermediate safe houses unnamed except where chapter 5 identifies them [D18]. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
