@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Trace the two distinct Hogsmeade tunnels, including the Honeydukes cellar and the Shrieking Shack entrance. Then check North Tower lessons and remaining book-specific place omissions.
-updated: 2026-12-04T04:28:57Z
+next-action: Compare the remaining chapter inventories against named shops, homes and classrooms, especially the book-two and book-three Diagon Alley visits. Also check the mapping of apparitions, messages and memories.
+updated: 2026-12-04T04:32:54Z
 idle-runs: 0
-note: 115 places and 243 events across 7/7 novels. Five school sites and two first-year events added.
+note: 118 places and 245 events across 7/7 novels. The two Hogsmeade passages have verified endpoints.
 
 # The Wizarding World (Harry Potter)
 
@@ -79,3 +79,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T04:25:12Z: Confirmed existing separate Little Hangleton, Riddle House and graveyard entries. Added four Department of Mysteries interiors and three events. Research faa28c9895141ae1751974305edee680e535eb6f. Sources 1fe60bcf00b7eb41a5a28e9efaec258eea40d15d.
 
 - 2026-12-04T04:28:57Z: Checked the first three books. Resolved four event locations, including the cupboard boggart’s staff-room lesson and the second-year Mandrakes in greenhouse three. Research 8fb55bfdff18dba99ea1b00e3775ae4a883e85ad. Sources e4eba522bcf5d6187b892e86fc512ceb73959107.
+
+- 2026-12-04T04:32:54Z: Added three place IDs and two events. North Tower access and the crystal-ball exam are sourced; the statue-to-cellar route stays distinct from the Willow-to-Shack route. Research 689675948b0c7f41a34f80962f422221a97c1f1e. Sources 96011af3925d79390646f229afa36b1bef7c2b94.
