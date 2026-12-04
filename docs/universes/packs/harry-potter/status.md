@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Check remaining supporting cast and underrepresented chapter scenes, especially pre-Hogwarts family history and institutional settings. Compare the full inventory with the research template before handoff.
-updated: 2026-12-04T06:02:34Z
+next-action: Check the Ministry and St Mungo’s scenes for physical rooms, observation sites and reported events before handoff.
+updated: 2026-12-04T06:17:50Z
 idle-runs: 0
-note: Linked 274/274 geographically anchored events and verified the one non-geographic scene.
+note: Added two childhood sites, three memory events and three Dursley character histories.
 
 # The Wizarding World (Harry Potter)
 
@@ -113,3 +113,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T06:00:29Z: Added nine character histories and three Hogwarts events. Current inventory is 148 places, 275 events, 38 journeys and 60 codex entries, including 18 named character histories. All 198 chapters and the epilogue have partial coverage. Research c2cf94335c2229cd356461982ed2180d6aaac98b. Sources aa3a40fe87f605bdf2ba30533caa4dd0de43411d.
 
 - 2026-12-04T06:02:34Z: Added 148 missing place-to-event links with book gates. All 274 geographically anchored events now resolve from place cards. The remaining 1/275 is the station-like conversation in chapter 35. The packet contains 148 distinct places, 275 events, 38 journeys, 60 distinct codex IDs and 23 place-era records. Research 3b953760fac1000cab4d67121725f472fab4887f. Sources 7070164b68ed3f93b5f6a77ec9b75f1a5be301b8.
+
+- 2026-12-04T06:17:50Z · Added two childhood sites, three memory events and three Dursley character histories. Research a58ecad00b806884e4c0f28d98a240ffd8232a83 and sources f49557235c53a3dc5c98b6ff035a7734cbcb5040. Check the Ministry and St Mungo’s scenes for physical rooms, observation sites and reported events before handoff.
