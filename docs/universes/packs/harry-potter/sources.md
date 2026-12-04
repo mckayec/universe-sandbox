@@ -23,3 +23,24 @@ P3–P8 cite the US text through a third-party host. Search the linked edition b
 | P9 | [Official chapter extract feature](https://www.harrypotter.com/features/philosophers-stone-extract-week-three) | Written companion to the audio excerpt identifies the staircases and portraits. Audio and full chapter were not inspected in this pass. |
 | P10 | [Official dungeons entry](https://www.harrypotter.com/fact-file/locations/the-dungeons) and [Hagrid’s hut](https://www.harrypotter.com/fact-file/locations/hagrids-hut) | Classroom parent and hut location. Later events and film images on these pages are outside this gate. |
 | P11 | [Harry Potter Lexicon, PS8](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps8/) and [Harry Potter Stats, chapter 8](https://www.harrypotterstats.com/books/harry-potter-and-the-philosophers-stone/chapters/the-potions-master/) | Secondary scene checks for Snape’s lesson, tea and the bank report. The calendar reconciliation is uncertain. Use relative order. |
+
+## Book 1, chapters 9–17 · scene locators
+
+The chapter guides are secondary. Contemporary chapter numbering follows the book. A full-text copy cited in earlier entries could not be reopened during this pass. The official features below were checked as written material.
+
+| ID | Source | Evidence |
+|---|---|---|
+| P12 | [Harry Potter Lexicon, ch. 9: The Midnight Duel](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps9/) | Flying lesson and nighttime encounter. |
+| P13 | [Harry Potter Lexicon, ch. 10: Hallowe’en](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps10/) | Bathroom rescue. |
+| P14 | [Harry Potter Lexicon, ch. 11: Quidditch](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps11/) | First match and uncertain culprit. |
+| P15 | [Harry Potter Lexicon, ch. 12: The Mirror of Erised](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps12/) | Christmas search and mirror. |
+| P16 | [Harry Potter Lexicon, ch. 13: Nicolas Flamel](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps13/) | Flamel and the second match. |
+| P17 | [Harry Potter Lexicon, ch. 14: Norbert the Norwegian Ridgeback](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps14/) | Hatching and tower handoff. |
+| P18 | [Harry Potter Lexicon, ch. 15: The Forbidden Forest](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps15/) | Forest detention. |
+| P19 | [Harry Potter Lexicon, ch. 16: Through the Trapdoor](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps16/) | Obstacle sequence. |
+| P20 | [Harry Potter Lexicon, ch. 17: The Man with Two Faces](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps17/) | Stone, recovery, feast and return. |
+| P21 | [Official guide to the magic of the first novel](https://www.harrypotter.com/features/guide-to-the-spells-creatures-and-potions-of-philosophers-stone) | Third-floor party includes Neville. Hermione unlocks the door. |
+| P22 | [Official chapter 12 extract feature](https://www.harrypotter.com/features/philosophers-stone-extract-week-four) | Harry and Ron see different things in the mirror. |
+| P23 | [Official chapter 16 extract feature](https://www.harrypotter.com/features/philosophers-stone-extract-week-five) and [obstacles guide](https://www.harrypotter.com/features/ranked-the-obstacles-the-golden-trio-faced-through-the-trapdoor) | Enchanted keys, Ron’s chess role, the already unconscious troll and the potions puzzle. |
+| P24 | [Book-to-film comparison](https://www.harrypotter.com/features/things-not-in-the-harry-potter-films-part-two) | The first film omits the second troll and the logic puzzle. |
+| P25 | [Firenze](https://www.harrypotter.com/fact-file/characters-and-pets/firenze) | The centaur helps Harry in the forest. Omit later-book details from this gate. |
