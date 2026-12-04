@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Begin Deathly Hallows at chapter 1. Separate the opening meeting, memories and evacuation parties. Cross-check outstanding direct-text evidence in §7.
-updated: 2026-12-04T03:23:51Z
+next-action: Resume Deathly Hallows at chapter 10. Trace Kreacher and Regulus separately from the trio, then the Ministry entry and interrupted return. Keep epilogue coverage separate.
+updated: 2026-12-04T03:27:33Z
 idle-runs: 0
-note: Six of seven novels have initial chapter coverage: 17/17, 18/18, 22/22, 37/37, 38/38 and 30/30. Deathly Hallows pending.
+note: Seven of seven books started. Partial chapter counts: 17/17, 18/18, 22/22, 37/37, 38/38, 30/30 and 9/36. Epilogue pending.
 
 # The Wizarding World (Harry Potter)
 
@@ -51,3 +51,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T03:21:08Z: Mapped the opening three lessons and distinguished four memory witnesses from Harry’s physical location. Sources 6d8102b5034dc297645f12b620d306baa989a40f. Research 3138a69b239e0139cefcb763c65efcdae1dd3456.
 
 - 2026-12-04T03:23:51Z: Completed initial sixth-year scene coverage through the funeral, with separate coastal, cave, village and tower legs. Sources ea1b52eec60780793eb152b60ebba33a2e50dc59. Research 3e4d5bccb0b61870d586f947cf397cacc8485985.
+
+- 2026-12-04T03:27:33Z: Mapped seven evacuation pairs and two onward routes, with chapter-specific novel-text locators. Sources c71b6d5907d517e08c448dc386daf848e0dc85bf. Research a41991d7d05e06e082e9fac6e0bd71983fa8916c.
