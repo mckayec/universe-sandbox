@@ -407,3 +407,10 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S263 | [Downfall of a Droid gallery](https://www.starwars.com/series/clone-wars/downfall-of-a-droid-episode-gallery), [Gha Nachkt](https://www.starwars.com/databank/gha-nachkt) and [Leland Chee’s chronology notes](https://www.starwars.com/news/chronicling-the-clone-wars-3) | Bothawui battle and salvage. The cargo and the destination have different disclosure points. |
 | S264 | [Duel of the Droids guide](https://www.starwars.com/series/clone-wars/duel-of-the-droids-episode-guide), [episode gallery](https://www.starwars.com/series/clone-wars/duel-of-the-droids-episode-gallery) and [retrospective](https://www.starwars.com/news/the-clone-wars-rewatch-duel-of-the-droids) | Arrival of the salvage ship, station rescue, betrayal and destruction. |
 | S265 | [Production trivia gallery](https://www.starwars.com/series/clone-wars/duel-of-the-droids-trivia-gallery) and [Lucasfilm chronological rewatch index](https://www.starwars.com/news/were-rewatching-star-wars-the-clone-wars) | The script locates Skytop inside the atmosphere of a moon of Ruusan. The production note says the episode does not speak that name. The chronological list orders these as TV episodes 9–11 with the theatrical film separately listed. |
+
+## Solo summons and Episode IX artifact provenance
+
+| ID | Opened source | Evidence and limits |
+|---|---|---|
+| S266 | [StarWars.com, How Darth Maul: Son of Dathomir Connects to Solo](https://www.starwars.com/news/how-darth-maul-son-of-dathomir-connects-to-solo-a-star-wars-story), section “Why Dathomir?” | The retrospective explicitly identifies Maul’s invitation to Qi’ra and its destination. It gives no witnessed arrival or intervening journey in the film. |
+| S267 | [Jody Houser and Will Sliney, Marvel’s Episode IX adaptation, issue 4, recap page](https://www.previewsworld.com/Catalog/Prevue/MAR250593#page=2) | The licensed adaptation identifies the Death Star II wreck on Kef Bir and the destruction of the Emperor’s wayfinder by Kylo there. The accessible recap does not show Rey retrieving the separate device from the burnt TIE. |
