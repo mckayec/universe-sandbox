@@ -1,6 +1,6 @@
 # Star Wars galaxy atlas research
 
-**In progress.** The packet currently covers principal journeys in Episodes IV, V, VI, I and II. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Other screen and publishing branches still need separate coverage decisions. [S1, S2, S16] (C)
+**In progress.** The packet currently covers principal journeys in the original and prequel trilogies. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Other screen and publishing branches still need separate coverage decisions. [S1, S2, S16] (C)
 
 | Gate | Work and release year [S2] (C) | Coverage |
 |---|---|---|
@@ -9,7 +9,7 @@
 | 3 | VI · Return of the Jedi (1983) | Tatooine rescue, Dagobah return and Endor ground/space split checked. Local route details remain open. |
 | 4 | I · The Phantom Menace (1999) | Blockade, repair stop, Senate and Council audiences, return and concurrent battle parties checked against studio accounts. [S49, S53, S60, S61, S65] (C) |
 | 5 | II · Attack of the Clones (2002) | Investigation and protection parties traced separately through their reunion on Geonosis. Their return to Naboo is gated here. [S60, S65, S68, S73–S80] (C) |
-| 6 | III · Revenge of the Sith (2005) | Pending |
+| 6 | III · Revenge of the Sith (2005) | Principal missions, four Order 66 cutaways, the Mustafar parties and the twins’ separate destinations checked. [S78, S83–S94, S96] (C) |
 | 7 | VII · The Force Awakens (2015) | Pending |
 | 8 | VIII · The Last Jedi (2017) | Pending |
 | 9 | IX · The Rise of Skywalker (2019) | Pending |
@@ -63,6 +63,19 @@ The current official map page gives a scale of 5,000 light-years per square. The
 **Episode II map evidence.** Geonosis and Tatooine fall in R-16 in the Arkanis sector. The Geonosis entry places the two less than a parsec apart. Their separation is below the map’s 5,000-light-year cell scale, so a local inset can show their relationship without inventing subcell coordinates. Geonosis appears on viewer page 40 of S47 and page 20 of S48. [S46–S48, S75] (C)
 
 Kamino is an ocean planet beyond the Outer Rim. Dex places it twelve parsecs south of the Rishi Maze. The 2015 appendix lists an extragalactic entry at S-15 (viewer page 52). A full-document text search for “Kamino” yielded no match in the 61-page appendix. Show the relative locator and keep S-15 labelled by edition. Treat the erased *in-story* Jedi archive record separately from the *real-world* map evidence. [S47, S48, S72, S73] (C)
+
+**Episode III system cells.** Eight additional systems have matching cells in both editions. Viewer pages are one-based. For Polis Massa the cell applies to the system, within which the medical base occupies an asteroid. The four cutaway worlds are independent event sites. [S47, S48, S89, S91–S94] (C)
+
+| System | Region | Grid | 2015 PDF page | 61-page PDF page |
+|---|---|---|---:|---:|
+| Utapau | Outer Rim | N-19 | 111 | 56 |
+| Kashyyyk | Mid Rim | P-9 | 53 | 27 |
+| Mustafar | Outer Rim | L-19 | 70 | 35 |
+| Polis Massa | Outer Rim | K-20 | 83 | 42 |
+| Mygeeto | Outer Rim | K-5 | 70 | 35 |
+| Felucia | Outer Rim | R-6 | 35 | 18 |
+| Cato Neimoidia | Colonies | N-11 | 17 | 9 |
+| Saleucami | Outer Rim | S-8 | 92 | 46 |
 
 ## 3. Places
 
@@ -143,6 +156,23 @@ Gate 4 marks the first sustained story role of Coruscant in this pass. The city 
 | `dooku-geonosis-hangar` | Dooku’s departure hangar · hangar · Geonosis | Obi-Wan and Anakin reach Dooku here. Yoda arrives later. `dooku-escape`. [S65, S77] (C) |
 
 **Earlier places, new eras.** At the Lars farm, the gate 5 visit establishes Shmi’s marriage to Cliegg and Anakin’s return to bury her. At Naboo, Padmé and Anakin’s first stay for her protection precedes their later return for their private marriage. Keep those visits distinct on the timeline. [S11, S60, S65, S82] (C)
+
+### Episode III places · first: 6
+
+| ID | Name, type and parent | Story role and event links |
+|---|---|---|
+| `invisible-hand` | Invisible Hand · flagship · above Coruscant in the opening battle | Grievous holds Palpatine aboard his ship. Its forward section reaches the surface during `chancellor-rescue`. [S84, S96] (C) |
+| `utapau` | Utapau · planet · Outer Rim | Settlements occupy deep sinkholes below a dry surface. Tion Medon points Obi-Wan to Grievous’s hiding place. `utapau-pursuit`, `cody-turns`. [S48, S85, S95] (C) |
+| `kashyyyk` | Kashyyyk · forest planet · Mid Rim | Wookiees, Jedi and clones defend the Wookiee homeworld. Yoda’s departure belongs to `yoda-evacuation`. [S86, S87] (C) |
+| `kachirho` | Kachirho · coastal city · Kashyyyk | Republic and Wookiee forces defend the city against Separatist invaders. `kachirho-defense`. [S86, S87] (C) |
+| `mygeeto` | Mygeeto · crystalline planet · Outer Rim | Ki-Adi-Mundi fights alongside the clones here until the order comes. `mygeeto-order`. [S48, S91] (C) |
+| `felucia` | Felucia · jungle planet · Outer Rim | Aayla Secura is with her troops among the vegetation. `felucia-order`. [S48, S93] (C) |
+| `cato-neimoidia` | Cato Neimoidia · planet · Colonies | Plo Koon is in flight here when his wingmen turn against him. `cato-order`. [S48, S92] (C) |
+| `saleucami` | Saleucami · planet · Outer Rim | Stass Allie is travelling by speeder with clone escorts when the order reaches them. `saleucami-order`. [S48, S94] (C) |
+| `mustafar` | Mustafar · volcanic planet · Outer Rim | Lava channels cross the mining world. Anakin goes there before Padmé and Obi-Wan. `separatist-leaders`, `mustafar-confrontation`. [S65, S78, S88] (C) |
+| `polis-massa-outpost` | Polis Massa · medical outpost on a planetoid · Polis Massa asteroid field | The original world broke apart. The medical facility serves the research base in the surviving field. `birth-of-twins`. [S89] (C) |
+
+**Earlier places, new eras.** Gate 6 adds the raid on the Jedi Temple, the declaration of Empire in the Senate and the infant arrivals on Alderaan and Tatooine. These details belong to the prequel layer of each place. [S58–S60, S78, S89, S90] (C)
 
 ## 4. Events
 
@@ -235,6 +265,31 @@ The investigation and protection assignment run concurrently after the pursuit o
 | `dooku-escape` · hangar | dooku-geonosis-hangar | Dooku defeats Obi-Wan and Anakin. Yoda intervenes, but Dooku escapes. [S65, S77] (C) |
 | `naboo-marriage` · coda | naboo | Padmé and Anakin return to Naboo and marry in secret. Keep this later return outside the first Naboo visit’s description. [S60, S65] (C) |
 
+### Episode III events · gate 6
+
+| ID | Place and scene | Participants and result |
+|---|---|---|
+| `chancellor-rescue` | invisible-hand → coruscant · opening battle | Obi-Wan and Anakin board the flagship to recover Palpatine. Anakin kills Dooku. Grievous escapes, and Anakin lands the wreck’s forward section with the chancellor aboard. [S65, S77, S84, S96] (C) |
+| `utapau-pursuit` | utapau · search for Grievous | Tion Medon gives Obi-Wan the location of the hidden Separatists. Obi-Wan confronts and kills Grievous while the clones engage the droid army. [S78, S85, S95] (C) |
+| `kachirho-defense` | kachirho · Kashyyyk deployment | Yoda helps the Wookiees and Republic troops defend the coast. This is a separate front from Obi-Wan’s Utapau assignment. [S34, S85–S87] (C) |
+| `windu-arrest` | coruscant · confrontation with the chancellor | Having learned the chancellor is Sidious, Mace attempts to arrest him. Anakin intervenes and Sidious kills Mace. Anakin becomes Darth Vader. [S65, S97, S98] (C) |
+| `temple-fall` | jedi-temple · Order 66 | Vader leads clone troops into the Temple. The attack and the order reach different sets of Jedi across the galaxy. [S59, S65, S78] (C) |
+| `cody-turns` | utapau · Order 66 | Cody orders his own troops to fire on Obi-Wan. Obi-Wan survives and leaves the planet. [S78, S85] (C) |
+| `mygeeto-order` | mygeeto · Order 66 cutaway | Bacara’s clones turn on Ki-Adi-Mundi, killing him on Mygeeto. [S91] (C) |
+| `felucia-order` | felucia · Order 66 cutaway | Aayla Secura’s troops turn on her in the Felucian jungle. [S93] (C) |
+| `cato-order` | cato-neimoidia · Order 66 cutaway | Plo Koon’s wingmen shoot down his starfighter. [S92] (C) |
+| `saleucami-order` | saleucami · Order 66 cutaway | Stass Allie’s clone escort kills her while she is on patrol. [S94] (C) |
+| `yoda-evacuation` | kashyyyk · Order 66 | Yoda survives the attempt on his life. Chewbacca and Tarfful help him leave the planet. [S34, S86] (C) |
+| `empire-declared` | senate-rotunda · Senate session | Palpatine proclaims the Empire. Padmé witnesses the Senate’s reception. [S58, S60, S90, S98] (C) |
+| `temple-warning` | jedi-temple · survivors return | Obi-Wan and Yoda change the signal calling Jedi back. Obi-Wan sees the recording of Anakin’s role in the Temple attack. [S78] (C) |
+| `separatist-leaders` | mustafar · Vader’s mission | Anakin kills the Separatist leadership before Padmé arrives. [S65, S88] (C) |
+| `mustafar-confrontation` | mustafar · later arrival | Padmé confronts Anakin. Obi-Wan emerges from her ship. Anakin injures Padmé, duels Obi-Wan and is left on the lava bank. [S60, S65, S78, S88] (C) |
+| `yoda-sidious` | coruscant · separate confrontation | Yoda confronts the new Emperor and withdraws. His encounter occurs separately from Obi-Wan’s duel. [S34, S78, S98] (C) |
+| `birth-of-twins` | polis-massa-outpost · medical facility | Padmé gives birth to Luke and Leia, names them and dies. Their relationship was already disclosed at gate 3. This gate supplies the circumstances and birthplace. [S14, S60, S89] (C) |
+| `twins-separated` | alderaan and lars-farm · separate endpoints | Bail takes Leia to Alderaan, where he and Breha raise her. Obi-Wan takes Luke to his relatives on Tatooine. [S11, S78, S89, S90] (C) |
+
+The Order 66 entries identify concurrent deployments. The list does not assert a strict shooting order among the four cutaways.
+
 ## 5. Journeys
 
 | ID · gate | Travelers and ordered places | What each leg establishes |
@@ -280,6 +335,18 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `anakin-search-for-shmi` | Anakin · lars-farm → tusken-camp-shmi → lars-farm | The farm supplies his lead. He finds Shmi at the camp and brings her back for burial. The camp leg is Anakin’s. [S11, S60, S65] (C) |
 | `clone-army-arrival` | Yoda and the clone army · kamino → geonosis-arena | Yoda goes to Kamino to take command, then arrives to rescue the survivors. An intermediate staging point has not been sourced. [S34, S60, S73, S75] (C) |
 | `couple-return-to-naboo` | Padmé and Anakin · geonosis → naboo | After the battle the couple return and marry. The route omits any intermediate stops during Anakin’s recovery. [S60, S65] (C) |
+
+### Episode III journeys · gate 6
+
+| ID | Party and ordered places | Leg evidence |
+|---|---|---|
+| `invisible-hand-rescue` | Anakin and Obi-Wan · coruscant (space) → invisible-hand → coruscant (surface) | The Jedi approach by starfighter. Palpatine travels with them during the crash landing. [S84, S96] (C) |
+| `obi-wan-utapau` | Obi-Wan · coruscant → utapau → jedi-temple | The hunt takes him to Utapau. After Cody’s betrayal he leaves and rejoins Yoda. The Temple is the next verified mission endpoint, with interim travel compressed. [S78, S85] (C) |
+| `yoda-from-kashyyyk` | Yoda · kachirho → kashyyyk (departure) → jedi-temple | The Wookiees help him escape. He subsequently returns to Coruscant with Obi-Wan. Dagobah is his eventual place of exile, after the confrontation with Sidious. [S34, S78, S86, S87] (C) |
+| `vader-to-mustafar` | Anakin as Vader · jedi-temple → mustafar | His mission against the Jedi on Coruscant precedes the mission against the Separatist leaders. [S59, S65, S78] (C) |
+| `padme-to-polis-massa` | Padmé and Obi-Wan · coruscant → mustafar → polis-massa-outpost | Obi-Wan travels hidden on Padmé’s outbound ship. After the duel he takes her for medical aid. Anakin stays behind on Mustafar. [S60, S65, S78, S89] (C) |
+| `leia-to-alderaan` | Leia with Bail · polis-massa-outpost → alderaan | Bail takes the infant home to his family. [S89, S90] (C) |
+| `luke-to-lars` | Luke with Obi-Wan · polis-massa-outpost → tatooine → lars-farm | Obi-Wan takes the infant to the Lars family. The final two markers represent arrival at a world and its local destination. [S11, S78, S89] (C) |
 
 ## 6. Codex
 
@@ -330,11 +397,20 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `count-dooku` | Former Jedi and leader in the Separatist movement. His public role and the revelation of his Sith allegiance belong to different scenes. [S77, S78] (C) |
 | `kaminoan-cloners` | The Kaminoans who produce the Republic’s army operate government and cloning facilities at Tipoca City. The Jedi discover the army already in development. [S73, S74] (C) |
 
+### Episode III codex · gate 6 disclosures
+
+| ID | Entry |
+|---|---|
+| `order-66` | Palpatine’s order turns the clone troops against the Jedi. Local entries identify which Jedi are attacked and where. [S34, S78, S85, S86, S91–S94] (C) |
+| `general-grievous` | Separatist commander of the Invisible Hand. He escapes the opening battle but dies on Utapau. [S84, S85] (C) |
+| `tion-medon` | Port administrator on Utapau. He warns Obi-Wan about the Separatist presence while the planet is under occupation. [S85, S95] (C) |
+| `tarfful` | Wookiee leader on Kashyyyk. He helps defend Kachirho and aids Yoda’s evacuation. [S86, S87] (C) |
+
 ## 7. Open questions
 
-- **Resume at Episode III (gate 6).** Trace the Coruscant rescue, Obi-Wan’s Utapau assignment, Yoda’s Kashyyyk deployment and the separate arrivals on Mustafar. Check the Polis Massa and homeworld endpoints and the disclosure gate for each child.
+- **Resume at Episode VII (gate 7).** Verify the Jakku parties and Falcon departure, Takodana capture, D’Qar, Starkiller Base and the Ahch-To coda. Distinguish the Hosnian system from Coruscant, and the Resistance base from the New Republic capital.
 - **Remaining detail from gates 1–4.** Check Episode IV secondary sites, Episode V’s fleet rendezvous, smaller Endor stops, the Episode I underwater passage, Tatooine departure encounter and the interior duel route. Verify what the film names on screen. The studio accounts supply scene anchors but the films were not screened for dialogue or frame order.
-- **Map precision.** Eleven system cells agree across the two PDFs in §2. Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
+- **Map precision.** Nineteen system cells agree across the two PDFs in §2. Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
 - **Coverage boundary.** Standalone films, television, current-continuity books and comics remain unassessed. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ## 8. Track A additions
