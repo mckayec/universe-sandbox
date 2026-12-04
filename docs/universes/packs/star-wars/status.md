@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Begin a separate Ahsoka season-one branch with its eight episode gates and independently source the later Peridea arrival. Continue the unresolved time, film-scene and publishing checks in research section 7.
-updated: 2026-12-04T05:58:09Z
+next-action: Resume at Ahsoka part 3, Time to Fly. Track the separate outbound parties and verify the part-six Peridea arrival against its story sources. Keep earlier film and publication evidence gaps open.
+updated: 2026-12-04T06:05:07Z
 idle-runs: 0
-note: Rebels has an initial pass across 4/4 seasons and 4/4 introductory shorts.
+note: Ahsoka season one now has initial research for parts 1–2 of 8.
 
 # Star Wars
 
@@ -106,3 +106,5 @@ Track C · view: Galaxy
 - 2026-12-04T05:54:02Z: Added 6 location records, 22 numbered events, 4 journeys and 4 codex entries. Rebels now covers 59/59 numbered slots across seasons one through three plus 4/4 introductory shorts. Secondary scene evidence and combined-guide boundaries are labeled. Research e0effd995f4f8a80a8f48c0e676ecfdb470a98ad. Sources 0e62263489c9e4fca3491d021beecf020d03e7e8.
 
 - 2026-12-04T05:58:09Z: Added 5 places, 15 season-four events, 3 journeys and 3 codex entries. Rebels now covers 74/74 viewing slots (15 + 22 + 22 + 15), plus 4/4 introductory shorts. The 42-minute finale counts once and spans production slots 415 and 416. Secondary scene evidence is labeled. Research 120ada579753b8f7ed539e4de4f222fd61f447eb. Sources 5b0082f45e0f9ac3a0c5112c07057c34e3950ea1.
+
+- 2026-12-04T06:05:07Z: Added 3 sites, 2 episode events, 1 custody route and 1 codex entry with official episode and Databank sources plus labeled secondary scene detail. The pathway name in part two and later physical arrival have separate gates. Research c2f7bfb015fc677cdd4ca082428d56193ce7381c. Sources 5af4984e0b025be7fd7c13d6a45baf652ba8b65d.
