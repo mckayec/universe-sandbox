@@ -28,7 +28,7 @@ The 13-film denominator covers the released works listed under Films by Lucasfil
 
 ### Television coverage check
 
-The §4 event rows contain all 133 distinct season/episode identifiers. The per-season counts are 22, 22, 22, 22, 20, 13 and 12. This checks episode presence, not completeness of every site, journey or character. The 2008 film is counted only in the film table. In season seven, use episodes 5–8, then 1–4, then 9–12 for story order; preserve the broadcast numbers as identifiers. [S213, S393] (C)
+The §4 event rows contain all 133 distinct season/episode identifiers. The per-season counts are 22, 22, 22, 22, 20, 13 and 12. Each event row carries the episode title alongside its identifier. Where the chronological list abbreviates or misspells a title, the individual guide supplies the displayed name [S402]. Individual sites, journeys and characters still need checking. The 2008 film is counted only in the film table. In season seven, use episodes 5–8, then 1–4, then 9–12 for story order; preserve the broadcast numbers as identifiers. [S213, S393] (C)
 
 ## 1. Meta
 
@@ -709,44 +709,44 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 
 | ID | Location · episode | Action |
 |---|---|---|
-| `abregado-rescue` | abregado-system · S1E2 | Plo Koon and surviving clones hold out in an escape pod after losing their ships. Ahsoka and Anakin recover them. [S256] (C) |
-| `kaliida-defense` | kaliida-station, malevolence · S1E3 | Shadow Squadron crosses the nebula by the Balmorra Run. Anakin redirects the attack to the ion cannon, saving the medical station. [S257] (C) |
-| `malevolence-evacuation` | malevolence · S1E4 | Padmé and C-3PO evade capture inside the cruiser. Anakin alters its course. The rescuers leave before it strikes a moon. [S258] (C) |
-| `trench-blockade` | christophsis · S2E16 | Anakin and Admiral Yularen take a stealth ship against the blockade on a mission to bring relief supplies to the surface. [S251] (C) |
-| `slick-betrayal` | christophsis · S1E16 | Republic troops retreat after an ambush. Rex and Cody investigate the leak from their ranks and identify Slick. [S252] (C) |
-| `domino-retest` | kamino · S3E1 | After 99 encourages Hevy to stay, the five cadets overcome a setback and pass their assessment together. [S253] (C) |
-| `ryloth-rearguard` | ryloth · S3E3 | Di holds off the attackers to help Cham’s people escape. [S254] (C) |
-| `toydarian-aid` | toydaria · S3E3 | Bail Organa and Jar Jar ask the neutral king to help supply Ryloth. The diplomats and defenders are different parties. [S254] (C) |
-| `rugosa-wager` | rugosa · S1E1 | Dooku turns the meeting into a contest over Toydaria’s allegiance. Yoda and three clones face Ventress’s forces. [S255] (C) |
-| `rishi-outpost-loss` | rishi-station · S1E5 | Rex and Cody arrive to inspect a post infiltrated by commandos. Hevy sacrifices himself to destroy the station and break its all-clear signal. [S262] (C) |
-| `bothawui-salvage` | bothawui-battle → vultures-claw · S1E6 | Anakin survives the loss of his fighter. Gha Nachkt recovers the missing astromech with the wreckage. The Republic has yet to recover him. [S263] (C) |
-| `skytop-rescue` | skytop-station · S1E7 | The search for R2-D2 converges with the mission to sabotage the listening post. Anakin recovers R2-D2 and the post is destroyed. [S264] (C) |
-| `farr-bargain` | rodia · S1E8 | Senator Farr detains Padmé in hopes of securing supplies. Jar Jar intervenes. Gunray ultimately leaves Rodia as the Republic’s prisoner. [S268] (C) |
-| `gunray-escape` | tranquility · S1E9 | Ventress attacks while Argyus betrays the Republic from within. The journey to trial is interrupted. [S269] (C) |
-| `vassek-landing` | vassek-third-moon · S1E10 | Fisto follows the trail, landing his starfighter in the fog. Vebb and clones meet him there. [S270] (C) |
-| `lair-trap` | grievous-lair · S1E10 | The search leads the Jedi into Grievous’s den. They become bait. The search party’s arrival establishes its own position only. [S270] (C) |
-| `hondo-meets-dooku` | vanqor · S1E11 | While Ahsoka helps the Jedi out of the cave, Dooku’s encounter with pirates gives Hondo an opportunity to demand payment. The biography names Vanqor. [S271, S272] (L) |
-| `ransom-inspection` | ohnaka-compound · S1E11 | The Republic sends the two Jedi to establish that Hondo really has Dooku. They are a separate party from the people sent with the ransom. [S271] (C) |
-| `three-prisoners` | ohnaka-compound · S1E12 | The Jedi awaken bound to Dooku. Their temporary cooperation ends once the captives get free. [S273] (C) |
-| `ransom-envoy-crash` | florrum · S1E12 | Falso’s betrayal brings down the Republic shuttle. Jar Jar leads the surviving clones. Dooku escapes the pirates and the Jedi depart without him. [S273] (C) |
-| `quell-rescue` | quell · S1E13 | Anakin and Ahsoka join the effort to save Aayla. Anakin is injured before the survivors escape. [S274] (C) |
-| `maridun-help` | maridun → lurmen-settlement · S1E13 | Ahsoka and Aayla seek help while Rex guards Anakin. The Lurmen elder sends his son, a healer. [S274] (C) |
-| `village-defense` | lurmen-settlement · S1E14 | The Jedi withdraw when the elder asks them to leave. When the Separatists threaten the village, Wag Too and other villagers help defend it. [S275] (C) |
-| `talz-outpost` | orto-plutonia · S1E15 | Anakin and Obi-Wan investigate a Republic outpost with representatives of Pantora. The Jedi establish contact with the Talz. [S276] (C) |
-| `chuchi-settlement` | orto-plutonia · S1E15 | Cho rejects the accommodation with Thi-Sen. Chuchi later makes peace and recognizes the Talz community’s independence. [S276] (C) |
-| `naboo-investigation` | vindi-lab · S1E17 | Padmé and Jar Jar investigate the Separatist facility. [S277] (C) |
-| `naboo-quarantine` | vindi-lab · S1E18 | Padmé, Ahsoka and clones face exposure in the sealed laboratory while the Jedi seek help elsewhere. [S278] (C) |
-| `iego-departure` | iego · S1E18 | With Jaybo’s help, Anakin and Obi-Wan overcome the barrier to leaving with the remedy. [S278] (C) |
-| `ryloth-blockade` | space above ryloth · S1E19 | Ahsoka loses most of her squadron. Anakin gives her another command during the effort to break the blockade. [S279] (C) |
-| `nabat-rescue` | nabat · S1E20 | Waxer and Boil meet Numa. Her knowledge of the tunnels helps Obi-Wan free the townspeople. [S280] (C) |
-| `capital-campaign` | lessu · S1E21 | Mace Windu seeks Cham Syndulla’s help against the occupation of the capital. [S281] (C) |
-| `temple-holocron-theft` | jedi-temple · S2E1 | Bane uses a changeling accomplice impersonating the librarian during the theft. The crystal containing the identities is still a separate target. [S282, S283] (C) |
-| `ropal-refuses` | devaron-system · S2E2 | Ropal dies refusing to open the holocron. Bane subsequently threatens Ahsoka to force Anakin’s cooperation. [S283] (C) |
-| `holocron-recovery-party` | bane-hideout · S2E3 | Bane leads Obi-Wan and Windu toward the stolen holocron. [S284] (C) |
-| `mustafar-children` | mustafar · S2E3 | Anakin and Ahsoka seek the abducted children in parallel with the recovery party. [S284] (C) |
-| `farmers-defended` | felucian-farm · S2E17 | After a crash landing, the Jedi encounter a community already paying bounty hunters to protect it from Hondo’s pirates. [S285] (C) |
-| `zillo-awakens` | malastare · S2E18 | The Republic attack on a droid army exposes a creature beneath the battlefield. [S286] (C) |
-| `zillo-escape` | coruscant · S2E19 | The captive creature escapes a research facility and dies during the emergency that follows. [S287] (C) |
+| `abregado-rescue` | abregado-system · S1E2 · Rising Malevolence | Plo Koon and surviving clones hold out in an escape pod after losing their ships. Ahsoka and Anakin recover them. [S256] (C) |
+| `kaliida-defense` | kaliida-station, malevolence · S1E3 · Shadow of Malevolence | Shadow Squadron crosses the nebula by the Balmorra Run. Anakin redirects the attack to the ion cannon, saving the medical station. [S257] (C) |
+| `malevolence-evacuation` | malevolence · S1E4 · Destroy Malevolence | Padmé and C-3PO evade capture inside the cruiser. Anakin alters its course. The rescuers leave before it strikes a moon. [S258] (C) |
+| `trench-blockade` | christophsis · S2E16 · Cat and Mouse | Anakin and Admiral Yularen take a stealth ship against the blockade on a mission to bring relief supplies to the surface. [S251] (C) |
+| `slick-betrayal` | christophsis · S1E16 · The Hidden Enemy | Republic troops retreat after an ambush. Rex and Cody investigate the leak from their ranks and identify Slick. [S252] (C) |
+| `domino-retest` | kamino · S3E1 · Clone Cadets | After 99 encourages Hevy to stay, the five cadets overcome a setback and pass their assessment together. [S253] (C) |
+| `ryloth-rearguard` | ryloth · S3E3 · Supply Lines | Di holds off the attackers to help Cham’s people escape. [S254] (C) |
+| `toydarian-aid` | toydaria · S3E3 · Supply Lines | Bail Organa and Jar Jar ask the neutral king to help supply Ryloth. The diplomats and defenders are different parties. [S254] (C) |
+| `rugosa-wager` | rugosa · S1E1 · Ambush | Dooku turns the meeting into a contest over Toydaria’s allegiance. Yoda and three clones face Ventress’s forces. [S255] (C) |
+| `rishi-outpost-loss` | rishi-station · S1E5 · Rookies | Rex and Cody arrive to inspect a post infiltrated by commandos. Hevy sacrifices himself to destroy the station and break its all-clear signal. [S262] (C) |
+| `bothawui-salvage` | bothawui-battle → vultures-claw · S1E6 · Downfall of a Droid | Anakin survives the loss of his fighter. Gha Nachkt recovers the missing astromech with the wreckage. The Republic has yet to recover him. [S263] (C) |
+| `skytop-rescue` | skytop-station · S1E7 · Duel of the Droids | The search for R2-D2 converges with the mission to sabotage the listening post. Anakin recovers R2-D2 and the post is destroyed. [S264] (C) |
+| `farr-bargain` | rodia · S1E8 · Bombad Jedi | Senator Farr detains Padmé in hopes of securing supplies. Jar Jar intervenes. Gunray ultimately leaves Rodia as the Republic’s prisoner. [S268] (C) |
+| `gunray-escape` | tranquility · S1E9 · Cloak of Darkness | Ventress attacks while Argyus betrays the Republic from within. The journey to trial is interrupted. [S269] (C) |
+| `vassek-landing` | vassek-third-moon · S1E10 · Lair of Grievous | Fisto follows the trail, landing his starfighter in the fog. Vebb and clones meet him there. [S270] (C) |
+| `lair-trap` | grievous-lair · S1E10 · Lair of Grievous | The search leads the Jedi into Grievous’s den. They become bait. The search party’s arrival establishes its own position only. [S270] (C) |
+| `hondo-meets-dooku` | vanqor · S1E11 · Dooku Captured | While Ahsoka helps the Jedi out of the cave, Dooku’s encounter with pirates gives Hondo an opportunity to demand payment. The biography names Vanqor. [S271, S272] (L) |
+| `ransom-inspection` | ohnaka-compound · S1E11 · Dooku Captured | The Republic sends the two Jedi to establish that Hondo really has Dooku. They are a separate party from the people sent with the ransom. [S271] (C) |
+| `three-prisoners` | ohnaka-compound · S1E12 · The Gungan General | The Jedi awaken bound to Dooku. Their temporary cooperation ends once the captives get free. [S273] (C) |
+| `ransom-envoy-crash` | florrum · S1E12 · The Gungan General | Falso’s betrayal brings down the Republic shuttle. Jar Jar leads the surviving clones. Dooku escapes the pirates and the Jedi depart without him. [S273] (C) |
+| `quell-rescue` | quell · S1E13 · Jedi Crash | Anakin and Ahsoka join the effort to save Aayla. Anakin is injured before the survivors escape. [S274] (C) |
+| `maridun-help` | maridun → lurmen-settlement · S1E13 · Jedi Crash | Ahsoka and Aayla seek help while Rex guards Anakin. The Lurmen elder sends his son, a healer. [S274] (C) |
+| `village-defense` | lurmen-settlement · S1E14 · Defenders of Peace | The Jedi withdraw when the elder asks them to leave. When the Separatists threaten the village, Wag Too and other villagers help defend it. [S275] (C) |
+| `talz-outpost` | orto-plutonia · S1E15 · Trespass | Anakin and Obi-Wan investigate a Republic outpost with representatives of Pantora. The Jedi establish contact with the Talz. [S276] (C) |
+| `chuchi-settlement` | orto-plutonia · S1E15 · Trespass | Cho rejects the accommodation with Thi-Sen. Chuchi later makes peace and recognizes the Talz community’s independence. [S276] (C) |
+| `naboo-investigation` | vindi-lab · S1E17 · Blue Shadow Virus | Padmé and Jar Jar investigate the Separatist facility. [S277] (C) |
+| `naboo-quarantine` | vindi-lab · S1E18 · Mystery of a Thousand Moons | Padmé, Ahsoka and clones face exposure in the sealed laboratory while the Jedi seek help elsewhere. [S278] (C) |
+| `iego-departure` | iego · S1E18 · Mystery of a Thousand Moons | With Jaybo’s help, Anakin and Obi-Wan overcome the barrier to leaving with the remedy. [S278] (C) |
+| `ryloth-blockade` | space above ryloth · S1E19 · Storm Over Ryloth | Ahsoka loses most of her squadron. Anakin gives her another command during the effort to break the blockade. [S279] (C) |
+| `nabat-rescue` | nabat · S1E20 · Innocents of Ryloth | Waxer and Boil meet Numa. Her knowledge of the tunnels helps Obi-Wan free the townspeople. [S280] (C) |
+| `capital-campaign` | lessu · S1E21 · Liberty on Ryloth | Mace Windu seeks Cham Syndulla’s help against the occupation of the capital. [S281] (C) |
+| `temple-holocron-theft` | jedi-temple · S2E1 · Holocron Heist | Bane uses a changeling accomplice impersonating the librarian during the theft. The crystal containing the identities is still a separate target. [S282, S283] (C) |
+| `ropal-refuses` | devaron-system · S2E2 · Cargo of Doom | Ropal dies refusing to open the holocron. Bane subsequently threatens Ahsoka to force Anakin’s cooperation. [S283] (C) |
+| `holocron-recovery-party` | bane-hideout · S2E3 · Children of the Force | Bane leads Obi-Wan and Windu toward the stolen holocron. [S284] (C) |
+| `mustafar-children` | mustafar · S2E3 · Children of the Force | Anakin and Ahsoka seek the abducted children in parallel with the recovery party. [S284] (C) |
+| `farmers-defended` | felucian-farm · S2E17 · Bounty Hunters | After a crash landing, the Jedi encounter a community already paying bounty hunters to protect it from Hondo’s pirates. [S285] (C) |
+| `zillo-awakens` | malastare · S2E18 · The Zillo Beast | The Republic attack on a droid army exposes a creature beneath the battlefield. [S286] (C) |
+| `zillo-escape` | coruscant · S2E19 · The Zillo Beast Strikes Back | The captive creature escapes a research facility and dies during the emergency that follows. [S287] (C) |
 | `clovis-investigation` | cato-neimoidia · S2E4 · Senate Spy | Padmé uncovers evidence against Clovis during a visit. Geonosis is the site of the proposed factory, separate from the meeting. [S289] (C) |
 | `point-rain-landing` | geonosis · S2E5 · Landing at Point Rain | The Republic landing forces scatter when transports are hit. Anakin, Obi-Wan and Ki-Adi-Mundi face different approaches to the shield. [S290] (C) |
 | `padawans-foundry` | geonosian-foundry · S2E6 · Weapons Factory | Ahsoka and Barriss take the underground route while Anakin and Luminara draw attention above. [S291] (C) |
@@ -769,7 +769,7 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `senate-plans` | coruscant · S3E8 · Evil Plans | Bane takes the droids during a shopping errand. R2-D2 has the building data the kidnappers seek. [S308] (C) |
 | `senate-hostages` | coruscant · S1E22 · Hostage Crisis | Bane’s group holds senators to secure Ziro’s release. This follows the droids’ abduction in story order despite its earlier broadcast. [S309] (C) |
 | `ziro-trail` | nal-hutta → teth · S3E9 · Hunt for Ziro | Ziro escapes with Sy Snootles. The journal is hidden at his father’s grave on Teth. The Jedi and Bane are pursuing separately. [S310] (C) |
-| `raxus-overture` | raxus · S3E10 · Heroes on Both Side | Padmé meets Mina Bonteri while Ahsoka encounters civilian Separatist politics. The push for peace on Raxus and the attack on Coruscant are distinct threads. [S311] (C) |
+| `raxus-overture` | raxus · S3E10 · Heroes on Both Sides | Padmé meets Mina Bonteri while Ahsoka encounters civilian Separatist politics. The push for peace on Raxus and the attack on Coruscant are distinct threads. [S311] (C) |
 | `funding-debate` | coruscant · S3E11 · Pursuit of Peace | Padmé opposes the cost of further mobilization. Her account of Teckla’s household brings civilian hardship into the Senate debate. [S312] (C) |
 | `farr-investigation` | coruscant · S2E15 · Senate Murders | After Farr dies, Padmé and Bail investigate. Keep his death hidden in the earlier funding debate. [S313] (C) |
 | `serenno-palace-attempt` | serenno · S3E12 · Nightsisters | Ventress and her Nightsister allies enter Dooku’s palace. Dooku mistakes them for Jedi. [S314] (C) |
@@ -779,7 +779,7 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `mortis-dagger` | mortis · S3E16 · Altar of Mortis | The Son takes Ahsoka. The Daughter leads Obi-Wan to the altar housing a dagger that can harm the family. [S318] (C) |
 | `mortis-vision` | mortis · S3E17 · Ghosts of Mortis | The Son shows Anakin a possible future. The Father takes away Anakin’s memory of it. The Jedi return apparently at the time they disappeared. [S319] (C) |
 | `citadel-prisoners` | lola-citadel · S3E18 · The Citadel | The rescue team reaches Piell and Tarkin. Getting them out of their cells leaves the journey offworld unresolved. [S320] (C) |
-| `citadel-shuttle-lost` | lola-citadel · S3E19 · Counter Attack | The intended escape shuttle is destroyed. Echo is presumed lost. The group reaches caves and asks Coruscant for help. [S321] (C) |
+| `citadel-shuttle-lost` | lola-citadel · S3E19 · Counterattack | The intended escape shuttle is destroyed. Echo is presumed lost. The group reaches caves and asks Coruscant for help. [S321] (C) |
 | `piell-last-message` | lola-sayu → coruscant · S3E20 · Citadel Rescue | Piell gives his portion of the Nexus Routes information to Ahsoka. On return she and Tarkin answer to different authorities. [S322] (C) |
 | `trandoshan-captives` | hunting-moon · S3E21 · Padawan Lost | Ahsoka meets other captive Jedi younglings on the hunting ground. Their attempt to resist precedes Chewbacca’s arrival. [S323] (C) |
 | `wookiee-distress-call` | hunting-moon → jedi-temple · S3E22 · Wookiee Hunt | Chewbacca’s signal brings Wookiee rescuers. Ahsoka eventually rejoins Anakin at the Temple. [S324] (C) |
@@ -796,7 +796,7 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `kiros-disappearance` | kiros · S4E11 · Kidnapped | The colonists have vanished when the Jedi encounter the slavers. Keep the disappearance here separate from later detention. [S335] (C) |
 | `zygerrian-infiltration` | zygerria · S4E12 · Slaves of the Republic | Anakin, Obi-Wan and Ahsoka assume cover identities on the slavers’ homeworld to investigate the captives’ fate. [S336] (C) |
 | `kadavo-prisoners` | kadavo · S4E13 · Escape from Kadavo | Obi-Wan is held in a labor camp while Anakin deals with the queen elsewhere. [S337] (C) |
-| `lux-seeks-justice` | peace conference and Carlac · S4E14 · A Friend In Need | Lux interrupts the conference and draws Ahsoka into his search for justice. Death Watch’s camp on Carlac is a later stop. [S338] (C) |
+| `lux-seeks-justice` | peace conference and Carlac · S4E14 · A Friend in Need | Lux interrupts the conference and draws Ahsoka into his search for justice. Death Watch’s camp on Carlac is a later stop. [S338] (C) |
 | `obi-wan-undercover` | coruscant · S4E15 · Deception | The Council sends a Jedi undercover among prisoners to learn about a planned abduction. Conceal his identity from character viewpoints that lack it. [S339] (C) |
 | `fugitives-pursued` | fugitives’ ship and pursuit · S4E16 · Friends and Enemies | Anakin and Ahsoka pursue Bane, Eval and a disguised Obi-Wan. The two pursuers initially do not know Obi-Wan is with the fugitives. [S340] (C) |
 | `serenno-selection` | serenno · S4E17 · The Box | Obi-Wan, still undercover, competes for a place in the abduction team. The selection is on Dooku’s world. [S341] (C) |
@@ -832,8 +832,8 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `clovis-bank-evidence` | scipio · S6E5 · An Old Friend | Padmé and Clovis seek to leave with evidence of Banking Clan corruption. [S372] (C) |
 | `clovis-rises` | coruscant · S6E6 · The Rise of Clovis | Back on Coruscant, Clovis advances to lead the Banking Clan while his relationship with Padmé fuels Anakin’s distrust. [S373] (C) |
 | `scipio-crisis` | scipio · S6E7 · Crisis at the Heart | Fighting reaches the banking world. Clovis dies and Palpatine gains control of the banks. [S374] (C) |
-| `bardotta-appeal` | bardotta · S6E8 · The Disappeared | Julia requests Jar Jar’s help after spiritual leaders disappear. Mace accompanies him despite Bardottan mistrust of the Jedi. [S375] (C) |
-| `julia-abducted` | Bardottan royal rescue party · S6E9 · The Disappeared: Pt. II | The queen herself is now missing. Mace and Jar Jar pursue her captors. The earlier disappearance of the spiritual leaders is a separate event. [S376] (C) |
+| `bardotta-appeal` | bardotta · S6E8 · The Disappeared, Part I | Julia requests Jar Jar’s help after spiritual leaders disappear. Mace accompanies him despite Bardottan mistrust of the Jedi. [S375] (C) |
+| `julia-abducted` | Bardottan royal rescue party · S6E9 · The Disappeared, Part II | The queen herself is now missing. Mace and Jar Jar pursue her captors. The earlier disappearance of the spiritual leaders is a separate event. [S376] (C) |
 | `sifo-dyas-trail` | oba-diah · S6E10 · The Lost One | Discovery of Sifo-Dyas’s saber prompts the Jedi to investigate the old disappearance. Anakin and Obi-Wan follow the trail to the Pyke world. [S377] (C) |
 | `yoda-hears-qui-gon` | jedi-temple · S6E11 · Voices | Qui-Gon’s voice prompts Yoda to leave the Temple seeking answers. The voice is a communication, not a second traveler. [S378] (C) |
 | `yoda-priestesses` | force-wellspring · S6E12 · Destiny | Yoda visits a world connected with the living Force. The Five Priestesses test him there. [S379] (C) |
@@ -847,7 +847,7 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `echo-extraction` | skako-minor · S7E3 · On the Wings of Keeradaks | Rex has reached Echo. The group must still get him away from his captors. [S387] (C) |
 | `anaxes-counterplan` | anaxes · S7E4 · Unfinished Business | Echo contributes a plan against the Separatist offensive after his rescue. [S388] (C) |
 | `mandalore-reunion` | Republic rendezvous and Mandalore · S7E9 · Old Friends Not Forgotten | Ahsoka asks Anakin and Obi-Wan for help. The ensuing siege takes her to Mandalore. [S389] (C) |
-| `maul-offer` | mandalore · S7E10 · The Phantom Apprentice | Maul offers Ahsoka an alliance against Sidious. Keep their encounter separate from the duel between Maul and Obi-Wan in the earlier siege of power. [S390] (C) |
+| `maul-offer` | mandalore · S7E10 · The Phantom Apprentice | Maul proposes an alliance against Sidious. Ahsoka refuses after learning what Maul intended for Anakin, and the two fight on Mandalore. [S390] (C) |
 | `order-aboard-ship` | Republic cruiser · S7E11 · Shattered | Order 66 reaches Rex aboard ship. The order threatens Ahsoka despite her departure from the Jedi Order. [S391] (C) |
 | `ahsoka-rex-survive` | Republic cruiser and crash aftermath · S7E12 · Victory and Death | Ahsoka and Rex escape in a Y-wing after the cruiser loses its hyperdrive. The cruiser strikes a moon. The two survivors bury the dead there. Keep the later Vader scene in a separate time layer. [S392, S393] (C) |
 
