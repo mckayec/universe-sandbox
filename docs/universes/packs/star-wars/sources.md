@@ -506,3 +506,19 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S342 | [Lucasfilm, Crisis on Naboo](https://www.starwars.com/series/clone-wars/crisis-on-naboo-episode-guide) | Story order 84. The episode guide supports the scene at naboo. |
 | S343 | [Lucasfilm, Massacre](https://www.starwars.com/series/clone-wars/massacre-episode-guide) | Story order 85. The episode guide supports the scene at dathomir. |
 | S344 | [Trandoshan Databank clip caption](https://www.starwars.com/databank/trandoshan) and [O-Mer](https://www.starwars.com/databank/o-mer) | Independently identify the hunting moon as Wasskah. Neither entry establishes its orbital parent. |
+| S345 | [Lucasfilm, Bounty](https://www.starwars.com/series/clone-wars/bounty-episode-guide) | [quarzite](https://www.starwars.com/databank/quarzite) locates the subtram below the surface. |
+| S346 | [Lucasfilm, Brothers](https://www.starwars.com/series/clone-wars/brothers-episode-guide) | [lotho-minor](https://www.starwars.com/databank/lotho-minor) identifies the junk world. |
+| S347 | [Lucasfilm, Revenge](https://www.starwars.com/series/clone-wars/revenge-episode-guide) | [raydonia](https://www.starwars.com/databank/raydonia) identifies the attacked settlement. |
+| S348 | [Lucasfilm, A War on Two Fronts](https://www.starwars.com/series/clone-wars/a-war-on-two-fronts-episode-guide) | [onderon](https://www.starwars.com/databank/onderon) identifies Iziz as its capital. |
+| S349 | [Lucasfilm, Front Runners](https://www.starwars.com/series/clone-wars/front-runners-episode-guide) | Story order 90. The episode guide supports the scene at iziz. |
+| S350 | [Lucasfilm, The Soft War](https://www.starwars.com/series/clone-wars/the-soft-war-episode-guide) | Story order 91. The episode guide supports the scene at onderon. |
+| S351 | [Lucasfilm, Tipping Points](https://www.starwars.com/series/clone-wars/tipping-points-episode-guide) | Story order 92. The episode guide supports the scene at onderon. |
+| S352 | [Lucasfilm, The Gathering](https://www.starwars.com/series/clone-wars/the-gathering-episode-guide) | [ilum](https://www.starwars.com/databank/ilum) identifies the crystal caves. |
+| S353 | [Lucasfilm, A Test of Strength](https://www.starwars.com/series/clone-wars/a-test-of-strength-episode-guide) | [crucible](https://www.starwars.com/databank/crucible) separates crystal acquisition and assembly aboard ship. |
+| S354 | [Lucasfilm, Bound for Rescue](https://www.starwars.com/series/clone-wars/bound-for-rescue-episode-guide) | Story order 95. The episode guide supports the scene at pirate base. |
+| S355 | [Lucasfilm, A Necessary Bond](https://www.starwars.com/series/clone-wars/a-necessary-bond-episode-guide) | Story order 96. The episode guide supports the scene at florrum. |
+| S356 | [Lucasfilm, Secret Weapons](https://www.starwars.com/series/clone-wars/secret-weapons-episode-guide) | Story order 97. The episode guide supports the scene at Separatist dreadnought. |
+| S357 | [Lucasfilm, A Sunny Day in the Void](https://www.starwars.com/series/clone-wars/a-sunny-day-in-the-void-episode-guide) | [abafar](https://www.starwars.com/databank/abafar) identifies the Void as a region on Abafar. |
+| S358 | [Lucasfilm, Missing in Action](https://www.starwars.com/series/clone-wars/missing-in-action-episode-guide) | [gregor](https://www.starwars.com/databank/gregor) names Pons Ora and the commando. |
+| S359 | [Lucasfilm, Point of No Return](https://www.starwars.com/series/clone-wars/point-of-no-return-episode-guide) | Story order 100. The episode guide supports the scene at sabotaged Republic cruiser. |
+| S360 | [Lucasfilm, Revival](https://www.starwars.com/series/clone-wars/revival-episode-guide) | Story order 101. The episode guide supports the scene at Hondo’s pirates. |
