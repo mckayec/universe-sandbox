@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue Clone Wars S1E8 through S1E10 in story order. Confirm the nine DK spreads and the Expanded Edition p. 189 locator when readable pages are available.
-updated: 2026-12-04T02:59:28Z
+next-action: Resume Clone Wars S1E11–12 at the Dooku capture and ransom. Check party-specific arrivals and escapes. DK spreads and Ahch-To recovery remain open.
+updated: 2026-12-04T03:25:13Z
 idle-runs: 0
-note: 13/13 released films and 11/133 Clone Wars TV episodes have partial coverage. Nine DK page locators are recorded, with 0/9 relevant spreads directly checked.
+note: 13/13 released films and 14/133 Clone Wars episodes have partial coverage. Nine DK locators recorded, 0/9 spreads directly checked.
 
 # Star Wars
 
@@ -58,3 +58,5 @@ Track C · view: Galaxy
 - 2026-12-04T02:50:28Z: Added Rishi Station, the Bothawui encounter and the two-episode R2-D2 transfer. Marked the Skytop moon identification as script evidence. Sources 59d2287c1f6bf5820ff3dd7d57cbbe7be59ea5bb and research 1d398f27239ed48bde408d68066964591b6a4071.
 
 - 2026-12-04T02:59:28Z: Found an official source explicitly naming Dathomir as the destination of Maul’s invitation. Marvel’s issue 4 recap confirms destruction of the Kef Bir device. Recovery of the other wayfinder from the burnt TIE remains open. Sources 6961ac13a48653f39e901e08482cdcc64c252409 and research bf01374518ff1d5d33cfd0cc205a9c7d55e8c74f.
+
+- 2026-12-04T03:25:13Z: Separated the interrupted prisoner transfer from the pursuit to the third moon of Vassek. Sources 2f700b5df740fe02e52e82371cf09c93755f4414. Research 86f8eb62ace2d93a9453c0ab27f9fb9949be1cf6.
