@@ -49,7 +49,7 @@ The chapter guides are secondary. Contemporary chapter numbering follows the boo
 
 | ID | Opened sources | Evidence and limits |
 |---|---|---|
-| C1 | [Official book introduction](https://www.harrypotter.com/discover/books/harry-potter-and-the-chamber-of-secrets) and [Lexicon, CS1](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs1/) | Harry’s birthday at the Dursleys’ home and Vernon’s dinner arrangements. The library-hosted full chapter preview was inaccessible. |
+| C1 | [Official book introduction](https://www.harrypotter.com/discover/books/harry-potter-and-the-chamber-of-secrets) and [Lexicon, CS1](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs1/) | Harry’s birthday at the Dursleys’ home and Vernon’s dinner arrangements. The library-hosted preview was inaccessible. C21 independently establishes the scene from the publisher’s edition. |
 | C2 | [Lexicon, CS2](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs2/) and [official Weasley twins feature](https://www.harrypotter.com/features/all-the-times-fred-and-georges-mischief-making-had-a-serious-point) | Dobby’s warning and Harry’s confinement. |
 | C3 | [Lexicon, CS3](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs3/) and the twins feature in C2 | The rescuers and their destination. |
 | C4 | [Lexicon, CS4](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs4/) and [official Borgin and Burkes entry](https://www.harrypotter.com/fact-file/locations/borgin-and-burkes) | The unintended Floo stop, its shop and the separate shopping district. |
@@ -82,3 +82,9 @@ The chapter guides are secondary. Contemporary chapter numbering follows the boo
 | A1 | J. K. Rowling, [Scholastic US edition, chapters 1–3](https://www.scholastic.com/hpread/HP_Book3_Chapter_Excerpt.pdf) | Owl post and the report from Egypt, Marge’s visit and the unsigned permission slip, Magnolia Crescent, the named Knight Bus stops and Fudge’s arrangements at the pub. The edition spells the waypoint “Anglesea.” |
 | A2 | [Official feature on Harry’s encounter on Magnolia Crescent](https://www.harrypotter.com/features/the-scariest-harry-potter-moments) | Confirms the pickup street and the animal Harry thinks he sees. Later identification has a different chapter gate. |
 | A3 | [Harry Potter Lexicon, Prisoner of Azkaban chapter index](https://www.hp-lexicon.org/source/the-harry-potter-novels/pa/) | Secondary locators for the pub stay, school term and two versions of the rescue night. The published excerpt above supplies direct evidence for the first three chapters. |
+
+## Book 2 · publisher cross-check
+
+| ID | Opened source | Evidence |
+|---|---|---|
+| C21 | J. K. Rowling, [Scholastic US edition, chapters 1–3](https://www.scholastic.com/hpread/HP_Book2_Chapter_Excerpt.pdf#page=18) | The Masons’ visit, Dobby’s intervention, the Ministry warning, the window escape and the Burrow’s location outside Ottery St. Catchpole. The official source supplies story geography without implying a real-world street coordinate. |
