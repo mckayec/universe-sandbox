@@ -151,6 +151,10 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `mysteries-department` · Department of Mysteries | Department inside the Ministry | Ch. 24. Harry can now place the corridor in his dreams. Ch. 34 brings his first physical entry into the department. [O2, O10, O12] (C) | `corridor-recognition`, `ministry-entry` |
 | `prophecy-hall` · Hall of Prophecy | Interior of the Department of Mysteries | Ch. 34. The students find shelves carrying glass records. Keep the entry, the ambush and the later explanation in sequence. [O10, O12, O14] (C) | `prophecy-taken` |
 | `death-chamber` · Death Chamber | Interior of the Department of Mysteries | Ch. 34–35. A veiled stone arch stands in a sunken chamber. The clash here follows the search for Sirius. [O12, O13] (C) | `veil-fall` |
+| `mysteries-entrance` · Circular entrance room | Within `mysteries-department` | Ch. 34–35. The students try doors from this room and later regroup here. Keep adjacency schematic. [O16, O17] (C) | `mysteries-reunion` |
+| `brain-room` · Brain room | Within `mysteries-department` | Ch. 34. Hermione identifies the objects in a tank. Ron interacts with one during the later pursuit. [O17] (C) | `brain-tank-encounter` |
+| `time-room` · Time Room | Within `mysteries-department` | Ch. 35. Harry’s group returns from this interior to the entrance room. [O16] (C) | `mysteries-reunion` |
+| `planet-room` · Room containing planets | Within `mysteries-department` | Ch. 35. Luna describes the room after her party rejoins Harry. Interior coordinates unknown. [O16, O17] (C) | `planet-room-pursuit` |
 
 ### Gate 6 · Half-Blood Prince
 
@@ -378,6 +382,9 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `atrium-witnesses` | `ministry-atrium` · Harry, Dumbledore, Voldemort and Fudge | Ch. 36. Dumbledore confronts Voldemort. The Minister sees him before he leaves. [O2, O3, O13] (C) |
 | `prophecy-explained` | `headmaster-office` · Dumbledore and Harry | Ch. 37. Back at Hogwarts, Dumbledore explains the prediction and how Voldemort acted on it. Harry hears the account here after leaving the Ministry. [O14] (C) |
 | `fifth-year-reception` | `kings-cross` · Harry, members of the Order and the Dursleys | Ch. 38. The school train returns to London. Order members meet the Dursleys at the station. [O14] (L) |
+| `planet-room-pursuit` | `planet-room` · Luna, Ron and Ginny | Ch. 35. Luna recounts this branch of the pursuit. Display it as her report. [O16, O17] (C) |
+| `mysteries-reunion` | `time-room` → `mysteries-entrance` · Harry, Neville and Hermione | Ch. 35. The three emerge and find the other group. Harry learns what happened to Ginny from Luna. [O16] (C) |
+| `brain-tank-encounter` | `brain-room` · Ron and the other students | Ch. 35. Ron summons a brain during the pursuit. Its tendrils seize him. The tank had already been seen before the ambush. [O17] (C) |
 
 ### Gate 6 · Half-Blood Prince
 
@@ -521,7 +528,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`arthur-hospital-visit` · chapter 22.** Harry and the Weasley children leave `hogwarts-castle` for `number-twelve`. Later the visitors take the Underground and reach `hospital-shopfront`, then `st-mungos`. Use the named endpoints and omit speculative stations. [O2, O8] (C)
 - **`christmas-knight-bus` · chapter 24.** From outside `number-twelve`, the group boards the Knight Bus for the school gates. Harry sees discontinuous road segments, including a motorway at Birmingham. Lupin and Tonks help the students unload at Hogwarts. [O15] (C)
 - **`thestral-journey` · chapters 33–35.** Harry, Ron, Hermione, Ginny, Neville and Luna travel from the `forbidden-forest` to London. They enter by `ministry-phone-box`, reach `mysteries-department` and search `prophecy-hall`. The fight splits the group. Draw the shared route only to the split. Sirius arrives later with the Order. His route and means of travel are unverified here. [O2, O10, O12, O13] (C)
-- **`mysteries-pursuit` · chapter 35.** Harry, Neville and Hermione emerge from the Time Room. In the circular hall they meet Ron, Ginny and Luna. Luna reports that her group was chased through a dark room containing planets. Only that group supplies testimony for the planet room. [O16] (C)
+- **`mysteries-pursuit` · chapter 35.** Harry, Neville and Hermione emerge from `time-room`. In `mysteries-entrance` they meet Ron, Ginny and Luna. Luna reports that her group was chased through `planet-room`. Only that group supplies testimony for the planet room. [O16] (C)
 
 ### Gate 6 · Half-Blood Prince
 
@@ -634,7 +641,7 @@ The first column gives a stable ID. The opening description belongs to the earli
 
 ## 7. Open questions and continuation
 
-Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Direct text checks cover the clipping, tower handoff, lake crossing, second-year detentions, Slytherin interview, Chamber return and third-year rescue [P29, C22, C23, A11]. The book gives no street route between the lake and train. Book four’s cave approach, maze-edge landing and three interview sites have direct text checks [G13, G14]. Book five’s station, giants’ valley, Christmas bus and Ministry party division are checked [O15, O16]. All 198 numbered chapters and the epilogue now have an initial pass. Six recurring places have era entries in §2. Nine principal figures have spoiler-gated entries in §6. Before handoff, reconcile the location, event and journey IDs across all seven books and check major omitted sites and concepts against the chapter inventories. The limits of Morfin’s recollection and the opening sixth-year sites are documented [H16, H17]. The actual order of the six arriving pairs is recorded in §5. Leave the intermediate safe houses unnamed except where chapter 5 identifies them [D18]. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Direct text checks cover the clipping, tower handoff, lake crossing, second-year detentions, Slytherin interview, Chamber return and third-year rescue [P29, C22, C23, A11]. The book gives no street route between the lake and train. Book four’s cave approach, maze-edge landing and three interview sites have direct text checks [G13, G14]. Book five’s station, giants’ valley, Christmas bus and Ministry party division are checked [O15, O16]. All 198 numbered chapters and the epilogue now have an initial pass. Six recurring places have era entries in §2. Nine principal figures have spoiler-gated entries in §6. The explicit location, event and journey IDs were reconciled across all seven books. Continue checking omitted sites and concepts against the chapter inventories. Little Hangleton, the Riddle House and the graveyard already have distinct entries [G1, G6, G11]. The limits of Morfin’s recollection and the opening sixth-year sites are documented [H16, H17]. The actual order of the six arriving pairs is recorded in §5. Leave the intermediate safe houses unnamed except where chapter 5 identifies them [D18]. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
