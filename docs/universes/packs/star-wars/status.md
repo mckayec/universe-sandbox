@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Research Solo’s principal stops under a separate film selection, then The Mandalorian and Grogu. Reconcile outstanding scene and source coverage in §7 before research-ready.
-updated: 2026-12-04T01:59:17Z
+next-action: Research The Mandalorian and Grogu as the 13th released catalogue film. Keep its TV backstory separate. Then review the works, scene-level sources, exact-year provenance and schematic placements listed in §7.
+updated: 2026-12-04T02:02:14Z
 idle-runs: 0
-note: 11/13 released films have partial narrative coverage. 113 places, 152 events, 47 journeys and 66 codex entries cite 223 registered sources. 197/197 event locations and 138/138 journey stops resolve.
+note: 12/13 released films have partial narrative coverage. 122 places, 163 events, 51 journeys and 70 codex rows cite 237 sources. All 210 event-location references, 149 route stops and 163 place-to-event links resolve.
 
 # Star Wars
 
@@ -40,3 +40,5 @@ Track C · view: Galaxy
 - 2026-12-04T01:56:20Z: Reconciled the catalogue denominator and established separate locations for the Naboo parley and Kijimi rescue ships. Checked all 358 record rows for source and confidence tags, all declared source IDs and the location and event references. These checks establish structure only. Sources 3baf5ad01b0819b4c0d18fa078894e23b4cafd69 and research f576cd22604ac09d9c39a654969f418f3d20a9a9.
 
 - 2026-12-04T01:59:17Z: Saved the 2008 feature’s Teth rescue, Rotta’s return and the parallel investigation on Coruscant. Added four places, nine events, two journeys and five codex entries. Two of two additional map cells agree in the two indexes. The surrounding television episodes remain separate. Sources 298d9ac053d480011a10cef9909d43f755b0bf38 and research 785291293ed85b2ed9921a1a41a1ce2fc8611528.
+
+- 2026-12-04T02:02:14Z: Saved Solo’s principal route, both sabacc games, the mine and refinery, and the separate movement of Dryden’s yacht. Added nine places, eleven events, four journeys and four codex entries. Checked all 406 record IDs for uniqueness and citations. Sources d512c8b1ff854078adbf8b609871a2657fe0bce0 and research 5c04ee771f1e15276a952bdd02a18bfac0300fe7.
