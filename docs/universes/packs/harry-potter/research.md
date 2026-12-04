@@ -1,6 +1,6 @@
 # Harry Potter atlas research
 
-**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, and principal scenes throughout books 3–5. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
+**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, and principal scenes throughout books 3–5. The sixth-book pass covers its first four chapters. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
 
 | Gate | Work | Year | Scene coverage |
 |---|---|---|---|
@@ -9,7 +9,7 @@
 | 3 | Harry Potter and the Prisoner of Azkaban | 1999 | 22/22 chapters have partial coverage. Chapters 1–3 checked against Scholastic’s excerpt. |
 | 4 | Harry Potter and the Goblet of Fire | 2000 | 37/37 chapters have partial coverage. Publisher excerpt for chapters 1–6. |
 | 5 | Harry Potter and the Order of the Phoenix | 2003 | 38/38 chapters have partial coverage, with chapters 1–4 checked against the publisher excerpt. |
-| 6 | Harry Potter and the Half-Blood Prince | 2005 | Not started |
+| 6 | Harry Potter and the Half-Blood Prince | 2005 | 4/30 chapters have partial coverage. The chapter guides supply most scene details. |
 | 7 | Harry Potter and the Deathly Hallows | 2007 | Not started |
 
 Title and year evidence for all seven rows: [B1, B2] (C). Scope for this pass excludes the stage play, companion volumes, screenplays, games and filming locations.
@@ -126,6 +126,16 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `mysteries-department` · Department of Mysteries | Department inside the Ministry | Ch. 24. Harry can now place the corridor in his dreams. Ch. 34 brings his first physical entry into the department. [O2, O10, O12] (C) | `corridor-recognition`, `ministry-entry` |
 | `prophecy-hall` · Hall of Prophecy | Interior of the Department of Mysteries | Ch. 34. The students find shelves carrying glass records. Keep the entry, the ambush and the later explanation in sequence. [O10, O12, O14] (C) | `prophecy-taken` |
 | `death-chamber` · Death Chamber | Interior of the Department of Mysteries | Ch. 34–35. A veiled stone arch stands in a sunken chamber. The clash here follows the search for Sirius. [O12, O13] (C) | `veil-fall` |
+
+### Gate 6 · Half-Blood Prince
+
+| ID and display name | Type and parent | Chapter evidence | Event IDs |
+|---|---|---|---|
+| `prime-minister-office` · Prime Minister’s office | Government office in London | Ch. 1. The Prime Minister receives magical visitors here and recalls earlier encounters. His perspective opens the book. [H1] (C) | `two-ministers` |
+| `brockdale-bridge` · Brockdale Bridge | Bridge, exact site unresolved | Ch. 1. Its collapse is reported in the opening. The official discussion guide locates the meeting in London. It supplies no matching location for the bridge. [H1, H3] (L) | `bridge-report` |
+| `spinners-end` · Spinner’s End | Street and Snape family home, Cokeworth | Ch. 2. The two sisters visit Snape. Rowling identifies the town in a later account. Keep the connection to the Railview Hotel behind this disclosure. [H2] (C) | `sisters-visit`, `snape-vow` |
+| `budleigh-babberton` · Budleigh Babberton | Village, precise position unresolved | Ch. 4. Dumbledore brings Harry here on the way to the Weasleys. [H4] (L) | `slughorn-recruitment` |
+| `slughorn-lodging` · Slughorn’s borrowed house | Temporary residence in Budleigh Babberton | Ch. 4. The absent owners are on holiday. Slughorn is using their house while avoiding attention. [H4] (L) | `slughorn-recruitment` |
 
 ## 4. Events
 
@@ -315,6 +325,18 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `prophecy-explained` | `headmaster-office` · Dumbledore and Harry | Ch. 37. Back at Hogwarts, Dumbledore explains the prediction and how Voldemort acted on it. Harry hears the account here after leaving the Ministry. [O14] (C) |
 | `fifth-year-reception` | `kings-cross` · Harry, members of the Order and the Dursleys | Ch. 38. The school train returns to London. Order members meet the Dursleys at the station. [O14] (L) |
 
+### Gate 6 · Half-Blood Prince
+
+| ID | Place and participants | Scene |
+|---|---|---|
+| `two-ministers` | `prime-minister-office` · Prime Minister, Fudge and Scrimgeour | Ch. 1. Memories of previous encounters give way to Fudge introducing his successor. Harry is absent from the scene. [H1] (C) |
+| `bridge-report` | `prime-minister-office` · Prime Minister and Fudge | Ch. 1. The explanation for the collapse links it to Voldemort’s campaign. Place the discussion at the office. The disaster itself is earlier and reported. [H1, H3] (L) |
+| `sisters-visit` | `spinners-end` · Narcissa and Bellatrix | Ch. 2. The sisters reach the riverside neighbourhood and call at Snape’s home. The change in viewpoint gives no travel leg from the Prime Minister’s office. [H2] (C) |
+| `snape-vow` | `spinners-end` · Snape, Narcissa and Bellatrix | Ch. 2. Narcissa secures a binding promise about Draco, with Bellatrix as witness and Bonder. Leave the precise task undisclosed here. [H2] (L) |
+| `dumbledore-pickup` | `four-privet-drive` · Dumbledore, Harry and the Dursleys | Ch. 3. Dumbledore comes to collect Harry and discusses Sirius’s estate before they leave. The ownership question concerns another house. [H4] (L) |
+| `slughorn-recruitment` | `budleigh-babberton`, `slughorn-lodging` · Dumbledore, Harry and Slughorn | Ch. 4. The apparent wreckage in the house is a ruse. Dumbledore seeks Slughorn’s return to teaching. [H4] (L) |
+| `burrow-arrival-six` | `the-burrow` · Dumbledore and Harry | Ch. 4. They reach the Weasleys’ property after leaving the village. Dumbledore tells Harry he will receive private lessons. [H4] (L) |
+
 ## 5. Journeys
 
 **`harry-to-privet-drive` · gate 1, chapter 1.** Hagrid and infant Harry, by flying motorcycle. [P2] (C)
@@ -367,6 +389,10 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`arthur-hospital-visit` · chapter 22.** Harry and the Weasley children leave `hogwarts-castle` for `number-twelve`. Later the visitors take the Underground and reach `hospital-shopfront`, then `st-mungos`. Use the named endpoints and omit speculative stations. [O2, O8] (C)
 - **`thestral-journey` · chapters 33–35.** Harry, Ron, Hermione, Ginny, Neville and Luna travel from the `forbidden-forest` to London. They enter by `ministry-phone-box`, reach `mysteries-department` and search `prophecy-hall`. The fight splits the group. Draw the shared route only to the split. Sirius arrives later with the Order by a separately evidenced route. Its means and intermediate stops are unverified here. [O2, O10, O12, O13] (C)
 
+### Gate 6 · Half-Blood Prince
+
+- **`slughorn-detour` · chapters 3–4.** `four-privet-drive` → `budleigh-babberton` → `slughorn-lodging` → `the-burrow`. Dumbledore takes Harry by Side-Along Apparition between settlements. The village house is reached locally. The map can show stops without an overland track. [H4] (L)
+
 ## 6. Codex
 
 - **`hagrid` · gate 1, chapter 1.** Dumbledore entrusts Harry’s transport to Hagrid. Sirius Black is identified as the lender of the motorcycle. Pin the journey to Hagrid. [P2] (C)
@@ -412,9 +438,13 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`dumbledores-army` · chapters 16–18.** The village gathering brings the students together. A school decree intervenes before their first practical lesson in the castle. [O2, O6, O7] (C)
 - **`visions-of-the-ministry` · chapters 18–35.** A recurring corridor becomes familiar, an attack perceived from a snake’s viewpoint leads to Arthur being found hurt, and a later image of Sirius is planted. Disclose the reliability of each image only when the story establishes it. [O2, O8, O11, O13] (C)
 
+### Gate 6 · Half-Blood Prince
+
+- **`spinners-end-vow` · chapter 2.** Only the participants and the reader witness this exchange. Harry starts his own sixth-year narrative at Privet Drive in the following chapter. [H2, H4] (L)
+
 ## 7. Open questions and continuation
 
-Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Begin book 6 at chapter 1, keeping each opening scene’s viewpoint distinct. Books 6–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Continue book 6 from chapter 5. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Book 7 has no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
