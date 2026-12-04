@@ -308,3 +308,21 @@ The denominator below comes from released entries in the Lucasfilm film catalogu
 | S210 | [Solo: A Star Wars Story](https://www.starwars.com/films/solo) | The 2018 standalone and its focus on Han, Chewbacca and Lando. |
 | S211 | [Star Wars: The Mandalorian and Grogu](https://www.starwars.com/films/star-wars-the-mandalorian-and-grogu) | The 2026 feature. Its television background is separately gated. |
 | S212 | [Daultay Dofine](https://www.starwars.com/databank/daultay-dofine) | He dies on the control ship in the final Naboo battle. S64 identifies the opening parley vessel by name. |
+
+## The Clone Wars · 2008 theatrical film
+
+The film is a separate work from the television episodes appearing beside it in Lucasfilm’s chronology.
+
+| ID | Source | Evidence used |
+|---|---|---|
+| S213 | [The Clone Wars chronological episode order](https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder) | The theatrical release follows Cat and Mouse and Hidden Enemy and precedes Clone Cadets. The TV episodes retain their own disclosure boundaries. |
+| S214 | [The Clone Wars Rewatch, theatrical film, part 1](https://www.starwars.com/news/the-clone-wars-rewatch-theatrical-1-of-3) | Ahsoka arrives during the fighting on Christophsis, bringing new orders. |
+| S215 | [The Clone Wars Rewatch, theatrical film, part 2](https://www.starwars.com/news/the-clone-wars-rewatch-theatrical-release-2-of-3) | Teth mesa ascent and rescue, Obi-Wan’s audience on Tatooine, Dooku’s recording and Ventress’s pursuit. |
+| S216 | [The Clone Wars Rewatch, theatrical film, part 3](https://www.starwars.com/news/the-clone-wars-rewatch-theatrical-release-3-of-3) | Anakin and Ahsoka take separate paths on Tatooine while Padmé investigates on Coruscant and intervenes remotely. |
+| S217 | [Christophsis](https://www.starwars.com/databank/christophsis) | Crystalline battlefield. The Separatist campaign spans multiple works. |
+| S218 | [Teth](https://www.starwars.com/databank/teth) | Forest canopy, mesa and converted B’omarr monastery where the Separatists hold Rotta. |
+| S219 | [Twilight](https://www.starwars.com/databank/twilight) | Ahsoka and Anakin leave Teth in the freighter and crash-land on Tatooine. |
+| S220 | [Rotta the Hutt](https://www.starwars.com/databank/rotta-the-hutt) | Jabba’s infant son and Ziro’s motive in the kidnapping plot. |
+| S221 | [Ziro the Hutt](https://www.starwars.com/databank/ziro-the-hutt) | Plot with Dooku to discredit the Jedi and secure the Hutt routes. Ziro’s arrest is on Coruscant. |
+| S222 | [Asajj Ventress](https://www.starwars.com/databank/asajj-ventress) | Separatist agent in Rotta’s kidnapping and the attempt to frame the Jedi. |
+| S223 | [Scholastic Readers, Star Wars: The Clone Wars, teacher’s resource](https://d3ddkgxe55ca6c.cloudfront.net/assets/t1238508361/a/5c/47/clonewars-150dpi-27-256951.pdf) | First-page synopsis of the adapted reader corroborates the mission, Rotta’s safe return, Padmé’s intervention and the Republic’s access agreement. |
