@@ -87,6 +87,8 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `flourish-blotts` · Flourish and Blotts | Bookshop in Diagon Alley | Ch. 5. Harry buys the first-year books here. Gate Lockhart’s publicity appearance to book two. [B13] (C) | `school-books`, `lockhart-signing` |
 | `alley-apothecary` · Apothecary | Shop in Diagon Alley | Ch. 5. Hagrid obtains potion supplies while Harry looks around. Use the generic shop label. [B13] (C) | `potion-supplies` |
 | `eeylops` · Eeylops Owl Emporium | Owl shop in Diagon Alley | Ch. 5. Harry leaves with a snowy owl. [B13] (C) | `birthday-owl` |
+| `gryffindor-boys-dormitory` · Harry’s Gryffindor dormitory | Up the spiral stairs from the Gryffindor common room | Ch. 7. The five beds mark the boys’ sleeping quarters. Keep the later intrusion behind its third-year gate. [A14] (C) | `gryffindor-arrival` |
+| `history-classroom` · History of Magic classroom | Hogwarts castle | Ch. 8 introduces Binns’s class. Book 2, ch. 9 places Hermione’s question about the Chamber during his lesson. Book 3, ch. 12 explicitly locates Harry’s evening practice in his classroom. Floor unspecified. [B12, A14] (C) | `history-chamber-lesson`, `patronus-practice` |
 
 ### Gate 2 · Chamber of Secrets
 
@@ -126,6 +128,7 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `north-tower-classroom` · Divination classroom | At the top of North Tower, Hogwarts | Ch. 6. A ladder descends from a trapdoor for students to enter Trelawney’s classroom. The end-of-year exam has its own gate. [A12] (C) | `divination-arrival`, `crystal-exam` |
 | `fortescue-parlour` · Florean Fortescue’s Ice-Cream Parlour | Business in Diagon Alley | Ch. 4. Harry studies outside during his summer stay in London. [B13] (C) | `summer-essays` |
 | `magical-menagerie` · Magical Menagerie | Animal shop in Diagon Alley | Ch. 4. The friends look for help for Scabbers. Hermione buys a cat. [B13] (C) | `hermione-buys-cat` |
+| `hippogriff-paddock` · Hippogriff paddock | Hogwarts grounds | Ch. 6. The class gathers at the fence. Harry flies around the enclosure and Draco is injured there later in the lesson. [A13] (C) | `hippogriff-lesson` |
 
 ### Gate 4 · Goblet of Fire
 
@@ -285,6 +288,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `chamber-reunion` | `mcgonagall-office` | Ch. 17–18. Ginny reaches her parents and the children recount the rescue. [C23] (C) |
 | `dobby-freed` | `hogwarts-castle` | Ch. 18. At the top of the stairs Harry hands Lucius the diary inside a sock. Lucius pulls off the sock and throws it. Dobby catches it and is freed. Keep the outcome hidden at the summer warning. [C18, C25] (C) |
 | `lockhart-signing` | `flourish-blotts` · Lockhart and Harry | Ch. 4. Lockhart draws Harry into his publicity appearance and announces his appointment at Hogwarts. [B13] (C) |
+| `history-chamber-lesson` | `history-classroom` · Hermione, Professor Binns and the class | Ch. 9. Hermione interrupts the lecture to ask about the Chamber. Binns recounts the legend. What the students hear here precedes their investigation in Myrtle’s bathroom. [A14] (C) |
 
 ### Gate 3 · Prisoner of Azkaban
 
@@ -295,26 +299,26 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `night-bus-pickup` | `magnolia-crescent` · Harry, Stan and Ernie | Ch. 3. The Knight Bus arrives after Harry catches sight of a large shape. He buys passage to London. [A1, A2] (C) |
 | `knight-bus-service` | `abergavenny-stop`, `anglesea-waypoint`, `aberdeen-stop` · Knight Bus | Ch. 3. The bus serves other travelers before Harry becomes its last passenger. [A1] (C) |
 | `fudge-at-pub` | `leaky-cauldron` · Harry and Fudge | Ch. 3. Fudge meets Harry at the London stop and arranges for him to stay at the pub until term. [A1] (C) |
-| `pub-warning` | `leaky-cauldron` | Ch. 4. Harry overhears the Weasleys discussing the danger posed by Sirius Black. The warning belongs to the pub, not Harry’s earlier encounter with the dog. [A3] (L) |
+| `pub-warning` | `leaky-cauldron` | Ch. 4. Harry overhears the Weasleys discussing the danger posed by Sirius Black. The warning belongs to the pub, not Harry’s earlier encounter with the dog. [A3, A13] (C) |
 | `third-year-arrival` | `hogsmeade-station` | Ch. 5. The train reaches the school terminus after the encounter aboard. [A3, A4] (C) |
-| `third-year-train` | `hogwarts-express` | Ch. 5. A dementor boards the Hogwarts Express en route. Mark the encounter on the train before the terminus. Its position along the line is unknown. [A3, A4] (L) |
-| `hippogriff-lesson` | `hogwarts-castle` | Ch. 6. During Hagrid’s class, Buckbeak injures Draco. The hearing comes later. Use the school grounds as the area. [A3] (L) |
+| `third-year-train` | `hogwarts-express` | Ch. 5. A dementor boards the Hogwarts Express en route. Mark the encounter on the train before the terminus. Its position along the line is unknown. [A3, A4, A13] (C) |
+| `hippogriff-lesson` | `hippogriff-paddock` | Ch. 6. During Hagrid’s class, Buckbeak injures Draco. The hearing comes later. Harry has already ridden Buckbeak around the paddock. [A3, A13] (C) |
 | `boggart-class` | `staff-room` | Ch. 7. Lupin teaches students to confront a boggart in the staff room. [A3, B12] (C) |
-| `visit-refused` | `hogwarts-castle` | Ch. 8. Harry stays at school during the village visit. Later the damaged portrait prevents ordinary access to Gryffindor quarters. [A3, A5] (L) |
-| `storm-match` | `quidditch-pitch` | Ch. 9. Dementors appear during the Hufflepuff match. Harry falls and wakes in the hospital wing. [A3] (L) |
+| `visit-refused` | `hogwarts-castle` | Ch. 8. Harry stays at school during the village visit. Later the damaged portrait prevents ordinary access to Gryffindor quarters. [A3, A5, A13] (C) |
+| `storm-match` | `quidditch-pitch` | Ch. 9. Dementors appear during the Hufflepuff match. Harry falls and wakes in the hospital wing. [A3, A13] (C) |
 | `honeydukes-passage` | `witch-statue` → `honeydukes-cellar` | Ch. 10. Using the map from the twins, Harry enters the village through the shop’s cellar. What he hears about Black is the adults’ account at this point. [A3, A5, A6] (C) |
-| `pub-account` | `three-broomsticks` · Harry and the speakers | Ch. 10. In the village pub Harry hears the account then circulating about Sirius and his parents. [A6] (L) |
-| `hippogriff-appeal` | `hagrids-hut` | Ch. 11. The friends learn that Buckbeak faces a hearing and begin looking for a defense. [A3] (L) |
-| `patronus-practice` | `hogwarts-castle` | Ch. 12. Lupin coaches Harry in the Patronus Charm. Separate the practice sessions from its later use. [A3] (L) |
-| `dormitory-intruder` | `gryffindor-common-room` | Ch. 13. After the Ravenclaw match Black enters the boys’ dormitory beyond the common room. Keep the dormitory as the event site within Gryffindor quarters. [A3] (L) |
-| `cloak-exposed` | `hogsmeade` | Ch. 14. Harry risks another unauthorized trip. His concealment fails in front of Draco. He returns to the school. [A3, A7] (L) |
-| `cup-final` | `quidditch-pitch` | Ch. 15. Gryffindor defeats Slytherin to win the Quidditch Cup. [A3] (L) |
-| `hut-last-visit` | `hagrids-hut` | Ch. 16. The friends come to see Hagrid before the scheduled execution. Finding Scabbers sets the next pursuit in motion. [A3] (L) |
-| `shack-reunion` | `shrieking-shack` | Ch. 17–19. A dog drags Ron under the Willow. Harry and Hermione follow. Lupin explains his school history. The confrontation identifies Pettigrew and overturns the earlier account of the betrayal. Reveal each explanation only in its chapter. [A3, A7] (L) |
-| `lakeside-first-pass` | `hogwarts-lake` | Ch. 20. After the group leaves the Shack, Lupin transforms and Pettigrew escapes. Harry experiences a rescue whose source he does not initially understand. [A3, A8] (L) |
+| `pub-account` | `three-broomsticks` · Harry and the speakers | Ch. 10. In the village pub Harry hears the account then circulating about Sirius and his parents. [A6, A13] (C) |
+| `hippogriff-appeal` | `hagrids-hut` | Ch. 11. The friends learn that Buckbeak faces a hearing and begin looking for a defense. [A3, A13] (C) |
+| `patronus-practice` | `history-classroom` | Ch. 12. Lupin coaches Harry in the Patronus Charm. Separate the practice sessions from its later use. [A3, A14] (C) |
+| `dormitory-intruder` | `gryffindor-boys-dormitory` | Ch. 13. Ron sees Black at his bed. Harry wakes to Ron’s cry and hears what sounds like the door. The boys run downstairs to the deserted common room. [A3, A14] (C) |
+| `cloak-exposed` | `hogsmeade` | Ch. 14. Harry risks another unauthorized trip. On the path outside the Shrieking Shack, Draco sees Harry’s head when the cloak slips. He returns to the school. [A3, A7, A14] (C) |
+| `cup-final` | `quidditch-pitch` | Ch. 15. Gryffindor defeats Slytherin to win the Quidditch Cup. [A3, A14] (C) |
+| `hut-last-visit` | `hagrids-hut` | Ch. 16. The friends come to see Hagrid before the scheduled execution. Finding Scabbers sets the next pursuit in motion. [A3, A14] (C) |
+| `shack-reunion` | `shrieking-shack` | Ch. 17–19. A dog drags Ron under the Willow. Harry and Hermione follow. Lupin explains his school history. The confrontation identifies Pettigrew and overturns the earlier account of the betrayal. Reveal each explanation only in its chapter. [A3, A7, A15] (C) |
+| `lakeside-first-pass` | `hogwarts-lake` | Ch. 20. After Lupin transforms and Pettigrew escapes on the grounds, Harry and Hermione follow the injured dog to the lakeshore. The first time through, Harry glimpses a luminous animal and a figure on the opposite shore. Reveal the caster only in ch. 21. [A3, A8, A15] (C) |
 | `lakeside-second-pass` | `hogwarts-lake` | Ch. 21. Having gone back with Hermione, Harry casts the Patronus he previously witnessed. This is the same encounter seen from a second position. [A3, A8, A9] (C) |
 | `window-escape` | `flitwick-office` → castle battlements | Ch. 21. Black joins both students on Buckbeak at the window. The students dismount on the battlements before Black flies on alone. [A3, A8, A11] (C) |
-| `third-year-return` | `hospital-wing` | Ch. 22. Harry and Hermione are back in the infirmary when Snape complains about Black’s escape. Later the friends return to London aboard the school train. [A3] (L) |
+| `third-year-return` | `hospital-wing` | Ch. 22. Harry and Hermione are back in the infirmary when Snape complains about Black’s escape. [A3, A15] (C) |
 | `divination-arrival` | `north-tower-classroom` · Harry, Ron and Hermione | Ch. 6. On their first visit the students have to find the unfamiliar tower, then climb the ladder into class. [A12] (C) |
 | `crystal-exam` | `north-tower-classroom` · Harry and Trelawney | Ch. 16. Harry improvises his reading of the crystal ball during his exam. Keep the subsequent prediction distinct from his answer. [A12] (C) |
 | `summer-essays` | `fortescue-parlour` · Harry and Florean Fortescue | Ch. 4. During the summer Harry works on essays outside the parlour with occasional help from Fortescue. [B13] (C) |
