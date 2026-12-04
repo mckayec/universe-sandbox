@@ -20,7 +20,7 @@
 | *The Clone Wars* (2008 animated feature) | In progress. Christophsis, the Teth rescue, the Tatooine return and Padmé’s separate investigation are indexed. In Lucasfilm’s story order the film falls after “Cat and Mouse” and “Hidden Enemy” and before “Clone Cadets.” Selecting the film does not reveal its neighboring TV episodes. [S209, S213–S216] (C) |
 | *Solo: A Star Wars Story* (2018) | In progress. Corellia, Mimban, the Vandor rail heist, Kessel, Savareen and the Numidian Prime rematch are indexed. Film-specific disclosures stay inside this selection. [S33, S153, S210, S224–S236] (C) |
 | *The Mandalorian and Grogu* (2026) | Partial. Adelphi briefing, Shakari arena and Nal Hutta rescue. Keep the film’s outcomes behind its own selection. [S208, S211, S242–S246] (C) |
-| *The Clone Wars* television series | 53/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S287] (C) |
+| *The Clone Wars* television series | 69/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S287] (C) |
 | Other media | Other television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -409,6 +409,13 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `endurance` | Republic cruiser · S2E20 | Identified by name as the cadets come aboard. `endurance-sabotage`. [S300] (C) |
 | `mandalorian-academy` | School on Mandalore · S3E6 | Korkie and other students investigate while Ahsoka is teaching. `academy-investigation`. [S304] (C) |
 | `raxus` | Raxus · Outer Rim · S3E10 | The Separatist legislature meets here. `raxus-overture`. [S311] (C) |
+| `serenno` | Dooku’s homeworld · S3E12 palace event | The palace is a surface site. `serenno-palace-attempt`. [S314] (C) |
+| `dathomir` | Nightsisters’ and Nightbrothers’ world · S3E12–13 arc | Distinguish the communities. A command to travel here in Solo is a separate scene. `savage-selected`. [S314, S315] (C) |
+| `mortis` | Force realm · S3E15 | Draw a schematic link from the encountered monolith, without ordinary galactic coordinates for the realm. `mortis-test`. [S317] (C) |
+| `lola-sayu` | Prison world · S3E18 | The surface extraction crosses the world after the rescue party’s shuttle is lost. `piell-last-message`. [S320, S322] (C) |
+| `lola-citadel` | Prison on Lola Sayu · S3E18 | The captives’ location, separate from the later rendezvous. `citadel-prisoners`. [S320] (C) |
+| `hunting-moon` | Trandoshan hunting moon · S3E21 | Captives are hunted here. The episode summary establishes the type of site without naming it. `trandoshan-captives`. [S323] (C) |
+| `mon-cala` | Water world · S4E1 | Lee-Char’s people and the Quarren share this world. `mon-cala-succession`. [S325] (C) |
 
 ## 4. Events
 
@@ -721,6 +728,22 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `senate-hostages` | coruscant · S1E22 · Hostage Crisis | Bane’s group holds senators to secure Ziro’s release. This follows the droids’ abduction in story order despite its earlier broadcast. [S309] (C) |
 | `ziro-trail` | nal-hutta → teth · S3E9 · Hunt for Ziro | Ziro escapes with Sy Snootles. The journal is hidden at his father’s grave on Teth. The Jedi and Bane are pursuing separately. [S310] (C) |
 | `raxus-overture` | raxus · S3E10 · Heroes on Both Side | Padmé meets Mina Bonteri while Ahsoka encounters civilian Separatist politics. The push for peace on Raxus and the attack on Coruscant are distinct threads. [S311] (C) |
+| `funding-debate` | coruscant · S3E11 · Pursuit of Peace | Padmé opposes the cost of further mobilization. Her account of Teckla’s household brings civilian hardship into the Senate debate. [S312] (C) |
+| `farr-investigation` | coruscant · S2E15 · Senate Murders | After Farr dies, Padmé and Bail investigate. Keep his death hidden in the earlier funding debate. [S313] (C) |
+| `serenno-palace-attempt` | serenno · S3E12 · Nightsisters | Ventress and her Nightsister allies enter Dooku’s palace. Dooku mistakes them for Jedi. [S314] (C) |
+| `savage-selected` | dathomir · S3E13 · Monster | Ventress seeks a warrior in the Nightbrother village. The Nightsisters choose Savage for a role that Dooku understands differently. [S315] (C) |
+| `savage-breaks-away` | Savage and Dooku’s confrontation; later return to Talzin · S3E14 · Witches of the Mist | Savage turns against the roles Dooku and Ventress intended for him. Talzin then gives him a search mission. His future destination remains undisclosed. [S316] (C) |
+| `mortis-test` | mortis · S3E15 · Overlords | Anakin refuses the Father’s offer after being tested. The monolith’s encounter system is distinct from the realm within. [S317] (C) |
+| `mortis-dagger` | mortis · S3E16 · Altar of Mortis | The Son takes Ahsoka. The Daughter leads Obi-Wan to the altar housing a dagger that can harm the family. [S318] (C) |
+| `mortis-vision` | mortis · S3E17 · Ghosts of Mortis | The Son shows Anakin a possible future. The Father takes away Anakin’s memory of it. The Jedi return apparently at the time they disappeared. [S319] (C) |
+| `citadel-prisoners` | lola-citadel · S3E18 · The Citadel | The rescue team reaches Piell and Tarkin. Getting them out of their cells leaves the journey offworld unresolved. [S320] (C) |
+| `citadel-shuttle-lost` | lola-citadel · S3E19 · Counter Attack | The intended escape shuttle is destroyed. Echo is presumed lost. The group reaches caves and asks Coruscant for help. [S321] (C) |
+| `piell-last-message` | lola-sayu → coruscant · S3E20 · Citadel Rescue | Piell gives his portion of the Nexus Routes information to Ahsoka. On return she and Tarkin answer to different authorities. [S322] (C) |
+| `trandoshan-captives` | hunting-moon · S3E21 · Padawan Lost | Ahsoka meets other captive Jedi younglings on the hunting ground. Their attempt to resist precedes Chewbacca’s arrival. [S323] (C) |
+| `wookiee-distress-call` | hunting-moon → jedi-temple · S3E22 · Wookiee Hunt | Chewbacca’s signal brings Wookiee rescuers. Ahsoka eventually rejoins Anakin at the Temple. [S324] (C) |
+| `mon-cala-succession` | mon-cala · S4E1 · Water War | The king’s death leaves Lee-Char facing civil conflict. Padmé and Anakin come as Republic representatives. [S325] (C) |
+| `gungan-reinforcements` | mon-cala · S4E2 · Gungan Attack | Ahsoka and Lee-Char evade capture while Yoda seeks Gungan assistance for the Republic force. [S326] (C) |
+| `lee-char-coalition` | mon-cala · S4E3 · Prisoners | With the Republic and Gungan forces captive, Lee-Char and Ahsoka seek support across the planet’s political divide. [S327] (C) |
 
 ## 5. Journeys
 
@@ -860,6 +883,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `zillo-transfer` | captive Zillo Beast · malastare → coruscant | Palpatine orders the creature transported for study. Reveal the city escape only in the second episode. Intermediate route unknown. [S286, S287] (C) |
 | `satine-to-coruscant` | Satine and escort · mandalore → coronet → coruscant | Distinguish the shipboard attempts on her life from her later troubles in the capital. [S298, S299] (C) |
 | `vanqor-relief` | R2-D2 goes vanqor → coruscant. Ahsoka and Plo Koon go coruscant → vanqor. | Two parties travel opposite legs. Anakin and Mace stay at the wreck until rescued. [S301] (C) |
+| `citadel-extraction` | freed prisoners and rescue party · lola-citadel → lola-sayu → coruscant | The first shuttle fails. Plo Koon’s subsequent rescue brings survivors home. Piell dies before the return. [S320–S322] (C) |
 
 ## 6. Codex
 
@@ -1016,7 +1040,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 53 of Lucasfilm’s Clone Wars story order. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 69 of Lucasfilm’s Clone Wars story order. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
