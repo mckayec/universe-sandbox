@@ -1,6 +1,6 @@
 # Harry Potter atlas research
 
-**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, plus principal scenes of book 3 and the opening of book 4. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
+**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, plus principal scenes in books 3 and 4 and the opening of book 5. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
 
 | Gate | Work | Year | Scene coverage |
 |---|---|---|---|
@@ -8,7 +8,7 @@
 | 2 | Harry Potter and the Chamber of Secrets | 1998 | 18/18 chapters have partial coverage. Direct text and exact room evidence remain uneven. |
 | 3 | Harry Potter and the Prisoner of Azkaban | 1999 | 22/22 chapters have partial coverage. Chapters 1–3 checked against Scholastic’s excerpt. |
 | 4 | Harry Potter and the Goblet of Fire | 2000 | 37/37 chapters have partial coverage. Publisher excerpt for chapters 1–6. |
-| 5 | Harry Potter and the Order of the Phoenix | 2003 | Not started |
+| 5 | Harry Potter and the Order of the Phoenix | 2003 | Chapters 1–8 of 38 have partial coverage, with chapters 1–4 checked against the publisher excerpt. |
 | 6 | Harry Potter and the Half-Blood Prince | 2005 | Not started |
 | 7 | Harry Potter and the Deathly Hallows | 2007 | Not started |
 
@@ -81,7 +81,6 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `abergavenny-stop` · Abergavenny | Named bus stop | Ch. 3. The crew announces the stop for Madam Marsh. [A1] (C) | `knight-bus-service` |
 | `anglesea-waypoint` · Anglesea | Named bus waypoint · US edition spelling | Ch. 3. Named immediately before the jump to Aberdeen. Use a label until the geographic referent is independently checked. [A1] (C) | `knight-bus-service` |
 | `aberdeen-stop` · Aberdeen | Named bus waypoint | Ch. 3. Harry remains aboard during this jump. [A1] (C) | `knight-bus-service` |
-
 | `hogwarts-express` · Hogwarts Express | Train · moving location | Introduced in book 1, chapter 6. In book 3, chapter 5 the encounter occurs aboard the train. The precise point along the track is unknown. [P7, A4] (C) | `third-year-train` |
 | `hogsmeade-station` · Hogsmeade station | Rail terminus by the school | The London train ends here. The name comes from a reference entry. Do not retroactively name the first-year landing in Harry’s voice. [A4] (C) | `third-year-arrival` |
 | `hogsmeade` · Hogsmeade | Village near Hogwarts | Third-years may visit with permission. Ch. 8. Harry initially stays behind. [A3, A5] (C) | `visit-refused` |
@@ -106,6 +105,16 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `headmaster-office` · Dumbledore’s office | Room in Hogwarts | Already visited in book 2, ch. 12. Book 4, ch. 30 adds the Pensieve scene. [C12, G4, G12] (C) | `pensieve-trials` |
 | `triwizard-maze` · Third-task maze | Temporary overlay on the Quidditch pitch | Ch. 28 introduces the site. Ch. 31 reveals the obstacles and what happens at the Cup. [G4, G6, G10] (C) | `maze-cup` |
 | `hangleton-graveyard` · Little Hangleton graveyard | Burial ground in Little Hangleton | Ch. 1 refers to the family burials. Harry’s own arrival is a ch. 32 disclosure. [G1, G6, G11] (C) | `graveyard-arrival`, `followers-summoned`, `cup-escape` |
+
+### Gate 5 · Order of the Phoenix
+
+| ID and display name | Type and parent | Chapter evidence | Event IDs |
+|---|---|---|---|
+| `little-whinging-alley` · Alley between Magnolia Crescent and Wisteria Walk | Passage · Little Whinging | Ch. 1–2. Harry and Dudley are on the shortcut during the attack. His account at home names both ends. [O1] (C) | `alley-patronus` |
+| `grimmauld-square` · Grimmauld Place | London square | Ch. 3. The escort lands outside. Harry reads the address before he can see the house. [O1] (C) | `order-landing` |
+| `number-twelve` · Number Twelve, Grimmauld Place | House in the square | Ch. 4. The door becomes visible between numbers eleven and thirteen. It leads to the Order’s headquarters. [O1] (C) | `headquarters-entry`, `black-tapestry` |
+| `ministry-phone-box` · Visitors’ entrance | Street entrance in London | Ch. 7. Arthur takes Harry to the Ministry through the telephone box. [O3] (C) | `ministry-arrival` |
+| `courtroom-ten` · Courtroom Ten | Courtroom in the Ministry | Ch. 7–8. The hearing moves from its planned office to this courtroom. [O3] (C) | `underage-hearing` |
 
 ## 4. Events
 
@@ -188,7 +197,6 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `night-bus-pickup` | `magnolia-crescent` · Harry, Stan and Ernie | Ch. 3. The Knight Bus arrives after Harry catches sight of a large shape. He buys passage to London. [A1, A2] (C) |
 | `knight-bus-service` | `abergavenny-stop`, `anglesea-waypoint`, `aberdeen-stop` · Knight Bus | Ch. 3. The bus serves other travelers before Harry becomes its last passenger. [A1] (C) |
 | `fudge-at-pub` | `leaky-cauldron` · Harry and Fudge | Ch. 3. Fudge meets Harry at the London stop and arranges for him to stay at the pub until term. [A1] (C) |
-
 | `pub-warning` | `leaky-cauldron` | Ch. 4. Harry overhears the Weasleys discussing the danger posed by Sirius Black. The warning belongs to the pub, not Harry’s earlier encounter with the dog. [A3] (L) |
 | `third-year-arrival` | `hogsmeade-station` | Ch. 5. The train reaches the school terminus after the encounter aboard. [A3, A4] (C) |
 | `third-year-train` | `hogwarts-express` | Ch. 5. A dementor boards the Hogwarts Express en route. Mark the encounter on the train before the terminus. Its position along the line is unknown. [A3, A4] (L) |
@@ -251,6 +259,19 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `minister-dispute` | `hospital-wing` | Ch. 36. Fudge disputes Dumbledore’s account while Harry recovers. The Ministry’s position and Harry’s account remain distinct. [G4] (L) |
 | `cedric-remembered` | `great-hall` | Ch. 37. At the leaving feast Dumbledore tells the students about Cedric and Voldemort’s return. [G4] (L) |
 
+### Gate 5 · Order of the Phoenix
+
+| ID | Place and participants | Scene |
+|---|---|---|
+| `alley-patronus` | `little-whinging-alley` · Harry and Dudley | Ch. 1. Dementors attack in the alley. Harry uses a Patronus, then helps Dudley get home. [O1] (C) |
+| `notices-at-home` | `four-privet-drive` · Harry | Ch. 2. The Ministry’s notices and the adults’ questions reach Harry after the attack. Neither takes place in the alley. [O1] (C) |
+| `order-landing` | `grimmauld-square` · Harry and the escort | Ch. 3. The escort brings Harry by broom to a square. He is shown a written address. [O1] (C) |
+| `headquarters-entry` | `number-twelve` · Harry and the Order | Ch. 4. Once Harry recalls the address he can see the house and follow the escort inside. [O1] (C) |
+| `headquarters-briefing` | `number-twelve` · Harry, Sirius and Molly | Ch. 5. Sirius and Molly differ over how much information Harry should receive. [O2] (L) |
+| `black-tapestry` | `number-twelve` · Sirius and Harry | Ch. 6. Harry learns family relationships from the Black family tree during the stay at headquarters. [O2] (L) |
+| `ministry-arrival` | `ministry-phone-box` · Arthur and Harry | Ch. 7. Their visit begins through the visitor entrance. The changed time and venue prompt a hurried trip downstairs. [O3] (C) |
+| `underage-hearing` | `courtroom-ten` · Harry, Dumbledore and Mrs Figg | Ch. 8. Dumbledore assists the defense. Figg testifies about the dementors. Harry is cleared. [O3] (C) |
+
 ## 5. Journeys
 
 **`harry-to-privet-drive` · gate 1, chapter 1.** Hagrid and infant Harry, by flying motorcycle. [P2] (C)
@@ -296,6 +317,11 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`tournament-cup-round-trip` · chapters 31–35.** The outbound trip carries two living champions from `triwizard-maze` to `hangleton-graveyard`. Harry brings Cedric’s body back to the tournament grounds using the same object. The two directions carry different narrative consequences. [G4, G6, G10, G11] (C)
 
 
+### Gate 5 · Order of the Phoenix
+
+- **`advance-guard-flight` · chapters 3–4.** `four-privet-drive` → `grimmauld-square` by broom → `number-twelve` on foot. The residence only appears to Harry after the address is shared. Use schematic air travel. [O1] (C)
+- **`hearing-visit` · chapters 7–8.** Harry and Arthur travel from `number-twelve` to `ministry-phone-box`. The hearing takes place at `courtroom-ten`. Do not draw a trip to the office where it had originally been scheduled. [O2, O3] (C)
+
 ## 6. Codex
 
 - **`hagrid` · gate 1, chapter 1.** Dumbledore entrusts Harry’s transport to Hagrid. Sirius Black is identified as the lender of the motorcycle. Pin the journey to Hagrid. [P2] (C)
@@ -335,9 +361,13 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`pensieve` · chapter 30.** The viewer experiences stored memories while the device remains at Hogwarts. Preserve the difference between a remembered witness and Harry in the present. [G4, G12] (C)
 
 
+### Gate 5 · Order of the Phoenix
+
+- **`headquarters-secret` · chapters 3–4.** Knowing the square does not let Harry see the entrance. The sequence of the note, visible house and entry is explicit. [O1] (C)
+
 ## 7. Open questions and continuation
 
-Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Books 5–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Continue book 5 at chapter 9. Books 6–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
