@@ -73,12 +73,12 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `hagrids-hut` · Hagrid’s hut | Cabin on the school grounds | Ch. 8. Hagrid lives near the forest. Harry visits with Ron. [P10, P11] (C) | `bank-report-at-tea` |
 | `third-floor-corridor` · Forbidden third-floor corridor | Passage in Hogwarts | Ch. 7 introduces the warning. Ch. 9 reveals a three-headed guard dog behind the locked door. [P8, P12, P21] (C) | `corridor-discovery` |
 | `girls-bathroom` · Girls’ bathroom | Room in Hogwarts | Ch. 10. The children find the troll here. [P13, P23] (C) | `halloween-rescue` |
-| `quidditch-pitch` · School Quidditch pitch | School grounds | Ch. 10–13. Training precedes the matches against Slytherin and Hufflepuff. [P13, P14, P16] (L) | `first-match`, `second-match` |
-| `school-library` · Hogwarts library | Castle library | Ch. 12. Harry and his friends search for information about Flamel. [P15] (L) | `flamel-search` |
+| `quidditch-pitch` · School Quidditch pitch | School grounds | Ch. 10–13. Training precedes the matches against Slytherin and Hufflepuff. [P13, P14, P16, P31] (C) | `first-match`, `second-match` |
+| `school-library` · Hogwarts library | Castle library | Ch. 12. Harry and his friends search for information about Flamel. [P15, P31] (C) | `flamel-search` |
 | `tower-handoff` · Tallest tower (Astronomy Tower) | Castle tower | Ch. 14. Harry and Hermione bring Norbert here for collection. The chapter guide says “tallest tower”. The official location entry identifies the Astronomy Tower as the tallest. Use the former for scene wording and the latter as a linked identification. [P17, P27] (L) | `norbert-departs` |
 | `forbidden-forest` · Forbidden Forest | Beside Hogwarts grounds | Ch. 7 gives the warning. Ch. 15 supplies the detention journey into the forest. [P8, P18, P25] (C) | `forest-detention` |
 | `stone-chambers` · Chambers beneath the trapdoor | Connected rooms beneath Hogwarts | Ch. 16–17. The defenses lead toward the room containing the mirror. [P19, P20, P23] (C) | `chess-sacrifice`, `potion-choice`, `stone-recovered` |
-| `hospital-wing` · Hospital wing | School infirmary | Ch. 17. Harry recovers here after the confrontation. [P20] (L) | `hospital-explanation` |
+| `hospital-wing` · Hospital wing | School infirmary | Ch. 17. Harry recovers here after the confrontation. [P20, P31] (C) | `hospital-explanation` |
 | `paddington` · Paddington station | London railway terminus | Ch. 5. Hagrid and Harry come up from the Underground after shopping. Mark the return stop only. [P6, P30] (C) | `paddington-farewell` |
 | `trophy-room` · Trophy room | Hogwarts, third floor | Ch. 9. The students wait among the trophy cases for a duel that never takes place. [B12] (C) | `corridor-discovery` |
 | `staff-room` · Staff room | Hogwarts castle | Ch. 8 mentions the room in Binns’s history. In ch. 11 Harry looks for Snape here. Gate Lupin’s lesson to book three. [B12] (C) | `staff-room-visit` |
@@ -234,21 +234,21 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `gryffindor-arrival` | `gryffindor-common-room` · Percy and the new Gryffindors | Ch. 7. Percy gives the portrait the password and shows the first years into their house quarters. [P8] (C) |
 | `first-potions` | `potions-classroom` · Harry and Snape | Ch. 8. Snape singles Harry out with potion questions while Hermione repeatedly raises her hand. [P11, P26] (C) |
 | `bank-report-at-tea` | `hagrids-hut` · Harry, Ron and Hagrid | Ch. 8. A newspaper clipping dates the break-in to 31 July and says the vault was already empty. Harry connects that report with his own visit to vault 713. [P11, P26, P29] (C) |
-| `seeker-selection` | `hogwarts-castle` | Ch. 9. Harry’s flying during the dispute over Neville’s Remembrall earns him the Seeker position. Use the school as an area marker. [P12] (L) |
+| `seeker-selection` | `hogwarts-castle` | Ch. 9. Harry’s flying during the dispute over Neville’s Remembrall earns him the Seeker position. McGonagall takes Wood out of Flitwick’s lesson and introduces him to Harry in another classroom. Use a school-level marker. [P12, P31] (C) |
 | `corridor-discovery` | `trophy-room` → `third-floor-corridor` | Ch. 9. Harry, Ron, Hermione and Neville evade Filch and encounter the dog while looking for cover. The proposed duel never happens. [P12, P21] (C) |
-| `halloween-rescue` | `girls-bathroom` | Ch. 10. Harry and Ron go to help Hermione. The three overcome the troll and become friends. [P13, P23] (C) |
-| `first-match` | `quidditch-pitch` | Ch. 11. Harry catches the Snitch against Slytherin despite interference with his broom. Withhold the culprit at this point. [P14] (L) |
-| `flamel-search` | `school-library` | Ch. 12. The search for Nicolas Flamel starts before the friends identify him in ch. 13. [P15, P16] (L) |
+| `halloween-rescue` | `girls-bathroom` | Ch. 10. Harry and Ron go to help Hermione. The three overcome the troll and become friends. [P13, P23, P31] (C) |
+| `first-match` | `quidditch-pitch` | Ch. 11. Harry catches the Snitch against Slytherin despite interference with his broom. Withhold the culprit at this point. [P14, P31] (C) |
+| `flamel-search` | `school-library` | Ch. 12. The search for Nicolas Flamel starts before the friends identify him in ch. 13. [P15, P16, P31] (C) |
 | `mirror-family` | `hogwarts-castle` | Ch. 12. During a nighttime excursion Harry sees his family in the mirror. Ron’s experience later demonstrates that its image depends on the viewer. [P15, P22] (C) |
-| `second-match` | `quidditch-pitch` | Ch. 13. With Snape refereeing, Harry catches the Snitch against Hufflepuff. [P16] (L) |
+| `second-match` | `quidditch-pitch` | Ch. 13. With Snape refereeing, Harry catches the Snitch against Hufflepuff. [P16, P31] (C) |
 | `norbert-hatches` | `hagrids-hut` | Ch. 14. Hagrid’s dragon hatches. Its rapid growth makes the cabin an untenable hiding place. [P17, P27] (C) |
 | `norbert-departs` | `tower-handoff` | Ch. 14. Four of Charlie’s friends arrive on broomsticks and take Norbert in a harness. Harry and Hermione descend the spiral stairs on foot. Romania is the intended destination for the dragon. [P17, P29] (C) |
 | `forest-detention` | `forbidden-forest` | Ch. 15. Hagrid leads the detention party in search of an injured unicorn. Firenze helps Harry after he encounters the dead animal. [P18, P25] (C) |
 | `chess-sacrifice` | `stone-chambers` | Ch. 16. Ron directs the game and sacrifices his own piece so that Harry and Hermione can continue. [P19, P23] (C) |
 | `potion-choice` | `stone-chambers` | Ch. 16. After passing an unconscious troll, Hermione solves the potion puzzle. Harry proceeds toward the Stone. These two obstacles appear in the book. [P19, P23, P24] (C) |
 | `stone-recovered` | `stone-chambers` | Ch. 17. Harry finds Quirrell waiting. The mirror yields the Stone to Harry. [P20, P23] (C) |
-| `hospital-explanation` | `hospital-wing` | Ch. 17. Harry regains consciousness and talks with Dumbledore. Keep these explanations behind the final chapter’s disclosure. [P20] (L) |
-| `term-end-cup` | `great-hall` | Ch. 17. Gryffindor wins the House Cup at the closing feast. [P20] (L) |
+| `hospital-explanation` | `hospital-wing` | Ch. 17. Harry regains consciousness and talks with Dumbledore. Keep these explanations behind the final chapter’s disclosure. [P20, P31] (C) |
+| `term-end-cup` | `great-hall` | Ch. 17. Gryffindor wins the House Cup at the closing feast. [P20, P31] (C) |
 | `paddington-farewell` | `paddington` · Harry and Hagrid | Ch. 5. They eat while waiting for Harry’s train home. His September departure for school occurs at King’s Cross. [P6, P7, P30] (C) |
 | `herbology-begins` | `greenhouses` · Sprout and the first years | Ch. 8. Herbology takes the students out of the castle to the greenhouses. [B12] (C) |
 | `staff-room-visit` | `staff-room` · Harry | Ch. 11. Looking for Snape to recover a book, Harry goes to the staff room. [B12] (C) |
@@ -510,7 +510,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 **`first-trip-to-hogwarts` · gate 1, chapters 6–7.** From `kings-cross`, Harry reaches `platform-nine-three-quarters` and takes the Hogwarts Express. After leaving the train at a small station, the first years follow Hagrid to `hogwarts-lake`, cross by boat and walk up to `hogwarts-castle`. The scene supplies the order and travel modes. Keep the arrival station unnamed at this point. [P7, P8] (C)
 
-**`first-week-tea` · gate 1, chapter 8.** Harry and Ron visit `hagrids-hut` after the lesson in `potions-classroom`. These are ordered scenes. The route between them is unspecified. [P10, P11] (L)
+**`first-week-tea` · gate 1, chapter 8.** Harry and Ron visit `hagrids-hut` after the lesson in `potions-classroom`. These are ordered scenes. The route between them is unspecified. [P10, P11, P31] (C)
 
 **`trapdoor-descent` · gate 1, chapters 16–17.** From `third-floor-corridor` to `stone-chambers`. The party passes the dog, plant, keys and chessboard. Ron stays behind. Harry and Hermione pass the unconscious troll and reach the potions. Harry goes forward alone to the mirror. [P19, P20, P23, P24] (C)
 
