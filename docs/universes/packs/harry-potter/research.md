@@ -470,28 +470,28 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | ID | Place | Scene |
 |---|---|---|
 | `manor-council` | `malfoy-manor` | Ch. 1. Snape and Yaxley report to Voldemort. The subject of the meeting is Harry’s movement. Harry is elsewhere. [D2] (C) |
-| `obituary-at-home` | `four-privet-drive` | Ch. 2. Harry packs and reads conflicting accounts of Dumbledore. Treat claims from an obituary and an interview as attributed testimony. [D2] (L) |
+| `obituary-at-home` | `four-privet-drive` | Ch. 2. Harry reads Doge’s tribute and an interview promoting Skeeter’s biography while packing at home. Their claims reflect their own views. [D2, D22] (C) |
 | `dursley-departure` | `four-privet-drive` | Ch. 3. The Dursleys leave with Dedalus and Hestia. Their protected destination is unnamed here. [D1, D2] (C) |
 | `seven-departures` | `four-privet-drive` | Ch. 4. Six volunteers take Polyjuice Potion. With the real Harry this makes seven pairs, each accompanied by a protector. [D1] (C) |
 | `safe-house-transfer` | `tonks-safe-house` | Ch. 5. After the crash Harry and Hagrid recover at Ted and Andromeda’s home, then reach the Burrow by Portkey. [D1] (C) |
 | `missing-pair` | `the-burrow` | Ch. 5. The defenders receive news of Moody’s death and Mundungus’s flight from Bill and Fleur. The report reaches the Burrow after Harry. [D1] (C) |
-| `wedding-preparations` | `the-burrow` | Ch. 6. While Molly assigns chores, Ron and Hermione explain the arrangements made to protect their families. [D3] (L) |
-| `minister-delivers-will` | `the-burrow` | Ch. 7. Scrimgeour presents Dumbledore’s bequests. The sword is withheld. [D3] (L) |
+| `wedding-preparations` | `the-burrow` | Ch. 6. Between the wedding chores, Hermione tells Harry about her parents’ altered memories. Ron explains how the ghoul in his bedroom will account for his absence. [D3, D23] (C) |
+| `minister-delivers-will` | `the-burrow` | Ch. 7. Scrimgeour delivers the Deluminator, the book of tales and the Snitch at the Burrow. He withholds Gryffindor’s sword. [D3, D23] (C) |
 | `orchard-warning` | `the-burrow` | Ch. 8. A message from Kingsley interrupts Bill and Fleur’s wedding in the orchard. The guests receive word of the coup here. [D3] (C) |
 | `cafe-attack` | `tottenham-court-road` | Ch. 9. The three friends are attacked in a café before taking refuge at number twelve. They have yet to establish how they were found. [D4] (C) |
 | `kreacher-remembers` | `number-twelve` | Ch. 10. Harry learns what happened on two journeys to the cave. Plot Kreacher’s testimony in the past. [D5] (C) |
 | `mundungus-identifies-locket` | `number-twelve` | Ch. 11. Lupin leaves after an argument with Harry. Kreacher brings Mundungus back, and Mundungus identifies the official who took the locket from him. [D5] (C) |
-| `ministry-in-disguise` | `ministry-atrium` | Ch. 12. The three enter as employees. The new monument expresses the regime change at the same Atrium visited in book five. [D6] (L) |
+| `ministry-in-disguise` | `ministry-atrium` | Ch. 12. Harry, Ron and Hermione enter under assumed identities. In the Atrium Harry sees the monument that replaced the fountain. [D6, D24] (C) |
 | `registration-hearing` | `commission-courtroom` | Ch. 13. Harry searches Umbridge’s office first. The locket is on her person at Mary Cattermole’s hearing. The escape includes detainees. [D6] (C) |
 | `first-forest-camp` | `cup-woods` | Ch. 14. Hermione treats Ron’s Splinching after abandoning the attempted return to headquarters. [D6] (C) |
-| `ron-leaves-tent` | `welsh-river-camp` | Ch. 15. The trio overhear other fugitives. Ron leaves after an argument. [D7] (L) |
+| `ron-leaves-tent` | `welsh-river-camp` | Ch. 15. At a Welsh riverside camp the trio overhear fugitives. Ron walks out after arguing with Harry. The river is unnamed. [D7, D24] (C) |
 | `christmas-graves` | `hollow-churchyard` | Ch. 16. Harry and Hermione visit in disguise. They find James and Lily’s grave. [D7] (C) |
 | `bathilda-trap` | `bathilda-home` | Ch. 17. The pair escape Nagini. Harry also sees his parents’ last night from Voldemort’s perspective. Use separate times and viewpoints. [D7] (C) |
-| `read-skeeter-account` | `winter-hillside-camp` | Ch. 18. Harry reads about Dumbledore and Grindelwald. Keep Skeeter’s reconstruction attributed to her. [D8] (L) |
+| `read-skeeter-account` | `winter-hillside-camp` | Ch. 18. At the hillside campsite Harry reads Skeeter’s account and a reproduced letter from young Dumbledore to Grindelwald. Attribute the surrounding interpretation to Skeeter. [D8, D25] (C) |
 | `sword-in-pool` | `forest-of-dean` | Ch. 19. Harry follows a doe to the pool, Ron rescues him and uses the sword on the locket. The doe’s caster is disclosed later. [D8] (C) |
-| `visit-xenophilius` | `lovegood-house` | Ch. 20. The trio visit Luna’s father to ask about a symbol. [D9] (L) |
-| `three-brothers-reading` | `lovegood-house` | Ch. 21. Hermione reads aloud. Xenophilius explains his interpretation. His betrayal and the trio’s escape happen at the house. [D9] (L) |
-| `potterwatch-at-camp` | `potterwatch-camp` | Ch. 22. They hear a Potterwatch broadcast. Saying Voldemort’s name compromises the camp. [D9] (L) |
+| `visit-xenophilius` | `lovegood-house` | Ch. 20. Harry, Ron and Hermione visit Xenophilius at home to ask about the sign he wore at the wedding. [D9, D25] (C) |
+| `three-brothers-reading` | `lovegood-house` | Ch. 21. Hermione reads Beedle’s tale aloud. Xenophilius identifies its gifts as the Hallows. The trio discover Luna is missing and escape after Xenophilius summons their pursuers. [D9, D25] (C) |
+| `potterwatch-at-camp` | `potterwatch-camp` | Ch. 22. The trio listen to Potterwatch at their camp. After the broadcast Harry says the tabooed name and men arrive outside the tent. The listening site and broadcast site have no established coordinates. [D9, D26] (C) |
 | `manor-escape` | `malfoy-manor` → `shell-cottage` | Ch. 23. After capture by Snatchers, the prisoners reach the manor. Dobby returns after the first rescue and is mortally wounded during the escape. [D10] (C) |
 | `cottage-interviews` | `shell-cottage` | Ch. 24. Harry buries Dobby and questions Griphook and Ollivander. The opening of Dumbledore’s tomb takes place elsewhere. [D11] (C) |
 | `sword-bargain` | `shell-cottage` | Ch. 25. Griphook names the sword as his price. Lupin brings news of Teddy’s birth to the cottage. [D11] (C) |
