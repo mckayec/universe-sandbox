@@ -59,5 +59,5 @@ The official biographies span multiple films. Use the scenes specified below for
 | S41 | [Admiral Ackbar](https://www.starwars.com/databank/admiral-ackbar) | Fleet command, recognition of the trap and response. |
 | S42 | [Jabba’s palace](https://www.starwars.com/databank/jabba-the-hutts-palace) | Residence on Tatooine. |
 | S43 | [The Khetanna](https://www.starwars.com/databank/the-khetanna-jabba-s-sail-barge) | Jabba’s sail barge, distinct from the prisoner skiff. |
-| S44 | [Shield generators](https://www.starwars.com/databank/shield-generators) | Planetary protection and the Endor installation. |
+| S44 | [Paploo](https://www.starwars.com/databank/paploo) | Ewok assistance to the ground party. S14 independently describes the shield mission and its outcome. |
 | S45 | [Desert skiff](https://www.starwars.com/databank/desert-skiff) | Tatooine prisoner transport. |
