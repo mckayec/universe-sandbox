@@ -127,3 +127,11 @@ The chapter guides are secondary. Contemporary chapter numbering follows the boo
 | G10 | [Official third-task article](https://www.harrypotter.com/features/5-standout-moments-of-the-triwizard-tournaments-third-task) | The Quidditch pitch is transformed into the maze. The book includes creatures and puzzles en route to the Cup. |
 | G11 | [Official Frank Bryce feature](https://www.harrypotter.com/features/into-the-pensieve-frank-bryce) and [official Thestral feature](https://www.harrypotter.com/features/stray-thoughts-when-characters-see-thestrals) | Identify Frank’s grounds and the Little Hangleton graveyard. Only fourth-book events are used here. |
 | G12 | [Pensieve](https://www.harrypotter.com/fact-file/objects/pensieve) and [Dumbledore’s office](https://www.harrypotter.com/fact-file/locations/dumbledores-office) | The device in the headmaster’s office stores memories. Do not draw the trial recollections as Harry physically visiting a courtroom. |
+
+## Book 5 · Little Whinging, London and the hearing
+
+| ID | Opened source | Evidence and limits |
+|---|---|---|
+| O1 | J. K. Rowling, [Scholastic US edition, chapters 1–4](https://www.scholastic.com/hpread/HP_Book5_Chapter_Excerpt.pdf#page=49) | Street names on either side of the alley, Harry’s explanation back at home, escort flight, note in the square and entry into number twelve. |
+| O2 | [Lexicon, Order of the Phoenix chapter index](https://www.hp-lexicon.org/source/the-harry-potter-novels/op/) | Chapter sequence, the briefing at headquarters, the family tapestry and return to school. Secondary book locator. |
+| O3 | [Official Ministry entry](https://www.harrypotter.com/fact-file/locations/the-ministry-of-magic), [chapter 7 guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/op/op7/) and [chapter 8 guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/op/op8/) | Visitor entrance, change of hearing venue, court participants and outcome. Do not use the originally planned office as the hearing site. |
