@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Begin book 3 with the Privet Drive departure, Knight Bus and Leaky Cauldron. Keep the first two novels’ primary-text and route checks in research §7 open.
-updated: 2026-12-04T02:29:15Z
+next-action: Resume book 3 at chapter 4. Distinguish the London stay, return train and Hogsmeade access before researching the rescue night.
+updated: 2026-12-04T02:31:44Z
 idle-runs: 0
-note: Book 1 has partial coverage in 17/17 chapters and book 2 in 18/18. Two of seven novels have scene records. Books 3–7 are pending.
+note: Books 1 and 2 have partial coverage in 17/17 and 18/18 chapters. Book 3 has 3/22 chapters checked from Scholastic’s excerpt. Books 4–7 are pending.
 
 # The Wizarding World (Harry Potter)
 
@@ -23,3 +23,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T02:27:33Z: Started the second reader gate. Recorded the summer rescue, wrong Floo destination and the separate school flight, including which side of the barrier the boys reach. Sources b3e58d1bcedd76bf848472726b64d756e763cf48 and research a6f35f5494855bd7de7537b7d85a5c2172d618a8.
 
 - 2026-12-04T02:29:15Z: Added the investigation and Chamber descent. Separated the warning, the diary’s account and the final disclosure, with source strength identified per entry. Sources 8a493634a9df0ef63c8f119964e90d134ef1269b and research b2ffd6744c16b8e59ca704ae039376902eceb052.
+
+- 2026-12-04T02:31:44Z: Verified the named US-edition bus waypoints and the origin of the Egypt report. Sources c1d1a4a08b323368f2a0cba5cae741042a769050 and research 1306076e85c6a3c132bdc9c1b378ad43a1f1ab39.
