@@ -542,6 +542,23 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 ## 6. Codex
 
+### Principal characters
+
+The first column gives a stable ID. The opening description belongs to the earliest listed book. Later material in the final column needs its own gate.
+
+| ID | First disclosure | Later eras |
+|---|---|---|
+| `harry-potter` | First: 1 · The infant left with the Dursleys learns on his eleventh birthday why the wizarding world knows him. [P1, P2, P5, B6] (C) | Book 4 · his graveyard testimony drives the dispute at Hogwarts [G13, G14] (C). Book 5 · he teaches fellow students [O6] (C). Book 7 · he chooses to enter the forest and later meets Voldemort in the Great Hall [D15, D16] (C). |
+| `ron-weasley` | First: 1 · Harry shares a train compartment with Ron on the journey to school. Ron later directs the chess match below the trapdoor. [P7, P19, B6] (C) | Book 2 · helps bring Harry to the Burrow [C21] (C). Book 7 · returns to the Forest of Dean and destroys the locket, then helps Hermione reach the Chamber [D8, D14] (C). |
+| `hermione-granger` | First: 1 · A fellow first-year on the train. The Halloween encounter with the troll changes her relationship with Harry and Ron. [P7, P13, B6] (C) | Book 3 · uses the Time-Turner with Harry [A11] (C). Book 5 · organises the Hog’s Head meeting [O6] (C). Book 7 · destroys the cup and reports the outcome with Ron [D14] (C). |
+| `albus-dumbledore` | First: 1 · The headmaster arranges for Harry to grow up at Privet Drive. [P1, P2, B7] (C) | Book 5 · identify his Order separately from the student defence group [B9, O6] (C). Book 6 · leads Harry through memories, then travels with him to the cave [H9, H14] (C). |
+| `severus-snape` | First: 1 · The Potions teacher questions Harry on his first day in that class. [P11, P26, B7] (C) | Book 6 · receives the Defence post and kills Dumbledore on the tower [H7, H14] (C). Book 7 · his memories reframe his actions. Disclose them at chapter 33 [D15] (C). |
+| `lord-voldemort` | First: 1 · The adults on Privet Drive link the Potters’ deaths and Harry’s survival to Voldemort. [P1, P2, B7] (C) | Book 2 · Tom Riddle reveals the name he adopted [C17] (C). Book 4 · returns in bodily form in the graveyard [G6, G13] (C). Book 7 · the final duel takes place in the Great Hall [D16] (C). |
+| `sirius-black` | First: 1 · Hagrid names Sirius as the motorbike’s lender. That is all the first chapter establishes about him. [P2] (C) | Book 3 · the Shack revelations precede the rescue from the office window [A8, A11, B8] (C). Book 4 · he gives his account in the mountain cave [G13] (C). |
+| `neville-longbottom` | First: 1 · Neville shares the small boat on the first trip to Hogwarts. [P7, B8] (C) | Book 5 · Harry sees Neville with his family in St Mungo’s [O8] (C). Book 7 · Neville brings the trio through the passage from Hogsmeade and later kills Nagini [D13, D16] (C). |
+| `draco-malfoy` | First: 1 · Harry encounters Draco while shopping for school and meets him again on the train. Put the name reveal on the train. [P6, P7, B8] (C) | Book 2 · Harry and Ron question him in disguise [C22] (C). Book 6 · he disarms Dumbledore on the tower [H14] (C). Book 7 · the trio rescue him from the fire [D14] (C). |
+
+
 - **`hagrid` · gate 1, chapter 1.** Dumbledore entrusts Harry’s transport to Hagrid. Sirius Black is identified as the lender of the motorcycle. Pin the journey to Hagrid. [P2] (C)
 - **`mcgonagall` · gate 1, chapter 1.** Dumbledore recognizes the cat on the street as Professor McGonagall. Keep her observations of the Dursleys distinct from her report of the distant attack. [P1, P2] (C)
 - **`put-outer` · gate 1, chapter 1.** Dumbledore uses a small device to extinguish the streetlights and later restore them. Use the opening chapter’s name at this gate. [P1] (C)
@@ -571,6 +588,8 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 ### Gate 4 · Goblet of Fire
 
+- **`death-eaters` · first named as a group in book 4.** Followers of Voldemort. The disturbance after the World Cup and the later gathering in the graveyard have different witnesses. Reveal named attendees only when supported by the scene. [B9, G4, G5, G6] (C)
+
 - **`portkey` · chapter 6.** An ordinary-looking object can transport those touching it to a preset destination. The World Cup boot activates on a schedule. Later uses of the same mechanism require their own gates. [G1, G2] (C)
 
 - **`golden-egg-clue` · chapters 20 and 25.** The first task yields a golden egg. Its message only becomes intelligible to Harry later, when he listens underwater. [G4, G6, G7] (C)
@@ -580,6 +599,8 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 
 ### Gate 5 · Order of the Phoenix
+
+- **`order-of-the-phoenix` · first named in book 5.** Dumbledore’s organisation opposes Voldemort. Harry learns about it at number twelve. Its earlier membership emerges through Moody’s photograph. Dumbledore’s Army is the student group established later that year. [B9, O1, O2, O6] (C)
 
 - **`headquarters-secret` · chapters 3–4.** Knowing the square does not let Harry see the entrance. The sequence of the note, visible house and entry is explicit. [O1] (C)
 - **`dumbledores-army` · chapters 16–18.** The village gathering brings the students together. A school decree intervenes before their first practical lesson in the castle. [O2, O6, O7] (C)
@@ -601,7 +622,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 ## 7. Open questions and continuation
 
-Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Direct text checks cover the clipping, tower handoff, lake crossing, second-year detentions, Slytherin interview, Chamber return and third-year rescue [P29, C22, C23, A11]. The book gives no street route between the lake and train. Book four’s cave approach, maze-edge landing and three interview sites have direct text checks [G13, G14]. Book five’s station, giants’ valley, Christmas bus and Ministry party division are checked [O15, O16]. All 198 numbered chapters and the epilogue now have an initial pass. The next pass must check scene and character coverage against the agreed scope and give returning locations explicit book-by-book eras. The limits of Morfin’s recollection and the opening sixth-year sites are documented [H16, H17]. The actual order of the six arriving pairs is recorded in §5. Leave the intermediate safe houses unnamed except where chapter 5 identifies them [D18]. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Direct text checks cover the clipping, tower handoff, lake crossing, second-year detentions, Slytherin interview, Chamber return and third-year rescue [P29, C22, C23, A11]. The book gives no street route between the lake and train. Book four’s cave approach, maze-edge landing and three interview sites have direct text checks [G13, G14]. Book five’s station, giants’ valley, Christmas bus and Ministry party division are checked [O15, O16]. All 198 numbered chapters and the epilogue now have an initial pass. Six recurring places have era entries in §2. Nine principal figures have spoiler-gated entries in §6. Before handoff, reconcile the location, event and journey IDs across all seven books and check major omitted sites and concepts against the chapter inventories. The limits of Morfin’s recollection and the opening sixth-year sites are documented [H16, H17]. The actual order of the six arriving pairs is recorded in §5. Leave the intermediate safe houses unnamed except where chapter 5 identifies them [D18]. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
