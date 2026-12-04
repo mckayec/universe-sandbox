@@ -7,7 +7,7 @@
 | 1 | Harry Potter and the Philosopher’s Stone | 1997 | 17/17 chapters have partial coverage. Later chapters mix official editorial and secondary scene evidence. |
 | 2 | Harry Potter and the Chamber of Secrets | 1998 | 18/18 chapters have partial coverage. Direct text and exact room evidence remain uneven. |
 | 3 | Harry Potter and the Prisoner of Azkaban | 1999 | 22/22 chapters have partial coverage. Chapters 1–3 checked against Scholastic’s excerpt. |
-| 4 | Harry Potter and the Goblet of Fire | 2000 | Chapters 1–10 of 37 have partial coverage. Publisher excerpt for chapters 1–6. |
+| 4 | Harry Potter and the Goblet of Fire | 2000 | Chapters 1–26 of 37 have partial coverage. Publisher excerpt for chapters 1–6. |
 | 5 | Harry Potter and the Order of the Phoenix | 2003 | Not started |
 | 6 | Harry Potter and the Half-Blood Prince | 2005 | Not started |
 | 7 | Harry Potter and the Deathly Hallows | 2007 | Not started |
@@ -100,6 +100,9 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `world-cup-camp` · World Cup campsite | Camp near the stadium | Ch. 7. Teams’ supporters gather here. Rowling’s later regional locator for the final is Dartmoor. [G3, G4] (C) | `cup-camp-arrival` |
 | `world-cup-stadium` · World Cup stadium | Temporary match venue | Ch. 8. Ireland plays Bulgaria. Keep it distinct from the tents and nearby woods. [G3, G4] (C) | `ireland-wins` |
 | `cup-woods` · Woods by the campsite | Refuge near the encampment | Ch. 9. The children take shelter during the attack on the camp. [G5] (L) | `mark-in-woods` |
+| `dragon-arena` · First-task enclosure | Temporary arena on school grounds | Ch. 20. One nesting dragon and its clutch face each champion. Keep the arena schematic. [G4, G6, G7] (C) | `golden-egg` |
+| `hogwarts-kitchens` · School kitchens | Rooms below the Great Hall | Ch. 21. The entrance is concealed by a painting of fruit. [G4, G8] (C) | `kitchen-reunion` |
+| `prefects-bathroom` · Prefects’ bathroom | Room at Hogwarts | Ch. 25. Harry takes the golden egg here to solve its clue. This is a different room from Myrtle’s own bathroom. [G4] (L) | `egg-underwater` |
 
 ## 4. Events
 
@@ -218,6 +221,21 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `ireland-wins` | `world-cup-stadium` · Ireland and Bulgaria | Ch. 8. Ireland wins the final even though Bulgaria’s Krum takes the Snitch. [G3, G4] (C) |
 | `mark-in-woods` | `cup-woods` · Harry, Ron and Hermione | Ch. 9. The Mark appears overhead. Winky’s discovery nearby does not establish who cast it. [G5] (L) |
 | `cup-return` | `the-burrow` · returning party | Ch. 10. The party returns by Portkey. News coverage follows the disturbances. [G4] (L) |
+| `fourth-year-express` | `hogwarts-express` | Ch. 11. The students return to school by train after reaching the station by taxi. [G4] (L) |
+| `tournament-announced` | `great-hall` | Ch. 12. Dumbledore announces the Triwizard Tournament at the start-of-term feast. [G4, G6] (C) |
+| `courtyard-dispute` | `hogwarts-castle` | Ch. 13. A confrontation between Draco and Harry draws the new Defence teacher’s intervention. Exact corridor position unverified. [G4] (L) |
+| `defence-demonstration` | `hogwarts-castle` | Ch. 14. The new professor introduces the Unforgivable Curses in class. Preserve his apparent identity until the later revelation. [G4] (L) |
+| `visiting-schools` | `hogwarts-castle` | Ch. 15. The school receives delegations from Beauxbatons and Durmstrang. Represent the host grounds as their arrival site. The children do not travel to the two foreign schools. [G4, G9] (C) |
+| `fourth-champion` | `great-hall` | Ch. 16–17. The Goblet selects Fleur, Krum and Cedric, then returns Harry’s name. The officials debate the unexpected selection after the ceremony. [G4, G6] (C) |
+| `wand-weighing` | `hogwarts-castle` | Ch. 18. Harry attends the inspection of the champions’ wands and meets Rita Skeeter. [G4] (L) |
+| `dragon-preview` | `hogwarts-castle` | Ch. 19. Hagrid lets Harry see the dragons ahead of the first task. Keep this discovery separate from the public contest. [G4] (L) |
+| `golden-egg` | `dragon-arena` | Ch. 20. On 24 November Harry uses his broom to retrieve the golden egg guarded by the Hungarian Horntail. [G4, G6, G7] (C) |
+| `kitchen-reunion` | `hogwarts-kitchens` | Ch. 21. Hermione takes Harry and Ron to the kitchens, where they find Dobby and Winky. [G4, G8] (C) |
+| `ball-partners` | `hogwarts-castle` | Ch. 22. The champions learn they must open the Yule Ball with partners. Harry arranges to go with Parvati. [G4] (L) |
+| `yule-ball` | `great-hall` | Ch. 23. Students from the three schools attend the ball. Keep later overheard conversations separate from the dance floor. [G4] (L) |
+| `bagman-offer` | `hogsmeade` | Ch. 24. In the village Bagman offers Harry help with the tournament. Harry declines. [G4] (L) |
+| `egg-underwater` | `prefects-bathroom` | Ch. 25. Harry works out how to hear the golden egg’s clue in water. His encounter with the map comes afterward. [G4, G7] (C) |
+| `lake-hostages` | `hogwarts-lake` | Ch. 26. On 24 February Harry uses gillyweed provided by Dobby and brings Ron and Gabrielle to the surface. [G4, G6–G8] (C) |
 
 ## 5. Journeys
 
@@ -294,9 +312,12 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 - **`portkey` · chapter 6.** An ordinary-looking object can transport those touching it to a preset destination. The World Cup boot activates on a schedule. Later uses of the same mechanism require their own gates. [G1, G2] (C)
 
+- **`golden-egg-clue` · chapters 20 and 25.** The first task yields a golden egg. Its message only becomes intelligible to Harry later, when he listens underwater. [G4, G6, G7] (C)
+
+
 ## 7. Open questions and continuation
 
-Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 continue at the return to school in chapter 11. Books 5–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. Continue book 4 at chapter 27 with the Hogsmeade meeting, then distinguish physical travel from Pensieve memories. Books 5–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
