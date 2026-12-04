@@ -82,7 +82,8 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `anglesea-waypoint` · Anglesea | Named bus waypoint · US edition spelling | Ch. 3. Named immediately before the jump to Aberdeen. Use a label until the geographic referent is independently checked. [A1] (C) | `knight-bus-service` |
 | `aberdeen-stop` · Aberdeen | Named bus waypoint | Ch. 3. Harry remains aboard during this jump. [A1] (C) | `knight-bus-service` |
 
-| `hogsmeade-station` · Hogsmeade station | Rail terminus by the school | The London train ends here. The name comes from a reference entry. Do not retroactively name the first-year landing in Harry’s voice. [A4] (C) | `third-year-train` |
+| `hogwarts-express` · Hogwarts Express | Train · moving location | Introduced in book 1, chapter 6. In book 3, chapter 5 the encounter occurs aboard the train. The precise point along the track is unknown. [P7, A4] (C) | `third-year-train` |
+| `hogsmeade-station` · Hogsmeade station | Rail terminus by the school | The London train ends here. The name comes from a reference entry. Do not retroactively name the first-year landing in Harry’s voice. [A4] (C) | `third-year-arrival` |
 | `hogsmeade` · Hogsmeade | Village near Hogwarts | Third-years may visit with permission. Ch. 8. Harry initially stays behind. [A3, A5] (C) | `visit-refused` |
 | `honeydukes` · Honeydukes | Shop in Hogsmeade | Ch. 10. The cellar is the far end of a passage from a statue inside the castle. [A5, A6] (C) | `honeydukes-passage` |
 | `shrieking-shack` · Shrieking Shack | House on the outskirts of Hogsmeade | Keep its public reputation separate from Lupin’s explanation in ch. 18. [A3, A7] (C) | `shack-reunion` |
@@ -172,7 +173,8 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `fudge-at-pub` | `leaky-cauldron` · Harry and Fudge | Ch. 3. Fudge meets Harry at the London stop and arranges for him to stay at the pub until term. [A1] (C) |
 
 | `pub-warning` | `leaky-cauldron` | Ch. 4. Harry overhears the Weasleys discussing the danger posed by Sirius Black. The warning belongs to the pub, not Harry’s earlier encounter with the dog. [A3] (L) |
-| `third-year-train` | `hogsmeade-station` | Ch. 5. A dementor boards the Hogwarts Express en route. Mark the encounter on the train before the terminus. Its position along the line is unknown. [A3, A4] (L) |
+| `third-year-arrival` | `hogsmeade-station` | Ch. 5. The train reaches the school terminus after the encounter aboard. [A3, A4] (C) |
+| `third-year-train` | `hogwarts-express` | Ch. 5. A dementor boards the Hogwarts Express en route. Mark the encounter on the train before the terminus. Its position along the line is unknown. [A3, A4] (L) |
 | `hippogriff-lesson` | `hogwarts-castle` | Ch. 6. During Hagrid’s class, Buckbeak injures Draco. The hearing comes later. Use the school grounds as the area. [A3] (L) |
 | `boggart-class` | `hogwarts-castle` | Ch. 7. Lupin teaches students to confront a boggart. [A3] (L) |
 | `visit-refused` | `hogwarts-castle` | Ch. 8. Harry stays at school during the village visit. Later the damaged portrait prevents ordinary access to Gryffindor quarters. [A3, A5] (L) |
