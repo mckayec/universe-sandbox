@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Audit the earliest disclosures for the founders, Fidelius Charm, Animagi, Marauders and sword. Expand the recurring-place era records and check remaining broad Hogwarts pins before handoff.
-updated: 2026-12-04T05:36:07Z
+next-action: Reconcile repeated sites across book gates and extend the remaining country, school and prison reference sites. Check exact textual mentions before assigning a first book.
+updated: 2026-12-04T05:39:46Z
 idle-runs: 0
-note: Added three sites, six events, one journey and four codex entries across the novels.
+note: Added two Godric’s Hollow sites, three witnessed events and five spoiler-gated concepts.
 
 # The Wizarding World (Harry Potter)
 
@@ -103,3 +103,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T05:28:35Z: Eight place records and two journeys now have primary locators. The chapter 14 tower descriptor remains the early display label, and chapter 27 of book six identifies the highest tower. The two sixth-year detours distinguish each walk, swim, boat crossing, Apparition and broom flight. Research 5201acc8cfa63bc4a8ec15b54fc95a95e2f0e3e1. Sources 7165954e3f1db51a598740b470fd16dbf8bdf528.
 
 - 2026-12-04T05:36:07Z: 138 place IDs, 261 event IDs, 38 journey IDs and 45 codex IDs now have entries. Both graves, both school notices, the stone in the forest and Harry’s wand repair have direct locators. Research d98949cc57889154d31992526785a46025cd0367. Sources 6ddfc04ba45a956b63cd8ff92527e4412d5a42b2.
+
+- 2026-12-04T05:39:46Z: 140 places, 264 events, 38 journeys and 50 codex entries. The village memorial and cottage gate have separate stops, and the school visions now have physical witness locations. Lupin’s confirmation of the stag form is gated to book three, chapter 22. Research b8d5e0343aab2b7c0b25ed30840c6e1254d78c33. Sources 087cfd83a027dd7c88a9a179c6bac723fa4ef8f1.
