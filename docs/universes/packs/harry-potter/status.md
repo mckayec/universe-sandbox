@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Check the 13 likely fifth-year event rows against Order of the Phoenix, beginning with the headquarters briefing, Black tapestry and Great Hall speech. Preserve where Harry sees an event versus where it occurs.
-updated: 2026-12-04T04:55:15Z
+next-action: Verify the 19 likely Half-Blood Prince event rows. Start with the opening vow, Dumbledore’s pickup and the Burrow arrival. Keep chronology and witness location separate in remembered or reported scenes.
+updated: 2026-12-04T05:00:29Z
 idle-runs: 0
-note: 131 places, 254 events and 37 journeys. Direct chapter checks cover all 14 targeted Goblet of Fire event rows.
+note: 134 place IDs, 255 events and 37 journeys. Direct chapter checks cover all 13 targeted Order of the Phoenix event rows.
 
 # The Wizarding World (Harry Potter)
 
@@ -91,3 +91,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T04:50:00Z: Verified 15/15 targeted third-year events. Added three school locations and the second-year history lesson. Ron’s view of the dormitory, Harry’s first view of the lake, and the later explanation now have separate evidence. Research 49a3b17cd7fb25a9e5c7ea958f897359f532bc6f. Sources a07b06eba71bb193b3bb85c697e196da35a4b653.
 
 - 2026-12-04T04:55:15Z: Separated the entrance hall, inspection classroom, interview cupboard and dragon holding pen. Corrected the World Cup return to a Portkey ending on Stoatshead Hill followed by a walk. Added 4 places, 1 event and 1 journey. Research 68b5b880be4ff91422f49c355f864247199f9edc. Sources 703852609dfdb61c8d4978bbc40f5f91a4494b23.
+
+- 2026-12-04T05:00:29Z: Separated two headquarters rooms and Snape’s private office. Book 5 explicitly identifies one Defence office through four occupants. The reference now preserves its book-specific names and pins Harry’s conversations and memory viewing to their physical settings. Research f03fd7fa9f52f478689afc6c7505717d09063a6b. Sources 07399edbd6b75852dd3523141184ad0a733d34b5.
