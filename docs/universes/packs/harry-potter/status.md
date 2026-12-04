@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue book 2 at chapter 6, distinguishing the first voice from the writing and Mrs Norris discovery. Keep book 1 primary-text gaps in research §7 open.
-updated: 2026-12-04T02:27:33Z
+next-action: Begin book 3 with the Privet Drive departure, Knight Bus and Leaky Cauldron. Keep the first two novels’ primary-text and route checks in research §7 open.
+updated: 2026-12-04T02:29:15Z
 idle-runs: 0
-note: Book 1 has partial coverage in 17/17 chapters and book 2 in 5/18. Two of seven novels now have scene records. Books 3–7 are pending.
+note: Book 1 has partial coverage in 17/17 chapters and book 2 in 18/18. Two of seven novels have scene records. Books 3–7 are pending.
 
 # The Wizarding World (Harry Potter)
 
@@ -21,3 +21,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T02:22:31Z: Completed the first pass through the closing feast, retaining secondary evidence ratings and separating book-specific obstacles. Sources 11ce179df4c076756fe2a18330a4ff94757648d7 and research 9eb8fb6aa5b3a984f35073640a5c96d8e2be7c73. The prior full-text source was inaccessible. Research remains with ChatGPT.
 
 - 2026-12-04T02:27:33Z: Started the second reader gate. Recorded the summer rescue, wrong Floo destination and the separate school flight, including which side of the barrier the boys reach. Sources b3e58d1bcedd76bf848472726b64d756e763cf48 and research a6f35f5494855bd7de7537b7d85a5c2172d618a8.
+
+- 2026-12-04T02:29:15Z: Added the investigation and Chamber descent. Separated the warning, the diary’s account and the final disclosure, with source strength identified per entry. Sources 8a493634a9df0ef63c8f119964e90d134ef1269b and research b2ffd6744c16b8e59ca704ae039376902eceb052.
