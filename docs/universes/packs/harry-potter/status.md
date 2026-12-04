@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Next check the Burrow arrivals against chapter 5, document Hogwarts and UK geography in §2, and reconcile recurring places and key figures with explicit book-era entries before handoff.
-updated: 2026-12-04T03:58:32Z
+next-action: Next build spoiler-gated character and faction entries for the core cast, then inventory remaining locations by work and check event-to-place IDs before research handoff.
+updated: 2026-12-04T04:01:44Z
 idle-runs: 0
-note: Initial coverage 7/7 novels, 198/198 chapters and 1/1 epilogue. Selected high-risk routes in books 1–6 checked against the text. Build handoff pending.
+note: 7/7 novels, 198/198 numbered chapters, 1/1 epilogue. Six recurring places have explicit eras. Chapter 5 accounts for 6/7 flight pairs reaching the Burrow together.
 
 # The Wizarding World (Harry Potter)
 
@@ -63,3 +63,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T03:52:39Z: Verified the early-book tower, school-train return, Chamber rescue, twin lake viewpoints and Flitwick’s window against the novels. Sources 8e096dfcc747984d96027356a8ad62fc1a13cad5. Research 2d8a4098c5ed8e2c6934fd18c286a1098e3c52a3.
 
 - 2026-12-04T03:58:32Z: Resolved the fourth-year maze landing and interviews, fifth-year Ministry split and sixth-year Morfin reconstruction from direct passages. Sources 45898c3476a6680f37abccf9515742a2d1cfe18b. Research 35cd96dd9010dab526bf612d040becc4930d60de.
+
+- 2026-12-04T04:01:44Z: Added regional geography, six recurring place histories and the witnessed order of Burrow arrivals. Sources ba53302f19100ddf1af6d36a82d30a3d4c89e4a5. Research 29effc5dfd186ab1f1297760a5d3f029819e1ba4.
