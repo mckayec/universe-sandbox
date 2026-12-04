@@ -1,13 +1,13 @@
 # Star Wars galaxy atlas research
 
-**In progress.** This first unit follows the Death Star plans through Episode IV. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Other screen and publishing branches still need separate coverage decisions. [S1, S2, S16] (C)
+**In progress.** The packet currently covers principal journeys in Episodes IV, V, VI and I. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Other screen and publishing branches still need separate coverage decisions. [S1, S2, S16] (C)
 
 | Gate | Work and release year [S2] (C) | Coverage |
 |---|---|---|
 | 1 | IV · A New Hope (1977) | Main route and battle verified against official accounts. Secondary sites, scene-level names and map positions remain open. |
 | 2 | V · The Empire Strikes Back (1980) | Principal Hoth, Dagobah and Bespin threads checked. Fleet rendezvous and secondary sites remain open. |
 | 3 | VI · Return of the Jedi (1983) | Tatooine rescue, Dagobah return and Endor ground/space split checked. Local route details remain open. |
-| 4 | I · The Phantom Menace (1999) | Pending |
+| 4 | I · The Phantom Menace (1999) | Blockade, repair stop, Senate and Council audiences, return and concurrent battle parties checked against studio accounts. [S49, S53, S60, S61, S65] (C) |
 | 5 | II · Attack of the Clones (2002) | Pending |
 | 6 | III · Revenge of the Sith (2005) | Pending |
 | 7 | VII · The Force Awakens (2015) | Pending |
@@ -28,7 +28,7 @@ Tatooine and the Yavin system both belong to the Outer Rim. Yavin 4 orbits the g
 
 **Episode VI.** The shield protecting the second Death Star is projected from the forest moon. The ground team attacks the installation while Ackbar commands the fleet and Lando pilots the Falcon inside the station. A single map marker for the battle would give the ground team the wrong destination. [S10, S14, S37–S39, S41, S44] (C)
 
-### Cartographic evidence for the original trilogy
+### System grid references
 
 The current official map page gives a scale of 5,000 light-years per square. The older official systems appendix provides the grid cells below. Cells identify areas on that edition’s flat map. They do not specify a system’s position within its cell, line-of-sight depth, travel duration or navigable course. Bespin and Hoth sharing a cell illustrates why placing both at its centre would misrepresent the evidence. [S46, S47] (C)
 
@@ -43,7 +43,22 @@ The current official map page gives a scale of 5,000 light-years per square. The
 | Tatooine | Outer Rim Territories | R-16 | 103 |
 | Yavin | Outer Rim Territories | P-6 | 119 |
 
-**Builder disposition.** Hold numerical placements pending a cross-check against the *Timelines* map or its matching index. Assign the Endor and Yavin cells to their systems. The forest moon and Yavin 4 are local destinations. Neither Death Star has a permanent system cell. [S8, S9, S37, S38, S44, S47] (C)
+**Grid cross-check.** The 61-page Disney-hosted systems appendix agrees with the older atlas for all ten system cells below. PDF locators are one-based. Use these cells for regional placement. Within-cell positions and named flight paths still require separate evidence. The current map page describes an appendix but the rendered link did not identify its revision. [S46–S48] (C)
+
+| System | Grid in both editions | 2015 PDF page | 61-page PDF page |
+|---|---|---:|---:|
+| Alderaan | M-10 | 2 | 2 |
+| Bespin | K-18 | 11 | 6 |
+| Dagobah | M-19 | 23 | 12 |
+| Dantooine | L-4 | 24 | 13 |
+| Endor | H-16 | 32 | 16 |
+| Hoth | K-18 | 46 | 23 |
+| Tatooine | R-16 | 103 | 52 |
+| Yavin | P-6 | 119 | 60 |
+| Naboo (Mid Rim) | O-17 | 70 | 36 |
+| Coruscant (Core Worlds) | L-9 | 21 | 11 |
+
+**Builder disposition.** Assign the Endor and Yavin cells to their systems. The forest moon and Yavin 4 are local destinations. Neither Death Star has a permanent system cell. [S8, S9, S37, S38, S44, S47] (C)
 
 ## 3. Places
 
@@ -91,6 +106,23 @@ All rows below have `first: 1` within the numbered-film pass. The event IDs refe
 | `home-one` | Home One · fleet command ship · at Endor during the battle | Ackbar commands the fleet from this vessel. Treat the ship as a moving headquarters. `fleet-trap`. [S39, S41] (C) |
 
 **Earlier places, new eras.** Gate 3 returns Luke to Dagobah. Yoda’s final conversation and Obi-Wan’s disclosure occur on that return; reserve them for this layer. [S32, S34] (C)
+
+### Episode I places · gate 4
+
+Gate 4 marks the first sustained story role of Coruscant in this pass. The city already appeared in the 1997 Special Edition of Episode VI. Keep that edition-specific glimpse separate from the Senate and Jedi Council scenes. [S57–S61] (C)
+
+| ID | Name, type and parent | Story role and event links |
+|---|---|---|
+| `naboo` | Naboo · planet · Mid Rim | Home of the Naboo and Gungans. The blockade takes place above the world and the invading army lands on its surface. `naboo-parley`, `gungan-field-battle`. [S48, S50, S60] (C) |
+| `otoh-gunga` | Otoh Gunga · underwater city · Naboo | Breathable enclosures beneath Lake Paonga house the Gungan community. Jar Jar brings two Jedi to Boss Nass here. `first-nass-audience`. [S52, S63] (C) |
+| `theed-palace` | Theed Royal Palace · government seat · Naboo | The queen’s residence and seat of government in the capital. Her party recaptures the palace during the liberation. `palace-recapture`. [S51, S60, S64] (C) |
+| `gungan-sacred-place` | Gungan Sacred Place · refuge · Naboo | Boss Nass shelters here after the occupation. This is where Padmé asks for his help. `naboo-alliance`. [S63] (C) |
+| `mos-espa` | Mos Espa · port · Tatooine | Qui-Gon’s party meets Anakin at Watto’s shop while seeking parts. `parts-search`. [S54, S56, S65] (C) |
+| `mos-espa-arena` | Mos Espa Grand Arena · race venue · outskirts of Mos Espa | The arena hosts the Boonta Eve Classic. Its marker locates the venue. The race extends beyond the stands. `boonta-wager`. [S55, S56, S65] (C) |
+| `coruscant` | Coruscant · city-planet · Core Worlds | The queen’s political mission and Qui-Gon’s approach to the Council share this destination. `senate-appeal`, `council-hearing`. [S48, S57, S60, S61] (C) |
+| `senate-rotunda` | Senate rotunda · assembly chamber · Coruscant | Delegations gather in the Galactic Senate Building. Padmé takes her case to the Senate. `senate-appeal`. [S57, S58, S60] (C) |
+| `jedi-temple` | Jedi Temple · Order headquarters · Coruscant | The Temple houses the Jedi. Qui-Gon presents Anakin to the Council on this world. `council-hearing`. [S57, S59, S61, S65] (C) |
+| `naboo-control-ship` | Droid Control Ship · mobile vessel · above Naboo during the final battle | Target of the Naboo fighters. Use its battle position for `control-ship-loss`. The opening negotiation has its own scene locator. [S60, S64, S65] (C) |
 
 ## 4. Events
 
@@ -142,6 +174,25 @@ The Hoth evacuation separates three parties. Subsequent Dagobah and Falcon scene
 | `reactor-attack` · space battle | death-star-2 | With the shield down, Lando flies the Falcon into the station and attacks the main reactor. The station is destroyed. [S10, S14, S38] (C) |
 | `victory-reunion` · aftermath | endor-moon | Luke rejoins Leia, Han and their friends on the forest moon. [S14] (C) |
 
+### Episode I events · gate 4
+
+| ID and film locator | Place IDs | Participants and result |
+|---|---|---|
+| `naboo-parley` · opening mission | naboo (blockade above) | TC-14 receives Qui-Gon and Obi-Wan aboard a Trade Federation ship. Negotiations collapse and the Jedi escape to the planet. [S60, S64] (C) |
+| `first-nass-audience` · after the invasion | otoh-gunga | Jar Jar brings the Jedi before Nass. Nass initially dismisses the danger to the underwater city. [S63] (C) |
+| `royal-escape` · departure from Naboo | naboo, tatooine | Ric Olié flies the queen’s party through the blockade. Damage to the hyperdrive forces a repair stop on Tatooine. [S53, S60] (C) |
+| `parts-search` · Mos Espa stop | mos-espa | Qui-Gon, Jar Jar and Padmé meet Anakin at Watto’s shop. Anakin proposes using the race to pay for repairs. [S54, S65] (C) |
+| `boonta-wager` · race and departure | mos-espa-arena, mos-espa | Anakin wins the race. The outcome pays for the parts and wins his freedom under Qui-Gon’s wager with Watto. Shmi remains behind. [S55, S56, S60, S65] (C) |
+| `senate-appeal` · delegation on Coruscant | senate-rotunda | At Palpatine’s urging Padmé moves for a vote of no confidence in Chancellor Valorum. She chooses to return to Naboo. [S58, S60] (C) |
+| `council-hearing` · Jedi audience on Coruscant | coruscant, jedi-temple | Qui-Gon presents Anakin. The Council initially declines to train him. [S59, S61, S65] (C) |
+| `naboo-alliance` · return to the Gungans | gungan-sacred-place | Padmé appeals to Nass in person. He agrees to help liberate the planet. [S60, S63] (C) |
+| `gungan-field-battle` · surface battle | naboo (surface) | The Gungan army engages the invading droids while the queen and pilots pursue their own objectives. [S60, S63, S67] (C) |
+| `palace-recapture` · royal party | theed-palace | Padmé and her party retake the palace and capture Viceroy Gunray. [S51, S60, S64] (C) |
+| `naboo-duel` · Jedi party | naboo | Maul mortally wounds Qui-Gon. Qui-Gon asks Obi-Wan to train Anakin. Use a planet-level anchor until the interior route is sourced. [S61, S65] (C) |
+| `control-ship-loss` · orbital battle | naboo-control-ship | Anakin joins the fighting in a Naboo starfighter and destroys the droid control ship. [S60, S65, S66] (C) |
+
+The final four rows describe overlapping action. Their table order carries no claim about intercut timing. [S60, S61, S65] (C)
+
 ## 5. Journeys
 
 | ID · gate | Travelers and ordered places | What each leg establishes |
@@ -168,6 +219,15 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `luke-before-emperor` | Luke and Vader · endor-moon → death-star-2 | Luke leaves his friends to confront his father; Vader takes him to the Emperor. No landing-pad or hangar waypoint is specified here. [S14, S32] (C) |
 
 **Fleet route.** Home One is Ackbar’s headquarters. Lando commands the Falcon on the reactor run. Keep the two craft distinct; the sources do not put Home One inside the station. [S10, S39, S41] (C)
+
+### Episode I journeys · gate 4
+
+| ID | Party and ordered places | Leg evidence |
+|---|---|---|
+| `jar-jar-to-nass` | Jar Jar, Qui-Gon and Obi-Wan · naboo → otoh-gunga | Jar Jar guides the Jedi to his underwater home for their first audience with Nass. [S52, S63] (C) |
+| `queens-delegation` | Padmé and party · naboo → tatooine → coruscant → naboo | The planned appeal requires an unplanned stop for parts. Padmé returns when the Senate offers no timely relief. On Tatooine, cabin occupants and the group visiting Watto’s shop are separate participant lists. [S53, S60, S65] (C) |
+| `anakin-leaves-home` | Anakin with Qui-Gon · mos-espa → coruscant → naboo | Anakin leaves Shmi after winning his freedom. The Jedi bring him before the Council, then he accompanies them to Naboo. [S61, S65] (C) |
+| `naboo-fighter-sortie` | Anakin · naboo → naboo-control-ship | His fighter reaches the orbital target. Padmé’s goal is the viceroy on the ground. The Gungans fight the droids on the surface. [S60, S65, S66] (C) |
 
 ## 6. Codex
 
@@ -197,10 +257,22 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `ackbar` | Alliance admiral commanding the fleet at Endor. Lando commands the Falcon. [S10, S39, S41] (C) |
 | `paploo` | Ewok scout who guides the commandos and creates a diversion at the bunker. [S44] (C) |
 
+### Episode I codex · gate 4 disclosures
+
+| ID | Entry |
+|---|---|
+| `padme-amidala` | Elected queen of Naboo. Unveil Padmé’s identity as queen at the film’s reveal. Her alliance with Nass makes the return possible. [S60, S63, S65] (C) |
+| `qui-gon-jinn` | Jedi Master accompanying Obi-Wan on the diplomatic mission. He recognizes Anakin’s potential and advocates for his training. [S60, S61] (C) |
+| `jar-jar-binks` | Exiled Gungan who guides the Jedi to Otoh Gunga and helps bring the two peoples of Naboo together. [S62, S63] (C) |
+| `boss-nass` | Gungan leader. His first audience with the Jedi and his later decision to aid the queen take place at different sites. [S63] (C) |
+| `naboo-royal-starship` | Transport that carries the queen through the blockade. Its damaged hyperdrive explains the detour to Tatooine. [S53] (C) |
+| `naboo-n1` | Single-pilot Naboo starfighter with a socket for an astromech. Anakin flies one during the orbital battle. [S65, S66] (C) |
+
 ## 7. Open questions
 
-- **Resume at Episode I (gate 4).** Verify the Naboo blockade and escape, the Tatooine stop, the Coruscant delegation and the return to Naboo. Separate the ground, palace and orbital battle parties. Earlier open checks include Episode IV’s secondary sites, Episode V’s fleet rendezvous, local Endor stops and licensed map placements.
-- **Positions and names.** Cross-check the eight historical atlas cells in §2 against the current official map before assigning positions. Named lanes still need independent evidence. Verify the earliest spoken or visible names before treating retrospective Databank terminology as dialogue.
+- **Resume at Episode II (gate 5).** Verify the Coruscant investigation and the split between Obi-Wan’s Kamino/Geonosis route and Padmé and Anakin’s Naboo/Tatooine route. Join the parties only where the evidence places them together. Check the available map edition before assigning each new system.
+- **Remaining detail from gates 1–4.** Check Episode IV secondary sites, Episode V’s fleet rendezvous, smaller Endor stops, the Episode I underwater passage, Tatooine departure encounter and the interior duel route. Verify what the film names on screen. The studio accounts supply scene anchors but the films were not screened for dialogue or frame order.
+- **Map precision.** Ten system cells agree across the two PDFs in §2. The current page’s appendix revision, within-cell positions and named routes remain open.
 - **Coverage boundary.** Standalone films, television, current-continuity books and comics remain unassessed. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ## 8. Track A additions
