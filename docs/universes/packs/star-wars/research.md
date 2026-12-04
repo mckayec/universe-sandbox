@@ -1,6 +1,6 @@
 # Star Wars galaxy atlas research
 
-**In progress.** All nine numbered films have partial coverage. The tables index verified principal routes and identify secondary evidence and remaining gaps. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Rogue One, Solo and the 2008 Clone Wars film each have separate partial routes. As of 2026-12-04 UTC, 12/13 released films in Lucasfilm’s catalogue have narrative rows here. [S1, S2, S16, S208] (C)
+**In progress.** All nine numbered films have partial coverage. The tables index verified principal routes and identify secondary evidence and remaining gaps. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Four additional features have separate partial routes. As of 2026-12-04 UTC, 13/13 released films in Lucasfilm’s catalogue have narrative rows here. [S1, S2, S16, S208, S211, S242–S246] (C)
 
 | Gate | Work and release year [S2] (C) | Coverage |
 |---|---|---|
@@ -19,7 +19,7 @@
 | *Rogue One: A Star Wars Story* (2016) | In progress. Principal locations, intelligence trail and delivery of the plans. Use a separate *Rogue One* selection for all four tables. The release falls between VII and VIII, while its ending leads into IV. Its backstory stays hidden from a reader selecting only IV. [S2, S182, S186, S205] (C) |
 | *The Clone Wars* (2008 animated feature) | In progress. Christophsis, the Teth rescue, the Tatooine return and Padmé’s separate investigation are indexed. In Lucasfilm’s story order the film falls after “Cat and Mouse” and “Hidden Enemy” and before “Clone Cadets.” Selecting the film does not reveal its neighboring TV episodes. [S209, S213–S216] (C) |
 | *Solo: A Star Wars Story* (2018) | In progress. Corellia, Mimban, the Vandor rail heist, Kessel, Savareen and the Numidian Prime rematch are indexed. Film-specific disclosures stay inside this selection. [S33, S153, S210, S224–S236] (C) |
-| *The Mandalorian and Grogu* (2026) | Not started. The film and its television background require distinct coverage. [S208, S211] (C) |
+| *The Mandalorian and Grogu* (2026) | Partial. Adelphi briefing, Shakari arena and Nal Hutta rescue. Keep the film’s outcomes behind its own selection. [S208, S211, S242–S246] (C) |
 | Other media | Television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -353,6 +353,17 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `pnakotic-refinery` | Pnakotic coast refinery · industrial site · Savareen | This coastal refinery takes mineral shipments from Kessel. It is the Falcon’s destination on the run. `refinery-arrival`. [S33, S230, S232] (C) |
 | `numidian-prime` | Numidian Prime · jungle world · Mid Rim | Han catches up with Lando here after the job. `falcon-rematch`. [S33, S153, S235] (C) |
 
+### The Mandalorian and Grogu · standalone film only
+
+| ID | Location and parent | Description and events |
+|---|---|---|
+| `adelphi-base` | Adelphi Base · New Republic outpost | Din and Grogu meet Ward in the officers’ lounge. `ward-briefing`. [S242] (C) |
+| `shakari` | Shakari · world | The city contains the Pits. Official and secondary sources differ on orbital classification. [S243, S244, S246] (C) |
+| `shakari-pits` | The Pits · arena · Shakari | Rotta fights under contract with Janu. `rotta-champion`. [S243, S244] (C) |
+| `nevarro-homestead` | Din and Grogu’s homestead · Nevarro | Embo takes Din prisoner here. `embo-capture`. [S246] (L) |
+| `nal-hutta` | Nal Hutta · world | Ringed world with extensive swamps under Hutt control. [S245] (C) |
+| `nal-hutta-palace` | Hutt Palace · Nal Hutta | The clan leaders occupy the swamp palace. `palace-rescue`. [S245, S246] (C) |
+
 ## 4. Events
 
 Gate 1, Episode IV. The ordered scene locators below avoid assigning dates or elapsed travel times unsupported by the sources. Tarkin’s interrogation and the port departure follow separate parties.
@@ -587,6 +598,16 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `qira-reports` | first-light · after Dryden’s death | Qi’ra reports to Maul, the power behind Dryden. He summons her to Dathomir. The communication establishes an intended destination only. Her arrival is unverified in this film. [S232, S236, S240, S241] (C, destination from secondary scene account) |
 | `falcon-rematch` | numidian-prime · closing game | Han wins Lando’s ship in a second sabacc game. This changes ownership after the Kessel Run. [S10, S33, S153, S235] (C) |
 
+### The Mandalorian and Grogu · standalone film only
+
+| ID | Place and film locator | Action |
+|---|---|---|
+| `ward-briefing` | adelphi-base · lounge | Ward meets Din and Grogu. The proposed exchange concerns Rotta and intelligence about Commander Coin. [S242, S246] (L) |
+| `rotta-champion` | shakari-pits · search for Rotta | The supposed captive has chosen a career as an arena fighter under Lord Janu. [S243, S244] (C) |
+| `pits-escape` | shakari-pits · staged match | Din and Rotta cooperate during the fight and escape with Grogu. [S246] (L) |
+| `embo-capture` | nevarro-homestead · after the mission | Embo captures Din. Grogu follows separately with the Anzellans. [S246] (L) |
+| `palace-rescue` | nal-hutta-palace · return to the Twins | Grogu saves Rotta from the drop into the enclosure. Zeb evacuates the group. [S246] (L) |
+
 ## 5. Journeys
 
 | ID · gate | Travelers and ordered places | What each leg establishes |
@@ -705,6 +726,12 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `kessel-refinery-run` | Lando, Han, Chewbacca and crew · vandor → kessel → pnakotic-refinery | Lando supplies the Falcon for the voyage to the mine. Han takes the controls for the shortcut, with Chewbacca as co-pilot. The destination is the refinery on Savareen. [S10, S33, S135, S153, S230] (C) |
 | `dryden-yacht` | Dryden Vos · vandor → savareen | The First Light follows its own route to meet the crew. No stop at the Kessel mine is established for Dryden. [S231, S236] (C) |
 | `falcon-changes-hands` | Han and Chewbacca · savareen → numidian-prime | Lando leaves with his ship. Han and Chewbacca later find him on Numidian Prime. The vehicle they use to reach him is unspecified here. [S10, S33, S153, S235] (C) |
+
+### The Mandalorian and Grogu · standalone film only
+
+| ID | Travelers and stops | Leg evidence |
+|---|---|---|
+| `din-embo-transfer` | Embo with captive Din · nevarro-homestead → nal-hutta-palace | The captor delivers Din to the Twins. Grogu departs in a different craft. The intervening flight path is unknown. [S245, S246] (L) |
 
 ## 6. Codex
 
@@ -836,19 +863,26 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `l3-37` | L3-37 · navigator | Lando’s droid co-pilot supports the Kessel uprising. Her navigation data becomes part of the Falcon’s systems. [S153, S233] (C) |
 | `coaxium` | Coaxium · hyperfuel | Raw coaxium is valuable and unstable. Keeping the shipment viable gives the escape from Kessel its urgency. [S33, S230, S234] (C) |
 
+### The Mandalorian and Grogu · standalone film only
+
+| ID | Entry | Role in this film |
+|---|---|---|
+| `rotta-arena-champion` | Rotta · adult fighter | Rotta seeks to make his own name outside Jabba’s organization. His adult career belongs behind the 2026 film gate. [S243] (C) |
+| `lord-janu-coin` | Janu · arena patron | Rotta identifies Janu as Commander Coin. Keep this disclosure out of the opening briefing. [S243, S246] (L) |
+
 ## 7. Open questions
 
-- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level source evidence for the numerical dates. Research The Mandalorian and Grogu as the remaining released catalogue film. The opening sabacc venue and the final summons in Solo are indexed. The destination named in Qi’ra’s call still rests on a secondary account. For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only.
+- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level source evidence for the numerical dates. Verify the opening Imperial engagement and the return flight in the 2026 film. The opening sabacc venue and the final summons in Solo are indexed. The destination named in Qi’ra’s call still rests on a secondary account. For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only.
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Rogue One, Solo and the 2008 Clone Wars film have partial standalone passes. The Mandalorian and Grogu, television, current-continuity books and comics remain unassessed as independent works. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. Television, current-continuity books and comics remain unassessed as independent works. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
 | Evidence gap | Effect on the atlas | Next check or disposition |
 |---|---|---|
-| 1/13 released catalogue films has no narrative rows. | The current screen layer omits *The Mandalorian and Grogu*. | Start with S211 and scene-specific references. Track what the 2026 film itself reveals separately from the series. |
+| The 2026 film’s opening and several travel transitions still need scene evidence. | Neither Shakari’s parent nor the return flight’s endpoint is secure. | Keep Shakari at world level. Check the opening location and the separate departure parties against a licensed scene source. |
 | The date list has secondary corroboration at year resolution. | Individual events cannot inherit a precise date from a film year. | Check the corresponding pages of S185 for each date, or retain an attributed approximate chronology. |
 | The Ahch-To recovery, the Dathomir summons and several local transitions have only secondary scene evidence. | The packet supports some endpoints more strongly than the mechanics or timing of travel. | Check a licensed scene or excerpt for each disputed action. Withhold unverified arrival and hardware details. |
 | Within-cell positions and several local routes have no measured coordinates. | Exact pins or distances would suggest precision the maps lack. | Use named sites and schematic connections. Preserve the system, moon, surface and ship distinctions in §2. |
