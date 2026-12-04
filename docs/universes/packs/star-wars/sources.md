@@ -296,3 +296,15 @@ Lucasfilm reference pages and a licensed novelization sample were opened. The fa
 | S205 | [Gareth Edwards looks back on Rogue One](https://www.starwars.com/news/gareth-edwards-rogue-one-interview) | Director interview and Lucasfilm introduction establish the link to Episode IV. |
 | S206 | [Admiral Raddus](https://www.starwars.com/databank/admiral-raddus) | Mon Calamari fleet commander before the Battle of Yavin. |
 | S207 | [Alexander Freed, Rogue One, publisher’s description](https://www.penguinrandomhouse.com/books/549622/rogue-one-a-star-wars-story-by-alexander-freed/9780399178467/) | Identifies the six central rebels and their roles. S200 supplies actual excerpt evidence. |
+
+## Film inventory and ship identifiers
+
+The denominator below comes from released entries in the Lucasfilm film catalogue on 2026-12-04 UTC.
+
+| ID | Source | Evidence used |
+|---|---|---|
+| S208 | [Lucasfilm film catalogue](https://www.starwars.com/films) | Nine numbered releases and four other released film entries. Starfighter is listed separately with a 2027 theatrical date. |
+| S209 | [Star Wars: The Clone Wars](https://www.starwars.com/films/star-wars-the-clone-wars) | The 2008 feature and its rescue premise. Separate from the series. |
+| S210 | [Solo: A Star Wars Story](https://www.starwars.com/films/solo) | The 2018 standalone and its focus on Han, Chewbacca and Lando. |
+| S211 | [Star Wars: The Mandalorian and Grogu](https://www.starwars.com/films/star-wars-the-mandalorian-and-grogu) | The 2026 feature. Its television background is separately gated. |
+| S212 | [Daultay Dofine](https://www.starwars.com/databank/daultay-dofine) | He dies on the control ship in the final Naboo battle. S64 identifies the opening parley vessel by name. |
