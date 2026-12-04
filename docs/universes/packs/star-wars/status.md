@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Research Rogue One as a separate viewing choice. Scope the scene evidence for its link to Episode IV and retain the numerical-date and wayfinder limitations in research §7.
-updated: 2026-12-04T01:49:43Z
+next-action: Verify the film-layer inventory and check place, event, journey and citation references across the full packet. Compare remaining primary-evidence and gate gaps before a build handoff.
+updated: 2026-12-04T01:54:12Z
 idle-runs: 0
-note: 9/9 numbered-film routes partially covered. Two licensed or studio references agree on 9/9 relative placements. Two secondary lists agree on 9/9 year labels.
+note: 9/9 numbered films and Rogue One have partial coverage. 107 places, 143 events, 45 journeys and 61 codex rows. The register has 207 sources. Six standalone-film grid entries have page locators.
 
 # Star Wars
 
@@ -34,3 +34,5 @@ Track C · view: Galaxy
 - 2026-12-04T01:43:24Z: Saved all five original-trilogy follow-ups: the Jundland encounter, Kenobi’s home, Yavin briefing, Episode V fleet rendezvous and Bright Tree Village. Expanded the compactor, carbon chamber and Executor entries and the opening-gate codex. Sources 3bf9771a794a3eb6f059232a365c8bee64d44343 and research d0d935293e4304d0bd389e3b118bbe2988da2d3a.
 
 - 2026-12-04T01:49:43Z: Verified 9/9 historical placements independently of the release gates. Recorded the evidence tier for each date and the Yavin epoch convention. Sources 021dd3fd864e56ff67a903da928851d4182e1287 and research 6824b01dca90695c2fd34e4edc024edfe023ea16.
+
+- 2026-12-04T01:54:12Z: Saved the standalone Rogue One unit. Its twelve new places, sixteen events, four routes and nine codex entries distinguish the physical plans cartridge, the uplink and the copy carried to Leia. Six of six new map entries checked. The VI–VII interval discrepancy is recorded in §7. Sources 628887e8871bccc2ec046a17a010544064c9f2be and research a2e1a33ed1e7f0aec0180fdb89a75392d80d38eb.
