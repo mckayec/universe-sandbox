@@ -40,16 +40,16 @@ The same film has two positions in the atlas. The release gate controls when a r
 | I | 4 | 32 BBY |
 | II | 5 | 22 BBY |
 | III | 6 | 19 BBY |
-| IV | 1 | Yavin epoch. Events in this film fall on both sides of the destruction of the first Death Star. |
+| IV | 1 | Yavin epoch. DK labels the battle 0 BBY–0 ABY. Its timeline changes at the destruction of the first Death Star. [S288] (C) |
 | V | 2 | 3 ABY |
 | VI | 3 | 4 ABY |
 | VII | 7 | 34 ABY |
 | VIII | 8 | 34 ABY, following VII |
 | IX | 9 | 35 ABY |
 
-BBY counts years before the Battle of Yavin and ABY counts years after it. The two opened secondary lists agree at year resolution for 9/9 films. S183 uses both zero labels for IV, and S184 uses 0 ABY. Use the battle itself as the anchor. VII and VIII share a year and retain their scene order. A flashback, vision or retelling needs its own date evidence. The licensed chart verifies the film sequence only. The nine numerical year entries still lack a direct check against the corresponding DK pages. [S181–S185] (C)
+BBY counts years before the Battle of Yavin and ABY counts years after it. The two opened secondary lists agree at year resolution for 9/9 films. S183 uses both zero labels for IV, and S184 uses 0 ABY. Use the battle itself as the anchor. VII and VIII share a year and retain their scene order. A flashback, vision or retelling needs its own date evidence. The licensed chart verifies the film sequence only. Episode IV now has direct DK page evidence [S288]. The other eight numerical dates still rely on the secondary lists. [S181–S185] (C)
 
-**Where to verify the dates.** The contents transcription of the DK edition gives battle entries beginning on pp. 54 (Naboo), 64 (Geonosis), 98 (Coruscant), 194 (Yavin), 216 (Hoth), 232 (Endor), 304 (Starkiller Base), 314 (Crait) and 332 (Exegol). These are nine lookup locations. The dates in the individual spreads still need inspection. [S185, S259] (L, page locators from third-party OCR)
+**Where to verify the dates.** The contents transcription of the DK edition gives battle entries beginning on pp. 54 (Naboo), 64 (Geonosis), 98 (Coruscant), 194 (Yavin), 216 (Hoth), 232 (Endor), 304 (Starkiller Base), 314 (Crait) and 332 (Exegol). The Yavin spread on pp. 194–195 has been inspected directly [S288] (C). The eight other page locations await inspection. [S185, S259] (L, page locators from third-party OCR)
 
 ## 2. Structure
 
@@ -980,7 +980,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 
 ## 7. Open questions
 
-- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level source evidence for the numerical dates. Check the return flight in the 2026 film and seek evidence for Shakari’s orbital parent. The opening sabacc venue and the final summons in Solo are indexed. Lucasfilm confirms that Maul invites Qi’ra to Dathomir. Retain it as a summons, with no completed travel leg. [S266] (C) For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only. The reported p. 189 locator for Carson’s expanded edition is a starting point for checking the prose adaptation. [S261] (L)
+- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain direct DK page evidence for the remaining eight dates. The Yavin reference has been checked [S288]. Check the return flight in the 2026 film and seek evidence for Shakari’s orbital parent. The opening sabacc venue and the final summons in Solo are indexed. Lucasfilm confirms that Maul invites Qi’ra to Dathomir. Retain it as a summons, with no completed travel leg. [S266] (C) For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only. The reported p. 189 locator for Carson’s expanded edition is a starting point for checking the prose adaptation. [S261] (L)
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
