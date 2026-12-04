@@ -20,7 +20,7 @@
 | *The Clone Wars* (2008 animated feature) | In progress. Christophsis, the Teth rescue, the Tatooine return and Padmé’s separate investigation are indexed. In Lucasfilm’s story order the film falls after “Cat and Mouse” and “Hidden Enemy” and before “Clone Cadets.” Selecting the film does not reveal its neighboring TV episodes. [S209, S213–S216] (C) |
 | *Solo: A Star Wars Story* (2018) | In progress. Corellia, Mimban, the Vandor rail heist, Kessel, Savareen and the Numidian Prime rematch are indexed. Film-specific disclosures stay inside this selection. [S33, S153, S210, S224–S236] (C) |
 | *The Mandalorian and Grogu* (2026) | Partial. Adelphi briefing, Shakari arena and Nal Hutta rescue. Keep the film’s outcomes behind its own selection. [S208, S211, S242–S246] (C) |
-| *The Clone Wars* television series | 41/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S287] (C) |
+| *The Clone Wars* television series | 53/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S287] (C) |
 | Other media | Other television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -406,6 +406,9 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `medical-frigate` | Mobile supply vessel · S2E8 | Carries the Padawans after the Geonosis battle. Use a vessel marker for `medical-frigate-escort`. [S293] (C) |
 | `mandalore` | Mandalore · world · S2E12 | Satine seeks to keep the planet outside the war. `satine-inquiry`. [S297] (C) |
 | `coronet` | Satine’s diplomatic starship · S2E13 | Setting for `coronet-voyage`. [S298] (C) |
+| `endurance` | Republic cruiser · S2E20 | Identified by name as the cadets come aboard. `endurance-sabotage`. [S300] (C) |
+| `mandalorian-academy` | School on Mandalore · S3E6 | Korkie and other students investigate while Ahsoka is teaching. `academy-investigation`. [S304] (C) |
+| `raxus` | Raxus · Outer Rim · S3E10 | The Separatist legislature meets here. `raxus-overture`. [S311] (C) |
 
 ## 4. Events
 
@@ -706,6 +709,18 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `satine-inquiry` | mandalore · S2E12 · The Mandalore Plot | Obi-Wan investigates threats to Duchess Satine’s neutral government. Introduce Death Watch in the context of this investigation. [S297] (C) |
 | `coronet-voyage` | coronet · S2E13 · Voyage of Temptation | Satine travels toward Coruscant. Obi-Wan and Anakin defend her aboard her ship. [S298] (C) |
 | `satine-on-coruscant` | coruscant · S2E14 · Duchess of Mandalore | Satine and Obi-Wan investigate the push for Republic intervention while Satine is being sought by the authorities. [S299] (C) |
+| `endurance-sabotage` | endurance · S2E20 · Death Trap | Boba enters among the cadets to reach Mace Windu. The attempt against Windu and the later damage that puts the entire cruiser at risk are separate events. [S300] (C) |
+| `artoo-seeks-rescue` | vanqor → coruscant · S2E21 · R2 Come Home | Anakin and Windu are trapped on Vanqor. R2-D2 brings their warning to Coruscant, prompting Ahsoka and Plo Koon to go to Vanqor. [S301] (C) |
+| `boba-captured` | florrum · S2E22 · Lethal Trackdown | The investigators learn the fugitives’ destination on Coruscant. On Florrum, Aurra leaves Boba behind and the Republic takes him into custody. [S302] (C) |
+| `mandalore-schools` | mandalore · S3E5 · Corruption | Padmé and Satine trace illness among schoolchildren to corruption in the supply trade. [S303] (C) |
+| `academy-investigation` | mandalorian-academy · S3E6 · The Academy | Students investigating the black market uncover Almec’s involvement. Ahsoka helps the cadets stop him. [S304] (C) |
+| `alderaan-mission` | alderaan · S3E7 · Assassin | While accompanying Padmé, Ahsoka takes visions of an attack seriously. The actual attacker and the person behind her become known only during the mission. [S305] (C) |
+| `kamino-defense` | kamino · S3E2 · ARC Troopers | Rex, Cody, Fives and Echo defend the cloning facilities after a diversion draws attention away from the attack from the sea. [S306] (C) |
+| `pantora-rescues` | tatooine and orbit of pantora · S3E4 · Sphere of Influence | Papanoida and Ion recover Che Amanwe on Tatooine. Ahsoka and Chuchi find Chi Eekway on the blockading ship over Pantora. [S307] (C) |
+| `senate-plans` | coruscant · S3E8 · Evil Plans | Bane takes the droids during a shopping errand. R2-D2 has the building data the kidnappers seek. [S308] (C) |
+| `senate-hostages` | coruscant · S1E22 · Hostage Crisis | Bane’s group holds senators to secure Ziro’s release. This follows the droids’ abduction in story order despite its earlier broadcast. [S309] (C) |
+| `ziro-trail` | nal-hutta → teth · S3E9 · Hunt for Ziro | Ziro escapes with Sy Snootles. The journal is hidden at his father’s grave on Teth. The Jedi and Bane are pursuing separately. [S310] (C) |
+| `raxus-overture` | raxus · S3E10 · Heroes on Both Side | Padmé meets Mina Bonteri while Ahsoka encounters civilian Separatist politics. The push for peace on Raxus and the attack on Coruscant are distinct threads. [S311] (C) |
 
 ## 5. Journeys
 
@@ -844,6 +859,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `iego-relief-flight` | Anakin and Obi-Wan · naboo → iego → naboo | Distinguish the two travelers from the group confined below ground on Naboo. The barrier is encountered on departure from Iego. Exact flight path unresolved. [S277, S278] (C) |
 | `zillo-transfer` | captive Zillo Beast · malastare → coruscant | Palpatine orders the creature transported for study. Reveal the city escape only in the second episode. Intermediate route unknown. [S286, S287] (C) |
 | `satine-to-coruscant` | Satine and escort · mandalore → coronet → coruscant | Distinguish the shipboard attempts on her life from her later troubles in the capital. [S298, S299] (C) |
+| `vanqor-relief` | R2-D2 goes vanqor → coruscant. Ahsoka and Plo Koon go coruscant → vanqor. | Two parties travel opposite legs. Anakin and Mace stay at the wreck until rescued. [S301] (C) |
 
 ## 6. Codex
 
@@ -1000,7 +1016,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 41 of Lucasfilm’s Clone Wars story order. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 53 of Lucasfilm’s Clone Wars story order. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
