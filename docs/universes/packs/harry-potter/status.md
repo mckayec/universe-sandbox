@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue book 4 at chapter 11 and track the Triwizard tasks and the return journey separately. Verify previously marked chapter and room locators.
-updated: 2026-12-04T02:37:41Z
+next-action: Resume book 4 at chapter 27. Trace the meeting with Sirius, the Pensieve memories, the maze and the graveyard return.
+updated: 2026-12-04T02:41:11Z
 idle-runs: 0
-note: Four of seven novels have scene records. Book 4 has 10/37 chapters partially covered, including six chapters checked against the publisher excerpt.
+note: Four of seven novels have chapter records. Book 4 has 26/37 chapters partially covered. Preserve the separate reader gates and open verification notes in §7.
 
 # The Wizarding World (Harry Potter)
 
@@ -31,3 +31,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T02:35:40Z: Mapped the school rail terminus, both Hogsmeade passages and two perspectives on the lakeside rescue. Identified Flitwick’s office with a secondary chapter locator. Sources 4e8093b7b8bd9bc7d8648819860ffbc9d66caa2e and research 69c676eef8b7189602cd400fcdd88c84bd51ea9e.
 
 - 2026-12-04T02:37:41Z: Verified the distinct opening viewpoints, hearth collection, nine-person Portkey departure and the author’s later Dartmoor attribution. Sources c2717db799d9525710e8eb5e16c2e0af4d7bacd3 and research c580379d0f81eba87a83cd93ea826ce30cfb0656.
+
+- 2026-12-04T02:41:11Z: Added the visiting schools, selection, golden egg, kitchens, underwater clue and lake rescue. Verified the book attribution of the gillyweed. Sources f28e986dd67a823f93273f25ee1214887eea119f and research 3a47cd1258a6a2f530c555750966bf298a0246a9.
