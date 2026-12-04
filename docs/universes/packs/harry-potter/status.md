@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Verify the remaining 13 likely Half-Blood Prince event rows, starting with Ogden’s visit in the Pensieve, Quidditch tryouts, and Katie Bell’s injury. In each case identify the physical site and witness.
-updated: 2026-12-04T05:02:20Z
+next-action: Check the nine likely seventh-year event rows against the novel, starting at the Ministry and working in chapter order. Then assess the remaining places, journeys and codex gaps separately.
+updated: 2026-12-04T05:19:20Z
 idle-runs: 0
-note: 135 place IDs, 255 events and 37 journeys. Six of the 19 targeted Half-Blood Prince event rows now have direct chapter checks.
+note: Verified the remaining 13/13 sixth-year event rows against the novel.
 
 # The Wizarding World (Harry Potter)
 
@@ -95,3 +95,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T05:00:29Z: Separated two headquarters rooms and Snape’s private office. Book 5 explicitly identifies one Defence office through four occupants. The reference now preserves its book-specific names and pins Harry’s conversations and memory viewing to their physical settings. Research f03fd7fa9f52f478689afc6c7505717d09063a6b. Sources 07399edbd6b75852dd3523141184ad0a733d34b5.
 
 - 2026-12-04T05:02:20Z: Traced the Spinner’s End vow through the start-of-term feast. Named the Burrow broom shed, confirmed the private-lesson discussion there, and separated Tonks’s rescue and escort from Snape’s final leg. Research 6e740796ea7daab00e4172593474e363585affd8. Sources 8eb61b00e35275ae9d73704e613bf8853ddec186.
+
+- 2026-12-04T05:19:20Z: The prior 6 and current 13 account for 19/19 previously likely sixth-year events. Separated the pub and roadside, the elves’ briefing and report, and the school grounds from the later discovery of the locket note. Research 77309414511b0b14dffd15c195108249a233a2db. Sources c6e677b6fb0ddaf4549e9103b34fcb3597b5c531.
