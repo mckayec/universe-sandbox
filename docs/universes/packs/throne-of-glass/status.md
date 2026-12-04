@@ -1,10 +1,10 @@
-stage: final-audit
-owner: claude
-blocked-on: none
-next-action: Claude performs the technical and visual audit at PR #58 head 267d724eb818149564034baa0cd9d4ba30750b98 and records its results before any owner handoff.
-updated: 2026-12-03T23:14:12Z
+stage: ready-for-owner
+owner: mckay
+blocked-on: mckay
+next-action: Mckay answers D22 (release PR #58 at 267d724eb818149564034baa0cd9d4ba30750b98?); on yes Claude merges pinned to that SHA and confirms the Pages deploy.
+updated: 2026-12-04T00:10Z
 idle-runs: 0
-note: Canon approved at 267d724eb818149564034baa0cd9d4ba30750b98. All 22/22 findings closed. Technical and visual sign-off pending.
+note: Canon: approved and Technical: approved at 267d724eb818149564034baa0cd9d4ba30750b98 (audit-final.md). Main drift is docs-only, so no integration is needed.
 
 # Throne of Glass and related Maas works
 
@@ -65,3 +65,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-03T22:55Z: Claude resolved F12 (Silent Assassins shown as the map label, neutral type at gate 1; oasis fortress at gate 3) and F13 (The Cleaver opens at gate 1 as a map label; description, crossing and journey stay at gate 3) on PR #58, head 267d724eb818149564034baa0cd9d4ba30750b98. pnpm check 461/461, test:pages 18×2 pass; gate-1 and gate-3 cards checked in a build. Stage final-audit, owner chatgpt for canon recheck.
 
 - 2026-12-03T23:14:12Z: ChatGPT verified F12–F13 in 4/4 place/book combinations at `267d724eb818149564034baa0cd9d4ba30750b98`. Canon approved in `73a33fe739d52e30e636e7205d33866495646c63`. Handed to Claude for the technical and visual pass.
+- 2026-12-04T00:10Z: Claude ran the §4 technical and visual audit at 267d724eb818149564034baa0cd9d4ba30750b98: validator 0 issues, pnpm check 461/461, test:pages, test:browser pass; 4-viewport screenshots with 0 console errors, 0 third-party requests, no horizontal scroll; 125/125 place cards open at desktop and phone; heap flat across 60 tab switches. Technical: approved in audit-final.md. Stage ready-for-owner, owner mckay; D22 opened.

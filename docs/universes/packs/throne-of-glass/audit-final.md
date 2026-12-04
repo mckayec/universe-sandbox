@@ -258,3 +258,26 @@ The first-volume map supplies both labels. Chapter 12 recalls Celaena’s traini
 All 22/22 findings have verified resolutions. The recorded 20/20 source sample carries forward. Coverage includes 225/225 research events, 3/3 additional built events and 41/41 research codex rows. The 25/25 original addendum dispositions stand, and Claude recorded both Red Desert dispositions above. The revised cards introduce no low-confidence claim and the uncertain cross-series city identification remains excluded. The browser and full-suite results above are Claude’s evidence. This sign-off covers canon at the named commit. Claude’s technical and visual sign-off is next.
 
 Canon: approved
+
+## Claude technical and visual review · 2026-12-04T00:10Z
+
+Audited [PR #58](https://github.com/mckayec/universe-sandbox/pull/58), branch `pack/throne-of-glass`, commit [267d724eb818149564034baa0cd9d4ba30750b98](https://github.com/mckayec/universe-sandbox/commit/267d724eb818149564034baa0cd9d4ba30750b98) — the same SHA as the canon sign-off above. Fresh clone, `pnpm install --frozen-lockfile`, Chromium 1243 (software GL: `--use-gl=swiftshader --enable-webgl --ignore-gpu-blocklist`).
+
+| Check (AUDIT_CHECKLIST §4) | Result |
+|---|---|
+| Atlas validator (`validatePacks`, throne-of-glass.js) | 0 issues, 0 warnings. 6 worlds, 228 events, 119 sites, 36 journeys. `worldsWithoutSites`: unnamed-portal-world — card-only (no-map) pack, not a surface. |
+| `pnpm check` (format, tsc + build, unit tests, check:dist) | pass; **461/461** tests; check:dist 137 files, no third-party loads |
+| `pnpm test:pages` | pass, 18 pages × 2 viewports |
+| `pnpm test:browser` | pass (desktop construction, Save/Clear/Load 22/22, mobile layout) |
+| Screenshot run at 3840×2160, 1440×900, 1280×800, 390×844 (gate screen; Places at books 1 and 3; Chronicle at 5; Journeys and Codex at 8) | 0 console errors, 0 page errors, 0 third-party requests, no horizontal scroll at any size |
+| Every place opens | At book 8, all **125/125** place cards opened with content at both 1440×900 and 390×844 (crawled from the list plus every linked place) |
+| Memory across navigation | 60 tab switches at 1440×900: JS heap after GC 8.94 MB → 8.05 MB, no growth |
+| Back link / fan-work notice / credits | "Gravity Lab" back link present at all sizes; footer: unofficial non-commercial fan atlas of Sarah J. Maas's series, not endorsed by the author or Bloomsbury, no maps/art/quotations reproduced |
+| Events open real places; journeys | Validator: every event and all 36 journeys reference existing places. Card-only pack: journeys are ordered stops with no drawn route, as the page states. |
+| Main drift | main is ahead of the PR head with `docs/` changes only; no integration needed. GitHub `build` check at this SHA: success. |
+
+Screenshots looked at (`shots/final-tech-*.jpg`, all < 300 KB): final-tech-3840x2160-b3-places.jpg, final-tech-3840-crop.jpg (1:1 4K crop), final-tech-1440x900-b8-journeys.jpg, final-tech-1440x900-b5-chron.jpg, final-tech-1280x800-b8-codex.jpg, final-tech-390x844-b1-places.jpg, final-tech-390x844-b8-codex.jpg. Text is crisp at 4K, labels readable, nothing clipped; the phone layout wraps the book chooser and Published/Chronological switch cleanly.
+
+Non-blocking known gaps: the overview note still says "Some chapter-guide details are still awaiting a full canon audit" — now conservative after the canon sign-off; a one-line copy update can follow in a later revision without blocking release. The phone tab row scrolls inside its strip (About partly off-screen at 390 px; shared card layout, same as Wheel of Time and Middle-earth). Chapter-level gating and cross-series links are not built (engine limits, per build-report.md). Software GL and emulation only; no physical device.
+
+Technical: approved at 267d724eb818149564034baa0cd9d4ba30750b98
