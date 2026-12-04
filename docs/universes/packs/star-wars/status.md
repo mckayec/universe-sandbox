@@ -2,7 +2,7 @@ stage: research
 owner: chatgpt
 blocked-on: none
 next-action: Continue Clone Wars S1E8 through S1E10 in story order. Confirm the nine DK spreads and the Expanded Edition p. 189 locator when readable pages are available.
-updated: 2026-12-04T02:50:28Z
+updated: 2026-12-04T02:59:28Z
 idle-runs: 0
 note: 13/13 released films and 11/133 Clone Wars TV episodes have partial coverage. Nine DK page locators are recorded, with 0/9 relevant spreads directly checked.
 
@@ -56,3 +56,5 @@ Track C · view: Galaxy
 - 2026-12-04T02:39:14Z: Added the targeted chronology and wayfinder lookup pages and official evidence for Maul’s base. The summons does not establish arrival. Sources 9c77cda4cbc53127314732fa9c438bd146fa5533 and research f490cfb89fc96396625893724cbb986da35d8af4.
 
 - 2026-12-04T02:50:28Z: Added Rishi Station, the Bothawui encounter and the two-episode R2-D2 transfer. Marked the Skytop moon identification as script evidence. Sources 59d2287c1f6bf5820ff3dd7d57cbbe7be59ea5bb and research 1d398f27239ed48bde408d68066964591b6a4071.
+
+- 2026-12-04T02:59:28Z: Found an official source explicitly naming Dathomir as the destination of Maul’s invitation. Marvel’s issue 4 recap confirms destruction of the Kef Bir device. Recovery of the other wayfinder from the burnt TIE remains open. Sources 6961ac13a48653f39e901e08482cdcc64c252409 and research bf01374518ff1d5d33cfd0cc205a9c7d55e8c74f.
