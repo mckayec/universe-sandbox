@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Begin Episode IX at gate 9. Trace both wayfinders, the separate Kef Bir and Ahch-To journeys, arrivals at Exegol and the Tatooine epilogue.
-updated: 2026-12-04T01:31:44Z
+next-action: Verify the Episode I underwater journey, Tatooine departure encounter and Theed duel site. Independently check Episode IX’s wayfinder transfer, broadcast and final Lars farm scene against licensed scene-level evidence.
+updated: 2026-12-04T01:35:07Z
 idle-runs: 0
-note: 8/9 numbered films have partial coverage. 77 places, 102 events, 34 journeys and 40 codex entries cite 136 registered sources.
+note: 9/9 numbered films have partial route coverage. 86 places, 117 events, 39 journeys and 44 codex entries cite 154 source IDs. Scene-level verification and scope outside the numbered films remain open.
 
 # Star Wars
 
@@ -26,3 +26,5 @@ Track C · view: Galaxy
 - 2026-12-04T01:29:09Z: Saved Episode VII with 11 places, 13 events, 6 journeys and 7 codex entries added. Five new sequel-system names have cells in S48. The Ilum alias for Starkiller Base has independent later reference support. Sources f4428a215cf3ebe8edaf9a39f24229e18bca4f42 and research c7fb04e388dde81dd0bbd60d2272719a8daf62aa.
 
 - 2026-12-04T01:31:44Z: Saved Episode VIII with 9 places, 13 events, 4 journeys and 5 codex entries. The packet distinguishes 2/2 participants’ missions aboard the Supremacy from Luke’s projection on Crait. Sources dca018c752260f39701c1920ce3c6bab6d97f249 and research c72e55fd14a0279adace0192c5dda76a6c820036.
+
+- 2026-12-04T01:35:07Z: Saved Episode IX, including both wayfinders, distinct Endor moons, and separate approaches to Exegol. Four new system rows are traceable to S48. This closes the initial nine-film traversal only. Sources 2d879bafb0f7130e17641eaec584d06e22764dd9 and research 291783af965a41ed7df625492bec4077ce340bc1.
