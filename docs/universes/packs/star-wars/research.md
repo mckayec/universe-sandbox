@@ -20,7 +20,7 @@
 | *The Clone Wars* (2008 animated feature) | In progress. Christophsis, the Teth rescue, the Tatooine return and Padmé’s separate investigation are indexed. In Lucasfilm’s story order the film falls after “Cat and Mouse” and “Hidden Enemy” and before “Clone Cadets.” Selecting the film does not reveal its neighboring TV episodes. [S209, S213–S216] (C) |
 | *Solo: A Star Wars Story* (2018) | In progress. Corellia, Mimban, the Vandor rail heist, Kessel, Savareen and the Numidian Prime rematch are indexed. Film-specific disclosures stay inside this selection. [S33, S153, S210, S224–S236] (C) |
 | *The Mandalorian and Grogu* (2026) | Partial. Adelphi briefing, Shakari arena and Nal Hutta rescue. Keep the film’s outcomes behind its own selection. [S208, S211, S242–S246] (C) |
-| *The Clone Wars* television series | 8/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S255] (C) |
+| *The Clone Wars* television series | 11/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265] (C) |
 | Other media | Other television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -378,6 +378,10 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `ryloth` | Ryloth · S3E3, Supply Lines | Di and Cham are on the besieged planet while the aid negotiations take place elsewhere. `ryloth-rearguard`. [S254] (C) |
 | `toydaria` | Toydaria · S3E3, Supply Lines | Bail Organa and Jar Jar seek aid from King Katuunko. `toydarian-aid`. [S254] (C) |
 | `rugosa` | Rugosa · S1E1, Ambush | Coral moon where Yoda seeks a meeting with the king. The negotiations concern Toydaria. `rugosa-wager`. [S255] (C) |
+| `rishi-station` | Rishi Station · Republic listening post on the Rishi moon · S1E5 | Its warning signal protects Kamino. The station and the cloning world are separate places. `rishi-outpost-loss`. [S262] (C) |
+| `bothawui-battle` | Bothawui system · space and asteroid field · S1E6 | Grievous’s fleet approaches through the asteroids. The encounter takes place in space. `bothawui-salvage`. [S263] (C) |
+| `vultures-claw` | Vulture’s Claw · mobile salvage freighter · S1E6 | Gha Nachkt takes R2-D2 aboard after the battle. Gate the ship’s next destination to S1E7. `bothawui-salvage`. [S263] (C) |
+| `skytop-station` | Skytop Station · Separatist listening post · S1E7 | The production notes place it in the atmosphere of a moon of Ruusan. Label the parent as script geography. No moon name or precise altitude is supplied here. `skytop-rescue`. [S264, S265] (C) |
 
 ## 4. Events
 
@@ -638,6 +642,9 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `ryloth-rearguard` | ryloth · S3E3 | Di holds off the attackers to help Cham’s people escape. [S254] (C) |
 | `toydarian-aid` | toydaria · S3E3 | Bail Organa and Jar Jar ask the neutral king to help supply Ryloth. The diplomats and defenders are different parties. [S254] (C) |
 | `rugosa-wager` | rugosa · S1E1 | Dooku turns the meeting into a contest over Toydaria’s allegiance. Yoda and three clones face Ventress’s forces. [S255] (C) |
+| `rishi-outpost-loss` | rishi-station · S1E5 | Rex and Cody arrive to inspect a post infiltrated by commandos. Hevy sacrifices himself to destroy the station and break its all-clear signal. [S262] (C) |
+| `bothawui-salvage` | bothawui-battle → vultures-claw · S1E6 | Anakin survives the loss of his fighter. Gha Nachkt recovers the missing astromech with the wreckage. The Republic has yet to recover him. [S263] (C) |
+| `skytop-rescue` | skytop-station · S1E7 | The search for R2-D2 converges with the mission to sabotage the listening post. Anakin recovers R2-D2 and the post is destroyed. [S264] (C) |
 
 ## 5. Journeys
 
@@ -764,6 +771,12 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 |---|---|---|
 | `din-rotta-search` | Din and Grogu · adelphi-base → nal-hutta → shakari-pits | Ward briefs the travelers. The Twins commission the search, which leads to Rotta in the arena. Zeb is named in the landing party on Nal Hutta. [S242, S243, S246–S248] (C) |
 | `din-embo-transfer` | Embo with captive Din · nevarro-homestead → nal-hutta-palace | The captor delivers Din to the Twins. Grogu departs in a different craft. The intervening flight path is unknown. [S245, S246] (L) |
+
+### The Clone Wars · episode-specific television gates
+
+| ID | Travelers and stops | Leg evidence |
+|---|---|---|
+| `artoo-salvage-transfer` | Captive R2-D2 with Gha Nachkt · bothawui-battle → vultures-claw → skytop-station | Reveal the salvage in S1E6. Only S1E7 establishes the freighter’s destination. The map can show an ordered transfer with no surveyed hyperspace path. [S263–S265] (C) |
 
 ## 6. Codex
 
@@ -908,6 +921,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 |---|---|---|
 | `cw-stealth-ship` | Republic stealth vessel · S2E16 | Anakin and Yularen use its concealment to challenge Trench above Christophsis. [S251] (C) |
 | `domino-squad` | Clone cadets · S3E1 | Hevy, Cutup, Droidbait, Fives and Echo train together. Keep each trooper’s later posting outside this selection. [S253] (C) |
+| `r3-s6` | Replacement astromech · S1E6, with later disclosure in S1E7 | Introduce the replacement while R2-D2 is missing. Reveal its role in betraying the mission only in the second episode. [S263, S264] (C) |
 
 ## 7. Open questions
 
@@ -915,7 +929,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Four additional feature films have partial standalone passes. The first eight Clone Wars episodes in Lucasfilm story order have a separate pass. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. The first eleven Clone Wars episodes in Lucasfilm story order have a separate pass. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
