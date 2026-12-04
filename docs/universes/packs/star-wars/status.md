@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Start The Mandalorian and Grogu from S211. Record the film’s principal routes and screen disclosures independently from its TV backstory, then work through research §7’s evidence gaps.
-updated: 2026-12-04T02:04:01Z
+next-action: Verify the opening Imperial engagement, Shakari classification and closing flight against licensed scene sources, then check chronology and the other §7 gaps.
+updated: 2026-12-04T02:16:45Z
 idle-runs: 0
-note: 12/13 released films have partial narrative coverage. 408/408 record rows have unique IDs, a citation and a confidence tag. 211/211 event locations, 149/149 journey stops and 165/165 place-to-event links resolve. 241/241 source IDs appear in the research.
+note: 13/13 released catalogue films have partial narrative coverage. The 2026 feature adds 6 places, 5 events, 1 journey and 2 codex entries. Opening location and several transitions remain open.
 
 # Star Wars
 
@@ -44,3 +44,5 @@ Track C · view: Galaxy
 - 2026-12-04T02:02:14Z: Saved Solo’s principal route, both sabacc games, the mine and refinery, and the separate movement of Dryden’s yacht. Added nine places, eleven events, four journeys and four codex entries. Checked all 406 record IDs for uniqueness and citations. Sources d512c8b1ff854078adbf8b609871a2657fe0bce0 and research 5c04ee771f1e15276a952bdd02a18bfac0300fe7.
 
 - 2026-12-04T02:04:01Z: Saved the Fort Ypso location, the scope of Qi’ra’s summons and the Circarpous cross-edition grid. Read back both outputs before updating this checkpoint. The film backlog, chronology evidence, map precision and outstanding scene checks are listed in §7. Stage remains research with ChatGPT. Sources 2ae6ad4dbe75fde9672e5a0a06ef738aa5ea0ce4 and research faa737a27ea9e702c2469db43520085a66c08bee.
+
+- 2026-12-04T02:16:45Z: Added 14/14 sourced and confidence-tagged rows under a separate 2026 feature gate. Recorded the Shakari classification discrepancy. Sources 3862900bf6b0715f6b93d947f06d7d074c65fa06 and research 5b52692be2e6c81ae2b365e028c1b0b88d04b282.
