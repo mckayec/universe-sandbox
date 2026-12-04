@@ -1,6 +1,6 @@
 # Star Wars galaxy atlas research
 
-**In progress.** The packet currently covers principal journeys in Episodes IV, V, VI and I. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Other screen and publishing branches still need separate coverage decisions. [S1, S2, S16] (C)
+**In progress.** The packet currently covers principal journeys in Episodes IV, V, VI, I and II. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Other screen and publishing branches still need separate coverage decisions. [S1, S2, S16] (C)
 
 | Gate | Work and release year [S2] (C) | Coverage |
 |---|---|---|
@@ -8,7 +8,7 @@
 | 2 | V · The Empire Strikes Back (1980) | Principal Hoth, Dagobah and Bespin threads checked. Fleet rendezvous and secondary sites remain open. |
 | 3 | VI · Return of the Jedi (1983) | Tatooine rescue, Dagobah return and Endor ground/space split checked. Local route details remain open. |
 | 4 | I · The Phantom Menace (1999) | Blockade, repair stop, Senate and Council audiences, return and concurrent battle parties checked against studio accounts. [S49, S53, S60, S61, S65] (C) |
-| 5 | II · Attack of the Clones (2002) | Pending |
+| 5 | II · Attack of the Clones (2002) | Investigation and protection parties traced separately through their reunion on Geonosis. Their return to Naboo is gated here. [S60, S65, S68, S73–S80] (C) |
 | 6 | III · Revenge of the Sith (2005) | Pending |
 | 7 | VII · The Force Awakens (2015) | Pending |
 | 8 | VIII · The Last Jedi (2017) | Pending |
@@ -59,6 +59,10 @@ The current official map page gives a scale of 5,000 light-years per square. The
 | Coruscant (Core Worlds) | L-9 | 21 | 11 |
 
 **Builder disposition.** Assign the Endor and Yavin cells to their systems. The forest moon and Yavin 4 are local destinations. Neither Death Star has a permanent system cell. [S8, S9, S37, S38, S44, S47] (C)
+
+**Episode II map evidence.** Geonosis and Tatooine fall in R-16 in the Arkanis sector. The Geonosis entry places the two less than a parsec apart. Their separation is below the map’s 5,000-light-year cell scale, so a local inset can show their relationship without inventing subcell coordinates. Geonosis appears on viewer page 40 of S47 and page 20 of S48. [S46–S48, S75] (C)
+
+Kamino is an ocean planet beyond the Outer Rim. Dex places it twelve parsecs south of the Rishi Maze. The 2015 appendix lists an extragalactic entry at S-15 (viewer page 52). A full-document text search for “Kamino” yielded no match in the 61-page appendix. Show the relative locator and keep S-15 labelled by edition. Treat the erased *in-story* Jedi archive record separately from the *real-world* map evidence. [S47, S48, S72, S73] (C)
 
 ## 3. Places
 
@@ -123,6 +127,22 @@ Gate 4 marks the first sustained story role of Coruscant in this pass. The city 
 | `senate-rotunda` | Senate rotunda · assembly chamber · Coruscant | Delegations gather in the Galactic Senate Building. Padmé takes her case to the Senate. `senate-appeal`. [S57, S58, S60] (C) |
 | `jedi-temple` | Jedi Temple · Order headquarters · Coruscant | The Temple houses the Jedi. Qui-Gon presents Anakin to the Council on this world. `council-hearing`. [S57, S59, S61, S65] (C) |
 | `naboo-control-ship` | Droid Control Ship · mobile vessel · above Naboo during the final battle | Target of the Naboo fighters. Use its battle position for `control-ship-loss`. The opening negotiation has its own scene locator. [S60, S64, S65] (C) |
+
+### Episode II places · first: 5
+
+| ID | Name, type and parent | Story role and event links |
+|---|---|---|
+| `outlander-club` | Outlander Club · club · Coruscant | The Jedi catch up with Zam in the entertainment district and question her outside the club. `zam-pursuit`. [S69, S70] (C) |
+| `dexs-diner` | Dex’s Diner · eatery · CoCo Town, Coruscant | Obi-Wan turns to his friend Dex to identify the clue left by Zam’s killer. `dart-identification`. [S71, S72, S78] (C) |
+| `kamino` | Kamino · ocean planet · beyond the Outer Rim | Storms cover the oceans. The cities stand above the water. The Jedi archives omit the world. `missing-kamino`, `clone-discovery`. [S73] (C) |
+| `tipoca-city` | Tipoca City · city · Kamino | Government and cloning facilities share a city. Obi-Wan’s investigation brings him into contact with the army’s creators and genetic donor. `clone-discovery`, `fett-flight`. [S73, S74, S76] (C) |
+| `tusken-camp-shmi` | Tusken camp where Shmi is held · camp · Tatooine | Anakin reaches the camp while searching for his mother. Its exact position relative to the farm is unknown. `shmi-search`. [S60, S65] (C) |
+| `geonosis` | Geonosis · ringed planet · Outer Rim, Arkanis sector | A rocky world with hive settlements and underground industry. Dooku meets prospective allies here. `separatist-meeting`, `relief-at-geonosis`. [S48, S75, S77, S79] (C) |
+| `geonosis-factory` | Geonosian droid factory · underground installation · Geonosis | Padmé and Anakin enter the factory while trying to reach Obi-Wan. `factory-rescue-attempt`. [S79, S80] (C) |
+| `geonosis-arena` | Geonosian execution arena · arena · Geonosis | The three captives face an arena execution. Their rescue leads into the larger planetary battle. `arena-execution`, `relief-at-geonosis`. [S60, S75, S78, S81] (C) |
+| `dooku-geonosis-hangar` | Dooku’s departure hangar · hangar · Geonosis | Obi-Wan and Anakin reach Dooku here. Yoda arrives later. `dooku-escape`. [S65, S77] (C) |
+
+**Earlier places, new eras.** At the Lars farm, the gate 5 visit establishes Shmi’s marriage to Cliegg and Anakin’s return to bury her. At Naboo, Padmé and Anakin’s first stay for her protection precedes their later return for their private marriage. Keep those visits distinct on the timeline. [S11, S60, S65, S82] (C)
 
 ## 4. Events
 
@@ -193,6 +213,28 @@ The Hoth evacuation separates three parties. Subsequent Dagobah and Falcon scene
 
 The final four rows describe overlapping action. Their table order carries no claim about intercut timing. [S60, S61, S65] (C)
 
+### Episode II events · gate 5
+
+The investigation and protection assignment run concurrently after the pursuit on Coruscant. Use the headings in the first column as scene locators. [S60, S65, S73, S78] (C)
+
+| ID and film locator | Place IDs | Participants and result |
+|---|---|---|
+| `senators-return` · arrival | coruscant | Padmé comes to the capital as Naboo’s senator. An attack destroys her ship, but she survives. [S60, S69] (C) |
+| `zam-pursuit` · second attempt | coruscant, outlander-club | Obi-Wan and Anakin pursue Zam to the club. Jango kills her before she can identify him to the Jedi. [S69, S70] (C) |
+| `dart-identification` · investigation | dexs-diner | Dex identifies the dart as Kaminoan and gives Obi-Wan a lead on the world’s location. [S71, S72, S78] (C) |
+| `naboo-protection` · protection assignment | naboo | Anakin accompanies Padmé to her homeworld after the attempts on her life. Their relationship changes during this stay. [S60, S65] (C) |
+| `missing-kamino` · investigation | jedi-temple | Obi-Wan consults Yoda about the missing world. The archive’s omission initially conceals the destination. [S34, S59, S73] (C) |
+| `clone-discovery` · tour on Kamino | tipoca-city | The Kaminoans show Obi-Wan the clone army being raised for the Republic and identify Jango as the donor. They attribute the order to Sifo-Dyas. The Council did not authorize it. [S73, S74, S76] (C) |
+| `fett-flight` · departure from Kamino | kamino, geonosis | Jango and Boba escape. Obi-Wan follows them to Geonosis, independently of Padmé’s party. [S73, S76, S78] (C) |
+| `shmi-search` · Tatooine detour | lars-farm, tusken-camp-shmi | With Padmé on Tatooine, Anakin learns Shmi has been taken. He reaches her at the camp, where she dies. He attacks the camp and later buries her at the homestead. [S11, S60, S65, S82] (C) |
+| `separatist-meeting` · Obi-Wan’s report | geonosis | Obi-Wan discovers Dooku’s gathering. The Separatists capture him while he reports his discovery. [S75, S77, S78] (C) |
+| `factory-rescue-attempt` · attempted rescue | geonosis-factory | Padmé and Anakin set out to help Obi-Wan. The factory obstructs their route. R2-D2 saves Padmé, but the pair are taken prisoner. [S60, S65, S79, S80] (C) |
+| `emergency-powers` · Senate debate | senate-rotunda | In Padmé’s absence Jar Jar proposes granting Palpatine emergency powers. The vote gives the chancellor authority to raise the army. [S58, S62, S73] (C) |
+| `arena-execution` · reunion as prisoners | geonosis-arena | Obi-Wan, Anakin and Padmé are brought together for execution. The attempt is interrupted by Jedi intervention. [S60, S65, S77, S81] (C) |
+| `relief-at-geonosis` · rescue and battle | geonosis-arena, geonosis | Yoda arrives with clone troops from Kamino. The rescue becomes the opening battle of the Clone Wars. [S34, S60, S73, S75] (C) |
+| `dooku-escape` · hangar | dooku-geonosis-hangar | Dooku defeats Obi-Wan and Anakin. Yoda intervenes, but Dooku escapes. [S65, S77] (C) |
+| `naboo-marriage` · coda | naboo | Padmé and Anakin return to Naboo and marry in secret. Keep this later return outside the first Naboo visit’s description. [S60, S65] (C) |
+
 ## 5. Journeys
 
 | ID · gate | Travelers and ordered places | What each leg establishes |
@@ -228,6 +270,16 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `queens-delegation` | Padmé and party · naboo → tatooine → coruscant → naboo | The planned appeal requires an unplanned stop for parts. Padmé returns when the Senate offers no timely relief. On Tatooine, cabin occupants and the group visiting Watto’s shop are separate participant lists. [S53, S60, S65] (C) |
 | `anakin-leaves-home` | Anakin with Qui-Gon · mos-espa → coruscant → naboo | Anakin leaves Shmi after winning his freedom. The Jedi bring him before the Council, then he accompanies them to Naboo. [S61, S65] (C) |
 | `naboo-fighter-sortie` | Anakin · naboo → naboo-control-ship | His fighter reaches the orbital target. Padmé’s goal is the viceroy on the ground. The Gungans fight the droids on the surface. [S60, S65, S66] (C) |
+
+### Episode II journeys · gate 5
+
+| ID | Party and ordered places | Leg evidence |
+|---|---|---|
+| `kamino-investigation` | Obi-Wan · outlander-club → dexs-diner → jedi-temple → tipoca-city → geonosis | The pursuit yields the dart, Dex identifies it, the archive puzzle leads to Kamino, and following Jango leads to Geonosis. The stops compress intervening travel. [S34, S69–S74, S76, S78] (C) |
+| `padme-protection-to-rescue` | Padmé and Anakin · coruscant → naboo → tatooine → geonosis-factory → geonosis-arena | Protection brings them to Naboo. Concern for Shmi diverts them to Tatooine. News of Obi-Wan sends them to Geonosis. Capture brings them to the arena. [S60, S65, S79–S81] (C) |
+| `anakin-search-for-shmi` | Anakin · lars-farm → tusken-camp-shmi → lars-farm | The farm supplies his lead. He finds Shmi at the camp and brings her back for burial. The camp leg is Anakin’s. [S11, S60, S65] (C) |
+| `clone-army-arrival` | Yoda and the clone army · kamino → geonosis-arena | Yoda goes to Kamino to take command, then arrives to rescue the survivors. An intermediate staging point has not been sourced. [S34, S60, S73, S75] (C) |
+| `couple-return-to-naboo` | Padmé and Anakin · geonosis → naboo | After the battle the couple return and marry. The route omits any intermediate stops during Anakin’s recovery. [S60, S65] (C) |
 
 ## 6. Codex
 
@@ -268,11 +320,21 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `naboo-royal-starship` | Transport that carries the queen through the blockade. Its damaged hyperdrive explains the detour to Tatooine. [S53] (C) |
 | `naboo-n1` | Single-pilot Naboo starfighter with a socket for an astromech. Anakin flies one during the orbital battle. [S65, S66] (C) |
 
+### Episode II codex · first: 5 within the numbered-film pass
+
+| ID | Entry |
+|---|---|
+| `zam-wesell` | Changeling hired to target Padmé on Coruscant. The pursuit ends at the Outlander Club. [S69, S70] (C) |
+| `dexter-jettster` | Coruscant diner owner whose knowledge of Kamino gives his friend Obi-Wan an investigative lead. [S71, S72] (C) |
+| `jango-fett` | Bounty hunter who provided the genetic template for the Republic’s clones. Boba, whom he raises as his son, is an unaltered clone. [S73, S76] (C) |
+| `count-dooku` | Former Jedi and leader in the Separatist movement. His public role and the revelation of his Sith allegiance belong to different scenes. [S77, S78] (C) |
+| `kaminoan-cloners` | The Kaminoans who produce the Republic’s army operate government and cloning facilities at Tipoca City. The Jedi discover the army already in development. [S73, S74] (C) |
+
 ## 7. Open questions
 
-- **Resume at Episode II (gate 5).** Verify the Coruscant investigation and the split between Obi-Wan’s Kamino/Geonosis route and Padmé and Anakin’s Naboo/Tatooine route. Join the parties only where the evidence places them together. Check the available map edition before assigning each new system.
+- **Resume at Episode III (gate 6).** Trace the Coruscant rescue, Obi-Wan’s Utapau assignment, Yoda’s Kashyyyk deployment and the separate arrivals on Mustafar. Check the Polis Massa and homeworld endpoints and the disclosure gate for each child.
 - **Remaining detail from gates 1–4.** Check Episode IV secondary sites, Episode V’s fleet rendezvous, smaller Endor stops, the Episode I underwater passage, Tatooine departure encounter and the interior duel route. Verify what the film names on screen. The studio accounts supply scene anchors but the films were not screened for dialogue or frame order.
-- **Map precision.** Ten system cells agree across the two PDFs in §2. The current page’s appendix revision, within-cell positions and named routes remain open.
+- **Map precision.** Eleven system cells agree across the two PDFs in §2. Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
 - **Coverage boundary.** Standalone films, television, current-continuity books and comics remain unassessed. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ## 8. Track A additions
