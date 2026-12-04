@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Verify the 19 likely Half-Blood Prince event rows. Start with the opening vow, Dumbledore’s pickup and the Burrow arrival. Keep chronology and witness location separate in remembered or reported scenes.
-updated: 2026-12-04T05:00:29Z
+next-action: Verify the remaining 13 likely Half-Blood Prince event rows, starting with Ogden’s visit in the Pensieve, Quidditch tryouts, and Katie Bell’s injury. In each case identify the physical site and witness.
+updated: 2026-12-04T05:02:20Z
 idle-runs: 0
-note: 134 place IDs, 255 events and 37 journeys. Direct chapter checks cover all 13 targeted Order of the Phoenix event rows.
+note: 135 place IDs, 255 events and 37 journeys. Six of the 19 targeted Half-Blood Prince event rows now have direct chapter checks.
 
 # The Wizarding World (Harry Potter)
 
@@ -93,3 +93,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T04:55:15Z: Separated the entrance hall, inspection classroom, interview cupboard and dragon holding pen. Corrected the World Cup return to a Portkey ending on Stoatshead Hill followed by a walk. Added 4 places, 1 event and 1 journey. Research 68b5b880be4ff91422f49c355f864247199f9edc. Sources 703852609dfdb61c8d4978bbc40f5f91a4494b23.
 
 - 2026-12-04T05:00:29Z: Separated two headquarters rooms and Snape’s private office. Book 5 explicitly identifies one Defence office through four occupants. The reference now preserves its book-specific names and pins Harry’s conversations and memory viewing to their physical settings. Research f03fd7fa9f52f478689afc6c7505717d09063a6b. Sources 07399edbd6b75852dd3523141184ad0a733d34b5.
+
+- 2026-12-04T05:02:20Z: Traced the Spinner’s End vow through the start-of-term feast. Named the Burrow broom shed, confirmed the private-lesson discussion there, and separated Tonks’s rescue and escort from Snape’s final leg. Research 6e740796ea7daab00e4172593474e363585affd8. Sources 8eb61b00e35275ae9d73704e613bf8853ddec186.
