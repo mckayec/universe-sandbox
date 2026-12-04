@@ -473,3 +473,19 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S309 | [Lucasfilm, Hostage Crisis](https://www.starwars.com/series/clone-wars/hostage-crisis-episode-guide) | Story order 51. The episode guide supports the scene at coruscant. |
 | S310 | [Lucasfilm, Hunt for Ziro](https://www.starwars.com/series/clone-wars/hunt-for-ziro-episode-guide) | Story order 52. The episode guide supports the scene at nal-hutta → teth. |
 | S311 | [Lucasfilm, Heroes on Both Side](https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide) | [Raxus](https://www.starwars.com/databank/raxus) identifies the capital and the meeting between the senators. |
+| S312 | [Lucasfilm, Pursuit of Peace](https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide) | Story order 54. The episode guide supports the scene at coruscant. |
+| S313 | [Lucasfilm, Senate Murders](https://www.starwars.com/series/clone-wars/senate-murders-episode-guide) | Story order 55. The episode guide supports the scene at coruscant. |
+| S314 | [Lucasfilm, Nightsisters](https://www.starwars.com/series/clone-wars/nightsisters-episode-guide) | [Serenno](https://www.starwars.com/databank/serenno) confirms the palace’s homeworld. |
+| S315 | [Lucasfilm, Monster](https://www.starwars.com/series/clone-wars/monster-episode-guide) | Story order 57. The episode guide supports the scene at dathomir. |
+| S316 | [Lucasfilm, Witches of the Mist](https://www.starwars.com/series/clone-wars/witches-of-the-mist-episode-guide) | Story order 58. The episode guide supports the scene at Savage and Dooku’s confrontation; later return to Talzin. |
+| S317 | [Lucasfilm, Overlords](https://www.starwars.com/series/clone-wars/overlords-episode-guide) | [Mortis](https://www.starwars.com/databank/mortis) distinguishes the monolith in the Chrelythiumn system from the realm the Jedi experience. |
+| S318 | [Lucasfilm, Altar of Mortis](https://www.starwars.com/series/clone-wars/altar-of-mortis-episode-guide) | Story order 60. The episode guide supports the scene at mortis. |
+| S319 | [Lucasfilm, Ghosts of Mortis](https://www.starwars.com/series/clone-wars/ghosts-of-mortis-episode-guide) | Story order 61. The episode guide supports the scene at mortis. |
+| S320 | [Lucasfilm, The Citadel](https://www.starwars.com/series/clone-wars/the-citadel-episode-guide) | [The Citadel](https://www.starwars.com/databank/the-citadel) places the prison on Lola Sayu. |
+| S321 | [Lucasfilm, Counter Attack](https://www.starwars.com/series/clone-wars/counterattack-episode-guide) | Story order 63. The episode guide supports the scene at lola-citadel. |
+| S322 | [Lucasfilm, Citadel Rescue](https://www.starwars.com/series/clone-wars/citadel-rescue-episode-guide) | Story order 64. The episode guide supports the scene at lola-sayu → coruscant. |
+| S323 | [Lucasfilm, Padawan Lost](https://www.starwars.com/series/clone-wars/padawan-lost-episode-guide) | Story order 65. The episode guide supports the scene at hunting-moon. |
+| S324 | [Lucasfilm, Wookiee Hunt](https://www.starwars.com/series/clone-wars/wookiee-hunt-episode-guide) | Story order 66. The episode guide supports the scene at hunting-moon → jedi-temple. |
+| S325 | [Lucasfilm, Water War](https://www.starwars.com/series/clone-wars/water-war-episode-guide) | [Mon Cala](https://www.starwars.com/databank/mon-cala) identifies both peoples as inhabitants of the same world. |
+| S326 | [Lucasfilm, Gungan Attack](https://www.starwars.com/series/clone-wars/gungan-attack-episode-guide) | Story order 68. The episode guide supports the scene at mon-cala. |
+| S327 | [Lucasfilm, Prisoners](https://www.starwars.com/series/clone-wars/prisoners-episode-guide) | Story order 69. The episode guide supports the scene at mon-cala. |
