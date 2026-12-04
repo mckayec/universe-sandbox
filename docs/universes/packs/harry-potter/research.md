@@ -589,6 +589,8 @@ The first column gives a stable ID. The opening description belongs to the earli
 
 
 - **`marauders-map` · chapter 10.** Fred and George give Harry a map that shows people moving through Hogwarts. Its makers’ identities are later disclosures. [A3, A6] (C)
+- **`dementors` · chapter 5.** The search aboard the Hogwarts Express introduces the guards through Harry’s collapse and Lupin’s intervention. Use the stopped train as the scene location. [B10] (C)
+- **`patronus` · chapters 12 and 21.** Lupin teaches Harry how to repel a Dementor. The caster Harry sees across the lake remains unidentified until he lives through the rescue a second time. [A9, B10] (C)
 - **`hermione-time-turner` · chapter 21.** The device explains Hermione’s schedule and enables the rescue. Keep this explanation hidden during the early classroom scenes. [A3, A8, A9] (C)
 
 
@@ -596,6 +598,7 @@ The first column gives a stable ID. The opening description belongs to the earli
 
 - **`death-eaters` · first named as a group in book 4.** Followers of Voldemort. The disturbance after the World Cup and the later gathering in the graveyard have different witnesses. Reveal named attendees only when supported by the scene. [B9, G4, G5, G6] (C)
 
+- **`apparition` · chapter 6.** The Weasleys discuss disappearing from one place and appearing at another. Harry’s party walks to a Portkey. Give that journey its observed transport mode. Preserve Dobby’s earlier appearances as house-elf magic at the book-two gate. [B11] (C)
 - **`portkey` · chapter 6.** An ordinary-looking object can transport those touching it to a preset destination. The World Cup boot activates on a schedule. Later uses of the same mechanism require their own gates. [G1, G2] (C)
 
 - **`golden-egg-clue` · chapters 20 and 25.** The first task yields a golden egg. Its message only becomes intelligible to Harry later, when he listens underwater. [G4, G6, G7] (C)
@@ -614,6 +617,7 @@ The first column gives a stable ID. The opening description belongs to the earli
 
 ### Gate 6 · Half-Blood Prince
 
+- **`side-along-apparition` · chapters 4 and 18.** On the visit to Slughorn, Dumbledore transports Harry as a passenger. Months later Harry practises Apparition himself in a supervised school lesson. Assign the journey’s caster and passenger separately. [H4, B11] (C)
 - **`spinners-end-vow` · chapter 2.** Only the participants and the reader witness this exchange. Harry starts his own sixth-year narrative at Privet Drive in the following chapter. [H2, H4] (L)
 
 - **`pensieve-witnesses` · book 6, chapters 10, 13 and 17.** Ogden, Dumbledore, Morfin and Slughorn contribute different perspectives. Show each witness and the location represented. The viewer remains in the headmaster’s office. [H9, H10] (C)
