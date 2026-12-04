@@ -183,6 +183,10 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `dragon-flight-lake` · Unnamed lake | Northbound flight from London, location uncertain | Ch. 27. The trio drop into the water. No evidence identifies this as the Hogwarts lake. [D12] (C) | `lake-landing` |
 | `ravenclaw-common-room` · Ravenclaw common room | Ravenclaw Tower, Hogwarts | Ch. 29–30. Harry and Luna go to see an image of the diadem on Rowena’s statue. The object itself is elsewhere. [D13, D14] (C) | `statue-in-ravenclaw` |
 | `forest-clearing` · Aragog’s former hollow | Within `forbidden-forest` | Ch. 34. Harry recognizes the clearing by the remnants of the spider’s web. [D15] (C) | `forest-surrender` |
+| `commission-courtroom` · Registration Commission courtroom | Ministry dungeon | Ch. 13. Mary Cattermole appears before Umbridge here. Harry distinguishes the smaller chamber from `courtroom-ten`, where his own hearing took place. [D6, D17] (C) | `registration-hearing` |
+| `welsh-river-camp` · Welsh riverbank camp | Wales, river unnamed | Ch. 15. The trio overhear other fugitives before Ron leaves. Show the country only. [D7, D18] (C) | `ron-leaves-tent` |
+| `winter-hillside-camp` · Hillside camp | Schematic campsite, exact site unknown | Ch. 18. Harry looks out from the tent over a snowy valley after the escape from Godric’s Hollow. The scene precedes the move to the Forest of Dean. [D8, D18] (L) | `read-skeeter-account` |
+| `potterwatch-camp` · Potterwatch listening site | Schematic campsite, exact site unknown | Ch. 22. Ron tunes in while Harry is keeping watch. The presenters broadcast from a separate undisclosed location. [D9, D18] (L) | `potterwatch-at-camp` |
 
 ## 4. Events
 
@@ -433,16 +437,16 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `kreacher-remembers` | `number-twelve` | Ch. 10. Harry learns what happened on two journeys to the cave. Plot Kreacher’s testimony in the past. [D5] (C) |
 | `mundungus-identifies-locket` | `number-twelve` | Ch. 11. Lupin leaves after an argument with Harry. Kreacher brings Mundungus back, and Mundungus identifies the official who took the locket from him. [D5] (C) |
 | `ministry-in-disguise` | `ministry-atrium` | Ch. 12. The three enter as employees. The new monument expresses the regime change at the same Atrium visited in book five. [D6] (L) |
-| `registration-hearing` | Ministry courtroom | Ch. 13. Harry searches Umbridge’s office first. The locket is on her person at Mary Cattermole’s hearing. The escape includes detainees. [D6] (C) |
+| `registration-hearing` | `commission-courtroom` | Ch. 13. Harry searches Umbridge’s office first. The locket is on her person at Mary Cattermole’s hearing. The escape includes detainees. [D6] (C) |
 | `first-forest-camp` | `cup-woods` | Ch. 14. Hermione treats Ron’s Splinching after abandoning the attempted return to headquarters. [D6] (C) |
-| `ron-leaves-tent` | Riverside campsite, unlocated | Ch. 15. The trio overhear other fugitives. Ron leaves after an argument. [D7] (L) |
+| `ron-leaves-tent` | `welsh-river-camp` | Ch. 15. The trio overhear other fugitives. Ron leaves after an argument. [D7] (L) |
 | `christmas-graves` | `hollow-churchyard` | Ch. 16. Harry and Hermione visit in disguise. They find James and Lily’s grave. [D7] (C) |
 | `bathilda-trap` | `bathilda-home` | Ch. 17. The pair escape Nagini. Harry also sees his parents’ last night from Voldemort’s perspective. Use separate times and viewpoints. [D7] (C) |
-| `read-skeeter-account` | Tent after escaping the village | Ch. 18. Harry reads about Dumbledore and Grindelwald. Keep Skeeter’s reconstruction attributed to her. [D8] (L) |
+| `read-skeeter-account` | `winter-hillside-camp` | Ch. 18. Harry reads about Dumbledore and Grindelwald. Keep Skeeter’s reconstruction attributed to her. [D8] (L) |
 | `sword-in-pool` | `forest-of-dean` | Ch. 19. Harry follows a doe to the pool, Ron rescues him and uses the sword on the locket. The doe’s caster is disclosed later. [D8] (C) |
 | `visit-xenophilius` | `lovegood-house` | Ch. 20. The trio visit Luna’s father to ask about a symbol. [D9] (L) |
 | `three-brothers-reading` | `lovegood-house` | Ch. 21. Hermione reads aloud. Xenophilius explains his interpretation. His betrayal and the trio’s escape happen at the house. [D9] (L) |
-| `potterwatch-at-camp` | Tent, unnamed site | Ch. 22. They hear a Potterwatch broadcast. Saying Voldemort’s name compromises the camp. [D9] (L) |
+| `potterwatch-at-camp` | `potterwatch-camp` | Ch. 22. They hear a Potterwatch broadcast. Saying Voldemort’s name compromises the camp. [D9] (L) |
 | `manor-escape` | `malfoy-manor` → `shell-cottage` | Ch. 23. After capture by Snatchers, the prisoners reach the manor. Dobby returns after the first rescue and is mortally wounded during the escape. [D10] (C) |
 | `cottage-interviews` | `shell-cottage` | Ch. 24. Harry buries Dobby and questions Griphook and Ollivander. The opening of Dumbledore’s tomb takes place elsewhere. [D11] (C) |
 | `sword-bargain` | `shell-cottage` | Ch. 25. Griphook names the sword as his price. Lupin brings news of Teddy’s birth to the cottage. [D11] (C) |
@@ -450,7 +454,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `lake-landing` | `dragon-flight-lake` | Ch. 27. The trio swim ashore. Harry’s insight about Hogwarts guides their next move. They have yet to reach the school. [D12] (C) |
 | `aberforth-refuge` | `hogs-head` | Ch. 28. Aberforth takes the trio off the street. Harry learns how their appeal for help at the manor reached Dobby. [D13] (C) |
 | `statue-in-ravenclaw` | `ravenclaw-common-room` | Ch. 29. Neville leads the trio into Hogwarts. Luna then guides Harry to the statue while their friends stay behind. [D13] (C) |
-| `castle-mobilises` | Hogwarts castle | Ch. 30. McGonagall and her colleagues confront Snape, who escapes. Students and defenders assemble. [D13] (C) |
+| `castle-mobilises` | `hogwarts-castle` | Ch. 30. McGonagall and her colleagues confront Snape, who escapes. Students and defenders assemble. [D13] (C) |
 | `cup-destroyed` | `chamber-of-secrets` | Ch. 31. Ron and Hermione tell Harry about their separate expedition. Hermione used a fang on the cup. Harry sees the damaged cup after they reunite. [D14] (C) |
 | `diadem-fire` | `room-of-requirement` | Ch. 31. The diadem is in the room’s storage configuration. Crabbe unleashes the fire. Draco and Goyle escape with help. [D14] (C) |
 | `snape-at-shack` | `shrieking-shack` | Ch. 32. The trio approach through the Willow tunnel. Voldemort orders Nagini to attack Snape. Harry collects Snape’s memories. [D14] (C) |
