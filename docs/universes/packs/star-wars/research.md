@@ -16,9 +16,27 @@
 
 ## 1. Meta
 
-- **ID and view.** `star-wars`, Star Wars, Track C galaxy view. Follow the movement of the stolen plans from the encounter above Tatooine to the Rebel base on Yavin 4. [S3, S9, S13, S14] (C)
+- **ID and view.** `star-wars`, Star Wars, Track C galaxy view. Explore the planets, bases and moving ships visited by the three generations in the numbered films. At the first release gate, follow the stolen plans from the encounter above Tatooine to the Rebel base on Yavin 4. [S3, S9, S13, S14, S181] (C)
 - **Continuity.** The numbered films supply the story for this pass. Use the studio’s retrospective names as reference labels. Distinguish what viewers see from terminology supplied by the Databank. Keep prequel identities, later affiliations and the acquisition of the plans at Scarif out of the opening gate. [S2, S3, S13, S14, S16] (C)
 - **Credits and design.** Use an unofficial, non-commercial fan notice crediting Lucasfilm. Suggested palette: sand, charcoal and instrument amber. Use original schematic art. [S1, S16] (C for attribution; palette is editorial)
+
+### Release gates and historical dates
+
+The same film has two positions in the atlas. The release gate controls when a reader may learn a fact. The historical date positions a scene within the story. For example, the Naboo invasion takes place before Yavin, but a reader who selects only the 1977 film should never see who fought at Naboo. Disney’s guide and the timeline printed in *Galaxy’s Edge: Black Spire* agree on the story order of all nine films. [S2, S181, S182] (C)
+
+| Episode, in story order | Release gate | Main action relative to the Battle of Yavin [S183, S184] (C, secondary dates) |
+|---|---:|---|
+| I | 4 | 32 BBY |
+| II | 5 | 22 BBY |
+| III | 6 | 19 BBY |
+| IV | 1 | Yavin epoch. Events in this film fall on both sides of the destruction of the first Death Star. |
+| V | 2 | 3 ABY |
+| VI | 3 | 4 ABY |
+| VII | 7 | 34 ABY |
+| VIII | 8 | 34 ABY, following VII |
+| IX | 9 | 35 ABY |
+
+BBY counts years before the Battle of Yavin and ABY counts years after it. The two opened secondary lists agree at year resolution for 9/9 films. S183 uses both zero labels for IV, and S184 uses 0 ABY. Use the battle itself as the anchor. VII and VIII share a year and retain their scene order. A flashback, vision or retelling needs its own date evidence. The licensed chart verifies the film sequence only. The nine numerical year entries still lack a direct check against the corresponding DK pages. [S181–S185] (C)
 
 ## 2. Structure
 
@@ -625,7 +643,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 
 ## 7. Open questions
 
-- **Next evidence unit.** Verify the dated chronology and order of the nine releases against a named reference. Check whether the film or an accessible licensed adaptation confirms removal of the surviving wayfinder on Ahch-To. Record standalone-film coverage separately.
+- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level support for the numerical dates before calling them licensed-reference dates. Record the first standalone film as a separate viewing choice. Keep physical recovery of the wayfinder on Ahch-To secondary-only pending a licensed scene.
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Map precision.** Twenty system cells agree across the two PDFs in §2. Eleven sequel systems have rows only in the newer index, and Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
 - **Coverage boundary.** Standalone films, television, current-continuity books and comics remain unassessed. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
