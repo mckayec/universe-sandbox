@@ -17,6 +17,7 @@ export type UniversePackId =
   | 'christian-apocrypha'
   | 'narnia'
   | 'hierarchy'
+  | 'throne-of-glass'
   | 'star-wars';
 export type UniversePackStatus = 'ready' | 'atlas' | 'source-required';
 export type LocationScale = 'universe' | 'galaxy' | 'cluster' | 'system' | 'world' | 'surface';
@@ -271,6 +272,15 @@ export const UNIVERSE_PACKS: readonly UniversePackDefinition[] = [
     '#9fcf8f',
     'atlas/?pack=narnia',
     'A bounded seed from selected chapters of all seven books; places are listed without positions.',
+  ),
+  atlasPack(
+    'throne-of-glass',
+    'The Throne of Glass Atlas',
+    'Throne of Glass',
+    "Sarah J. Maas's eight Throne of Glass books as linked place cards, scenes and journeys, gated by the last book you finished.",
+    '#a9c3d9',
+    'atlas/?pack=throne-of-glass',
+    'Built from chapter-by-chapter research of all eight books and the printed maps; places are listed without positions.',
   ),
   plannedPack(
     'star-wars',
