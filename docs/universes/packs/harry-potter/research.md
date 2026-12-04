@@ -76,6 +76,7 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `girls-bathroom` · Girls’ bathroom | Room in Hogwarts | Ch. 10. The children find the troll here. [P13, P23] (C) | `halloween-rescue` |
 | `quidditch-pitch` · School Quidditch pitch | School grounds | Ch. 10–13. Training precedes the matches against Slytherin and Hufflepuff. [P13, P14, P16, P31] (C) | `first-match`, `second-match` |
 | `school-library` · Hogwarts library | Castle library | Ch. 12. Harry and his friends search for information about Flamel. [P15, P31] (C) | `flamel-search` |
+| `mirror-classroom` · Disused classroom with the Mirror of Erised | Room inside Hogwarts, floor unverified | Ch. 12. Harry slips into this room after leaving the library. It contains stacked furniture and the mirror. Dumbledore later tells him the mirror will move. [P35] (C) | `mirror-family` |
 | `tower-handoff` · Tallest tower (Astronomy Tower) | Castle tower | Ch. 14. Harry and Hermione bring Norbert up the tallest tower. Use that description at this chapter. Book 6, chapter 27 explicitly identifies the Astronomy Tower as the castle’s highest and shows the broom landing there. [P27, P34, H24] (C) | `norbert-departs` |
 | `forbidden-forest` · Forbidden Forest | Beside Hogwarts grounds | Ch. 7 gives the warning. Ch. 15 supplies the detention journey into the forest. [P8, P18, P25] (C) | `forest-detention` |
 | `stone-chambers` · Chambers beneath the trapdoor | Connected rooms beneath Hogwarts | Ch. 16–17. The defenses lead toward the room containing the mirror. [P19, P20, P23] (C) | `chess-sacrifice`, `potion-choice`, `stone-recovered` |
@@ -194,6 +195,7 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `riddle-orphanage` · Tom Riddle’s orphanage | Residential institution, seen in memory | Ch. 13. In Dumbledore’s memory, Harry follows the younger Dumbledore into the orphanage, where he speaks first with Mrs Cole and then with Tom. Keep the memory separate from the observers’ physical location at Hogwarts. [H9, H23] (C) | `orphanage-invitation` |
 | `sea-cave` · Coastal cave | Unlocated sea cave with an interior lake | Ch. 25–26. Harry and Dumbledore approach from the sea and cross the underground water in a boat. Keep this separate from the lake at Hogwarts. [H14, H15] (C) | `cave-crossing` |
 | `cave-island` · Island with basin | Interior of the sea cave | Ch. 26. Dumbledore drinks the potion so that Harry can reach the locket. Its identity changes when Harry examines it later. [H11, H14, H15] (C) | `cave-basin` |
+| `dumbledore-tomb` · Dumbledore’s tomb | Monument beside the Hogwarts lake | Ch. 30. White marble encloses Dumbledore’s body during the funeral. The later opening of the tomb belongs to book seven. [H22, H25] (C) | `white-tomb`, `wand-taken-from-tomb` |
 | `burrow-broom-shed` · Weasleys’ broom shed | On the Burrow grounds | Ch. 4. Harry follows Dumbledore into the small outbuilding after their return from Budleigh Babberton. Dumbledore plans private lessons here before Harry enters the house. [H19] (C) | `burrow-arrival-six` |
 
 ### Gate 7 · Deathly Hallows
@@ -208,6 +210,7 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `forest-of-dean` · Forest of Dean | Named forest, individual campsite unlocated | Ch. 19. Hermione identifies the forest on arrival. It contains the pool where Harry finds the sword. [D8] (C) | `sword-in-pool` |
 | `lovegood-house` · Lovegood family home | Family home in the vicinity of the Burrow | Ch. 8. At the wedding Xenophilius says his home is just over the hill. Ch. 20–21. The trio visit. Harry sees Luna’s painted bedroom ceiling while she is absent. Exact coordinates unknown. [D9, D25, D27] (C) | `visit-xenophilius` |
 | `shell-cottage` · Shell Cottage | Bill and Fleur’s coastal home outside Tinworth, Cornwall | Ch. 16 names the county in an embedded history. Ch. 23 names the village when Ron directs Dobby there. [D7, D10, D11] (C) | `manor-escape`, `cottage-interviews` |
+| `dobby-grave` · Dobby’s grave | Grounds of Shell Cottage | Ch. 24. Harry digs the grave by hand. His friends join the burial and he marks a stone for Dobby. [D28] (C) | `dobby-burial` |
 | `lestrange-vault` · Lestrange family vault | Inside `gringotts` | Ch. 26. Separate from vault 713 and Harry’s vault on the first shopping trip. [D12] (C) | `vault-cup` |
 | `dragon-flight-lake` · Unnamed lake | Northbound flight from London, location uncertain | Ch. 27. The trio drop into the water. No evidence identifies this as the Hogwarts lake. [D12] (C) | `lake-landing` |
 | `ravenclaw-common-room` · Ravenclaw common room | Ravenclaw Tower, Hogwarts | Ch. 29–30. Harry and Luna go to see an image of the diadem on Rowena’s statue. The object itself is elsewhere. [D13, D14] (C) | `statue-in-ravenclaw` |
@@ -251,7 +254,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `halloween-rescue` | `girls-bathroom` | Ch. 10. Harry and Ron go to help Hermione. The three overcome the troll and become friends. [P13, P23, P31] (C) |
 | `first-match` | `quidditch-pitch` | Ch. 11. Harry catches the Snitch against Slytherin despite interference with his broom. Withhold the culprit at this point. [P14, P31] (C) |
 | `flamel-search` | `school-library` | Ch. 12. The search for Nicolas Flamel starts before the friends identify him in ch. 13. [P15, P16, P31] (C) |
-| `mirror-family` | `hogwarts-castle` | Ch. 12. During a nighttime excursion Harry sees his family in the mirror. Ron’s experience later demonstrates that its image depends on the viewer. [P15, P22] (C) |
+| `mirror-family` | `mirror-classroom` | Ch. 12. During a nighttime excursion Harry sees his family in the mirror. Ron’s experience later demonstrates that its image depends on the viewer. [P15, P22] (C) |
 | `second-match` | `quidditch-pitch` | Ch. 13. With Snape refereeing, Harry catches the Snitch against Hufflepuff. [P16, P31] (C) |
 | `norbert-hatches` | `hagrids-hut` | Ch. 14. Hagrid’s dragon hatches. Its rapid growth makes the cabin an untenable hiding place. [P17, P27] (C) |
 | `norbert-departs` | `tower-handoff` | Ch. 14. Four of Charlie’s friends arrive on broomsticks and take Norbert in a harness. Harry and Hermione descend the spiral stairs on foot. Romania is the intended destination for the dragon. [P17, P29] (C) |
@@ -397,6 +400,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `fireplace-contact` | `gryffindor-common-room` · Harry and Sirius | Ch. 14 and 17. Sirius uses the fire to speak from elsewhere. On the later occasion someone almost catches him. These are remote conversations. [O2, O18] (C) |
 | `defence-proposal` | `gryffindor-common-room` · Hermione, Ron and Harry | Ch. 15. After Harry returns from detention, Hermione proposes that he teach them practical defence. Ron supports her. [O2, O6, O18] (C) |
 | `village-signup` | `hogs-head` · Hermione, Harry and interested students | Ch. 16. Students meet to discuss the group before regular practice begins. [O2, O6] (C) |
+| `school-clubs-decree` | `gryffindor-common-room` · Harry, Ron and Hermione | Ch. 17. A notice on the house board disbands student groups and directs them to seek permission to reform. The students have met in the pub and have yet to hold their first practice. [O6, O21] (C) |
 | `defence-practice` | `room-of-requirement` · Dobby, Harry and students | Ch. 18. Dobby points Harry to the room. Harry teaches the students there. Dobby supplies the lead in the novel. [O2, O6, O7] (C) |
 | `match-and-ban` | `quidditch-pitch` → `mcgonagall-office` · Gryffindor and Slytherin | Ch. 19. Gryffindor wins the match. After the pitch fight, Harry and George face McGonagall in her office. Umbridge comes in and bans both of them and the absent Fred. [O2, O18] (C) |
 | `giants-report` | `hagrids-hut` | Ch. 20. Hagrid tells the trio about descending with Madame Maxime to a lake in a valley enclosed by four mountains. This is testimony given at the hut. No exact valley is established. [O2, O7, O15] (C) |
@@ -406,6 +410,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `corridor-recognition` | `snape-private-office` · Harry and Snape | Ch. 24. During Occlumency practice Harry recognises the corridor from his dreams. His body stays at school. [O2, O11, O19] (C) |
 | `village-date` | `puddifoots` · Harry and Cho | Ch. 25. A date at the tea shop ends unhappily. [O2, O9] (C) |
 | `skeeter-interview` | `three-broomsticks` · Harry, Rita, Hermione and Luna | Ch. 25. Harry gives his account for The Quibbler at the pub. Ch. 26 brings publication and Umbridge’s attempt to suppress the issue at school. [O2, O9] (C) |
+| `quibbler-ban` | `great-hall` and school noticeboards · Harry and Umbridge | Ch. 26. Readers’ letters reach Harry at breakfast after his interview appears. Notices threatening expulsion for possessing the magazine go up across the school. The interview took place in Hogsmeade. [O9, O21] (C) |
 | `army-discovered` | `room-of-requirement`, `headmaster-office` · Dobby, Harry and Dumbledore | Ch. 27. Dobby warns the students after Marietta informs. Dumbledore subsequently claims responsibility in his office. [O2, O6, O19] (C) |
 | `snape-school-memory` | `snape-private-office` · Harry and Snape | Ch. 28. Harry enters a stored memory of his father and Snape. Harry looks into the Pensieve on Snape’s desk. The exam in the Great Hall and the scene by the lake belong to Snape’s remembered school day. [O2, G12, O19] (C) |
 | `floo-consultation` | `lockhart-office` (Umbridge’s tenure) ↔ `number-twelve-kitchen` · Harry and Sirius | Ch. 29. Harry uses Umbridge’s fire to reach Sirius for a conversation about James. Only his head appears at headquarters. Lupin answers, then summons Sirius. [O2, O19] (C) |
@@ -463,7 +468,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `sixth-year-tower` | `tower-handoff` | Ch. 27. After the flight from Hogsmeade, Draco disarms Dumbledore. Harry witnesses Snape kill Dumbledore on the tower. [H7, H14] (C) |
 | `prince-revealed` | `hogwarts-castle` | Ch. 28. On the school grounds during the pursuit Snape identifies himself as the textbook’s previous owner. Back beside Dumbledore’s body, Harry finds a note signed R.A.B. inside the substitute locket. These disclosures follow the tower confrontation. [H11, H15, H22] (C) |
 | `hospital-debrief` | `hospital-wing` | Ch. 29. Ginny takes Harry to the injured and their visitors. The discussion of the fighting precedes the staff meeting in the headmaster’s office. [H11, H22] (C) |
-| `white-tomb` | `hogwarts-lake` | Ch. 30. The mourners gather by the school lake for Dumbledore’s funeral. Harry subsequently tells his friends he intends to pursue the remaining Horcruxes. [H11, H15, H22] (C) |
+| `white-tomb` | `hogwarts-lake`, `dumbledore-tomb` | Ch. 30. The mourners gather by the school lake for Dumbledore’s funeral. Harry subsequently tells his friends he intends to pursue the remaining Horcruxes. [H11, H15, H22] (C) |
 
 ### Gate 7 · Deathly Hallows
 
@@ -493,7 +498,9 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `three-brothers-reading` | `lovegood-house` | Ch. 21. Hermione reads Beedle’s tale aloud. Xenophilius identifies its gifts as the Hallows. The trio discover Luna is missing and escape after Xenophilius summons their pursuers. [D9, D25] (C) |
 | `potterwatch-at-camp` | `potterwatch-camp` | Ch. 22. The trio listen to Potterwatch at their camp. After the broadcast Harry says the tabooed name and men arrive outside the tent. The listening site and broadcast site have no established coordinates. [D9, D26] (C) |
 | `manor-escape` | `malfoy-manor` → `shell-cottage` | Ch. 23. After capture by Snatchers, the prisoners reach the manor. Dobby returns after the first rescue and is mortally wounded during the escape. [D10] (C) |
+| `dobby-burial` | `dobby-grave` · Harry and the survivors at Shell Cottage | Ch. 24. Harry digs a grave for the friend who brought them to safety. After the others return to the cottage he marks the grave with a stone. [D28] (C) |
 | `cottage-interviews` | `shell-cottage` | Ch. 24. Harry buries Dobby and questions Griphook and Ollivander. The opening of Dumbledore’s tomb takes place elsewhere. [D11] (C) |
+| `wand-taken-from-tomb` | `dumbledore-tomb` · Voldemort | Ch. 24. Voldemort opens the tomb and takes the wand. Harry perceives this while at Shell Cottage. Possession alone leaves allegiance unresolved. [D28, D29] (C) |
 | `sword-bargain` | `shell-cottage` | Ch. 25. Griphook names the sword as his price. Lupin brings news of Teddy’s birth to the cottage. [D11] (C) |
 | `vault-cup` | `lestrange-vault` | Ch. 26. Harry gets the cup. Griphook takes the sword and separates from the others before the dragon escapes. [D12] (C) |
 | `lake-landing` | `dragon-flight-lake` | Ch. 27. The trio swim ashore. Harry’s insight about Hogwarts guides their next move. They have yet to reach the school. [D12] (C) |
@@ -504,9 +511,11 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `diadem-fire` | `room-of-requirement` | Ch. 31. The diadem is in the room’s storage configuration. Crabbe unleashes the fire. Draco and Goyle escape with help. [D14] (C) |
 | `snape-at-shack` | `shrieking-shack` | Ch. 32. The trio approach through the Willow tunnel. Voldemort orders Nagini to attack Snape. Harry collects Snape’s memories. [D14] (C) |
 | `snape-pensieve` | `headmaster-office` | Ch. 33. Harry examines the memories. This is when the silver doe and the sword’s placement in the forest can be explained. [D8, D15] (C) |
+| `stone-from-snitch` | `forbidden-forest` · Harry | Ch. 34. The Snitch opens on Harry’s approach to the clearing. The stone allows him to perceive his parents, Sirius and Lupin. It slips from his hand as he steps forward. Treat these companions as apparitions. [D29] (C) |
 | `forest-surrender` | `forest-clearing` | Ch. 34. After giving Neville a task, Harry goes to Voldemort and offers no resistance. [D15] (C) |
 | `station-encounter` | Non-geographic scene | Ch. 35. Harry experiences a place resembling King’s Cross and speaks with Dumbledore. He chooses to return. Keep this off the physical rail map. [D15] (C) |
 | `battle-resumes` | Hogwarts grounds → `great-hall` | Ch. 36. Narcissa conceals Harry’s survival, Hagrid carries him back, and Neville kills Nagini. Harry faces Voldemort in the Great Hall. [D16] (C) |
+| `wand-repaired` | `headmaster-office` · Harry, Ron, Hermione and Dumbledore’s portrait | Ch. 36. Harry uses the Elder Wand to mend his own wand. He tells the portrait what he intends to do with the Elder Wand. The chapter ends without a return visit to the tomb. [D29] (C) |
 | `epilogue-departure` | `platform-nine-three-quarters` | Epilogue only, nineteen years later. Harry and Ginny see Albus off for his first school year. Ron and Hermione accompany their family. [D17] (C) |
 | `prisoner-confrontation` | `nurmengard` · Voldemort and Grindelwald | Ch. 23–24. Harry perceives Voldemort confronting the prisoner while Harry is physically at Malfoy Manor. At Shell Cottage he identifies the cell. Render a viewpoint link. Harry’s interpretation of the prisoner’s denial belongs to ch. 35. [D21] (C) |
 
@@ -592,6 +601,8 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`battle-party-split` · chapters 31–33.** Ron and Hermione go to `chamber-of-secrets` while Harry seeks information about the diadem. The three reunite for `room-of-requirement`. They subsequently use `whomping-willow` → `shrieking-shack`. Harry views Snape’s memories at `headmaster-office` after returning to the castle. [D14, D15] (C)
 - **`forest-and-hall` · chapters 34–36.** Harry walks into `forbidden-forest` to `forest-clearing`. Hagrid carries him towards the castle after Narcissa’s inspection. Harry later enters `great-hall` amid the renewed fighting. Chapter 35 supplies no physical detour to London. [D15, D16] (C)
 
+- **`after-battle-to-study` · chapter 36.** Harry finds Ron and Hermione in `great-hall`. The three leave together, reach the damaged gargoyle, climb the spiral stair and enter `headmaster-office`. The passage gives the endpoints and last flight of stairs. [D29] (C)
+
 ## 6. Codex
 
 ### Principal characters
@@ -619,6 +630,8 @@ The first column gives a stable ID. The opening description belongs to the earli
 - **`sorting-hat` · gate 1, chapter 7.** The Hat assigns each new pupil to a house. Attach Harry’s assignment to the Great Hall ceremony. [P8] (C)
 
 - **`mirror-of-erised` · gate 1, chapter 12.** The mirror shows what its viewer longs for. Gate its later use as a hiding place to chapter 17. [P15, P20, P22] (C)
+- **`invisibility-cloak` · gate 1, chapter 12.** Harry unwraps the Cloak at Christmas. Its connection to the third brother is a book-seven disclosure. [P35, D9, D29] (C)
+- **`philosophers-stone` · gate 1, chapter 13.** Hermione finds that Nicolas Flamel made a stone associated with transmutation and the Elixir of Life. Gate the mirror’s role and the decision to destroy the Stone to chapter 17. The Resurrection Stone is a separate object. [P35, D29] (C)
 - **`norbert` · gate 1, chapter 14.** Hagrid raises a dragon at home and entrusts it to Charlie’s contacts. Romania is the intended destination at this gate. A later account confirms the sanctuary. [P17, P27] (C)
 
 
@@ -677,6 +690,9 @@ The first column gives a stable ID. The opening description belongs to the earli
 - **`hallows-symbol` · chapter 21.** Xenophilius interprets the triangle, circle and line through the Elder Wand, Resurrection Stone and Invisibility Cloak. The crossing in Hermione’s reading belongs to the tale. It supplies no location for the present-day travelers. [D9] (L)
 - **`goblin-ownership` · chapter 25.** Bill explains why a purchaser and a goblin maker can understand the ownership of the same object differently. This matters to the sword bargain before the vault entry. [D11] (L)
 - **`diadem-witnesses` · chapters 29–31.** Rowena’s statue supplies the appearance of the lost object. Helena’s account links it with Albania. Harry infers Riddle’s movements. Use a reported historical location for the forest in Albania, separate from Harry’s witnessed search at Hogwarts. [D13, D14] (C)
+
+- **`resurrection-stone` · gate 7, chapters 21 and 34.** Introduce the stone as one of the gifts in the tale. Its recovery from the Snitch and use in the forest come later. [D25, D29] (C)
+- **`elder-wand` · gate 7, chapters 21, 24 and 36.** The wand is first explained in the brothers’ tale. Separate taking it from the tomb, the final account of allegiance and Harry’s use of it to mend his own wand. [D25, D28, D29] (C)
 
 ## 7. Open questions and continuation
 
