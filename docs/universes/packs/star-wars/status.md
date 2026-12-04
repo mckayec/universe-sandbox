@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Check the nine films’ chronology against a named licensed reference. Seek scene-level evidence for the Episode IX wayfinder transfer, and keep standalone releases distinct from numbered-film gates.
-updated: 2026-12-04T01:43:24Z
+next-action: Research Rogue One as a separate viewing choice. Scope the scene evidence for its link to Episode IV and retain the numerical-date and wayfinder limitations in research §7.
+updated: 2026-12-04T01:49:43Z
 idle-runs: 0
-note: 9/9 numbered films have partial coverage. 95 places, 127 events, 41 journeys and 52 codex entries cite 180 source IDs. The fleet rendezvous has verified ship positions but no verified system cell.
+note: 9/9 numbered-film routes partially covered. Two licensed or studio references agree on 9/9 relative placements. Two secondary lists agree on 9/9 year labels.
 
 # Star Wars
 
@@ -32,3 +32,5 @@ Track C · view: Galaxy
 - 2026-12-04T01:39:56Z: Verified 3/3 targeted Episode I scene anchors and the Episode IX broadcast and homestead epilogue. The surviving wayfinder’s hardware transfer still relies on the secondary synopsis. Added the Episode VI version distinction for Naboo. Sources 1c6c9b5cea8cf0b9b627ff463aa270689e2e0649 and research 90d4414b9119e8150163e760449bbf343d02044d.
 
 - 2026-12-04T01:43:24Z: Saved all five original-trilogy follow-ups: the Jundland encounter, Kenobi’s home, Yavin briefing, Episode V fleet rendezvous and Bright Tree Village. Expanded the compactor, carbon chamber and Executor entries and the opening-gate codex. Sources 3bf9771a794a3eb6f059232a365c8bee64d44343 and research d0d935293e4304d0bd389e3b118bbe2988da2d3a.
+
+- 2026-12-04T01:49:43Z: Verified 9/9 historical placements independently of the release gates. Recorded the evidence tier for each date and the Yavin epoch convention. Sources 021dd3fd864e56ff67a903da928851d4182e1287 and research 6824b01dca90695c2fd34e4edc024edfe023ea16.
