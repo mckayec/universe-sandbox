@@ -1,11 +1,11 @@
 # Harry Potter atlas research
 
-**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and the first five chapters of book 2. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
+**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
 
 | Gate | Work | Year | Scene coverage |
 |---|---|---|---|
 | 1 | Harry Potter and the Philosopher’s Stone | 1997 | 17/17 chapters have partial coverage. Later chapters mix official editorial and secondary scene evidence. |
-| 2 | Harry Potter and the Chamber of Secrets | 1998 | Chapters 1–5 of 18 have a first pass |
+| 2 | Harry Potter and the Chamber of Secrets | 1998 | 18/18 chapters have partial coverage. Direct text and exact room evidence remain uneven. |
 | 3 | Harry Potter and the Prisoner of Azkaban | 1999 | Not started |
 | 4 | Harry Potter and the Goblet of Fire | 2000 | Not started |
 | 5 | Harry Potter and the Order of the Phoenix | 2003 | Not started |
@@ -67,6 +67,10 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `knockturn-alley` · Knockturn Alley | London shopping area | Ch. 4. Harry’s trip by Floo brings him here before he rejoins the others. [C4] (L) | `wrong-fireplace` |
 | `borgin-and-burkes` · Borgin and Burkes | Shop on Knockturn Alley | Ch. 4. The shop trades in dark magical objects. Harry overhears the Malfoys during his unintended visit. [C4] (C) | `wrong-fireplace` |
 | `whomping-willow` · Whomping Willow | Tree in the Hogwarts grounds | Ch. 5. The tree strikes the car when it crashes. Its later significance remains hidden. [C5] (C) | `willow-crash` |
+| `myrtles-bathroom` · Myrtle’s bathroom | Room in Hogwarts | Ch. 9. The friends consult the ghost. The sink’s function is a separate ch. 16 disclosure. Keep the first-year troll room separate pending evidence of identity. [C9, C16, C19] (C) | `myrtle-interview`, `diary-found`, `chamber-entry` |
+| `chamber-tunnel` · Entrance tunnel | Passage below the bathroom | Ch. 16. A collapse separates Harry from Ron and Lockhart. [C16, C19] (C) | `tunnel-blocked` |
+| `chamber-of-secrets` · Inner chamber | Underground chamber at Hogwarts | Ch. 17. Harry finds Ginny and confronts Riddle here. [C17, C20] (C) | `diary-destroyed` |
+
 
 ## 4. Events
 
@@ -123,6 +127,22 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `wrong-fireplace` | `borgin-and-burkes` · Harry | Ch. 4. Harry emerges in the wrong shop during the Floo journey. Hagrid finds him in Knockturn Alley. [C4] (L) |
 | `king-cross-barrier` | `platform-nine-three-quarters` · Harry and Ron | Ch. 5. The boys reach the public side of the barrier but cannot cross it. Keep them outside the magical platform. [C5] (C) |
 | `willow-crash` | `whomping-willow` · Harry and Ron | Ch. 5. They fly to Hogwarts in the Anglia and crash in the tree. [C5] (C) |
+| `mandrake-lesson` | `hogwarts-castle` | Ch. 6. The pupils encounter mandrakes in Herbology. Use a school-level locator pending a greenhouse check. [C6] (L) |
+| `unseen-voice` | `hogwarts-castle` | Ch. 7. Harry hears a voice during detention. Keep the source unidentified at this chapter. [C7] (L) |
+| `first-inscription` | `hogwarts-castle` | Ch. 8. After the Deathday party the three follow the voice and find Mrs Norris and a message on the wall. [C8] (L) |
+| `myrtle-interview` | `myrtles-bathroom` | Ch. 9. The friends return to investigate after Binns recounts the Chamber legend. They question Myrtle. [C9] (L) |
+| `rogue-bludger` | `quidditch-pitch` | Ch. 10. A Bludger pursues Harry during the match. His injury and Lockhart’s attempted treatment lead to a stay in the hospital wing. [C10] (L) |
+| `duelling-snake` | `hogwarts-castle` | Ch. 11. Harry speaks to the snake conjured at the duelling club. Others interpret what they hear differently. [C11] (L) |
+| `polyjuice-interview` | `hogwarts-castle` | Ch. 12. Disguised as Crabbe and Goyle, Harry and Ron question Draco. Hermione does not accompany them. [C12] (L) |
+| `diary-found` | `myrtles-bathroom` | Ch. 13. Harry and Ron find the diary in the flooded bathroom. Its account of the earlier opening is evidence from Riddle’s perspective. [C13] (L) |
+| `hagrid-removed` | `hagrids-hut` | Ch. 14. Harry and Ron overhear the officials’ visit. Hagrid is taken away and Dumbledore is suspended. [C14] (L) |
+| `spider-colony` | `forbidden-forest` | Ch. 15. Harry and Ron follow spiders and meet the colony. The Anglia carries them away when the spiders threaten them. [C15] (L) |
+| `basilisk-clue` | `hospital-wing` | Ch. 16. Harry and Ron find Hermione’s evidence about the creature while visiting her. [C16] (L) |
+| `chamber-entry` | `myrtles-bathroom` | Ch. 16. Harry opens the passage at the sink using Parseltongue. Ron and Lockhart accompany him down. [C16, C19] (C) |
+| `tunnel-blocked` | `chamber-tunnel` | Ch. 16. Lockhart’s spell backfires. Harry goes on alone after the passage is blocked. [C16] (L) |
+| `diary-destroyed` | `chamber-of-secrets` | Ch. 17. Fawkes helps Harry face the basilisk. Harry uses a fang to destroy the diary and break Riddle’s hold on Ginny. [C17, C20] (C) |
+| `dobby-freed` | `hogwarts-castle` | Ch. 18. Harry induces Lucius to free Dobby. Keep the outcome hidden at the summer warning. [C18] (L) |
+
 
 ## 5. Journeys
 
@@ -149,6 +169,9 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`summer-car-rescue` · chapter 3.** Ron, Fred and George collect Harry at `four-privet-drive` and take him to `the-burrow`. [C2, C3] (C)
 - **`second-year-school-trip` · chapter 5.** The family goes from `the-burrow` to King’s Cross in the car. Only Harry and Ron continue from the closed barrier to `whomping-willow` by air. [C5] (C)
 
+- **`chamber-descent` · chapters 16–17.** `myrtles-bathroom` → `chamber-tunnel` → `chamber-of-secrets`. Three travelers enter. Harry reaches the inner chamber alone after the collapse. [C16, C17, C19] (C)
+
+
 ## 6. Codex
 
 - **`hagrid` · gate 1, chapter 1.** Dumbledore entrusts Harry’s transport to Hagrid. Sirius Black is identified as the lender of the motorcycle. Pin the journey to Hagrid. [P2] (C)
@@ -166,9 +189,12 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 - **`dobby` · chapter 2.** A house-elf who visits Harry’s bedroom with a warning about the coming school year. His later explanations require their own chapter locator. [C1, C2] (C)
 
+- **`riddle-diary` · chapters 13 and 17.** Harry first finds a seemingly blank diary. Only the later confrontation establishes how Riddle used it. Keep the object’s later-series classification out of this book gate. [C13, C17, C20] (C)
+
+
 ## 7. Open questions and continuation
 
-Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. Resume book 2 at chapter 6. Books 3–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Books 3–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
