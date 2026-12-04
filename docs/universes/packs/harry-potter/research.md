@@ -54,7 +54,7 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `girls-bathroom` · Girls’ bathroom | Room in Hogwarts | Ch. 10. The children find the troll here. [P13, P23] (C) | `halloween-rescue` |
 | `quidditch-pitch` · School Quidditch pitch | School grounds | Ch. 10–13. Training precedes the matches against Slytherin and Hufflepuff. [P13, P14, P16] (L) | `first-match`, `second-match` |
 | `school-library` · Hogwarts library | Castle library | Ch. 12. Harry and his friends search for information about Flamel. [P15] (L) | `flamel-search` |
-| `tower-handoff` · Tallest tower | Castle tower | Ch. 14. Harry and Hermione bring Norbert here for collection. The guide’s tallest-tower description is sufficient for a schematic marker. [P17] (L) | `norbert-departs` |
+| `tower-handoff` · Tallest tower (Astronomy Tower) | Castle tower | Ch. 14. Harry and Hermione bring Norbert here for collection. The chapter guide says “tallest tower”. The official location entry identifies the Astronomy Tower as the tallest. Use the former for scene wording and the latter as a linked identification. [P17, P27] (L) | `norbert-departs` |
 | `forbidden-forest` · Forbidden Forest | Beside Hogwarts grounds | Ch. 7 gives the warning. Ch. 15 supplies the detention journey into the forest. [P8, P18, P25] (C) | `forest-detention` |
 | `stone-chambers` · Chambers beneath the trapdoor | Connected rooms beneath Hogwarts | Ch. 16–17. The defenses lead toward the room containing the mirror. [P19, P20, P23] (C) | `chess-sacrifice`, `potion-choice`, `stone-recovered` |
 | `hospital-wing` · Hospital wing | School infirmary | Ch. 17. Harry recovers here after the confrontation. [P20] (L) | `hospital-explanation` |
@@ -163,8 +163,8 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `house-sorting` | `great-hall` · Harry and the Sorting Hat | Ch. 7. The Hat places Harry in Gryffindor. [P8] (C) |
 | `term-warnings` | `great-hall` · Dumbledore and the students | Ch. 7. Dumbledore warns students about the forest and the right-hand third-floor corridor. Both are mentioned here before Harry visits either. [P8] (C) |
 | `gryffindor-arrival` | `gryffindor-common-room` · Percy and the new Gryffindors | Ch. 7. Percy gives the portrait the password and shows the first years into their house quarters. [P8] (C) |
-| `first-potions` | `potions-classroom` · Harry and Snape | Ch. 8. Snape questions Harry during their first lesson. [P11] (L) |
-| `bank-report-at-tea` | `hagrids-hut` · Harry, Ron and Hagrid | Ch. 8. At tea Harry reads about the break-in at Gringotts and connects its date to his shopping trip. The discovery occurs at Hogwarts. Leave the culprit undisclosed. [P11] (L) |
+| `first-potions` | `potions-classroom` · Harry and Snape | Ch. 8. Snape singles Harry out with potion questions while Hermione repeatedly raises her hand. [P11, P26] (C) |
+| `bank-report-at-tea` | `hagrids-hut` · Harry, Ron and Hagrid | Ch. 8. At tea Harry reads about the break-in at Gringotts and connects its date to his shopping trip. Harry recognises 31 July as his birthday. Record the discovery at Hogwarts. Leave the culprit undisclosed. [P11, P26] (L) |
 | `seeker-selection` | `hogwarts-castle` | Ch. 9. Harry’s flying during the dispute over Neville’s Remembrall earns him the Seeker position. Use the school as an area marker. [P12] (L) |
 | `corridor-discovery` | `third-floor-corridor` | Ch. 9. Harry, Ron, Hermione and Neville evade Filch and encounter the dog while looking for cover. The proposed duel never happens. [P12, P21] (C) |
 | `halloween-rescue` | `girls-bathroom` | Ch. 10. Harry and Ron go to help Hermione. The three overcome the troll and become friends. [P13, P23] (C) |
@@ -172,7 +172,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `flamel-search` | `school-library` | Ch. 12. The search for Nicolas Flamel starts before the friends identify him in ch. 13. [P15, P16] (L) |
 | `mirror-family` | `hogwarts-castle` | Ch. 12. During a nighttime excursion Harry sees his family in the mirror. Ron’s experience later demonstrates that its image depends on the viewer. [P15, P22] (C) |
 | `second-match` | `quidditch-pitch` | Ch. 13. With Snape refereeing, Harry catches the Snitch against Hufflepuff. [P16] (L) |
-| `norbert-hatches` | `hagrids-hut` | Ch. 14. Hagrid’s dragon hatches. Its rapid growth makes the cabin an untenable hiding place. [P17] (L) |
+| `norbert-hatches` | `hagrids-hut` | Ch. 14. Hagrid’s dragon hatches. Its rapid growth makes the cabin an untenable hiding place. [P17, P27] (C) |
 | `norbert-departs` | `tower-handoff` | Ch. 14. Harry and Hermione hand over the dragon for transport to Charlie in Romania. Their own trip ends at Hogwarts. [P17] (L) |
 | `forest-detention` | `forbidden-forest` | Ch. 15. Hagrid leads the detention party in search of an injured unicorn. Firenze helps Harry after he encounters the dead animal. [P18, P25] (C) |
 | `chess-sacrifice` | `stone-chambers` | Ch. 16. Ron directs the game and sacrifices his own piece so that Harry and Hermione can continue. [P19, P23] (C) |
@@ -296,7 +296,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `ministry-arrival` | `ministry-phone-box` · Arthur and Harry | Ch. 7. Their visit begins through the visitor entrance. The changed time and venue prompt a hurried trip downstairs. [O3] (C) |
 | `underage-hearing` | `courtroom-ten` · Harry, Dumbledore and Mrs Figg | Ch. 8. Dumbledore assists the defense. Figg testifies about the dementors. Harry is cleared. [O3] (C) |
 | `order-photo` | `number-twelve` · Moody and Harry | Ch. 9. Moody shows Harry an old group photograph. Its subjects belong to the earlier Order. [O4] (C) |
-| `fifth-year-train` | `hogwarts-express` · Harry and Luna | Ch. 10. Harry meets Luna on the journey. By the carriages he sees animals where he previously saw none. [O2] (L) |
+| `fifth-year-train` | `hogwarts-express` · Harry and Luna | Ch. 10. Sirius accompanies Harry to the platform in dog form. Harry meets Luna on the train. By the carriages he sees animals where he previously saw none. [O2, P28] (L) |
 | `umbridge-at-feast` | `great-hall` · Umbridge and the students | Ch. 11. The new Defence teacher speaks at the opening feast. [O2] (L) |
 | `quill-detention` | `hogwarts-castle` · Harry and Umbridge | Ch. 12–13. A disagreement in class leads to detention. Writing with Umbridge’s quill cuts Harry’s hand. [O2, O5] (C) |
 | `fireplace-contact` | `gryffindor-common-room` · Harry and Sirius | Ch. 14 and 17. Sirius uses the fire to speak from elsewhere. On the later occasion someone almost catches him. These are remote conversations. [O2] (L) |
@@ -356,6 +356,8 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 **`trapdoor-descent` · gate 1, chapters 16–17.** From `third-floor-corridor` to `stone-chambers`. The party passes the dog, plant, keys and chessboard. Ron stays behind. Harry and Hermione pass the unconscious troll and reach the potions. Harry goes forward alone to the mirror. [P19, P20, P23, P24] (C)
 
+**`first-year-homeward` · gate 1, chapter 17.** Hagrid leads the students to boats on `hogwarts-lake`. The London terminus is `platform-nine-three-quarters` at `kings-cross`. The source quotes the boat departure and identifies the terminal. Omit intermediate stations and leave the transfer from the lake schematic. [P20, P28] (L)
+
 
 ### Gate 2 · Chamber of Secrets
 
@@ -387,7 +389,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`advance-guard-flight` · chapters 3–4.** `four-privet-drive` → `grimmauld-square` by broom → `number-twelve` on foot. The residence only appears to Harry after the address is shared. Use schematic air travel. [O1] (C)
 - **`hearing-visit` · chapters 7–8.** Harry and Arthur travel from `number-twelve` to `ministry-phone-box`. The hearing takes place at `courtroom-ten`. Do not draw a trip to the office where it had originally been scheduled. [O2, O3] (C)
 - **`arthur-hospital-visit` · chapter 22.** Harry and the Weasley children leave `hogwarts-castle` for `number-twelve`. Later the visitors take the Underground and reach `hospital-shopfront`, then `st-mungos`. Use the named endpoints and omit speculative stations. [O2, O8] (C)
-- **`thestral-journey` · chapters 33–35.** Harry, Ron, Hermione, Ginny, Neville and Luna travel from the `forbidden-forest` to London. They enter by `ministry-phone-box`, reach `mysteries-department` and search `prophecy-hall`. The fight splits the group. Draw the shared route only to the split. Sirius arrives later with the Order by a separately evidenced route. Its means and intermediate stops are unverified here. [O2, O10, O12, O13] (C)
+- **`thestral-journey` · chapters 33–35.** Harry, Ron, Hermione, Ginny, Neville and Luna travel from the `forbidden-forest` to London. They enter by `ministry-phone-box`, reach `mysteries-department` and search `prophecy-hall`. The fight splits the group. Draw the shared route only to the split. Sirius arrives later with the Order. His route and means of travel are unverified here. [O2, O10, O12, O13] (C)
 
 ### Gate 6 · Half-Blood Prince
 
@@ -403,7 +405,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`sorting-hat` · gate 1, chapter 7.** The Hat assigns each new pupil to a house. Attach Harry’s assignment to the Great Hall ceremony. [P8] (C)
 
 - **`mirror-of-erised` · gate 1, chapter 12.** The mirror shows what its viewer longs for. Gate its later use as a hiding place to chapter 17. [P15, P20, P22] (C)
-- **`norbert` · gate 1, chapter 14.** Hagrid raises a dragon at home and entrusts it to Charlie’s contacts. The intended destination is Romania. [P17] (L)
+- **`norbert` · gate 1, chapter 14.** Hagrid raises a dragon at home and entrusts it to Charlie’s contacts. Romania is the intended destination at this gate. A later account confirms the sanctuary. [P17, P27] (C)
 
 
 ### Gate 2 · Chamber of Secrets
@@ -444,7 +446,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 ## 7. Open questions and continuation
 
-Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Continue book 6 from chapter 5. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Book 7 has no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Chapters 8–17 have partial coverage. The first Potions questions have an official extract. Check the full newspaper scene, tower handoff and transfer from the first-year boats to the train against the novel before adding a detailed route. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Continue book 6 from chapter 5. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Book 7 has no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
