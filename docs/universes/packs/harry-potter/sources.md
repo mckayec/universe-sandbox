@@ -54,3 +54,23 @@ The chapter guides are secondary. Contemporary chapter numbering follows the boo
 | C3 | [Lexicon, CS3](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs3/) and the twins feature in C2 | The rescuers and their destination. |
 | C4 | [Lexicon, CS4](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs4/) and [official Borgin and Burkes entry](https://www.harrypotter.com/fact-file/locations/borgin-and-burkes) | The unintended Floo stop, its shop and the separate shopping district. |
 | C5 | [Lexicon, CS5](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs5/) and [official Willow entry](https://www.harrypotter.com/fact-file/plants-and-potions/the-whomping-willow) | Closed platform barrier and the two boys’ arrival by car. Later disclosures about the tree are excluded. |
+
+## Book 2 · chapters 6–18
+
+| ID | Opened chapter reference | What it supports |
+|---|---|---|
+| C6 | [Harry Potter Lexicon, chapter 6](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs6/) | Mandrakes in Herbology and Lockhart’s first lesson. Secondary book guide. |
+| C7 | [Harry Potter Lexicon, chapter 7](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs7/) | Detentions and first voice. Secondary book guide. |
+| C8 | [Harry Potter Lexicon, chapter 8](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs8/) | Deathday party and discovery of Mrs Norris. Secondary book guide. |
+| C9 | [Harry Potter Lexicon, chapter 9](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs9/) | Binns’s account, then the visit to Myrtle. Secondary book guide. |
+| C10 | [Harry Potter Lexicon, chapter 10](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs10/) | Restricted Section, rogue Bludger and hospital wing. Secondary book guide. |
+| C11 | [Harry Potter Lexicon, chapter 11](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs11/) | Potion preparation and the snake at the duelling club. Secondary book guide. |
+| C12 | [Harry Potter Lexicon, chapter 12](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs12/) | The disguised interview with Draco. Secondary book guide. |
+| C13 | [SparkNotes, chapter 13](https://www.sparknotes.com/lit/potter2/section13/) | Recovery of the diary. Treat its account as testimony. Secondary book guide. |
+| C14 | [Harry Potter Lexicon, chapter 14](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs14/) | Hagrid taken away and Dumbledore suspended. Secondary book guide. |
+| C15 | [Harry Potter Lexicon, chapter 15](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs15/) | Forest encounter and escape in the car. Secondary book guide. |
+| C16 | [Harry Potter Lexicon, chapter 16](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs16/) | Identifying the basilisk, finding the entrance and the blocked tunnel. Secondary book guide. |
+| C17 | [Harry Potter Lexicon, chapter 17](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs17/) | Chamber, Ginny and destruction of the diary. Secondary book guide. |
+| C18 | [Harry Potter Lexicon, chapter 18](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs18/) | Dobby released. Secondary book guide. |
+| C19 | [Official bathroom entry](https://www.harrypotter.com/fact-file/locations/moaning-myrtles-bathroom) and [Hidden entrances](https://www.harrypotter.com/features/web-hidden-entrances-wizarding-world) | Myrtle’s room and opening the marked sink. The second source includes a short book excerpt. No floor number adopted. |
+| C20 | [Official diary entry](https://www.harrypotter.com/fact-file/objects/tom-riddles-diary) | Ginny’s connection and the fang that destroys the diary. The reference’s later-series explanation stays outside the second-book layer. |
