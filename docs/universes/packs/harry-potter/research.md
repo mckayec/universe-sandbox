@@ -72,7 +72,9 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `headmaster-office` · Dumbledore’s office | Room in Hogwarts | Book 2, ch. 12. Harry questions the Sorting Hat during his first visit. [C12] (L) | `hat-in-office` |
 | `chamber-tunnel` · Entrance tunnel | Passage below the bathroom | Ch. 16. A collapse separates Harry from Ron and Lockhart. [C16, C19] (C) | `tunnel-blocked` |
 | `chamber-of-secrets` · Inner chamber | Underground chamber at Hogwarts | Ch. 17. Harry finds Ginny and confronts Riddle here. [C17, C20] (C) | `diary-destroyed` |
-
+| `lockhart-office` · Lockhart’s office | Hogwarts, off the second-floor corridor | Ch. 7. Harry addresses fan mail here during detention. [C22] (C) | `unseen-voice` |
+| `slytherin-common-room` · Slytherin common room | Hogwarts dungeons | Ch. 12. Draco leads the disguised visitors through the concealed entrance. [C12, C22] (C) | `polyjuice-interview` |
+| `mcgonagall-office` · McGonagall’s office | Hogwarts | Ch. 17–18. Fawkes leads the party here from the bathroom. [C23] (C) | `chamber-reunion` |
 
 ### Gate 3 · Prisoner of Azkaban
 
@@ -88,7 +90,7 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `honeydukes` · Honeydukes | Shop in Hogsmeade | Ch. 10. The cellar is the far end of a passage from a statue inside the castle. [A5, A6] (C) | `honeydukes-passage` |
 | `three-broomsticks` · The Three Broomsticks | Pub in Hogsmeade | Book 3, ch. 10. Harry overhears adults discussing Sirius. Keep what he hears at this gate as testimony. [A6, O9] (C) | `pub-account` |
 | `shrieking-shack` · Shrieking Shack | House on the outskirts of Hogsmeade | Keep its public reputation separate from Lupin’s explanation in ch. 18. [A3, A7] (C) | `shack-reunion` |
-| `flitwick-office` · Flitwick’s office | Room within Hogwarts | Ch. 21. A chapter reference places the window on the seventh floor relative to the West Tower. Use a room marker pending a direct-text check. [A8, A10] (L) | `window-escape` |
+| `flitwick-office` · Flitwick’s office | Room within Hogwarts | Ch. 21. Dumbledore specifies the seventh floor and the thirteenth window relative to the right of the West Tower. The directions give no compass bearing. [A8, A10, A11] (C) | `window-escape` |
 
 
 ### Gate 4 · Goblet of Fire
@@ -186,7 +188,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `term-warnings` | `great-hall` · Dumbledore and the students | Ch. 7. Dumbledore warns students about the forest and the right-hand third-floor corridor. Both are mentioned here before Harry visits either. [P8] (C) |
 | `gryffindor-arrival` | `gryffindor-common-room` · Percy and the new Gryffindors | Ch. 7. Percy gives the portrait the password and shows the first years into their house quarters. [P8] (C) |
 | `first-potions` | `potions-classroom` · Harry and Snape | Ch. 8. Snape singles Harry out with potion questions while Hermione repeatedly raises her hand. [P11, P26] (C) |
-| `bank-report-at-tea` | `hagrids-hut` · Harry, Ron and Hagrid | Ch. 8. At tea Harry reads about the break-in at Gringotts and connects its date to his shopping trip. Harry recognises 31 July as his birthday. Record the discovery at Hogwarts. Leave the culprit undisclosed. [P11, P26] (L) |
+| `bank-report-at-tea` | `hagrids-hut` · Harry, Ron and Hagrid | Ch. 8. A newspaper clipping dates the break-in to 31 July and says the vault was already empty. Harry connects that report with his own visit to vault 713. [P11, P26, P29] (C) |
 | `seeker-selection` | `hogwarts-castle` | Ch. 9. Harry’s flying during the dispute over Neville’s Remembrall earns him the Seeker position. Use the school as an area marker. [P12] (L) |
 | `corridor-discovery` | `third-floor-corridor` | Ch. 9. Harry, Ron, Hermione and Neville evade Filch and encounter the dog while looking for cover. The proposed duel never happens. [P12, P21] (C) |
 | `halloween-rescue` | `girls-bathroom` | Ch. 10. Harry and Ron go to help Hermione. The three overcome the troll and become friends. [P13, P23] (C) |
@@ -195,7 +197,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `mirror-family` | `hogwarts-castle` | Ch. 12. During a nighttime excursion Harry sees his family in the mirror. Ron’s experience later demonstrates that its image depends on the viewer. [P15, P22] (C) |
 | `second-match` | `quidditch-pitch` | Ch. 13. With Snape refereeing, Harry catches the Snitch against Hufflepuff. [P16] (L) |
 | `norbert-hatches` | `hagrids-hut` | Ch. 14. Hagrid’s dragon hatches. Its rapid growth makes the cabin an untenable hiding place. [P17, P27] (C) |
-| `norbert-departs` | `tower-handoff` | Ch. 14. Harry and Hermione hand over the dragon for transport to Charlie in Romania. Their own trip ends at Hogwarts. [P17] (L) |
+| `norbert-departs` | `tower-handoff` | Ch. 14. Four of Charlie’s friends arrive on broomsticks and take Norbert in a harness. Harry and Hermione descend the spiral stairs on foot. Romania is the intended destination for the dragon. [P17, P29] (C) |
 | `forest-detention` | `forbidden-forest` | Ch. 15. Hagrid leads the detention party in search of an injured unicorn. Firenze helps Harry after he encounters the dead animal. [P18, P25] (C) |
 | `chess-sacrifice` | `stone-chambers` | Ch. 16. Ron directs the game and sacrifices his own piece so that Harry and Hermione can continue. [P19, P23] (C) |
 | `potion-choice` | `stone-chambers` | Ch. 16. After passing an unconscious troll, Hermione solves the potion puzzle. Harry proceeds toward the Stone. These two obstacles appear in the book. [P19, P23, P24] (C) |
@@ -215,12 +217,12 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `king-cross-barrier` | `platform-nine-three-quarters` · Harry and Ron | Ch. 5. The boys reach the public side of the barrier but cannot cross it. Keep them outside the magical platform. [C5] (C) |
 | `willow-crash` | `whomping-willow` · Harry and Ron | Ch. 5. They fly to Hogwarts in the Anglia and crash in the tree. [C5] (C) |
 | `mandrake-lesson` | `hogwarts-castle` | Ch. 6. The pupils encounter mandrakes in Herbology. Use a school-level locator pending a greenhouse check. [C6] (L) |
-| `unseen-voice` | `hogwarts-castle` | Ch. 7. Harry hears a voice during detention. Keep the source unidentified at this chapter. [C7] (L) |
+| `unseen-voice` | `lockhart-office` | Ch. 7. Harry hears the voice while addressing fan mail. Ron has a separate detention with Filch in the trophy room. The speaker is unknown to Harry. [C7, C22] (C) |
 | `first-inscription` | `hogwarts-castle` | Ch. 8. After the Deathday party the three follow the voice and find Mrs Norris and a message on the wall. [C8] (L) |
 | `myrtle-interview` | `myrtles-bathroom` | Ch. 9. The friends return to investigate after Binns recounts the Chamber legend. They question Myrtle. [C9] (L) |
 | `rogue-bludger` | `quidditch-pitch` | Ch. 10. A Bludger pursues Harry during the match. His injury and Lockhart’s attempted treatment lead to a stay in the hospital wing. [C10] (L) |
 | `duelling-snake` | `hogwarts-castle` | Ch. 11. Harry speaks to the snake conjured at the duelling club. Others interpret what they hear differently. [C11] (L) |
-| `polyjuice-interview` | `hogwarts-castle` | Ch. 12. Disguised as Crabbe and Goyle, Harry and Ron question Draco. Hermione does not accompany them. [C12] (L) |
+| `polyjuice-interview` | `slytherin-common-room` | Ch. 12. Harry and Ron leave Myrtle’s bathroom disguised as Goyle and Crabbe, follow Draco and question him in his common room. They return to Hermione in the bathroom. [C12, C22] (C) |
 | `hat-in-office` | `headmaster-office` · Harry | Ch. 12. Alone with the Sorting Hat, Harry asks about his placement in Gryffindor. [C12] (L) |
 | `diary-found` | `myrtles-bathroom` | Ch. 13. Harry and Ron find the diary in the flooded bathroom. Its account of the earlier opening is evidence from Riddle’s perspective. [C13] (L) |
 | `hagrid-removed` | `hagrids-hut` | Ch. 14. Harry and Ron overhear the officials’ visit. Hagrid is taken away and Dumbledore is suspended. [C14] (L) |
@@ -229,6 +231,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `chamber-entry` | `myrtles-bathroom` | Ch. 16. Harry opens the passage at the sink using Parseltongue. Ron and Lockhart accompany him down. [C16, C19] (C) |
 | `tunnel-blocked` | `chamber-tunnel` | Ch. 16. Lockhart’s spell backfires. Harry goes on alone after the passage is blocked. [C16] (L) |
 | `diary-destroyed` | `chamber-of-secrets` | Ch. 17. Fawkes helps Harry face the basilisk. Harry uses a fang to destroy the diary and break Riddle’s hold on Ginny. [C17, C20] (C) |
+| `chamber-reunion` | `mcgonagall-office` | Ch. 17–18. Ginny reaches her parents and the children recount the rescue. [C23] (C) |
 | `dobby-freed` | `hogwarts-castle` | Ch. 18. Harry induces Lucius to free Dobby. Keep the outcome hidden at the summer warning. [C18] (L) |
 
 
@@ -259,7 +262,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `shack-reunion` | `shrieking-shack` | Ch. 17–19. A dog drags Ron under the Willow. Harry and Hermione follow. Lupin explains his school history. The confrontation identifies Pettigrew and overturns the earlier account of the betrayal. Reveal each explanation only in its chapter. [A3, A7] (L) |
 | `lakeside-first-pass` | `hogwarts-lake` | Ch. 20. After the group leaves the Shack, Lupin transforms and Pettigrew escapes. Harry experiences a rescue whose source he does not initially understand. [A3, A8] (L) |
 | `lakeside-second-pass` | `hogwarts-lake` | Ch. 21. Having gone back with Hermione, Harry casts the Patronus he previously witnessed. This is the same encounter seen from a second position. [A3, A8, A9] (C) |
-| `window-escape` | `flitwick-office` | Ch. 21. Harry and Hermione bring Buckbeak to the window. Black escapes on the hippogriff. The students return without him. [A3, A8, A10] (L) |
+| `window-escape` | `flitwick-office` → castle battlements | Ch. 21. Black joins both students on Buckbeak at the window. The students dismount on the battlements before Black flies on alone. [A3, A8, A11] (C) |
 | `third-year-return` | `hospital-wing` | Ch. 22. Harry and Hermione are back in the infirmary when Snape complains about Black’s escape. Later the friends return to London aboard the school train. [A3] (L) |
 
 
@@ -452,7 +455,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 **`trapdoor-descent` · gate 1, chapters 16–17.** From `third-floor-corridor` to `stone-chambers`. The party passes the dog, plant, keys and chessboard. Ron stays behind. Harry and Hermione pass the unconscious troll and reach the potions. Harry goes forward alone to the mirror. [P19, P20, P23, P24] (C)
 
-**`first-year-homeward` · gate 1, chapter 17.** Hagrid leads the students to boats on `hogwarts-lake`. The London terminus is `platform-nine-three-quarters` at `kings-cross`. The source quotes the boat departure and identifies the terminal. Omit intermediate stations and leave the transfer from the lake schematic. [P20, P28] (L)
+**`first-year-homeward` · gate 1, chapter 17.** Hagrid leads the students to boats on `hogwarts-lake`. The London terminus is `platform-nine-three-quarters` at `kings-cross`. The novel moves directly from the lake crossing to boarding the Hogwarts Express. Leave the walk to the train and any intermediate stations unspecified. [P20, P28, P29] (C)
 
 
 ### Gate 2 · Chamber of Secrets
@@ -460,7 +463,8 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`summer-car-rescue` · chapter 3.** Ron, Fred and George collect Harry at `four-privet-drive` and take him to `the-burrow`. [C2, C3] (C)
 - **`second-year-school-trip` · chapter 5.** The family goes from `the-burrow` to King’s Cross in the car. Only Harry and Ron continue from the closed barrier to `whomping-willow` by air. [C5] (C)
 
-- **`chamber-descent` · chapters 16–17.** `myrtles-bathroom` → `chamber-tunnel` → `chamber-of-secrets`. Three travelers enter. Harry reaches the inner chamber alone after the collapse. [C16, C17, C19] (C)
+- **`chamber-descent` · chapters 16–17.** `myrtles-bathroom` → `chamber-tunnel` → `chamber-of-secrets`. Harry, Ron and Lockhart enter the tunnel. Harry reaches the inner chamber alone after the collapse. [C16, C17, C19] (C)
+- **`chamber-return` · chapters 17–18.** Harry and Ginny rejoin Ron and reach Lockhart at the pipe. Fawkes lifts all four to `myrtles-bathroom`. They walk behind the phoenix to `mcgonagall-office`, where Ginny’s parents and Dumbledore are waiting. [C23] (C)
 
 
 ### Gate 3 · Prisoner of Azkaban
@@ -470,7 +474,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 - **`honeydukes-shortcut` · chapter 10.** `hogwarts-castle` → `honeydukes` → `hogsmeade`. The one-eyed witch statue and the shop cellar are opposite ends of one route. [A5, A6] (C)
 - **`willow-to-shack` · chapters 17–20.** `whomping-willow` → `shrieking-shack`, then back through the same passage. This entrance is distinct from the shop route. [A3, A7, A8] (C)
-- **`rescue-night-revisited` · chapters 21–22.** Harry and Hermione leave the infirmary by traveling back in time. They free Buckbeak, Harry acts at the lake, and both fly to `flitwick-office`. Black leaves separately on Buckbeak. The students return to `hospital-wing`. Preserve both perspectives on the lakeside rescue. [A3, A8–A10] (L)
+- **`rescue-night-revisited` · chapters 21–22.** Harry and Hermione leave the infirmary by traveling back in time. They free Buckbeak. On the second passage through these hours Harry casts the Patronus across the lake towards his earlier self. The students later collect Black at `flitwick-office`, land with him on the battlements and return to `hospital-wing` after he leaves. [A3, A8–A11] (C)
 
 
 ### Gate 4 · Goblet of Fire
@@ -568,7 +572,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 ## 7. Open questions and continuation
 
-Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Check the full newspaper scene, tower handoff and transfer from the first-year boats to the train against the novel before adding a detailed route. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Resume Deathly Hallows at chapter 28. Check the Hogsmeade tunnel and which parties enter the Chamber, the Shrieking Shack and the forest. The epilogue needs its own time layer. Check the boundary between what Morfin remembers and what Dumbledore reconstructs before mapping the Riddle murders. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Check the later arrivals after the seven flights before drawing any additional Portkey legs. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Direct text checks cover the clipping, tower handoff, lake crossing, second-year detentions, Slytherin interview, Chamber return and third-year rescue [P29, C22, C23, A11]. The book gives no street route between the lake and train. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. All 198 numbered chapters and the epilogue now have an initial pass. The fourth-year Portkey and interview rooms are next for direct text checks. Check the boundary between what Morfin remembers and what Dumbledore reconstructs before mapping the Riddle murders. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Check the later arrivals after the seven flights before drawing any additional Portkey legs. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
