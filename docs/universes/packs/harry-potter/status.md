@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue named characters beyond the nine principal entries and review underrepresented sites and event links across the seven chapter inventories. Keep the railway and island landing schematic.
-updated: 2026-12-04T05:56:06Z
+next-action: Audit the outstanding named cast and Hogwarts scene locations against all seven chapter inventories. Reconcile new event IDs with place cards and verify earliest reader-visible labels before considering handoff.
+updated: 2026-12-04T06:00:29Z
 idle-runs: 0
-note: Verified the book-six storage configuration, seventh-year identification and five Hogwarts sites.
+note: Expanded the character table from 9 to 18 and checked three additional Hogwarts events.
 
 # The Wizarding World (Harry Potter)
 
@@ -109,3 +109,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T05:48:47Z: 143 places, 267 events, 38 journeys, 50 codex entries and 23 recurring-place era records. The school references first occur before the foreign delegations arrive. The fourth-year room anecdote is separate from Dobby’s later identification. Research d9a30b33be4631ef6b37f396e9dc851f7c6394ff. Sources b119002d24ff057f0e89a7662b7aaf73c4a1d7f5.
 
 - 2026-12-04T05:56:06Z: Recorded five places, five events and a codex entry. The chapter 6–7 arrival route now follows the harbour and waiting chamber. Book 6 reveals the tiara as a cupboard marker. Its identification belongs to book 7. Inventory now has 148 places, 272 events, 38 journeys and 51 codex entries. Research 756726d4e181a16fe9f7e360c016bafbdc55b220. Sources 3bac003b5bf67ccc19fc514e7d14b877ee0fda91.
+
+- 2026-12-04T06:00:29Z: Added nine character histories and three Hogwarts events. Current inventory is 148 places, 275 events, 38 journeys and 60 codex entries, including 18 named character histories. All 198 chapters and the epilogue have partial coverage. Research c2cf94335c2229cd356461982ed2180d6aaac98b. Sources aa3a40fe87f605bdf2ba30533caa4dd0de43411d.
