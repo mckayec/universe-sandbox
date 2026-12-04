@@ -89,6 +89,7 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `eeylops` · Eeylops Owl Emporium | Owl shop in Diagon Alley | Ch. 5. Harry leaves with a snowy owl. [B13] (C) | `birthday-owl` |
 | `gryffindor-boys-dormitory` · Harry’s Gryffindor dormitory | Up the spiral stairs from the Gryffindor common room | Ch. 7. The five beds mark the boys’ sleeping quarters. Keep the later intrusion behind its third-year gate. [A14] (C) | `gryffindor-arrival` |
 | `history-classroom` · History of Magic classroom | Hogwarts castle | Ch. 8 introduces Binns’s class. Book 2, ch. 9 places Hermione’s question about the Chamber during his lesson. Book 3, ch. 12 explicitly locates Harry’s evening practice in his classroom. Floor unspecified. [B12, A14] (C) | `history-chamber-lesson`, `patronus-practice` |
+| `hogwarts-entrance-hall` · Entrance Hall | Inside the front doors of Hogwarts castle | Ch. 7. McGonagall leads the first years across the flagstones. The marble stairs lead up from the hall. [P8, G15] (C) | `house-sorting` (approach) |
 
 ### Gate 2 · Chamber of Secrets
 
@@ -148,6 +149,9 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `moody-office` · Moody’s office | Hogwarts | Ch. 35. The impostor takes Harry to this office after the final task. [G14] (C) | `impostor-identified` |
 | `hangleton-graveyard` · Little Hangleton graveyard | Burial ground in Little Hangleton | Ch. 1 refers to the family burials. Harry’s own arrival is a ch. 32 disclosure. [G1, G6, G11] (C) | `graveyard-arrival`, `followers-summoned`, `cup-escape` |
 | `st-mungos` · St Mungo’s Hospital | London hospital, reported location | Book 4, ch. 30. Dumbledore tells Harry that Neville’s parents live here. The later visit has its own event gate. [G4, O4] (C) | `longbottom-report` |
+| `wand-inspection-room` · Classroom used for wand inspection | Hogwarts castle, floor unspecified | Ch. 18. Desks are moved to accommodate the judges. Harry comes from Potions and returns here after Rita’s interview. [G16] (C) | `wand-weighing` |
+| `skeeter-broom-cupboard` · Broom cupboard | Near the wand inspection classroom | Ch. 18. Rita leads Harry out of the classroom to interview him. Dumbledore finds them here. [G16] (C) | `skeeter-cupboard-interview` |
+| `dragon-holding-pen` · Dragons’ holding enclosure | Along the perimeter of the Forbidden Forest | Ch. 19. All four dragons are inside a fenced pen when Harry sees them before the task. Its exact position relative to the tournament arena is unknown. [G16] (C) | `dragon-preview` |
 
 ### Gate 5 · Order of the Phoenix
 
@@ -336,36 +340,37 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `boot-departure` | `stoatshead-hill` · Weasley party and Diggorys | Ch. 6. Nine people touch the boot at the scheduled time. The arrival official identifies their departure point. [G1] (C) |
 | `cup-camp-arrival` | `world-cup-camp` · Harry and the Weasleys | Ch. 7. After the Portkey landing the travelers reach the camp and pitch their tents. [G1, G4] (C) |
 | `ireland-wins` | `world-cup-stadium` · Ireland and Bulgaria | Ch. 8. Ireland wins the final even though Bulgaria’s Krum takes the Snitch. [G3, G4] (C) |
-| `mark-in-woods` | `cup-woods` · Harry, Ron and Hermione | Ch. 9. The Mark appears overhead. Winky’s discovery nearby does not establish who cast it. [G5] (L) |
-| `cup-return` | `the-burrow` · returning party | Ch. 10. The party returns by Portkey. News coverage follows the disturbances. [G4] (L) |
-| `fourth-year-express` | `hogwarts-express` | Ch. 11. The students return to school by train after reaching the station by taxi. [G4] (L) |
+| `mark-in-woods` | `cup-woods` · Harry, Ron and Hermione | Ch. 9. The Mark appears overhead. Winky’s discovery nearby does not establish who cast it. [G5, G15] (C) |
+| `cup-return` | `stoatshead-hill` → `the-burrow` · returning party | Ch. 10. A rubber tyre serves as the return Portkey. The party arrives on the hill and walks home through Ottery St Catchpole. [G4, G15] (C) |
+| `fourth-year-express` | `hogwarts-express` | Ch. 11. The students return to school by train after reaching the station by taxi. [G4, G15] (C) |
 | `tournament-announced` | `great-hall` | Ch. 12. Dumbledore announces the Triwizard Tournament at the start-of-term feast. [G4, G6] (C) |
-| `courtyard-dispute` | `hogwarts-castle` | Ch. 13. A confrontation between Draco and Harry draws the new Defence teacher’s intervention. Exact corridor position unverified. [G4] (L) |
-| `defence-demonstration` | `hogwarts-castle` | Ch. 14. The new professor introduces the Unforgivable Curses in class. Preserve his apparent identity until the later revelation. [G4] (L) |
+| `entrance-hall-dispute` | `hogwarts-entrance-hall` | Ch. 13. A confrontation between Draco and Harry draws the new Defence teacher’s intervention. Harry turns to see a white ferret where Draco had stood. The marble staircase and flagstones place the scene inside the hall. [G4, G15] (C) |
+| `defence-demonstration` | `hogwarts-castle` | Ch. 14. The new professor introduces the Unforgivable Curses in class. Preserve his apparent identity until the later revelation. [G4, G15] (C) |
 | `visiting-schools` | `hogwarts-castle` | Ch. 15. The school receives delegations from Beauxbatons and Durmstrang. Represent the host grounds as their arrival site. The children do not travel to the two foreign schools. [G4, G9] (C) |
 | `fourth-champion` | `great-hall` | Ch. 16–17. The Goblet selects Fleur, Krum and Cedric, then returns Harry’s name. The officials debate the unexpected selection after the ceremony. [G4, G6] (C) |
-| `wand-weighing` | `hogwarts-castle` | Ch. 18. Harry attends the inspection of the champions’ wands and meets Rita Skeeter. [G4] (L) |
-| `dragon-preview` | `hogwarts-castle` | Ch. 19. Hagrid lets Harry see the dragons ahead of the first task. Keep this discovery separate from the public contest. [G4] (L) |
+| `wand-weighing` | `wand-inspection-room` | Ch. 18. In a small classroom Ollivander inspects the four champions’ wands. The cupboard interview precedes the inspection. [G4, G16] (C) |
+| `dragon-preview` | `dragon-holding-pen` | Ch. 19. Hagrid lets Harry see the dragons ahead of the first task. Keep this discovery separate from the public contest. [G4, G16] (C) |
 | `golden-egg` | `dragon-arena` | Ch. 20. On 24 November Harry uses his broom to retrieve the golden egg guarded by the Hungarian Horntail. [G4, G6, G7] (C) |
 | `kitchen-reunion` | `hogwarts-kitchens` | Ch. 21. Hermione takes Harry and Ron to the kitchens, where they find Dobby and Winky. [G4, G8] (C) |
-| `ball-partners` | `hogwarts-castle` | Ch. 22. The champions learn they must open the Yule Ball with partners. Harry arranges to go with Parvati. [G4] (L) |
-| `yule-ball` | `great-hall` | Ch. 23. Students from the three schools attend the ball. Keep later overheard conversations separate from the dance floor. [G4] (L) |
-| `bagman-offer` | `hogsmeade` | Ch. 24. In the village Bagman offers Harry help with the tournament. Harry declines. [G4] (L) |
+| `ball-partners` | `gryffindor-common-room` | Ch. 22. After McGonagall explains the champions’ opening dance in class, Harry asks Parvati in the common room. [G4, G16] (C) |
+| `yule-ball` | `great-hall` | Ch. 23. Students from the three schools attend the ball. Keep later overheard conversations separate from the dance floor. [G4, G16] (C) |
+| `bagman-offer` | `three-broomsticks` | Ch. 24. At the end of the bar Bagman offers Harry help with the tournament. Harry declines. [G4, G16] (C) |
 | `egg-underwater` | `prefects-bathroom` | Ch. 25. Harry works out how to hear the golden egg’s clue in water. His encounter with the map comes afterward. [G4, G7] (C) |
 | `lake-hostages` | `hogwarts-lake` | Ch. 26. On 24 February Harry uses gillyweed provided by Dobby and brings Ron and Gabrielle to the surface. [G4, G6–G8] (C) |
 | `sirius-outside-village` | `sirius-mountain-cave` | Ch. 27. Harry, Ron and Hermione meet Sirius in dog form at a stile outside Hogsmeade. He leads them uphill on a stony path. They hear his account of the Crouch family inside the cave. [G4, G13] (C) |
-| `crouch-disappears` | `hogwarts-castle` | Ch. 28. Harry and Krum encounter a disoriented Crouch on the grounds. Harry seeks Dumbledore. Crouch is gone when help arrives. [G4] (L) |
-| `fourth-year-vision` | `hogwarts-castle` | Ch. 29. Harry dreams in Divination and takes his concerns to Dumbledore. His body remains at school. [G4] (L) |
+| `crouch-disappears` | `forbidden-forest` · edge on the school grounds | Ch. 28. Harry and Krum encounter a disoriented Crouch near an oak by the forest edge. Harry seeks Dumbledore. Crouch is gone when help arrives. [G4, G17] (C) |
+| `fourth-year-vision` | `north-tower-classroom` | Ch. 29. Harry dreams in Divination and takes his concerns to Dumbledore. His body remains at school. [G4, G17] (C) |
 | `pensieve-trials` | `headmaster-office` | Ch. 30. Harry views past hearings through the Pensieve while in the office. Give each recollection its own time and viewpoint. [G4, G12] (C) |
 | `longbottom-report` | `headmaster-office` · Dumbledore and Harry | Ch. 30. After the memories Dumbledore identifies St Mungo’s as the Longbottoms’ hospital. Show the conversation at Hogwarts. [G4, O4] (C) |
 | `maze-cup` | `triwizard-maze` | Ch. 31. The maze occupies the pitch. Harry and Cedric agree to take the Cup together. [G4, G6, G10] (C) |
 | `graveyard-arrival` | `hangleton-graveyard` | Ch. 32. The Cup carries both champions to the graveyard. Pettigrew kills Cedric and restores Voldemort to a body. [G4, G6, G11] (C) |
-| `followers-summoned` | `hangleton-graveyard` | Ch. 33. Voldemort calls his followers and addresses them at the place of his return. [G4] (L) |
+| `followers-summoned` | `hangleton-graveyard` | Ch. 33. Voldemort calls his followers and addresses them at the place of his return. [G4, G17] (C) |
 | `cup-escape` | `hangleton-graveyard` → `triwizard-maze` | Ch. 34–35. Harry summons the Cup and returns with Cedric’s body to grass at the edge of the maze, in sight of the stands. [G4, G6, G13] (C) |
 | `impostor-identified` | `moody-office` | Ch. 35. Dumbledore, McGonagall and Snape interrupt the impostor. Crouch gives his account in the office where the real Moody was imprisoned in the trunk. [G4, G14] (C) |
 | `graveyard-testimony` | `headmaster-office` | Ch. 36. Harry tells Dumbledore and Sirius what happened after he touched the Cup. His memories of the graveyard do not move this conversation away from Hogwarts. [G14] (C) |
 | `minister-dispute` | `hospital-wing` | Ch. 36. McGonagall reports the Dementor’s Kiss when Fudge arrives at the ward. Harry hears what happened to Crouch in Moody’s office. [G14] (C) |
-| `cedric-remembered` | `great-hall` | Ch. 37. At the leaving feast Dumbledore tells the students about Cedric and Voldemort’s return. [G4] (L) |
+| `cedric-remembered` | `great-hall` | Ch. 37. At the leaving feast Dumbledore tells the students about Cedric and Voldemort’s return. [G4, G17] (C) |
+| `skeeter-cupboard-interview` | `skeeter-broom-cupboard` · Rita and Harry | Ch. 18. Before Ollivander examines the wands, Rita takes Harry aside. Dumbledore interrupts the interview and calls Harry back to the inspection. [G16] (C) |
 
 ### Gate 5 · Order of the Phoenix
 
@@ -543,6 +548,8 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 ### Gate 4 · Goblet of Fire
 
 - **`world-cup-outward` · chapters 6–7.** `the-burrow` → `stoatshead-hill` on foot, then Portkey to the arrival area and onward to `world-cup-camp`. The boot’s landing point and the campsite are separate stops. [G1, G4] (C)
+
+- **`world-cup-return` · chapter 10.** The party queues near `world-cup-camp`, takes a different Portkey back to `stoatshead-hill` and walks through Ottery St Catchpole to `the-burrow`. The return object is a tyre. The outbound object was a boot. [G1, G15] (C)
 
 - **`tournament-cup-round-trip` · chapters 31–35.** The outbound trip carries two living champions from `triwizard-maze` to `hangleton-graveyard`. The same Cup returns Harry and Cedric’s body to the edge of the maze. They do not return to the point where the Cup originally stood. [G4, G6, G10, G11, G13] (C)
 
