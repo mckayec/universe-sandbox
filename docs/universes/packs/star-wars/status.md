@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume official story order at 25, S2E1 Holocron Heist. Separate the temple theft from the pursuit in subsequent episodes. Direct DK spread and Ahch-To recovery evidence remain open.
-updated: 2026-12-04T04:19:26Z
+next-action: Resume at official story-order entry 31, S2E4 Senate Spy, then S2E5–8. Verify Cato Neimoidia and the Geonosis campaign separately. Direct DK map pages and Ahch-To recovery evidence remain open.
+updated: 2026-12-04T04:22:56Z
 idle-runs: 0
-note: 13/13 films and 24/133 Clone Wars episodes have initial coverage. DK spreads directly checked 0/9.
+note: 13/13 films and 30/133 Clone Wars episodes have initial coverage. DK spreads directly checked 0/9.
 
 # Star Wars
 
@@ -66,3 +66,5 @@ Track C · view: Galaxy
 - 2026-12-04T03:54:58Z: Recorded story-order entries 17–19, distinguishing the Maridun crash party from the search party and Pantora from the surface outpost. Sources 6388e502e76879a8df98af6cd076d50a8f56ede8. Research 384248c52e66e28a09c08efd3a84b540eeb81f11.
 
 - 2026-12-04T04:19:26Z: Added story-order entries 20–24, S1E17–21. The Ryloth blockade, Nabat tunnels and Lessu capital campaign have separate gates. Research d84ed491cfd032b80586d540ad766aa765d147cb. Sources ae6079d1c86307ddb3bd375d998ce5829252bda9.
+
+- 2026-12-04T04:22:56Z: Added six episodes in story order 25–30. Verified the Devaron system, separated Bane’s hideout from Mustafar and traced the Zillo Beast’s transfer. Research e01c929b7efc5741bccb49a68bb5d71a8d940bdf. Sources 0adb2eaebf0eee751e86eeb1c8b4a8d72eb45c8e.
