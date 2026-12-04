@@ -382,3 +382,11 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S253 | [Clone Cadets](https://www.starwars.com/news/the-clone-wars-rewatch-clone-cadets) | Domino Squad’s assessment and 99’s encouragement on Kamino. |
 | S254 | [Supply Lines](https://www.starwars.com/news/the-clone-wars-rewatch-supply-lines) | Di and Cham on Ryloth, Bail and Jar Jar at the Toydarian court. |
 | S255 | [Ambush](https://www.starwars.com/news/the-clone-wars-rewatch-ambush) | The meeting on Rugosa and the stakes for Toydaria. |
+
+## The Malevolence arc · S1E2 through S1E4
+
+| ID | Opened sources | Evidence |
+|---|---|---|
+| S256 | [Rising Malevolence, Lucasfilm rewatch](https://www.starwars.com/news/the-clone-wars-rewatch-rising-malevolence) and [episode gallery](https://www.starwars.com/series/clone-wars/rising-malevolence-episode-gallery) | Abregado encounter, disabled ships and rescue of the escape pod. |
+| S257 | [Shadow of Malevolence, Lucasfilm rewatch](https://www.starwars.com/news/the-clone-wars-rewatch-shadow-of-malevolence) and [episode gallery](https://www.starwars.com/series/clone-wars/shadow-of-malevolence-episode-gallery) | Shadow Squadron’s route and the distinction between the hospital and the attacking ship. |
+| S258 | [Destroy Malevolence, Lucasfilm rewatch](https://www.starwars.com/news/the-clone-wars-rewatch-destroy-malevolence) and [episode gallery](https://www.starwars.com/series/clone-wars/destroy-malevolence-episode-gallery) | Padmé and C-3PO aboard the cruiser, Republic rescue and collision with a moon. |
