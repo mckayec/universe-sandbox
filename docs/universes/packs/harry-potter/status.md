@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Inventory other named sites and book-specific spell disclosures. Next verify Little Hangleton village, the Riddle family house and the graveyard as distinct locations, then check any omissions in the Department of Mysteries.
-updated: 2026-12-04T04:23:57Z
+next-action: Check additional named sites against books 1–3, beginning with school classrooms, the trophy room, the second-floor corridor, and the Shrieking Shack entrances. Retain uncertain positions as schematic.
+updated: 2026-12-04T04:25:12Z
 idle-runs: 0
-note: 7/7 novels have chapter coverage. Added four codex entries for Dementors, Patronuses, Apparition and Side-Along Apparition.
+note: 110 place IDs and 241 event IDs across 7/7 novels. Four Department of Mysteries interiors now distinguish firsthand travel from Luna’s report.
 
 # The Wizarding World (Harry Potter)
 
@@ -75,3 +75,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T04:21:17Z: Added two named locations with linked events. Paddington is an observed return stop. Nurmengard is introduced in reported history before becoming a remote viewpoint. Added the book-six Horcrux explanation. Research f4d4ca35314212541ce0cd405fb8f06fa726d1d9. Sources 662852a73839a2ee49048285429bfc710f8b08a2.
 
 - 2026-12-04T04:23:57Z: Completed the planned four-concept check. Harry’s reported train journey, spell lessons, and travel as Dumbledore’s passenger have separate disclosures. Research 799e589c068f11c0d97802b42995980930ede3ee. Sources 3d60ed39814486f126ccf6701f565950bdfc0caf.
+
+- 2026-12-04T04:25:12Z: Confirmed existing separate Little Hangleton, Riddle House and graveyard entries. Added four Department of Mysteries interiors and three events. Research faa28c9895141ae1751974305edee680e535eb6f. Sources 1fe60bcf00b7eb41a5a28e9efaec258eea40d15d.
