@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Review the 15 likely event rows in Prisoner of Azkaban against its chapters. Preserve the limits of the first lakeside viewpoint and distinguish the common room from the dormitory.
-updated: 2026-12-04T04:46:08Z
+next-action: Check the 14 likely fourth-year event rows, beginning with the Great Hall entrance and wand inspection. Locate each scene separately from adjacent grounds and later testimony.
+updated: 2026-12-04T04:50:00Z
 idle-runs: 0
-note: 124 places and 252 events. All 13 previously likely second-year §3–4 entries now have direct chapter checks.
+note: 127 places and 253 events. All 15 previously likely Prisoner of Azkaban event rows have direct chapter checks.
 
 # The Wizarding World (Harry Potter)
 
@@ -87,3 +87,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T04:44:32Z: Verified the two matches, Flamel search, classroom selection, hut visit, infirmary and House Cup. The troll room remains distinguished from Myrtle’s later bathroom. Research 64eacda4f443d7eb27c2c4be9a6e39c24d5d21e6. Sources 8ebcce1e25ca4f7f2738b2b9fa658a1cd35f1eb5.
 
 - 2026-12-04T04:46:08Z: Located the duelling club in the Great Hall and the diary under the sink. Verified the book-specific sock and diary sequence at the top of the stairs. Research a6087996b43320a86310445482139ea8e52f50ae. Sources 9f0fe8fa084b594f1215822b36a3377dc0b2d96b.
+
+- 2026-12-04T04:50:00Z: Verified 15/15 targeted third-year events. Added three school locations and the second-year history lesson. Ron’s view of the dormitory, Harry’s first view of the lake, and the later explanation now have separate evidence. Research 49a3b17cd7fb25a9e5c7ea958f897359f532bc6f. Sources a07b06eba71bb193b3bb85c697e196da35a4b653.
