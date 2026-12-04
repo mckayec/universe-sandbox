@@ -117,3 +117,26 @@ Official source text was checked for the scene anchors below. S11, S34, S58, S60
 | S80 | [Droid Factory, Episode II scene](https://www.starwars.com/video/droid-factory) | Official scene description identifies Padmé and Anakin as the rescue party. Text checked, footage not screened. |
 | S81 | [Acklay](https://www.starwars.com/databank/acklay) | Arena and the three prisoners. |
 | S82 | [Cliegg Lars](https://www.starwars.com/databank/cliegg-lars) | Shmi’s freedom, marriage and home near Anchorhead. |
+
+## Episode III continuation
+
+S34, S59, S60, S65 and S78 were consulted for the surviving Jedi, Padmé and Anakin. New references give independent location and scene anchors. Map cells cite the individual viewer pages of S47 and S48.
+
+| ID | Source | Evidence used |
+|---|---|---|
+| S83 | [Revenge of the Sith film guide](https://www.starwars.com/films/star-wars-episode-iii-revenge-of-the-sith) | Release year and conflict. |
+| S84 | [Invisible Hand](https://www.starwars.com/databank/invisible-hand) | Flagship rescue and crash landing on Coruscant. |
+| S85 | [Utapau](https://www.starwars.com/databank/utapau) | Sinkhole settlements, Grievous, Commander Cody and Obi-Wan’s departure. |
+| S86 | [Kashyyyk](https://www.starwars.com/databank/kashyyyk) | Wookiee homeworld, battle and Yoda’s escape. |
+| S87 | [Kachirho](https://www.starwars.com/databank/kachirho) | Coastal city defended by mixed Wookiee and Republic forces. |
+| S88 | [Mustafar](https://www.starwars.com/databank/mustafar) | Volcanic world, mining and site of the duel. |
+| S89 | [Polis Massa](https://www.starwars.com/databank/polis-massa) | Destroyed planet, asteroid outpost, births and separate adoptive destinations. |
+| S90 | [Bail Organa](https://www.starwars.com/databank/bail-organa) | Senator of Alderaan, refuge for the surviving Jedi and adoption of Leia. |
+| S91 | [Mygeeto](https://www.starwars.com/databank/mygeeto) | Ki-Adi-Mundi’s death on the crystalline world. |
+| S92 | [Cato Neimoidia](https://www.starwars.com/databank/cato-neimoidia) | Plo Koon’s final flight. |
+| S93 | [Felucia](https://www.starwars.com/databank/felucia) | Aayla Secura in the jungle during Order 66. |
+| S94 | [Stass Allie](https://www.starwars.com/databank/stass-allie) | Order 66 on Saleucami. |
+| S95 | [Tion Medon](https://www.starwars.com/databank/tion-medon) | Port administrator who helps the visiting Jedi on Utapau. |
+| S96 | [Revenge of the Sith story gallery](https://www.starwars.com/films/star-wars-episode-3-revenge-of-the-sith-story-gallery) | Opening image caption identifies the Jedi’s pursuit over Coruscant. |
+| S97 | [Mace Windu](https://www.starwars.com/databank/mace-windu) | Confrontation with the chancellor. |
+| S98 | [Emperor Palpatine](https://www.starwars.com/databank/emperor-palpatine-darth-sidious) | Political roles and Sith identity. |
