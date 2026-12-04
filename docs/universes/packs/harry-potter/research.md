@@ -183,10 +183,10 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `dragon-flight-lake` · Unnamed lake | Northbound flight from London, location uncertain | Ch. 27. The trio drop into the water. No evidence identifies this as the Hogwarts lake. [D12] (C) | `lake-landing` |
 | `ravenclaw-common-room` · Ravenclaw common room | Ravenclaw Tower, Hogwarts | Ch. 29–30. Harry and Luna go to see an image of the diadem on Rowena’s statue. The object itself is elsewhere. [D13, D14] (C) | `statue-in-ravenclaw` |
 | `forest-clearing` · Aragog’s former hollow | Within `forbidden-forest` | Ch. 34. Harry recognizes the clearing by the remnants of the spider’s web. [D15] (C) | `forest-surrender` |
-| `commission-courtroom` · Registration Commission courtroom | Ministry dungeon | Ch. 13. Mary Cattermole appears before Umbridge here. Harry distinguishes the smaller chamber from `courtroom-ten`, where his own hearing took place. [D6, D17] (C) | `registration-hearing` |
-| `welsh-river-camp` · Welsh riverbank camp | Wales, river unnamed | Ch. 15. The trio overhear other fugitives before Ron leaves. Show the country only. [D7, D18] (C) | `ron-leaves-tent` |
-| `winter-hillside-camp` · Hillside camp | Schematic campsite, exact site unknown | Ch. 18. Harry looks out from the tent over a snowy valley after the escape from Godric’s Hollow. The scene precedes the move to the Forest of Dean. [D8, D18] (L) | `read-skeeter-account` |
-| `potterwatch-camp` · Potterwatch listening site | Schematic campsite, exact site unknown | Ch. 22. Ron tunes in while Harry is keeping watch. The presenters broadcast from a separate undisclosed location. [D9, D18] (L) | `potterwatch-at-camp` |
+| `commission-courtroom` · Registration Commission courtroom | Ministry dungeon | Ch. 13. Mary Cattermole appears before Umbridge here. Harry distinguishes the smaller chamber from `courtroom-ten`, where his own hearing took place. [D6, D19] (C) | `registration-hearing` |
+| `welsh-river-camp` · Welsh riverbank camp | Wales, river unnamed | Ch. 15. The trio overhear other fugitives before Ron leaves. Show the country only. [D7, D20] (C) | `ron-leaves-tent` |
+| `winter-hillside-camp` · Hillside camp | Schematic campsite, exact site unknown | Ch. 18. Harry looks out from the tent over a snowy valley after the escape from Godric’s Hollow. The scene precedes the move to the Forest of Dean. [D8, D20] (L) | `read-skeeter-account` |
+| `potterwatch-camp` · Potterwatch listening site | Schematic campsite, exact site unknown | Ch. 22. Ron tunes in while Harry is keeping watch. The presenters broadcast from a separate undisclosed location. [D9, D20] (L) | `potterwatch-at-camp` |
 
 ## 4. Events
 
