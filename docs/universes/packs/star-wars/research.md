@@ -414,7 +414,7 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `mortis` | Force realm · S3E15 | Draw a schematic link from the encountered monolith, without ordinary galactic coordinates for the realm. `mortis-test`. [S317] (C) |
 | `lola-sayu` | Prison world · S3E18 | The surface extraction crosses the world after the rescue party’s shuttle is lost. `piell-last-message`. [S320, S322] (C) |
 | `lola-citadel` | Prison on Lola Sayu · S3E18 | The captives’ location, separate from the later rendezvous. `citadel-prisoners`. [S320] (C) |
-| `hunting-moon` | Trandoshan hunting moon · S3E21 | Captives are hunted here. The episode summary establishes the type of site without naming it. `trandoshan-captives`. [S323] (C) |
+| `hunting-moon` | Wasskah · Trandoshan hunting moon · S3E21 | Captives are hunted here. The Databank identifies the moon by name. Its orbital parent is unresolved. `trandoshan-captives`. [S323, S344] (C) |
 | `mon-cala` | Water world · S4E1 | Lee-Char’s people and the Quarren share this world. `mon-cala-succession`. [S325] (C) |
 | `aleen` | Planet · S4E5 | Distinguish the surface aid mission from the droids’ underground journey. `aleen-relief`. [S329] (C) |
 | `umbara` | World · S4E7 | The capital is the objective of the Republic campaign. `umbara-command`. [S331] (C) |
@@ -902,7 +902,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `gunray-escort` | Gunray under guard · rodia → tranquility | S1E8 establishes the arrest. S1E9 shows the escort leaving the planet for the cruiser. Coruscant is the intended trial destination. End the escorted leg at the cruiser, where Gunray escapes. The Vassek landing belongs to Fisto’s separate pursuit. [S268–S270] (C) |
 | `dooku-pirate-transfer` | Dooku with Hondo · vanqor → florrum → ohnaka-compound | Hondo’s biography gives the interplanetary sequence. The episode guide confirms the detention world. Keep the exact crash site provisional given the conflicting clip caption. Dooku’s next destination after escape is open. [S271–S273] (L) |
 | `quell-to-maridun` | Aayla, Ahsoka, Anakin and surviving clones · quell atmosphere → maridun | The crash ends the shared flight. Only the search party continues to the Lurmen settlement at first. Precise flight track, intermediate vessel transfers and campsite coordinates remain open. [S274, S275] (C) |
-| `iego-relief-flight` | Anakin and Obi-Wan · naboo → iego → naboo | Distinguish the two travelers from the group confined below ground on Naboo. The barrier is encountered on departure from Iego. Exact flight path unresolved. [S277, S278] (C) |
+| `iego-relief-flight` | Anakin and Obi-Wan · naboo → iego → naboo | Distinguish the two Jedi from the group confined below ground on Naboo. The barrier is encountered on departure from Iego. Exact flight path unresolved. [S277, S278] (C) |
 | `zillo-transfer` | captive Zillo Beast · malastare → coruscant | Palpatine orders the creature transported for study. Reveal the city escape only in the second episode. Intermediate route unknown. [S286, S287] (C) |
 | `satine-to-coruscant` | Satine and escort · mandalore → coronet → coruscant | Distinguish the shipboard attempts on her life from her later troubles in the capital. [S298, S299] (C) |
 | `vanqor-relief` | R2-D2 goes vanqor → coruscant. Ahsoka and Plo Koon go coruscant → vanqor. | Two parties travel opposite legs. Anakin and Mace stay at the wreck until rescued. [S301] (C) |
