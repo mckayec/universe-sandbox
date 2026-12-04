@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Next build spoiler-gated character and faction entries for the core cast, then inventory remaining locations by work and check event-to-place IDs before research handoff.
-updated: 2026-12-04T04:01:44Z
+next-action: Reconcile §3–§5 place, event and journey IDs against all seven book gates, then check missing named sites, major concepts and unresolved evidence before handoff.
+updated: 2026-12-04T04:03:33Z
 idle-runs: 0
-note: 7/7 novels, 198/198 numbered chapters, 1/1 epilogue. Six recurring places have explicit eras. Chapter 5 accounts for 6/7 flight pairs reaching the Burrow together.
+note: 7/7 novels with 198/198 numbered chapters and 1/1 epilogue covered at chapter level. Six recurring place histories and nine principal character histories indexed.
 
 # The Wizarding World (Harry Potter)
 
@@ -65,3 +65,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T03:58:32Z: Resolved the fourth-year maze landing and interviews, fifth-year Ministry split and sixth-year Morfin reconstruction from direct passages. Sources 45898c3476a6680f37abccf9515742a2d1cfe18b. Research 35cd96dd9010dab526bf612d040becc4930d60de.
 
 - 2026-12-04T04:01:44Z: Added regional geography, six recurring place histories and the witnessed order of Burrow arrivals. Sources ba53302f19100ddf1af6d36a82d30a3d4c89e4a5. Research 29effc5dfd186ab1f1297760a5d3f029819e1ba4.
+
+- 2026-12-04T04:03:33Z: Added nine book-gated principal characters and two distinct organisations. Sources ff2fcdd5885209b6ff559d7b39f39aed8b76c23c. Research 9d09dca767529269d8688f52b47a439483282f14.
