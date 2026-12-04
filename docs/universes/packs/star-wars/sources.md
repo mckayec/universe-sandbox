@@ -192,3 +192,28 @@ The story crosses three simultaneous routes. S32, S106 and S110–S114 were chec
 | S134 | [Ahch-To Jedi Temple](https://www.starwars.com/databank/ahch-to-jedi-temple) | First temple, island and meditation ledge. |
 | S135 | [Chewbacca](https://www.starwars.com/databank/chewbacca) | Falcon journey to Ahch-To and rescue at Crait. |
 | S136 | [Paige Tico](https://www.starwars.com/databank/paige-tico) | Resistance bomber crew and loss during D’Qar evacuation. |
+
+## Episode IX continuation
+
+S10, S11, S32, S38, S88, S110–S114 and S135 supply earlier-location and traveller histories. The secondary synopsis below is identified where it resolves a connection between official scene accounts.
+
+| ID | Source | Evidence used |
+|---|---|---|
+| S137 | [The Rise of Skywalker film guide](https://www.starwars.com/films/star-wars-episode-ix-the-rise-of-skywalker) | Release and the final numbered-film conflict. |
+| S138 | [Corvax Fen](https://www.starwars.com/databank/corvax-fen) | Location of the Mustafar wayfinder. |
+| S139 | [Sith wayfinder](https://www.starwars.com/databank/sith-wayfinder) | Vader and Sidious possessed separate devices mapping a path to Exegol. |
+| S140 | [Exegol](https://www.starwars.com/databank/exegol) | Sith redoubt in the Unknown Regions and citadel. |
+| S141 | [Sith Citadel](https://www.starwars.com/databank/sith-citadel) | Structure and subterranean spaces on Exegol. |
+| S142 | [Ajan Kloss](https://www.starwars.com/databank/ajan-kloss) | Resistance base world and Rey’s training. |
+| S143 | [Pasaana](https://www.starwars.com/databank/pasaana) | Desert terrain and inhabitants. |
+| S144 | [Bestoon Legacy](https://www.starwars.com/databank/bestoon-legacy) | Ochi’s ship and last known stop. |
+| S145 | [Blade of Ochi of Bestoon](https://www.starwars.com/databank/blade-of-ochi-of-bestoon) | Sith inscription identifies the location of the wayfinder. |
+| S146 | [Kijimi City](https://www.starwars.com/databank/kijimi-city) | Mountain settlement and First Order occupation. |
+| S147 | [First Order data-medallion](https://www.starwars.com/databank/first-order-data-medallion) | Zorii gives Poe access for a rescue above Kijimi. |
+| S148 | [C-3PO](https://www.starwars.com/databank/c-3po) | Translation restriction, consent to memory erasure and later restoration. |
+| S149 | [Kef Bir](https://www.starwars.com/databank/kef-bir) | Endor-system ocean moon and wreckage distinct from the forest moon. |
+| S150 | [Emperor’s throne room](https://www.starwars.com/databank/emperor-s-throne-room) | Relationship between the Episode VI station, vault and the ruined tower at Kef Bir. |
+| S151 | [Sith Star Destroyer](https://www.starwars.com/databank/sith-star-destroyer) | Exegol fleet and the Xyston class. |
+| S152 | [Jannah](https://www.starwars.com/databank/jannah) | Former stormtrooper on Kef Bir and service with the Resistance. |
+| S153 | [Lando Calrissian](https://www.starwars.com/databank/lando-calrissian) | Gathering the citizens’ fleet with Chewbacca. |
+| S154 | [The Rise of Skywalker, plot synopsis](https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker#Plot) | Secondary narrative used for vehicle changes, destruction of the Kef Bir device, transmission to the fleet and the Lars farm epilogue. Compare S32, S110, S112, S114, S135 and S139. Scene-level film verification is outstanding. |
