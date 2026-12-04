@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Begin Episode VIII at gate 8. Trace the D’Qar evacuation, fleet pursuit, Canto Bight, Ahch-To, Supremacy and Crait, distinguishing Luke’s physical location from his projection.
-updated: 2026-12-04T01:29:09Z
+next-action: Begin Episode IX at gate 9. Trace both wayfinders, the separate Kef Bir and Ahch-To journeys, arrivals at Exegol and the Tatooine epilogue.
+updated: 2026-12-04T01:31:44Z
 idle-runs: 0
-note: 7/9 numbered films have partial source coverage. 68 places, 89 events, 30 journeys and 35 codex entries. Source register has 118 entries.
+note: 8/9 numbered films have partial coverage. 77 places, 102 events, 34 journeys and 40 codex entries cite 136 registered sources.
 
 # Star Wars
 
@@ -24,3 +24,5 @@ Track C · view: Galaxy
 - 2026-12-04T01:26:19Z: Saved the Episode III checkpoint, including 4/4 individual Order 66 cutaway sites checked here, 8/8 new matching system cells and separate destinations for Luke and Leia. The source register now holds 98 entries. Sources e878a0542e48794c3f2e93b737e1ab4cac6d4082 and research 64f403f3e73d293658ab9a5a2d8454b5e72e303c.
 
 - 2026-12-04T01:29:09Z: Saved Episode VII with 11 places, 13 events, 6 journeys and 7 codex entries added. Five new sequel-system names have cells in S48. The Ilum alias for Starkiller Base has independent later reference support. Sources f4428a215cf3ebe8edaf9a39f24229e18bca4f42 and research c7fb04e388dde81dd0bbd60d2272719a8daf62aa.
+
+- 2026-12-04T01:31:44Z: Saved Episode VIII with 9 places, 13 events, 4 journeys and 5 codex entries. The packet distinguishes 2/2 participants’ missions aboard the Supremacy from Luke’s projection on Crait. Sources dca018c752260f39701c1920ce3c6bab6d97f249 and research c72e55fd14a0279adace0192c5dda76a6c820036.
