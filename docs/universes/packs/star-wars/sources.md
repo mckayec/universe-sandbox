@@ -257,3 +257,13 @@ The 1980 release comparison is especially useful for separating the fleet’s po
 | S178 | [Galactic Empire](https://www.starwars.com/databank/galactic-empire) | Imperial authority and coercion. Restrict introductory copy to the Empire the rebels face at gate 1. |
 | S179 | [Darth Vader](https://www.starwars.com/databank/darth-vader) | Imperial agent, confrontation with Obi-Wan and later relationship disclosures. |
 | S180 | [Star Wars in the UK: Star Wars Weekly #3](https://www.starwars.com/news/star-wars-in-the-uk-star-wars-weekly-3) | Lucasfilm’s retrospective on the comic adaptation identifies the Tusken encounter in the Jundland Wastes. S32 separately checks the film narrative. |
+
+## Numbered-film chronology
+
+| ID | Source | Evidence used |
+|---|---|---|
+| S181 | [Disney+, How to Watch the Star Wars Movies in Order](https://www.disneyplus.com/explore/articles/star-wars-movies-in-order) | Disney’s nine-film story sequence and trilogy divisions. |
+| S182 | [Delilah S. Dawson, Galaxy’s Edge: Black Spire, publisher sample](https://cdn.penguin.co.uk/dam-assets/books/9781787462410/9781787462410-sample.pdf) | The two front-matter pages headed “Star Wars Timeline” list all nine numbered films in story order. Solo and Rogue One fall between III and IV. The chart gives relative order without BBY/ABY years. |
+| S183 | [Tom’s Guide, How to watch the Star Wars movies in order](https://www.tomsguide.com/news/star-wars-movies-in-order-4k-hdr) | Secondary source. Its chronological movie list supplies nine year labels against the Battle of Yavin. Only the numbered-film entries were used. |
+| S184 | [Holoarchiv, Star Wars chronological order](https://starwars-hub.com/en/star-wars-chronological-order) | Secondary cross-check on all nine year entries. Labels Episode IV as 0 ABY where S183 labels it 0 BBY/0 ABY. Both place the battle at the boundary. |
+| S185 | [Baver, Fry, Horton, Richau and Sandell, Star Wars Timelines, DK](https://dk.com/products/9780241619346-star-wars-timelines) | Publisher and scope verified. The listing does not show the nine film-specific dates. A page-by-page comparison against this edition remains open. |
