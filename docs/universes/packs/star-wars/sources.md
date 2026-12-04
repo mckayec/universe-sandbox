@@ -461,3 +461,15 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S297 | [Lucasfilm, The Mandalore Plot](https://www.starwars.com/series/clone-wars/the-mandalore-plot-episode-guide) | Story order 39. The episode guide supports the scene at mandalore. |
 | S298 | [Lucasfilm, Voyage of Temptation](https://www.starwars.com/series/clone-wars/voyage-of-temptation-episode-guide) | Story order 40. The episode guide supports the scene at coronet. |
 | S299 | [Lucasfilm, Duchess of Mandalore](https://www.starwars.com/series/clone-wars/duchess-of-mandalore-episode-guide) | Story order 41. The episode guide supports the scene at coruscant. |
+| S300 | [Lucasfilm, Death Trap](https://www.starwars.com/series/clone-wars/death-trap-episode-guide) | [Opening gallery](https://www.starwars.com/series/clone-wars/death-trap-episode-gallery) names the cruiser and distinguishes it from the cadets’ transport. |
+| S301 | [Lucasfilm, R2 Come Home](https://www.starwars.com/series/clone-wars/r2-come-home-episode-guide) | Story order 43. The episode guide supports the scene at vanqor → coruscant. |
+| S302 | [Lucasfilm, Lethal Trackdown](https://www.starwars.com/series/clone-wars/lethal-trackdown-episode-guide) | Story order 44. The episode guide supports the scene at florrum. |
+| S303 | [Lucasfilm, Corruption](https://www.starwars.com/series/clone-wars/corruption-episode-guide) | Story order 45. The episode guide supports the scene at mandalore. |
+| S304 | [Lucasfilm, The Academy](https://www.starwars.com/series/clone-wars/the-academy-episode-guide) | Story order 46. The episode guide supports the scene at mandalorian-academy. |
+| S305 | [Lucasfilm, Assassin](https://www.starwars.com/series/clone-wars/assassin-episode-guide) | Story order 47. The episode guide supports the scene at alderaan. |
+| S306 | [Lucasfilm, ARC Troopers](https://www.starwars.com/series/clone-wars/arc-troopers-episode-guide) | Story order 48. The episode guide supports the scene at kamino. |
+| S307 | [Lucasfilm, Sphere of Influence](https://www.starwars.com/series/clone-wars/sphere-of-influence-episode-guide) | Story order 49. The episode guide supports the scene at tatooine and orbit of pantora. |
+| S308 | [Lucasfilm, Evil Plans](https://www.starwars.com/series/clone-wars/evil-plans-episode-guide) | Story order 50. The episode guide supports the scene at coruscant. |
+| S309 | [Lucasfilm, Hostage Crisis](https://www.starwars.com/series/clone-wars/hostage-crisis-episode-guide) | Story order 51. The episode guide supports the scene at coruscant. |
+| S310 | [Lucasfilm, Hunt for Ziro](https://www.starwars.com/series/clone-wars/hunt-for-ziro-episode-guide) | Story order 52. The episode guide supports the scene at nal-hutta → teth. |
+| S311 | [Lucasfilm, Heroes on Both Side](https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide) | [Raxus](https://www.starwars.com/databank/raxus) identifies the capital and the meeting between the senators. |
