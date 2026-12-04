@@ -23,6 +23,7 @@
 | *The Clone Wars* television series | 133/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S287] (C) |
 | *Tales of the Jedi* (2022) | All six animated shorts have an initial event entry. Select each by title and anthology episode number. Ahsoka’s and Dooku’s stories cross different periods. [S397, S398] (C) |
 | *Tales of the Empire* (2024) | 6/6 shorts have numbered event entries. Episodes 1–3 follow Morgan Elsbeth across changes of government. Episode 4 returns to the early Empire for Barriss Offee. [S403, S406] (C) |
+| *Tales of the Underworld* (2025) | 6/6 shorts have numbered entries. Episodes 1–3 follow Ventress and a fugitive Padawan. Episode 4 switches to Colby’s childhood and begins the Duro story. [S410, S411, S413] (C) |
 | Other media | Remaining television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -469,6 +470,15 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `fortress-inquisitorius` | Fortress Inquisitorius · episode 4 · Nur | Barriss arrives while the stronghold is under construction. The base occupies the sea on Nur, a moon in the Mustafar system. Place the base on Nur. [S406, S407] (C) |
 | `tote-healers-caves` | Ice caves near the healer’s refuge · episode 6 | The family’s escape and Lyn’s disorientation use the same cave system. Planetary identity and the endpoints of the family’s flight remain unverified. [S408, S409] (L) |
 
+### Tales of the Underworld · separate episode selection
+
+| ID | Place and disclosure | Evidence |
+|---|---|---|
+| `totu-dathomir-pool` | Dathomir pool · episode 1 | Quinlan Vos places Ventress in the water after her death. This is an earlier scene within the episode. Her later meeting with the fugitive does not establish that his refuge is on Dathomir. [S410, S411] (C) |
+| `totu-cassaro-yards` | Cassaro shipyards · episode 2 | The recap places the Imperial construction work on Cassaro. Display the worksite as a surface location. It gives no usable grid coordinates. [S412] (L) |
+| `totu-cipher-canyon` | Cipher Canyon · episode 3 | A local guide brings Ventress and Lyco to a cave entrance near the waiting ship. Planet and sector remain unverified. [S410, S412] (L) |
+| `totu-duro-city` | Unnamed settlement on Duro · episode 4 | Colby and Niro grow up here. Reuse the city for the two adult returns. Use Duro from the character Databank, with the spelling discrepancy recorded in S411. [S411, S413, S415] (L) |
+
 ## 4. Events
 
 Gate 1, Episode IV. The ordered scene locators below avoid assigning dates or elapsed travel times unsupported by the sources. Tarkin’s interrogation and the port departure follow separate parties.
@@ -885,6 +895,17 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `tote-realization` | 5 · Realization · village and nearby mountain | Barriss and the Fourth Sister track a fugitive Jedi. When Lyn strikes the Jedi after the surrender, Barriss turns on her and aids the wounded fugitive. World name unverified. [S403, S408] (L) |
 | `tote-way-out` | 6 · The Way Out · healer’s refuge and ice caves | Barriss helps a family escape with their child. Lyn wounds Barriss in the caves and carries her out. The sources do not establish Barriss’s subsequent fate. [S403, S408, S409] (L) |
 
+### Tales of the Underworld · separate episode selection
+
+| ID | Episode and location | Evidence |
+|---|---|---|
+| `totu-way-forward` | 1 · A Way Forward · Dathomir and later refuge | The opening revisits Ventress’s death and return. During Imperial rule she joins a young fugitive who is looking for the Path. Separate the flashback from their meeting. [S410, S411, S414] (C) |
+| `totu-friends` | 2 · Friends · Cassaro | Latts Razzi offers information in exchange for help stealing an Imperial shield relay. When she tries to claim the bounty on Lyco, Ventress gets him away and secures the information. [S410, S412] (L) |
+| `totu-one-warrior` | 3 · One Warrior to Another · disputed water source → canyon | Lyco understands the local tribe and helps negotiate access to water. A guide leads the pair to the Path’s ship. Lyco chooses to continue with Ventress. [S410, S412, S414] (L) |
+| `totu-good-life` | 4 · The Good Life · Duro city | Lazlo hires Colby and Niro for a diversion during a robbery. Colby gets away with the gang. Niro is caught. Hold their adult identities and jobs for the next episode. [S410, S411, S413, S415] (L) |
+| `totu-good-turn` | 5 · A Good Turn · Duro city | Colby returns as Cad Bane. Niro is now a deputy. A confrontation over Lazlo’s death ends with the marshal dead and Bane under arrest. [S410, S413, S415] (L) |
+| `totu-one-good-deed` | 6 · One Good Deed · Duro city | Bane returns after his release. Niro is now marshal and faces his old friend. Keep Niro’s death and the disclosure about Isaac at this last episode. [S410, S413, S415] (L) |
+
 ## 5. Journeys
 
 | ID · gate | Travelers and ordered places | What each leg establishes |
@@ -1043,6 +1064,13 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 |---|---|---|
 | `tote-barriss-transfer` | Barriss with the Fourth Sister · prison cell → fortress-inquisitorius | The recruitment visit precedes their arrival together on Nur. No intermediate stop or exact course was verified. [S406, S407] (C) |
 | `tote-cave-escape` | Family with guides · refuge → ice caves → waiting ship | The family leaves aboard the ship. Lyn takes a different path out carrying Barriss. Leave the ship’s destination open. [S409] (L) |
+
+### Tales of the Underworld · separate episode selection
+
+| ID | Travelers and stops | Evidence |
+|---|---|---|
+| `totu-cassaro-departure` | Ventress and Lyco aboard Razzi’s ship · Cassaro worksite → starport | They depart the worksite and obtain the coordinates. Razzi drops them at a starport. Its planetary identity remains unverified. [S412] (L) |
+| `totu-canyon-guide` | Ventress and Lyco with local guide · canyon → cave by the Path’s ship | The route ends on foot or mount at the contact point. Lyco turns back to join Ventress before departure. No journey aboard the waiting ship belongs to either traveler here. [S412] (L) |
 
 ## 6. Codex
 
@@ -1208,13 +1236,20 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `tote-morgan` | Morgan Elsbeth · episode 1 | Introduce her as a survivor on Dathomir. Reveal her magistracy and Imperial patron at episode 2 and her response to the New Republic at episode 3. [S403–S405] (C) |
 | `tote-fourth-sister` | Fourth Sister / Lyn · episode 4 | She recruits Barriss for the Inquisitorius. Her later hunt for a child belongs to episode 6. [S406, S409] (C) |
 
+### Tales of the Underworld · separate episode selection
+
+| ID | Person or object | Evidence |
+|---|---|---|
+| `totu-lyco` | Lyco Strata · episode 1 | The fugitive Padawan seeks the Path. His role in the negotiation over water and decision to remain with Ventress belong to episode 3. [S410–S412, S414] (C) |
+| `totu-niro` | Niro · episode 4 | Introduce Colby’s childhood companion before his law-enforcement career. He is a deputy in episode 5 and marshal in episode 6. [S410, S411, S415] (L) |
+
 ## 7. Open questions
 
 - **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain direct DK page evidence for the remaining eight dates. The Yavin reference has been checked [S288]. The 2026 film’s first landing party and Rotta’s separate Nevarro departure now have official support. The passengers at Zeb’s later palace pickup have secondary scene support [S394–S396]. Seek direct footage for that pickup and an independent reference for Shakari’s orbital parent. The opening sabacc venue and the final summons in Solo are indexed. Lucasfilm confirms that Maul invites Qi’ra to Dathomir. Retain it as a summons, with no completed travel leg. [S266] (C) For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only. The reported p. 189 locator for Carson’s expanded edition is a starting point for checking the prose adaptation. [S261] (L)
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 133 of Lucasfilm’s Clone Wars story order. All six shorts in the 2022 Tales of the Jedi anthology now have initial episode entries [S397–S401]. All six Tales of the Empire episodes have an initial pass. The field mission and ice cave in episodes 5 and 6 still lack verified world names [S403–S409]. Other television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 133 of Lucasfilm’s Clone Wars story order. All six shorts in the 2022 Tales of the Jedi anthology now have initial episode entries [S397–S401]. All six Tales of the Empire episodes have an initial pass. The field mission and ice cave in episodes 5 and 6 still lack verified world names [S403–S409]. The six Tales of the Underworld shorts also have an initial pass. Cassaro and the canyon name have secondary scene evidence. The canyon’s planetary parent and the exact city on Duro remain open [S410–S415]. Other television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
