@@ -1,13 +1,13 @@
 # Harry Potter atlas research
 
-**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, plus principal scenes of book 3. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
+**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, plus principal scenes of book 3 and the opening of book 4. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
 
 | Gate | Work | Year | Scene coverage |
 |---|---|---|---|
 | 1 | Harry Potter and the Philosopher’s Stone | 1997 | 17/17 chapters have partial coverage. Later chapters mix official editorial and secondary scene evidence. |
 | 2 | Harry Potter and the Chamber of Secrets | 1998 | 18/18 chapters have partial coverage. Direct text and exact room evidence remain uneven. |
 | 3 | Harry Potter and the Prisoner of Azkaban | 1999 | 22/22 chapters have partial coverage. Chapters 1–3 checked against Scholastic’s excerpt. |
-| 4 | Harry Potter and the Goblet of Fire | 2000 | Not started |
+| 4 | Harry Potter and the Goblet of Fire | 2000 | Chapters 1–10 of 37 have partial coverage. Publisher excerpt for chapters 1–6. |
 | 5 | Harry Potter and the Order of the Phoenix | 2003 | Not started |
 | 6 | Harry Potter and the Half-Blood Prince | 2005 | Not started |
 | 7 | Harry Potter and the Deathly Hallows | 2007 | Not started |
@@ -89,6 +89,17 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `shrieking-shack` · Shrieking Shack | House on the outskirts of Hogsmeade | Keep its public reputation separate from Lupin’s explanation in ch. 18. [A3, A7] (C) | `shack-reunion` |
 | `flitwick-office` · Flitwick’s office | Room within Hogwarts | Ch. 21. A chapter reference places the window on the seventh floor relative to the West Tower. Use a room marker pending a direct-text check. [A8, A10] (L) | `window-escape` |
 
+
+### Gate 4 · Goblet of Fire
+
+| ID and display name | Type and parent | Chapter evidence | Event IDs |
+|---|---|---|---|
+| `little-hangleton` · Little Hangleton | Village | Ch. 1. Local people associate Frank with the unsolved deaths at the Riddle property. This is village suspicion. [G1] (C) | `riddle-house-night` |
+| `riddle-house` · Riddle House | House above Little Hangleton | Ch. 1. Frank approaches the house after seeing a light. Harry wakes far away. [G1] (C) | `riddle-house-night` |
+| `stoatshead-hill` · Stoatshead Hill | Hill near the Burrow | Ch. 6. The Weasley party meets the Diggorys at the departure point. [G1, G2] (C) | `boot-departure` |
+| `world-cup-camp` · World Cup campsite | Camp near the stadium | Ch. 7. Teams’ supporters gather here. Rowling’s later regional locator for the final is Dartmoor. [G3, G4] (C) | `cup-camp-arrival` |
+| `world-cup-stadium` · World Cup stadium | Temporary match venue | Ch. 8. Ireland plays Bulgaria. Keep it distinct from the tents and nearby woods. [G3, G4] (C) | `ireland-wins` |
+| `cup-woods` · Woods by the campsite | Refuge near the encampment | Ch. 9. The children take shelter during the attack on the camp. [G5] (L) | `mark-in-woods` |
 
 ## 4. Events
 
@@ -193,6 +204,21 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `third-year-return` | `hospital-wing` | Ch. 22. Harry and Hermione are back in the infirmary when Snape complains about Black’s escape. Later the friends return to London aboard the school train. [A3] (L) |
 
 
+### Gate 4 · Goblet of Fire
+
+| ID | Place and participants | Scene |
+|---|---|---|
+| `riddle-house-night` | `riddle-house` · Frank Bryce | Ch. 1. Frank overhears a conversation inside the house and is killed. Harry is introduced at a distance as he wakes. No journey connects the two men. [G1] (C) |
+| `letter-to-sirius` | `four-privet-drive` · Harry | Ch. 2. After waking in pain, Harry writes to Sirius about his scar. [G1] (C) |
+| `cup-invitation` | `four-privet-drive` · Harry and Vernon | Ch. 3. Mrs Weasley’s letter leads to permission for Harry to attend the match. [G1] (C) |
+| `blocked-hearth` | `four-privet-drive` · Arthur and the children | Ch. 4. The Weasleys arrive at a boarded fireplace. Arthur opens it so the Floo connection can be used. [G1] (C) |
+| `burrow-garden-meal` | `the-burrow` · visiting party | Ch. 5. The group eats outside at the Burrow before the early departure. [G1] (C) |
+| `boot-departure` | `stoatshead-hill` · Weasley party and Diggorys | Ch. 6. Nine people touch the boot at the scheduled time. The arrival official identifies their departure point. [G1] (C) |
+| `cup-camp-arrival` | `world-cup-camp` · Harry and the Weasleys | Ch. 7. After the Portkey landing the travelers reach the camp and pitch their tents. [G1, G4] (C) |
+| `ireland-wins` | `world-cup-stadium` · Ireland and Bulgaria | Ch. 8. Ireland wins the final even though Bulgaria’s Krum takes the Snitch. [G3, G4] (C) |
+| `mark-in-woods` | `cup-woods` · Harry, Ron and Hermione | Ch. 9. The Mark appears overhead. Winky’s discovery nearby does not establish who cast it. [G5] (L) |
+| `cup-return` | `the-burrow` · returning party | Ch. 10. The party returns by Portkey. News coverage follows the disturbances. [G4] (L) |
+
 ## 5. Journeys
 
 **`harry-to-privet-drive` · gate 1, chapter 1.** Hagrid and infant Harry, by flying motorcycle. [P2] (C)
@@ -231,6 +257,10 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`rescue-night-revisited` · chapters 21–22.** Harry and Hermione leave the infirmary by traveling back in time. They free Buckbeak, Harry acts at the lake, and both fly to `flitwick-office`. Black leaves separately on Buckbeak. The students return to `hospital-wing`. Preserve both perspectives on the lakeside rescue. [A3, A8–A10] (L)
 
 
+### Gate 4 · Goblet of Fire
+
+- **`world-cup-outward` · chapters 6–7.** `the-burrow` → `stoatshead-hill` on foot, then Portkey to the arrival area and onward to `world-cup-camp`. The boot’s landing point and the campsite are separate stops. [G1, G4] (C)
+
 ## 6. Codex
 
 - **`hagrid` · gate 1, chapter 1.** Dumbledore entrusts Harry’s transport to Hagrid. Sirius Black is identified as the lender of the motorcycle. Pin the journey to Hagrid. [P2] (C)
@@ -260,9 +290,13 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`hermione-time-turner` · chapter 21.** The device explains Hermione’s schedule and enables the rescue. Keep this explanation hidden during the early classroom scenes. [A3, A8, A9] (C)
 
 
+### Gate 4 · Goblet of Fire
+
+- **`portkey` · chapter 6.** An ordinary-looking object can transport those touching it to a preset destination. The World Cup boot activates on a schedule. Later uses of the same mechanism require their own gates. [G1, G2] (C)
+
 ## 7. Open questions and continuation
 
-Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. Books 4–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 continue at the return to school in chapter 11. Books 5–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
