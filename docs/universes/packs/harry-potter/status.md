@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Reconcile §3–§5 place, event and journey IDs against all seven book gates, then check missing named sites, major concepts and unresolved evidence before handoff.
-updated: 2026-12-04T04:03:33Z
+next-action: Check missing named sites, starting with Paddington and Nurmengard. Distinguish travel, historical reference and memory at each book gate. Then check major magic concepts and remaining evidence gaps.
+updated: 2026-12-04T04:07:09Z
 idle-runs: 0
-note: 7/7 novels with 198/198 numbered chapters and 1/1 epilogue covered at chapter level. Six recurring place histories and nine principal character histories indexed.
+note: 7/7 novels have chapter-level coverage. All 253 explicit event-to-place references resolve across 236 events. The chapter 35 encounter stays off the physical map.
 
 # The Wizarding World (Harry Potter)
 
@@ -67,3 +67,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T04:01:44Z: Added regional geography, six recurring place histories and the witnessed order of Burrow arrivals. Sources ba53302f19100ddf1af6d36a82d30a3d4c89e4a5. Research 29effc5dfd186ab1f1297760a5d3f029819e1ba4.
 
 - 2026-12-04T04:03:33Z: Added nine book-gated principal characters and two distinct organisations. Sources ff2fcdd5885209b6ff559d7b39f39aed8b76c23c. Research 9d09dca767529269d8688f52b47a439483282f14.
+
+- 2026-12-04T04:07:09Z: Reconciled 104 place IDs, 236 event IDs and 36 journey IDs across seven books. All explicit journey stops, event-to-place and place-to-event references resolve. Of 236 events, 235 have geographic references and one is intentionally off-map. The primary text locates Ron’s departure camp in Wales and distinguishes Mary’s courtroom from Harry’s. No stage advance. Sources 3ce957738d3e535787ca2d735e102a68420ac977. Research 80df2b3237ea519d6ef9e2319c37391fc8beb2a9.
