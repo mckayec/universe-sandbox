@@ -20,7 +20,7 @@
 | *The Clone Wars* (2008 animated feature) | In progress. Christophsis, the Teth rescue, the Tatooine return and Padmé’s separate investigation are indexed. In Lucasfilm’s story order the film falls after “Cat and Mouse” and “Hidden Enemy” and before “Clone Cadets.” Selecting the film does not reveal its neighboring TV episodes. [S209, S213–S216] (C) |
 | *Solo: A Star Wars Story* (2018) | In progress. Corellia, Mimban, the Vandor rail heist, Kessel, Savareen and the Numidian Prime rematch are indexed. Film-specific disclosures stay inside this selection. [S33, S153, S210, S224–S236] (C) |
 | *The Mandalorian and Grogu* (2026) | Partial. Adelphi briefing, Shakari arena and Nal Hutta rescue. Keep the film’s outcomes behind its own selection. [S208, S211, S242–S246] (C) |
-| *The Clone Wars* television series | 69/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S287] (C) |
+| *The Clone Wars* television series | 85/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S287] (C) |
 | Other media | Other television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -416,6 +416,13 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `lola-citadel` | Prison on Lola Sayu · S3E18 | The captives’ location, separate from the later rendezvous. `citadel-prisoners`. [S320] (C) |
 | `hunting-moon` | Trandoshan hunting moon · S3E21 | Captives are hunted here. The episode summary establishes the type of site without naming it. `trandoshan-captives`. [S323] (C) |
 | `mon-cala` | Water world · S4E1 | Lee-Char’s people and the Quarren share this world. `mon-cala-succession`. [S325] (C) |
+| `aleen` | Planet · S4E5 | Distinguish the surface aid mission from the droids’ underground journey. `aleen-relief`. [S329] (C) |
+| `umbara` | World · S4E7 | The capital is the objective of the Republic campaign. `umbara-command`. [S331] (C) |
+| `umbara-airbase` | Installation on Umbara · S4E8 | The clones’ immediate objective. `umbaran-airbase-assault`. [S332] (C) |
+| `kiros` | Colony world · S4E11 | Home of the missing colonists. `kiros-disappearance`. [S335] (C) |
+| `zygerria` | Slavers’ world · S4E12 | The Jedi investigate undercover. `zygerrian-infiltration`. [S336] (C) |
+| `kadavo` | Camp world · S4E13 | Obi-Wan’s captivity. `kadavo-prisoners`. [S337] (C) |
+| `carlac` | Outer Rim world · S4E14 | The Ming Po live here; Death Watch occupies a camp. `lux-seeks-justice`. [S338] (C) |
 
 ## 4. Events
 
@@ -744,6 +751,22 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `mon-cala-succession` | mon-cala · S4E1 · Water War | The king’s death leaves Lee-Char facing civil conflict. Padmé and Anakin come as Republic representatives. [S325] (C) |
 | `gungan-reinforcements` | mon-cala · S4E2 · Gungan Attack | Ahsoka and Lee-Char evade capture while Yoda seeks Gungan assistance for the Republic force. [S326] (C) |
 | `lee-char-coalition` | mon-cala · S4E3 · Prisoners | With the Republic and Gungan forces captive, Lee-Char and Ahsoka seek support across the planet’s political divide. [S327] (C) |
+| `jar-jar-stands-in` | naboo · S4E4 · Shadow Warrior | When Lyonie is injured, Jar Jar’s resemblance to him puts Jar Jar in a position to intervene between the Gungans and the Naboo. [S328] (C) |
+| `aleen-relief` | aleen · S4E5 · Mercy Mission | A Republic relief mission reaches the earthquake-stricken surface. R2-D2 and C-3PO undertake the separate descent below it. [S329] (C) |
+| `droids-adrift` | Patitite homeworld → Balnab → pirate ship · S4E6 · Nomad Droids | The droids escape in a Y-wing. Keep their subsequent encounters in sequence without plotting the trajectory between worlds. [S330] (C) |
+| `umbara-command` | umbara · S4E7 · Darkness on Umbara | Krell assumes command of Anakin’s troops during the drive on the capital. The general’s motives emerge later. [S331] (C) |
+| `umbaran-airbase-assault` | umbara-airbase · S4E8 · The General | Rex and the 501st face the fortified airbase. This is a separate objective from the capital. [S332] (C) |
+| `umbara-dissent` | umbara-airbase · S4E9 · Plan of Dissent | With the base captured and another advance ordered, some clones opt for an unauthorized operation. [S333] (C) |
+| `rex-confronts-krell` | umbara · S4E10 · Carnage of Krell | The threatened execution of two clones helps force the confrontation between Rex and Krell. [S334] (C) |
+| `kiros-disappearance` | kiros · S4E11 · Kidnapped | The colonists have vanished when the Jedi encounter the slavers. Keep the disappearance here separate from later detention. [S335] (C) |
+| `zygerrian-infiltration` | zygerria · S4E12 · Slaves of the Republic | Anakin, Obi-Wan and Ahsoka assume cover identities on the slavers’ homeworld to investigate the captives’ fate. [S336] (C) |
+| `kadavo-prisoners` | kadavo · S4E13 · Escape from Kadavo | Obi-Wan is held in a labor camp while Anakin deals with the queen elsewhere. [S337] (C) |
+| `lux-seeks-justice` | peace conference and Carlac · S4E14 · A Friend In Need | Lux interrupts the conference and draws Ahsoka into his search for justice. Death Watch’s camp on Carlac is a later stop. [S338] (C) |
+| `obi-wan-undercover` | coruscant · S4E15 · Deception | The Council sends a Jedi undercover among prisoners to learn about a planned abduction. Conceal his identity from character viewpoints that lack it. [S339] (C) |
+| `fugitives-pursued` | fugitives’ ship and pursuit · S4E16 · Friends and Enemies | Anakin and Ahsoka pursue Bane, Eval and a disguised Obi-Wan. The two pursuers initially do not know Obi-Wan is with the fugitives. [S340] (C) |
+| `serenno-selection` | serenno · S4E17 · The Box | Obi-Wan, still undercover, competes for a place in the abduction team. The selection is on Dooku’s world. [S341] (C) |
+| `naboo-ceremony-plot` | naboo · S4E18 · Crisis on Naboo | Palpatine’s visit for a public ceremony gives the conspirators their opportunity. This is the target world, separate from the selection site. [S342] (C) |
+| `nightsister-defense` | dathomir · S4E19 · Massacre | Grievous leads an attack ordered by Dooku. Talzin and Ventress defend the Nightsisters. [S343] (C) |
 
 ## 5. Journeys
 
@@ -1040,7 +1063,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 69 of Lucasfilm’s Clone Wars story order. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 85 of Lucasfilm’s Clone Wars story order. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
