@@ -267,3 +267,32 @@ The 1980 release comparison is especially useful for separating the fleet’s po
 | S183 | [Tom’s Guide, How to watch the Star Wars movies in order](https://www.tomsguide.com/news/star-wars-movies-in-order-4k-hdr) | Secondary source. Its chronological movie list supplies nine year labels against the Battle of Yavin. Only the numbered-film entries were used. |
 | S184 | [Holoarchiv, Star Wars chronological order](https://starwars-hub.com/en/star-wars-chronological-order) | Secondary cross-check on all nine year entries. Labels Episode IV as 0 ABY where S183 labels it 0 BBY/0 ABY. Both place the battle at the boundary. |
 | S185 | [Baver, Fry, Horton, Richau and Sandell, Star Wars Timelines, DK](https://dk.com/products/9780241619346-star-wars-timelines) | Publisher and scope verified. The listing does not show the nine film-specific dates. A page-by-page comparison against this edition remains open. |
+
+## Rogue One · standalone film
+
+Lucasfilm reference pages and a licensed novelization sample were opened. The fan synopsis is marked separately where it supplies a transition between scenes.
+
+| ID | Source | Evidence used |
+|---|---|---|
+| S186 | [Rogue One: A Star Wars Story](https://www.starwars.com/films/rogue-one) | Release date, era and the mission to steal the plans. |
+| S187 | [Where in the Galaxy Are the Worlds of Rogue One?](https://www.starwars.com/news/where-in-the-galaxy-are-the-worlds-of-rogue-one) | Sectors, the two linked asteroids at Kafrene, the moon Jedha orbiting NaJedha, and Scarif’s Citadel. The author describes a hypothetical tour. Its introductory VI–VII time interval conflicts with S99. |
+| S188 | [Lah’mu](https://www.starwars.com/databank/lah-mu) | Raioballo sector and the Erso family farm. |
+| S189 | [Wobani](https://www.starwars.com/databank/wobani) | Imperial labor camp, Jyn’s alias and the Alliance rescue. |
+| S190 | [Jedha](https://www.starwars.com/databank/jedha) | Cold desert moon, pilgrimages and occupation. |
+| S191 | [Catacombs of Cadera](https://www.starwars.com/databank/catacombs-of-cadera) | Saw’s base across the desert from the Holy City. The related Holy City entry identifies NiJedha and Jedha City as aliases. |
+| S192 | [Eadu](https://www.starwars.com/databank/eadu) | Bheriz sector and Imperial research facility. |
+| S193 | [Scarif](https://www.starwars.com/databank/scarif) | Shielded installation on a tropical world. |
+| S194 | [Profundity](https://www.starwars.com/databank/profundity) | Mon Calamari rebel flagship. |
+| S195 | [Death Star Plans](https://www.starwars.com/databank/death-star-plans) | Scarif archive cartridge, transmission to the Profundity and subsequent copying. |
+| S196 | [Director Orson Krennic](https://www.starwars.com/databank/director-orson-krennic) | Lah’mu confrontation, Jedha City test, Galen on Eadu, summons to Mustafar and the confrontation on Scarif. |
+| S197 | [Zeta-class Imperial Shuttle](https://www.starwars.com/databank/zeta-class-imperial-shuttle) | Bodhi and K-2SO steal SW-0608 on Eadu and use it for the Scarif mission. |
+| S198 | [Hammerhead Corvette](https://www.starwars.com/databank/hammerhead-corvette) | A corvette uses a Star Destroyer to bring down the shield installation. The rebels can then transmit from the surface. |
+| S199 | [How Andor changes how we view Rogue One](https://www.starwars.com/news/how-andor-changes-how-we-view-rogue-one) | The retrospective identifies Jyn’s failed appeal on Yavin, Bodhi’s call sign, Jedha City’s destruction and the outcome at Scarif. Only its film evidence is used. |
+| S200 | [Alexander Freed, Rogue One, German licensed novelization sample](https://service.penguinrandomhouse.de/content/edition/excerpts/668272.pdf) | Andreas Kasprzak translation. The Lah’mu opening and printed pp. 31–39 at Kafrene corroborate the farm and Cassian’s meeting with Tivik. Prose-only details are excluded from film geography. |
+| S201 | [SWRPGGM, Rogue One film synopsis](https://swrpggm.com/rogue-one-source-guide/) | Secondary scene account for the Jedha and Eadu transfers, ground relay, and the copy carried to Leia. Used only for the film synopsis, with provenance marked when it supplies the only evidence. |
+| S202 | [Chirrut Îmwe](https://www.starwars.com/databank/chirrut-imwe) | Blind warrior monk with spiritual faith and disciplined training. |
+| S203 | [Baze Malbus](https://www.starwars.com/databank/baze-malbus) | Soldier from occupied Jedha and Chirrut’s close friend. |
+| S204 | [Galen Erso](https://www.starwars.com/databank/galen-erso) | Forced return to the Death Star project and his intention to disclose its weakness. |
+| S205 | [Gareth Edwards looks back on Rogue One](https://www.starwars.com/news/gareth-edwards-rogue-one-interview) | Director interview and Lucasfilm introduction establish the link to Episode IV. |
+| S206 | [Admiral Raddus](https://www.starwars.com/databank/admiral-raddus) | Mon Calamari fleet commander before the Battle of Yavin. |
+| S207 | [Alexander Freed, Rogue One, publisher’s description](https://www.penguinrandomhouse.com/books/549622/rogue-one-a-star-wars-story-by-alexander-freed/9780399178467/) | Identifies the six central rebels and their roles. S200 supplies actual excerpt evidence. |
