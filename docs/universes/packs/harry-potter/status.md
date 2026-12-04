@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume book 3 at chapter 4. Distinguish the London stay, return train and Hogsmeade access before researching the rescue night.
-updated: 2026-12-04T02:31:44Z
+next-action: Resume book 3 at chapter 4. Keep school-year scene checks for books 1–2 open.
+updated: 2026-12-04T02:32:50Z
 idle-runs: 0
-note: Books 1 and 2 have partial coverage in 17/17 and 18/18 chapters. Book 3 has 3/22 chapters checked from Scholastic’s excerpt. Books 4–7 are pending.
+note: Book 1 has 17/17 chapters partially covered, book 2 has 18/18 and book 3 has 3/22. Scholastic excerpts independently establish the opening three chapters of both later novels.
 
 # The Wizarding World (Harry Potter)
 
@@ -25,3 +25,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T02:29:15Z: Added the investigation and Chamber descent. Separated the warning, the diary’s account and the final disclosure, with source strength identified per entry. Sources 8a493634a9df0ef63c8f119964e90d134ef1269b and research b2ffd6744c16b8e59ca704ae039376902eceb052.
 
 - 2026-12-04T02:31:44Z: Verified the named US-edition bus waypoints and the origin of the Egypt report. Sources c1d1a4a08b323368f2a0cba5cae741042a769050 and research 1306076e85c6a3c132bdc9c1b378ad43a1f1ab39.
+
+- 2026-12-04T02:32:50Z: Verified the Burrow’s relation to Ottery St. Catchpole, the window escape and what the Ministry notice establishes. Sources 39e44970d34f3340e804bfd67f1aff0b5b5542d6 and research 1e945c13827608b0af6004beda8274a1a1f444f5.
