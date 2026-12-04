@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Check the nine likely seventh-year event rows against the novel, starting at the Ministry and working in chapter order. Then assess the remaining places, journeys and codex gaps separately.
-updated: 2026-12-04T05:19:20Z
+next-action: Reconcile the remaining likely and inferred place and journey rows, then expand missing era and codex records.
+updated: 2026-12-04T05:21:51Z
 idle-runs: 0
-note: Verified the remaining 13/13 sixth-year event rows against the novel.
+note: Verified all nine remaining likely seventh-year event rows against the novel.
 
 # The Wizarding World (Harry Potter)
 
@@ -97,3 +97,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T05:02:20Z: Traced the Spinner’s End vow through the start-of-term feast. Named the Burrow broom shed, confirmed the private-lesson discussion there, and separated Tonks’s rescue and escort from Snape’s final leg. Research 6e740796ea7daab00e4172593474e363585affd8. Sources 8eb61b00e35275ae9d73704e613bf8853ddec186.
 
 - 2026-12-04T05:19:20Z: The prior 6 and current 13 account for 19/19 previously likely sixth-year events. Separated the pub and roadside, the elves’ briefing and report, and the school grounds from the later discovery of the locket note. Research 77309414511b0b14dffd15c195108249a233a2db. Sources c6e677b6fb0ddaf4549e9103b34fcb3597b5c531.
+
+- 2026-12-04T05:21:51Z: Located 9/9 outstanding seventh-year events in chapters 2–22. The existing seven-book inventory still contains 135 places, 255 events and 37 journeys. Research 4e0f7dc2b3736b9848494d1bf4a4bee23a040e08. Sources 9089dad800b14d769e3971bcb97ee440e6ac8787.
