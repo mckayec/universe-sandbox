@@ -1,6 +1,6 @@
 # Harry Potter atlas research
 
-**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, and principal scenes throughout books 3–5. Book 6 has an initial scene inventory through the funeral. Book 7 covers the opening through the first London refuge. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
+**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, and principal scenes throughout books 3–5. Book 6 has an initial scene inventory through the funeral. Book 7 now has a first pass through the battle and epilogue. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
 
 | Gate | Work | Year | Scene coverage |
 |---|---|---|---|
@@ -10,7 +10,7 @@
 | 4 | Harry Potter and the Goblet of Fire | 2000 | 37/37 chapters have partial coverage. Publisher excerpt for chapters 1–6. |
 | 5 | Harry Potter and the Order of the Phoenix | 2003 | 38/38 chapters have partial coverage, with chapters 1–4 checked against the publisher excerpt. |
 | 6 | Harry Potter and the Half-Blood Prince | 2005 | 30/30 chapters have partial coverage. Publisher guides and selected extracts supplement the chapter locators. |
-| 7 | Harry Potter and the Deathly Hallows | 2007 | 9/36 numbered chapters have partial coverage. Epilogue pending separately. |
+| 7 | Harry Potter and the Deathly Hallows | 2007 | 36/36 numbered chapters have partial coverage. The epilogue has a separate event. |
 
 Title and year evidence for all seven rows: [B1, B2] (C). Scope for this pass excludes the stage play, companion volumes, screenplays, games and filming locations.
 
@@ -156,6 +156,8 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `shell-cottage` · Shell Cottage | Bill and Fleur’s coastal home outside Tinworth, Cornwall | Ch. 16 names the county in an embedded history. Ch. 23 names the village when Ron directs Dobby there. [D7, D10, D11] (C) | `manor-escape`, `cottage-interviews` |
 | `lestrange-vault` · Lestrange family vault | Inside `gringotts` | Ch. 26. Separate from vault 713 and Harry’s vault on the first shopping trip. [D12] (C) | `vault-cup` |
 | `dragon-flight-lake` · Unnamed lake | Northbound flight from London, location uncertain | Ch. 27. The trio drop into the water. No evidence identifies this as the Hogwarts lake. [D12] (C) | `lake-landing` |
+| `ravenclaw-common-room` · Ravenclaw common room | Ravenclaw Tower, Hogwarts | Ch. 29–30. Harry and Luna go to see an image of the diadem on Rowena’s statue. The object itself is elsewhere. [D13, D14] (C) | `statue-in-ravenclaw` |
+| `forest-clearing` · Aragog’s former hollow | Within `forbidden-forest` | Ch. 34. Harry recognizes the clearing by the remnants of the spider’s web. [D15] (C) | `forest-surrender` |
 
 ## 4. Events
 
@@ -419,6 +421,17 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `sword-bargain` | `shell-cottage` | Ch. 25. Griphook names the sword as his price. Lupin brings news of Teddy’s birth to the cottage. [D11] (C) |
 | `vault-cup` | `lestrange-vault` | Ch. 26. Harry gets the cup. Griphook takes the sword and separates from the others before the dragon escapes. [D12] (C) |
 | `lake-landing` | `dragon-flight-lake` | Ch. 27. The trio swim ashore. Harry’s insight about Hogwarts guides their next move. They have yet to reach the school. [D12] (C) |
+| `aberforth-refuge` | `hogs-head` | Ch. 28. Aberforth takes the trio off the street. Harry learns how their appeal for help at the manor reached Dobby. [D13] (C) |
+| `statue-in-ravenclaw` | `ravenclaw-common-room` | Ch. 29. Neville leads the trio into Hogwarts. Luna then guides Harry to the statue while their friends stay behind. [D13] (C) |
+| `castle-mobilises` | Hogwarts castle | Ch. 30. McGonagall and her colleagues confront Snape, who escapes. Students and defenders assemble. [D13] (C) |
+| `cup-destroyed` | `chamber-of-secrets` | Ch. 31. Ron and Hermione tell Harry about their separate expedition. Hermione used a fang on the cup. Harry sees the damaged cup after they reunite. [D14] (C) |
+| `diadem-fire` | `room-of-requirement` | Ch. 31. The diadem is in the room’s storage configuration. Crabbe unleashes the fire. Draco and Goyle escape with help. [D14] (C) |
+| `snape-at-shack` | `shrieking-shack` | Ch. 32. The trio approach through the Willow tunnel. Voldemort orders Nagini to attack Snape. Harry collects Snape’s memories. [D14] (C) |
+| `snape-pensieve` | `headmaster-office` | Ch. 33. Harry examines the memories. This is when the silver doe and the sword’s placement in the forest can be explained. [D8, D15] (C) |
+| `forest-surrender` | `forest-clearing` | Ch. 34. After giving Neville a task, Harry goes to Voldemort and offers no resistance. [D15] (C) |
+| `station-encounter` | Non-geographic scene | Ch. 35. Harry experiences a place resembling King’s Cross and speaks with Dumbledore. He chooses to return. Keep this off the physical rail map. [D15] (C) |
+| `battle-resumes` | Hogwarts grounds → `great-hall` | Ch. 36. Narcissa conceals Harry’s survival, Hagrid carries him back, and Neville kills Nagini. Harry faces Voldemort in the Great Hall. [D16] (C) |
+| `epilogue-departure` | `platform-nine-three-quarters` | Epilogue only, nineteen years later. Harry and Ginny see Albus off for his first school year. Ron and Hermione accompany their family. [D17] (C) |
 
 ## 5. Journeys
 
@@ -490,6 +503,9 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`christmas-village-walk` · chapters 16–17.** Harry and Hermione visit the churchyard, reach the ruined Potter cottage, then follow the apparent Bathilda to `bathilda-home`. Ron is absent. Keep the pool in `forest-of-dean` as a later stop after the village escape. [D7, D8] (C)
 - **`manor-rescue-parties` · chapter 23.** From the cellar Dobby first takes Luna, Dean and Ollivander to `shell-cottage`. After his return, Harry leaves the drawing room holding Dobby’s hand and carrying Griphook. Ron and Hermione also reach the refuge. Preserve the separate departures and avoid assigning everybody to Harry’s Apparition. [D10, D11] (C)
 - **`vault-dragon-flight` · chapters 26–27.** The trio and Griphook go from `shell-cottage` to `gringotts` and its `lestrange-vault`. Only Harry, Ron and Hermione ride the dragon from the bank and jump into `dragon-flight-lake`. The flight has a direction and an endpoint description but no measured track. [D12] (C)
+- **`hogwarts-tunnel-return` · chapters 28–29.** `hogsmeade` → `hogs-head` → `room-of-requirement` by the passage behind Ariana’s portrait. Neville guides the party. Later Luna takes Harry to `ravenclaw-common-room`. The other two do not accompany them on that leg. [D13] (C)
+- **`battle-party-split` · chapters 31–33.** Ron and Hermione go to `chamber-of-secrets` while Harry seeks information about the diadem. The three reunite for `room-of-requirement`. They subsequently use `whomping-willow` → `shrieking-shack`. Harry views Snape’s memories at `headmaster-office` after returning to the castle. [D14, D15] (C)
+- **`forest-and-hall` · chapters 34–36.** Harry walks into `forbidden-forest` to `forest-clearing`. Hagrid carries him towards the castle after Narcissa’s inspection. Harry later enters `great-hall` amid the renewed fighting. Chapter 35 supplies no physical detour to London. [D15, D16] (C)
 
 ## 6. Codex
 
@@ -548,6 +564,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`locket-custody` · chapters 10–19.** Regulus directs the exchange in the cave. Kreacher keeps the original, Mundungus steals it, Umbridge obtains it, and the trio recover it at the Ministry. Only after Ron’s return does he destroy it. Use each chapter’s knowledge state for intermediate labels. [D5, D6, D8] (C)
 - **`hallows-symbol` · chapter 21.** Xenophilius interprets the triangle, circle and line through the Elder Wand, Resurrection Stone and Invisibility Cloak. The crossing in Hermione’s reading belongs to the tale. It supplies no location for the present-day travelers. [D9] (L)
 - **`goblin-ownership` · chapter 25.** Bill explains why a purchaser and a goblin maker can understand the ownership of the same object differently. This matters to the sword bargain before the vault entry. [D11] (L)
+- **`diadem-witnesses` · chapters 29–31.** Rowena’s statue supplies the appearance of the lost object. Helena’s account links it with Albania. Harry infers Riddle’s movements. Use a reported historical location for the forest in Albania, separate from Harry’s witnessed search at Hogwarts. [D13, D14] (C)
 
 ## 7. Open questions and continuation
 
