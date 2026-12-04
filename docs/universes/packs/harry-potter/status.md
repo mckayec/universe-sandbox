@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue at Half-Blood Prince chapter 1, keeping the opening viewpoints separate. Verify secondary-only details, the divided groups inside the Department of Mysteries, and earlier travel gaps before handoff.
-updated: 2026-12-04T02:52:52Z
+next-action: Continue Half-Blood Prince at chapter 5. Check chapters 1–4 against an accessible edition and keep the Brockdale Bridge location open. Revisit the secondary-only details and earlier route gaps listed in research §7.
+updated: 2026-12-04T02:55:25Z
 idle-runs: 0
-note: Five of seven books have partial scene coverage across 17/17, 18/18, 22/22, 37/37 and 38/38 chapters. Books 6–7 pending.
+note: Six of seven books started. Chapters with partial coverage by book: 17/17, 18/18, 22/22, 37/37, 38/38, 4/30. Book 7 pending.
 
 # The Wizarding World (Harry Potter)
 
@@ -41,3 +41,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T02:48:43Z: Mapped chapters 9–23 through the two St Mungo’s visits, corrected first-appearance gates for the train, headmaster’s office and hospital, and retained weaker evidence labels. Sources 9b140a6fceaae13c04836df7513e1341c517e391 and research bfdc402a72217ab9ded432cd932bd7dab79e563f.
 
 - 2026-12-04T02:52:52Z: Closed the fifth-book chapter inventory. Differentiated two physical Ministry visits, remote contact at headquarters, the verified injury and the false vision. The record keeps direct novel excerpts, official references and secondary chapter locators distinct. Sources cea9556722c4420d420be0d6ad42de0d7011e5b6 and research 9743cd3a43165ba11eda03ea5ed07ea760e37d4c.
+
+- 2026-12-04T02:55:25Z: Started book 6 by separating the ministerial meeting, the sisters’ visit and Harry’s trip with Dumbledore. Used the publisher discussion guide, Rowling’s Cokeworth note and secondary chapter guides. A full publisher excerpt for these chapters was unavailable. Sources 40883a95ae5ce7624d3188dc2b3f134e0e40e8e5 and research c0e8b413198428549b7406978b7f24ad1c9482b0.
