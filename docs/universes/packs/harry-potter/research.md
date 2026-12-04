@@ -80,6 +80,9 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `stone-chambers` · Chambers beneath the trapdoor | Connected rooms beneath Hogwarts | Ch. 16–17. The defenses lead toward the room containing the mirror. [P19, P20, P23] (C) | `chess-sacrifice`, `potion-choice`, `stone-recovered` |
 | `hospital-wing` · Hospital wing | School infirmary | Ch. 17. Harry recovers here after the confrontation. [P20] (L) | `hospital-explanation` |
 | `paddington` · Paddington station | London railway terminus | Ch. 5. Hagrid and Harry come up from the Underground after shopping. Mark the return stop only. [P6, P30] (C) | `paddington-farewell` |
+| `trophy-room` · Trophy room | Hogwarts, third floor | Ch. 9. The students wait among the trophy cases for a duel that never takes place. [B12] (C) | `corridor-discovery` |
+| `staff-room` · Staff room | Hogwarts castle | Ch. 8 mentions the room in Binns’s history. In ch. 11 Harry looks for Snape here. Gate Lupin’s lesson to book three. [B12] (C) | `staff-room-visit` |
+| `greenhouses` · Herbology greenhouses | School grounds behind the castle | Ch. 8. Sprout teaches the first years here. Introduce numbered greenhouse three with the second-year Mandrake lesson. [B12] (C) | `herbology-begins` |
 
 ### Gate 2 · Chamber of Secrets
 
@@ -96,6 +99,8 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `lockhart-office` · Lockhart’s office | Hogwarts, off the second-floor corridor | Ch. 7. Harry addresses fan mail here during detention. [C22] (C) | `unseen-voice` |
 | `slytherin-common-room` · Slytherin common room | Hogwarts dungeons | Ch. 12. Draco leads the disguised visitors through the concealed entrance. [C12, C22] (C) | `polyjuice-interview` |
 | `mcgonagall-office` · McGonagall’s office | Hogwarts | Ch. 17–18. Fawkes leads the party here from the bathroom. [C23] (C) | `chamber-reunion` |
+| `greenhouse-three` · Greenhouse three | Within `greenhouses` | Ch. 6. Sprout brings the class into this greenhouse for Mandrakes. [B12] (C) | `mandrake-lesson` |
+| `inscription-corridor` · Corridor with the first inscription | Second floor of Hogwarts | Ch. 8. The writing is on a wall between windows. The corridor is a separate scene from the interview inside Myrtle’s bathroom. [B12] (C) | `first-inscription` |
 
 ### Gate 3 · Prisoner of Azkaban
 
@@ -222,7 +227,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `first-potions` | `potions-classroom` · Harry and Snape | Ch. 8. Snape singles Harry out with potion questions while Hermione repeatedly raises her hand. [P11, P26] (C) |
 | `bank-report-at-tea` | `hagrids-hut` · Harry, Ron and Hagrid | Ch. 8. A newspaper clipping dates the break-in to 31 July and says the vault was already empty. Harry connects that report with his own visit to vault 713. [P11, P26, P29] (C) |
 | `seeker-selection` | `hogwarts-castle` | Ch. 9. Harry’s flying during the dispute over Neville’s Remembrall earns him the Seeker position. Use the school as an area marker. [P12] (L) |
-| `corridor-discovery` | `third-floor-corridor` | Ch. 9. Harry, Ron, Hermione and Neville evade Filch and encounter the dog while looking for cover. The proposed duel never happens. [P12, P21] (C) |
+| `corridor-discovery` | `trophy-room` → `third-floor-corridor` | Ch. 9. Harry, Ron, Hermione and Neville evade Filch and encounter the dog while looking for cover. The proposed duel never happens. [P12, P21] (C) |
 | `halloween-rescue` | `girls-bathroom` | Ch. 10. Harry and Ron go to help Hermione. The three overcome the troll and become friends. [P13, P23] (C) |
 | `first-match` | `quidditch-pitch` | Ch. 11. Harry catches the Snitch against Slytherin despite interference with his broom. Withhold the culprit at this point. [P14] (L) |
 | `flamel-search` | `school-library` | Ch. 12. The search for Nicolas Flamel starts before the friends identify him in ch. 13. [P15, P16] (L) |
@@ -237,6 +242,8 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `hospital-explanation` | `hospital-wing` | Ch. 17. Harry regains consciousness and talks with Dumbledore. Keep these explanations behind the final chapter’s disclosure. [P20] (L) |
 | `term-end-cup` | `great-hall` | Ch. 17. Gryffindor wins the House Cup at the closing feast. [P20] (L) |
 | `paddington-farewell` | `paddington` · Harry and Hagrid | Ch. 5. They eat while waiting for Harry’s train home. His September departure for school occurs at King’s Cross. [P6, P7, P30] (C) |
+| `herbology-begins` | `greenhouses` · Sprout and the first years | Ch. 8. Herbology takes the students out of the castle to the greenhouses. [B12] (C) |
+| `staff-room-visit` | `staff-room` · Harry | Ch. 11. Looking for Snape to recover a book, Harry goes to the staff room. [B12] (C) |
 
 ### Gate 2 · Chamber of Secrets
 
@@ -248,9 +255,9 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `wrong-fireplace` | `borgin-and-burkes` · Harry | Ch. 4. Harry emerges in the wrong shop during the Floo journey. Hagrid finds him in Knockturn Alley. [C4] (L) |
 | `king-cross-barrier` | `platform-nine-three-quarters` · Harry and Ron | Ch. 5. The boys reach the public side of the barrier but cannot cross it. Keep them outside the magical platform. [C5] (C) |
 | `willow-crash` | `whomping-willow` · Harry and Ron | Ch. 5. They fly to Hogwarts in the Anglia and crash in the tree. [C5] (C) |
-| `mandrake-lesson` | `hogwarts-castle` | Ch. 6. The pupils encounter mandrakes in Herbology. Use a school-level locator pending a greenhouse check. [C6] (L) |
+| `mandrake-lesson` | `greenhouse-three` | Ch. 6. The pupils encounter mandrakes in Herbology. Sprout identifies the greenhouse before the class enters. [C6, B12] (C) |
 | `unseen-voice` | `lockhart-office` | Ch. 7. Harry hears the voice while addressing fan mail. Ron has a separate detention with Filch in the trophy room. The speaker is unknown to Harry. [C7, C22] (C) |
-| `first-inscription` | `hogwarts-castle` | Ch. 8. After the Deathday party the three follow the voice and find Mrs Norris and a message on the wall. [C8] (L) |
+| `first-inscription` | `inscription-corridor` | Ch. 8. After the Deathday party the three follow the voice and find Mrs Norris and a message on the wall. [C8, B12] (C) |
 | `myrtle-interview` | `myrtles-bathroom` | Ch. 9. The friends return to investigate after Binns recounts the Chamber legend. They question Myrtle. [C9] (L) |
 | `rogue-bludger` | `quidditch-pitch` | Ch. 10. A Bludger pursues Harry during the match. His injury and Lockhart’s attempted treatment lead to a stay in the hospital wing. [C10] (L) |
 | `duelling-snake` | `hogwarts-castle` | Ch. 11. Harry speaks to the snake conjured at the duelling club. Others interpret what they hear differently. [C11] (L) |
@@ -280,7 +287,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `third-year-arrival` | `hogsmeade-station` | Ch. 5. The train reaches the school terminus after the encounter aboard. [A3, A4] (C) |
 | `third-year-train` | `hogwarts-express` | Ch. 5. A dementor boards the Hogwarts Express en route. Mark the encounter on the train before the terminus. Its position along the line is unknown. [A3, A4] (L) |
 | `hippogriff-lesson` | `hogwarts-castle` | Ch. 6. During Hagrid’s class, Buckbeak injures Draco. The hearing comes later. Use the school grounds as the area. [A3] (L) |
-| `boggart-class` | `hogwarts-castle` | Ch. 7. Lupin teaches students to confront a boggart. [A3] (L) |
+| `boggart-class` | `staff-room` | Ch. 7. Lupin teaches students to confront a boggart in the staff room. [A3, B12] (C) |
 | `visit-refused` | `hogwarts-castle` | Ch. 8. Harry stays at school during the village visit. Later the damaged portrait prevents ordinary access to Gryffindor quarters. [A3, A5] (L) |
 | `storm-match` | `quidditch-pitch` | Ch. 9. Dementors appear during the Hufflepuff match. Harry falls and wakes in the hospital wing. [A3] (L) |
 | `honeydukes-passage` | `honeydukes` | Ch. 10. Using the map from the twins, Harry enters the village through the shop’s cellar. What he hears about Black is the adults’ account at this point. [A3, A5, A6] (C) |
