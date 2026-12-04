@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Inventory further missing named sites and compare the seven book gates for magic concepts. Start with Patronus, Dementors and the distinction between Apparition and Side-Along Apparition.
-updated: 2026-12-04T04:21:17Z
+next-action: Inventory other named sites and book-specific spell disclosures. Next verify Little Hangleton village, the Riddle family house and the graveyard as distinct locations, then check any omissions in the Department of Mysteries.
+updated: 2026-12-04T04:23:57Z
 idle-runs: 0
-note: 7/7 novels have chapter-level coverage. The research now indexes 106 places and 238 events.
+note: 7/7 novels have chapter coverage. Added four codex entries for Dementors, Patronuses, Apparition and Side-Along Apparition.
 
 # The Wizarding World (Harry Potter)
 
@@ -73,3 +73,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T04:08:18Z: Confirmed 139 distinct source IDs. The commission courtroom now cites D19 and the three campsites cite D20. Sources 797be8a9caa579a1a5cf194bedeab7f5a5f8a4c1. Research b4e66fa81966cdc1f3313bd30f2f0975c503d8e3. Continue with Paddington and Nurmengard as above.
 
 - 2026-12-04T04:21:17Z: Added two named locations with linked events. Paddington is an observed return stop. Nurmengard is introduced in reported history before becoming a remote viewpoint. Added the book-six Horcrux explanation. Research f4d4ca35314212541ce0cd405fb8f06fa726d1d9. Sources 662852a73839a2ee49048285429bfc710f8b08a2.
+
+- 2026-12-04T04:23:57Z: Completed the planned four-concept check. Harry’s reported train journey, spell lessons, and travel as Dumbledore’s passenger have separate disclosures. Research 799e589c068f11c0d97802b42995980930ede3ee. Sources 3d60ed39814486f126ccf6701f565950bdfc0caf.
