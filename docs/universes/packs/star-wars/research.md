@@ -28,6 +28,7 @@
 | *Star Wars Rebels · season 2* (2015–2016) | 22/22 streaming episodes have separate entries, including both parts of the season premiere and both parts of the finale. [S431, S441, S442] (C) |
 | *Star Wars Rebels · season three* (2016–2017) | 22/22 numbered slots across 19 guides. Scene boundaries in the combined guides remain provisional. [S443–S452] (C) |
 | *Star Wars Rebels · season four* (2017–2018) | 15/15 viewing slots in 13 official guides, including the extended finale (two production installments). [S453–S461] (C) |
+| *Ahsoka · season one* (2023) | 2/8 episodes have initial entries. Reader gates distinguish the named pathway from arrival in another galaxy. [S462–S465] (C) |
 | Other media | Remaining television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -535,6 +536,14 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `defender-test-airfield` | Lothal · Imperial airfield | The TIE defender elite is tested at the airfield. Sabine and Ezra take the prototype here before it comes down in the hills. [S454, S457, S461] (C) |
 | `lothal-fuel-depot` | Lothal · fuel depot | The rescue starts at Imperial headquarters. Kanan’s last stand happens at the separate fuel reserve. Its loss affects the fighter program. [S455, S457, S461] (C) |
 | `world-between-worlds-gate` | Lothal temple · mural entrance and pathways | Attach the entrance to the temple mural and render the paths outside ordinary map space. Preserve a separate return portal for each traveler. [S456, S458, S461] (C) |
+
+### Ahsoka · season one · separate episode selection
+
+| ID | Place and disclosure | Evidence |
+|---|---|---|
+| `arcana-temple-vault` | Part 1 · Arcana · ruined temple | Ahsoka recovers a spherical star map in the chambers below the ruins. The separate prison break occurs aboard the Vesper. [S462, S463] (C) |
+| `santhe-corellia` | Part 2 · Corellia · Santhe Shipyards | The New Republic recovers hyperdrive components from Imperial ships here. Ahsoka and Hera investigate the facility after Sabine examines a droid on Lothal. [S464, S465] (C) |
+| `seatos-reflex-henge` | Part 2 · Seatos · coastal henge | Morgan places the map at the reflex point to reveal a path to another galaxy. Place the projection on this cliff. Seeing it supplies no evidence of a local landing on Peridea. [S464, S465] (C) |
 
 ## 4. Events
 
@@ -1061,6 +1070,13 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `rebels-s4-14` | E14 · rebel camp, Lothal | Ryder’s apparent betrayal draws Pryce to the camp. Reinforcements and loth-wolves help the rebels take her prisoner. [S456, S461] (C) |
 | `rebels-s4-15` | E15 · Lothal headquarters, city and flagship | Ezra stays aboard Thrawn’s ship as purrgil take it into hyperspace. The rebels destroy the Imperial headquarters and liberate Lothal. The epilogue finds Zeb and Kallus on Lira San. Sabine and Ahsoka set out to find Ezra. [S456, S459–S461] (C) |
 
+### Ahsoka · season one · separate episode selection
+
+| ID | Episode and location | Evidence |
+|---|---|---|
+| `ahsoka-s1-01` | Part 1 · Master and Apprentice | Baylan and Shin free Morgan from the Vesper. On Arcana Ahsoka retrieves the map that may lead to Ezra and Thrawn. Her search brings her back into contact with Sabine on Lothal, where Shin takes the map. [S462, S463, S465] (C) |
+| `ahsoka-s1-02` | Part 2 · Toil and Trouble | Sabine recovers in Lothal’s Capital City. The shipyard investigation on Corellia runs alongside Morgan’s activation of the map on Seatos. Baylan recognises Peridea as a name from a tale. The route’s projection precedes physical arrival. [S462, S464, S465] (C) |
+
 ## 5. Journeys
 
 | ID · gate | Travelers and ordered places | What each leg establishes |
@@ -1261,6 +1277,12 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `lothal-recorder-split` | Hera and Chopper · Lothal → Yavin 4 | Hera takes the flight recorder to Rebel command. Draw a separate local, schematic route for those who follow the wolves. [S454, S461] (C) |
 | `ezra-ahsoka-portal-returns` | Ezra and Ahsoka · Lothal/Malachor → pathways → separate returns | Ezra enters from Lothal, Ahsoka from her fight on Malachor. Ahsoka’s survival is a disclosure in this episode for a Rebels viewer. [S456, S458, S461] (C) |
 | `chimaera-departure` | Ezra and Thrawn · above Lothal → hyperspace | End the Rebels-layer route at an unknown destination. A later work identifies Peridea in another galaxy. Leave the system and planet hidden for a Rebels-only viewer. [S456, S459–S461] (C) |
+
+### Ahsoka · season one · separate episode selection
+
+| ID | Travelers and stops | Evidence |
+|---|---|---|
+| `ahsoka-map-custody-premiere` | Map · Arcana vault → Sabine on Lothal → Morgan’s group on Seatos | Record the stops as custody transfers. Ahsoka does not accompany the map throughout. Corellia supplies a separate droid trail. [S463–S465] (C) |
 
 ## 6. Codex
 
@@ -1468,13 +1490,19 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `kanan-kalikori-token` | Hera’s kalikori · fourth-season update | Record Kanan’s recovery of the heirloom in Jedi Night and Hera’s addition to it in Dume as separate changes. [S455, S461] (C) |
 | `jacen-finale-reveal` | Jacen Syndulla | The post-Endor epilogue introduces Hera and Kanan’s son. His presence is hidden in all the earlier Lothal scenes. [S460, S461] (C) |
 
+### Ahsoka · season one · separate episode selection
+
+| ID | Person or object | Evidence |
+|---|---|---|
+| `arcana-map-disclosure` | Arcana star map | Part 1 establishes the device and the search. Part 2 attaches a name and projected pathway. Withhold on-site confirmation of the distant world and its inhabitants for the later episodes. [S462–S465] (C) |
+
 ## 7. Open questions
 
 - **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain direct DK page evidence for the remaining eight dates. The Yavin reference has been checked [S288]. The 2026 film’s first landing party and Rotta’s separate Nevarro departure now have official support. The passengers at Zeb’s later palace pickup have secondary scene support [S394–S396]. Seek direct footage for that pickup and an independent reference for Shakari’s orbital parent. The opening sabacc venue and the final summons in Solo are indexed. Lucasfilm confirms that Maul invites Qi’ra to Dathomir. Retain it as a summons, with no completed travel leg. [S266] (C) For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The final Ahch-To passage of chapter 14 in Carson’s licensed adaptation establishes the recovery of Vader’s wayfinder. Retain the chapter locator. The previously reported print-page number is unverified [S261, S429, S430]. (C)
-- **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
+- **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and the film blocking of Episode IX’s wayfinder transfer (the chapter 14 prose account is verified). The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 133 of Lucasfilm’s Clone Wars story order. All six shorts in the 2022 Tales of the Jedi anthology now have initial episode entries [S397–S401]. All six Tales of the Empire episodes have an initial pass. The field mission and ice cave in episodes 5 and 6 still lack verified world names [S403–S409]. The six Tales of the Underworld shorts also have an initial pass. Cassaro and the canyon name have secondary scene evidence. The canyon’s planetary parent and the exact city on Duro remain open [S410–S415]. Rebels has entries for 4/4 introductory shorts and 15/15 streaming slots in season one [S416–S428]. Rebels season two has 22/22 numbered events [S431–S442]. Season three adds 22/22 numbered slots across 19 episode guides [S443–S452]. Season four has 15/15 viewing slots across 13 guides, including the 42-minute finale. All four seasons and four shorts have an initial pass. Keep the identity of the distant destination behind the Ahsoka series gate [S453–S461]. Other television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 133 of Lucasfilm’s Clone Wars story order. All six shorts in the 2022 Tales of the Jedi anthology now have initial episode entries [S397–S401]. All six Tales of the Empire episodes have an initial pass. The field mission and ice cave in episodes 5 and 6 still lack verified world names [S403–S409]. The six Tales of the Underworld shorts also have an initial pass. Cassaro and the canyon name have secondary scene evidence. The canyon’s planetary parent and the exact city on Duro remain open [S410–S415]. Rebels has entries for 4/4 introductory shorts and 15/15 streaming slots in season one [S416–S428]. Rebels season two has 22/22 numbered events [S431–S442]. Season three adds 22/22 numbered slots across 19 episode guides [S443–S452]. Season four has 15/15 viewing slots across 13 guides, including the 42-minute finale. All four seasons and four shorts have an initial pass. Keep the identity of the distant destination behind the Ahsoka series gate [S453–S461]. Ahsoka season one has an initial pass for parts 1–2 of 8. Continue at Part Three: Time to Fly [S462]. Other television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
