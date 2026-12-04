@@ -1,11 +1,11 @@
 # Harry Potter atlas research
 
-**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
+**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and the first five chapters of book 2. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
 
 | Gate | Work | Year | Scene coverage |
 |---|---|---|---|
 | 1 | Harry Potter and the Philosopher’s Stone | 1997 | 17/17 chapters have partial coverage. Later chapters mix official editorial and secondary scene evidence. |
-| 2 | Harry Potter and the Chamber of Secrets | 1998 | Not started |
+| 2 | Harry Potter and the Chamber of Secrets | 1998 | Chapters 1–5 of 18 have a first pass |
 | 3 | Harry Potter and the Prisoner of Azkaban | 1999 | Not started |
 | 4 | Harry Potter and the Goblet of Fire | 2000 | Not started |
 | 5 | Harry Potter and the Order of the Phoenix | 2003 | Not started |
@@ -26,7 +26,7 @@ Chapter 8 gives the castle 142 staircases. Several routes change, so a fixed flo
 
 ## 3. Places
 
-All entries belong to gate 1. The opening four use chapter 1 evidence. Later rows give the chapter supporting each description.
+The first table belongs to gate 1. The opening four use chapter 1 evidence. Later rows give the chapter supporting each description.
 
 | ID and display name | Type and parent | Spoiler-gated description | Event IDs |
 |---|---|---|---|
@@ -59,9 +59,18 @@ All entries belong to gate 1. The opening four use chapter 1 evidence. Later row
 | `hospital-wing` · Hospital wing | School infirmary | Ch. 17. Harry recovers here after the confrontation. [P20] (L) | `hospital-explanation` |
 
 
+### Gate 2 · Chamber of Secrets
+
+| ID and display name | Type and parent | Spoiler-gated description | Event IDs |
+|---|---|---|---|
+| `the-burrow` · The Burrow | Weasley family home | Ch. 3. Ron, Fred and George bring Harry here from the Dursleys’ house. [C2, C3] (C) | `weasley-rescue` |
+| `knockturn-alley` · Knockturn Alley | London shopping area | Ch. 4. Harry’s trip by Floo brings him here before he rejoins the others. [C4] (L) | `wrong-fireplace` |
+| `borgin-and-burkes` · Borgin and Burkes | Shop on Knockturn Alley | Ch. 4. The shop trades in dark magical objects. Harry overhears the Malfoys during his unintended visit. [C4] (C) | `wrong-fireplace` |
+| `whomping-willow` · Whomping Willow | Tree in the Hogwarts grounds | Ch. 5. The tree strikes the car when it crashes. Its later significance remains hidden. [C5] (C) | `willow-crash` |
+
 ## 4. Events
 
-All are gate 1. The first five occur in or are reported in chapter 1. The order distinguishes story time from when an account reaches the reader.
+The first table belongs to gate 1. The first five occur in or are reported in chapter 1. The order distinguishes story time from when an account reaches the reader.
 
 | ID | Place and participants | Scene |
 |---|---|---|
@@ -104,6 +113,17 @@ All are gate 1. The first five occur in or are reported in chapter 1. The order 
 | `term-end-cup` | `great-hall` | Ch. 17. Gryffindor wins the House Cup at the closing feast. [P20] (L) |
 
 
+### Gate 2 · Chamber of Secrets
+
+| ID | Place and participants | Scene |
+|---|---|---|
+| `birthday-dinner-plans` | `four-privet-drive` · Dursley household | Ch. 1. Vernon prepares for a business dinner while Harry’s birthday goes uncelebrated. [C1] (L) |
+| `dobby-warning` | `four-privet-drive` · Dobby and Harry | Ch. 2. Dobby warns Harry against returning to school. The dinner is disrupted and Vernon confines Harry to his room. [C2] (C) |
+| `weasley-rescue` | `four-privet-drive` → `the-burrow` · Harry and three Weasleys | Ch. 3. Ron, Fred and George collect Harry in the flying car. [C2, C3] (C) |
+| `wrong-fireplace` | `borgin-and-burkes` · Harry | Ch. 4. Harry emerges in the wrong shop during the Floo journey. Hagrid finds him in Knockturn Alley. [C4] (L) |
+| `king-cross-barrier` | `platform-nine-three-quarters` · Harry and Ron | Ch. 5. The boys reach the public side of the barrier but cannot cross it. Keep them outside the magical platform. [C5] (C) |
+| `willow-crash` | `whomping-willow` · Harry and Ron | Ch. 5. They fly to Hogwarts in the Anglia and crash in the tree. [C5] (C) |
+
 ## 5. Journeys
 
 **`harry-to-privet-drive` · gate 1, chapter 1.** Hagrid and infant Harry, by flying motorcycle. [P2] (C)
@@ -124,6 +144,11 @@ All are gate 1. The first five occur in or are reported in chapter 1. The order 
 **`trapdoor-descent` · gate 1, chapters 16–17.** From `third-floor-corridor` to `stone-chambers`. The party passes the dog, plant, keys and chessboard. Ron stays behind. Harry and Hermione pass the unconscious troll and reach the potions. Harry goes forward alone to the mirror. [P19, P20, P23, P24] (C)
 
 
+### Gate 2 · Chamber of Secrets
+
+- **`summer-car-rescue` · chapter 3.** Ron, Fred and George collect Harry at `four-privet-drive` and take him to `the-burrow`. [C2, C3] (C)
+- **`second-year-school-trip` · chapter 5.** The family goes from `the-burrow` to King’s Cross in the car. Only Harry and Ron continue from the closed barrier to `whomping-willow` by air. [C5] (C)
+
 ## 6. Codex
 
 - **`hagrid` · gate 1, chapter 1.** Dumbledore entrusts Harry’s transport to Hagrid. Sirius Black is identified as the lender of the motorcycle. Pin the journey to Hagrid. [P2] (C)
@@ -137,9 +162,13 @@ All are gate 1. The first five occur in or are reported in chapter 1. The order 
 - **`norbert` · gate 1, chapter 14.** Hagrid raises a dragon at home and entrusts it to Charlie’s contacts. The intended destination is Romania. [P17] (L)
 
 
+### Gate 2 · Chamber of Secrets
+
+- **`dobby` · chapter 2.** A house-elf who visits Harry’s bedroom with a warning about the coming school year. His later explanations require their own chapter locator. [C1, C2] (C)
+
 ## 7. Open questions and continuation
 
-Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. Books 2–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. Resume book 2 at chapter 6. Books 3–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
