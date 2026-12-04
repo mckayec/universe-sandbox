@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Verify the opening Imperial engagement, Shakari classification and closing flight against licensed scene sources, then check chronology and the other §7 gaps.
-updated: 2026-12-04T02:16:45Z
+next-action: Check the closing flight and any licensed locator for Shakari’s orbital parent, then the BBY/ABY and wayfinder gaps in §7.
+updated: 2026-12-04T02:18:13Z
 idle-runs: 0
-note: 13/13 released catalogue films have partial narrative coverage. The 2026 feature adds 6 places, 5 events, 1 journey and 2 codex entries. Opening location and several transitions remain open.
+note: 13/13 released films have partial coverage. The 2026 feature has 7 places, 7 events, 2 journeys and 2 codex records. Shakari is mapped as a moon with an unresolved parent. The opening base has no verified world name.
 
 # Star Wars
 
@@ -46,3 +46,5 @@ Track C · view: Galaxy
 - 2026-12-04T02:04:01Z: Saved the Fort Ypso location, the scope of Qi’ra’s summons and the Circarpous cross-edition grid. Read back both outputs before updating this checkpoint. The film backlog, chronology evidence, map precision and outstanding scene checks are listed in §7. Stage remains research with ChatGPT. Sources 2ae6ad4dbe75fde9672e5a0a06ef738aa5ea0ce4 and research faa737a27ea9e702c2469db43520085a66c08bee.
 
 - 2026-12-04T02:16:45Z: Added 14/14 sourced and confidence-tagged rows under a separate 2026 feature gate. Recorded the Shakari classification discrepancy. Sources 3862900bf6b0715f6b93d947f06d7d074c65fa06 and research 5b52692be2e6c81ae2b365e028c1b0b88d04b282.
+
+- 2026-12-04T02:18:13Z: Separated two trips to Nal Hutta. Checked the opening pursuit and identified two official moon references while retaining the conflicting planet description. Sources ae38bf033911c28b19abbc3b0f44d7ec50195723 and research ff070539737c8bee98f63a14d19e68f26566f296.
