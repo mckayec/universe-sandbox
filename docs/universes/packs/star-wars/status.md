@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume Rebels with season 2, starting with both parts of The Siege of Lothal. Preserve the distinction between television premieres and theatrical films. Continue the DK, Shakari, palace and Ahch-To evidence checks.
-updated: 2026-12-04T05:32:41Z
+next-action: Continue Rebels season 2. For the remaining film evidence, inspect available DK battle spreads, check Shakari’s orbital parent and the 2026 palace pickup against direct evidence.
+updated: 2026-12-04T05:42:49Z
 idle-runs: 0
-note: Indexed 4/4 Rebels introductory shorts and 15/15 season-one streaming episodes.
+note: Resolved the Ahch-To wayfinder recovery from chapter 14 of Carson’s licensed adaptation.
 
 # Star Wars
 
@@ -98,3 +98,5 @@ Track C · view: Galaxy
 - 2026-12-04T05:26:17Z: 6/6 Underworld episodes have event entries, with four place, two journey and two codex additions. All 18/18 shorts across the three Tales anthologies now have first-pass events. The exact Duro city and the canyon’s planetary placement remain unverified. Research 291e78b603394f28a7f4456ce64c991d64800394. Sources d83e6ac53b6d04ca98c126076449c60411f096a0.
 
 - 2026-12-04T05:32:41Z: Added 19/19 numbered short or episode entries, ten locations, four journeys and four codex records. The broadcast movie is one premiere split across two streaming slots. Fort Anaxes survives on a remnant. The finale’s rescue occurs aboard the destroyer in the Mustafar system. Research 09b9313abc22c99add63458dcf23c33420247a42. Sources 5bf11b3651432b15a8b3258ad80c6b91d6343d7b.
+
+- 2026-12-04T05:42:49Z: The two Episode IX wayfinders now have distinct outcomes traced to licensed works. The novelization confirms the discovery in the TIE debris. Neither film timing nor the previously suggested print page was verified. Research ff2416d41d77a842868f3e1426e8be85fc0d51d7. Sources b7993583093bf430610241922ecf5e40f4103b95.
