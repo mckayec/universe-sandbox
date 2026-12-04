@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Start a bounded episode pass for the next uncovered screen series. Outstanding source checks include eight DK battle-date spreads, Shakari’s parent, the final palace pickup and the surviving Ahch-To wayfinder.
-updated: 2026-12-04T05:04:31Z
+next-action: Continue with Tales of the Underworld. Verify the Duro homeworld label and keep the two three-episode arcs separately gated.
+updated: 2026-12-04T05:24:48Z
 idle-runs: 0
-note: 133/133 Clone Wars episodes have numbered and titled events. Separate initial coverage is 13/13 films and 6/6 Tales of the Jedi shorts.
+note: Added a separate 6/6 episode inventory for Tales of the Empire.
 
 # Star Wars
 
@@ -92,3 +92,5 @@ Track C · view: Galaxy
 - 2026-12-04T04:57:17Z: Added the complete six-short anthology to its own selection with 6 location rows, 8 events, 2 journeys and 3 codex entries. Retained the limits on three planetary identifications and kept the later cruiser scene separate from the training site. Research 0eedde67781bf8dc0d18fa4d00bfcdff8ec32c7f. Sources 8329dbd31b106274c0c1e75b038ad2e99d9bfbcb.
 
 - 2026-12-04T05:04:31Z: Filled the 30 remaining episode titles across 38 event rows using individual Lucasfilm guides. Corrected index variants including Heroes on Both Sides, Counterattack and both parts of The Disappeared. Research 960b3b1d2df8f09f50b33f29684e6bbbf1f320da. Sources f2e2832a7747e181f2ed8d5a305b8b18c05fb173.
+
+- 2026-12-04T05:24:48Z: 6/6 Tales of the Empire shorts have event entries. The packet gained four place, two journey and two codex records. The two later Barriss settings have no verified planetary placement. Research 9943b3c23dac3d4e75802ac7cd0f9fd3b5a765eb. Sources f15f72c14f9564785fd282f16d1c42dc5b6e681d.
