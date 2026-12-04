@@ -117,7 +117,9 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `three-broomsticks` · The Three Broomsticks | Pub in Hogsmeade | Book 3, ch. 10. Harry overhears adults discussing Sirius. Keep what he hears at this gate as testimony. [A6, O9] (C) | `pub-account` |
 | `shrieking-shack` · Shrieking Shack | House on the outskirts of Hogsmeade | Keep its public reputation separate from Lupin’s explanation in ch. 18. [A3, A7] (C) | `shack-reunion` |
 | `flitwick-office` · Flitwick’s office | Room within Hogwarts | Ch. 21. Dumbledore specifies the seventh floor and the thirteenth window relative to the right of the West Tower. The directions give no compass bearing. [A8, A10, A11] (C) | `window-escape` |
-
+| `witch-statue` · One-eyed witch statue | Hogwarts castle | Ch. 10. The concealed entrance leads towards Honeydukes. [A5, A12] (C) | `honeydukes-passage` |
+| `honeydukes-cellar` · Honeydukes cellar | Within `honeydukes` | Ch. 10. Harry opens the trapdoor from below and reaches the shop through its cellar. [A5, A12] (C) | `honeydukes-passage` |
+| `north-tower-classroom` · Divination classroom | At the top of North Tower, Hogwarts | Ch. 6. A ladder descends from a trapdoor for students to enter Trelawney’s classroom. The end-of-year exam has its own gate. [A12] (C) | `divination-arrival`, `crystal-exam` |
 
 ### Gate 4 · Goblet of Fire
 
@@ -290,7 +292,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `boggart-class` | `staff-room` | Ch. 7. Lupin teaches students to confront a boggart in the staff room. [A3, B12] (C) |
 | `visit-refused` | `hogwarts-castle` | Ch. 8. Harry stays at school during the village visit. Later the damaged portrait prevents ordinary access to Gryffindor quarters. [A3, A5] (L) |
 | `storm-match` | `quidditch-pitch` | Ch. 9. Dementors appear during the Hufflepuff match. Harry falls and wakes in the hospital wing. [A3] (L) |
-| `honeydukes-passage` | `honeydukes` | Ch. 10. Using the map from the twins, Harry enters the village through the shop’s cellar. What he hears about Black is the adults’ account at this point. [A3, A5, A6] (C) |
+| `honeydukes-passage` | `witch-statue` → `honeydukes-cellar` | Ch. 10. Using the map from the twins, Harry enters the village through the shop’s cellar. What he hears about Black is the adults’ account at this point. [A3, A5, A6] (C) |
 | `pub-account` | `three-broomsticks` · Harry and the speakers | Ch. 10. In the village pub Harry hears the account then circulating about Sirius and his parents. [A6] (L) |
 | `hippogriff-appeal` | `hagrids-hut` | Ch. 11. The friends learn that Buckbeak faces a hearing and begin looking for a defense. [A3] (L) |
 | `patronus-practice` | `hogwarts-castle` | Ch. 12. Lupin coaches Harry in the Patronus Charm. Separate the practice sessions from its later use. [A3] (L) |
@@ -303,7 +305,8 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `lakeside-second-pass` | `hogwarts-lake` | Ch. 21. Having gone back with Hermione, Harry casts the Patronus he previously witnessed. This is the same encounter seen from a second position. [A3, A8, A9] (C) |
 | `window-escape` | `flitwick-office` → castle battlements | Ch. 21. Black joins both students on Buckbeak at the window. The students dismount on the battlements before Black flies on alone. [A3, A8, A11] (C) |
 | `third-year-return` | `hospital-wing` | Ch. 22. Harry and Hermione are back in the infirmary when Snape complains about Black’s escape. Later the friends return to London aboard the school train. [A3] (L) |
-
+| `divination-arrival` | `north-tower-classroom` · Harry, Ron and Hermione | Ch. 6. On their first visit the students have to find the unfamiliar tower, then climb the ladder into class. [A12] (C) |
+| `crystal-exam` | `north-tower-classroom` · Harry and Trelawney | Ch. 16. Harry improvises his reading of the crystal ball during his exam. Keep the subsequent prediction distinct from his answer. [A12] (C) |
 
 ### Gate 4 · Goblet of Fire
 
@@ -516,8 +519,8 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 **`knight-bus-to-london` · chapter 3.** `magnolia-crescent` → `abergavenny-stop` → `anglesea-waypoint` → `aberdeen-stop` → `leaky-cauldron`. These are ordered named stops and waypoints. The passage gives no complete street itinerary or measured distances. [A1] (C)
 
 
-- **`honeydukes-shortcut` · chapter 10.** `hogwarts-castle` → `honeydukes` → `hogsmeade`. The one-eyed witch statue and the shop cellar are opposite ends of one route. [A5, A6] (C)
-- **`willow-to-shack` · chapters 17–20.** `whomping-willow` → `shrieking-shack`, then back through the same passage. This entrance is distinct from the shop route. [A3, A7, A8] (C)
+- **`honeydukes-shortcut` · chapter 10.** `witch-statue` → `honeydukes-cellar` → `honeydukes` → `hogsmeade`. The one-eyed witch statue and the shop cellar are opposite ends of one route. [A5, A6] (C)
+- **`willow-to-shack` · chapters 17–20.** `whomping-willow` → `shrieking-shack`, then back through the same passage. Harry and Hermione follow Crookshanks through the gap among the roots. They emerge in a damaged room inside the Shack. The passage runs beyond the map’s depicted boundary. [A3, A7, A8, A12] (C)
 - **`rescue-night-revisited` · chapters 21–22.** Harry and Hermione leave the infirmary by traveling back in time. They free Buckbeak. On the second passage through these hours Harry casts the Patronus across the lake towards his earlier self. The students later collect Black at `flitwick-office`, land with him on the battlements and return to `hospital-wing` after he leaves. [A3, A8–A11] (C)
 
 
