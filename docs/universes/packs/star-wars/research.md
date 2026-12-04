@@ -20,7 +20,7 @@
 | *The Clone Wars* (2008 animated feature) | In progress. Christophsis, the Teth rescue, the Tatooine return and Padmé’s separate investigation are indexed. In Lucasfilm’s story order the film falls after “Cat and Mouse” and “Hidden Enemy” and before “Clone Cadets.” Selecting the film does not reveal its neighboring TV episodes. [S209, S213–S216] (C) |
 | *Solo: A Star Wars Story* (2018) | In progress. Corellia, Mimban, the Vandor rail heist, Kessel, Savareen and the Numidian Prime rematch are indexed. Film-specific disclosures stay inside this selection. [S33, S153, S210, S224–S236] (C) |
 | *The Mandalorian and Grogu* (2026) | Partial. Adelphi briefing, Shakari arena and Nal Hutta rescue. Keep the film’s outcomes behind its own selection. [S208, S211, S242–S246] (C) |
-| *The Clone Wars* television series | 19/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S276] (C) |
+| *The Clone Wars* television series | 24/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S281] (C) |
 | Other media | Other television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -394,6 +394,10 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `lurmen-settlement` | Lurmen settlement · Maridun · S1E13 | Colony reached in the search for a healer. Tee Watt Kaa leads the settlement. `village-defense` belongs to S1E14. [S274, S275] (C) |
 | `orto-plutonia` | Orto Plutonia · ice planet · S1E15 | The Republic outpost and the Talz community are on this world. `talz-outpost`. [S276] (C) |
 | `pantora` | Pantora · moon of Orto Plutonia · S1E15 | Home represented by the delegation. The surface investigation takes place on the planet it orbits. `chuchi-settlement`. [S276] (C) |
+| `vindi-lab` | Underground laboratory · Naboo · S1E17 | Padmé and Jar Jar investigate the hidden installation. `naboo-investigation`. [S277] (C) |
+| `iego` | Iego · planet · S1E18 | Jaybo helps visitors get past a Separatist security system. `iego-departure`. The rewatch also recalls the earlier Episode I dialogue about its moons. [S278] (C) |
+| `nabat` | Town on Ryloth · S1E20 | A network of tunnels allows the rescuers to reach townspeople held prisoner. `nabat-rescue`. [S280] (C) |
+| `lessu` | Capital of Ryloth · S1E21 | The capital is the objective of Windu and his allies. `capital-campaign`. [S281] (C) |
 
 ## 4. Events
 
@@ -670,6 +674,12 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `village-defense` | lurmen-settlement · S1E14 | The Jedi withdraw when the elder asks them to leave. When the Separatists threaten the village, Wag Too and other villagers help defend it. [S275] (C) |
 | `talz-outpost` | orto-plutonia · S1E15 | Anakin and Obi-Wan investigate a Republic outpost with representatives of Pantora. The Jedi establish contact with the Talz. [S276] (C) |
 | `chuchi-settlement` | orto-plutonia · S1E15 | Cho rejects the accommodation with Thi-Sen. Chuchi later makes peace and recognizes the Talz community’s independence. [S276] (C) |
+| `naboo-investigation` | vindi-lab · S1E17 | Padmé and Jar Jar investigate the Separatist facility. [S277] (C) |
+| `naboo-quarantine` | vindi-lab · S1E18 | Padmé, Ahsoka and clones face exposure in the sealed laboratory while the Jedi seek help elsewhere. [S278] (C) |
+| `iego-departure` | iego · S1E18 | With Jaybo’s help, Anakin and Obi-Wan overcome the barrier to leaving with the remedy. [S278] (C) |
+| `ryloth-blockade` | space above ryloth · S1E19 | Ahsoka loses most of her squadron. Anakin gives her another command during the effort to break the blockade. [S279] (C) |
+| `nabat-rescue` | nabat · S1E20 | Waxer and Boil meet Numa. Her knowledge of the tunnels helps Obi-Wan free the townspeople. [S280] (C) |
+| `capital-campaign` | lessu · S1E21 | Mace Windu seeks Cham Syndulla’s help against the occupation of the capital. [S281] (C) |
 
 ## 5. Journeys
 
@@ -805,6 +815,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `gunray-escort` | Gunray under guard · rodia → tranquility | S1E8 establishes the arrest. S1E9 shows the escort leaving the planet for the cruiser. Coruscant is the intended trial destination. End the escorted leg at the cruiser, where Gunray escapes. The Vassek landing belongs to Fisto’s separate pursuit. [S268–S270] (C) |
 | `dooku-pirate-transfer` | Dooku with Hondo · vanqor → florrum → ohnaka-compound | Hondo’s biography gives the interplanetary sequence. The episode guide confirms the detention world. Keep the exact crash site provisional given the conflicting clip caption. Dooku’s next destination after escape is open. [S271–S273] (L) |
 | `quell-to-maridun` | Aayla, Ahsoka, Anakin and surviving clones · quell atmosphere → maridun | The crash ends the shared flight. Only the search party continues to the Lurmen settlement at first. Precise flight track, intermediate vessel transfers and campsite coordinates remain open. [S274, S275] (C) |
+| `iego-relief-flight` | Anakin and Obi-Wan · naboo → iego → naboo | Distinguish the two travelers from the group confined below ground on Naboo. The barrier is encountered on departure from Iego. Exact flight path unresolved. [S277, S278] (C) |
 
 ## 6. Codex
 
@@ -952,6 +963,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `r3-s6` | Replacement astromech · S1E6, with later disclosure in S1E7 | Introduce the replacement while R2-D2 is missing. Reveal its role in betraying the mission only in the second episode. [S263, S264] (C) |
 | `hondo-ransom` | Hondo Ohnaka · S1E11–12 | Introduce Hondo as the pirate leader offering Dooku for ransom. The imprisonment of all three Force users is explicit at the opening of S1E12. [S271, S273] (C) |
 | `lurmen-neutrality` | Lurmen colony · S1E13–14 | Tee Watt Kaa grants medical aid while seeking neutrality. Reveal the split over defense only in S1E14. [S274, S275] (C) |
+| `numa-at-nabat` | Numa · S1E20 | Introduce her through her encounter with Waxer and Boil. Her work with an older Cham belongs to Rebels and needs its own gate. [S280] (C) |
 
 ## 7. Open questions
 
