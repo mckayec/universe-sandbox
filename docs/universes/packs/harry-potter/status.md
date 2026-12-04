@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Recheck the first-year tower transfer and second-year rescue against novel text. Then address the remaining scoped evidence gaps listed in research §7.
-updated: 2026-12-04T03:47:30Z
+next-action: Resume at Goblet of Fire chapters 27 and 32–36. Locate the cave approach, Cup landing and interviews. Then check the open fifth- and sixth-book evidence in §7.
+updated: 2026-12-04T03:52:39Z
 idle-runs: 0
-note: 7/7 novels have chapter-level coverage across 198/198 numbered chapters and 1/1 epilogue. Scene and route verification remains incomplete.
+note: 7/7 novels, 198/198 chapters and 1/1 epilogue have initial coverage. Primary-text route checks for books 1–3 saved. Completeness review pending.
 
 # The Wizarding World (Harry Potter)
 
@@ -59,3 +59,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T03:44:45Z: Recorded chapters 20–27, including two manor departures and the division of the party below Gringotts. Sources 251553fac6ebf7bb28bcfb6c51bcd817cc5a1ecf. Research c3aa547ff47c8b0846a13ccc241445552bc919b6.
 
 - 2026-12-04T03:47:30Z: Finished the chapter-level inventory through the Battle of Hogwarts and the separate epilogue. Sources 139797c4ada217d2f42ace2979263688c388eaa4. Research 3f35a2f63617f401b094e6bbd583a703f34809b7.
+
+- 2026-12-04T03:52:39Z: Verified the early-book tower, school-train return, Chamber rescue, twin lake viewpoints and Flitwick’s window against the novels. Sources 8e096dfcc747984d96027356a8ad62fc1a13cad5. Research 2d8a4098c5ed8e2c6934fd18c286a1098e3c52a3.
