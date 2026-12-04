@@ -45,3 +45,19 @@ The official biographies span multiple films. Use the scenes specified below for
 | S32 | [Luke Skywalker](https://www.starwars.com/databank/luke-skywalker) | Hoth rescue and defense, interrupted training and Bespin duel. |
 | S33 | [Han Solo](https://www.starwars.com/databank/han-solo) | Hoth rescue, evacuation with Leia and carbonite scene. |
 | S34 | [Yoda](https://www.starwars.com/databank/yoda) | First meeting, decision to train Luke and departure before completion. |
+
+## Episode VI continuation
+
+| ID | Official page | Evidence used |
+|---|---|---|
+| S35 | [Episode VI film guide](https://www.starwars.com/films/star-wars-episode-vi-return-of-the-jedi) | Film identity and era. |
+| S36 | [Sarlacc](https://www.starwars.com/databank/sarlacc) | Organism and the pit where it lives. |
+| S37 | [Endor](https://www.starwars.com/databank/endor) | Forest moon, Ewoks and battle. |
+| S38 | [Death Star II](https://www.starwars.com/databank/death-star-ii) | Separate station, Imperial trap and destruction. |
+| S39 | [Home One](https://www.starwars.com/databank/home-one) | Fleet command at Endor. |
+| S40 | [Wicket](https://www.starwars.com/databank/wicket-w-warrick) | Meeting Leia and helping the ground forces. |
+| S41 | [Admiral Ackbar](https://www.starwars.com/databank/admiral-ackbar) | Fleet command, recognition of the trap and response. |
+| S42 | [Jabba’s palace](https://www.starwars.com/databank/jabba-the-hutts-palace) | Residence on Tatooine. |
+| S43 | [The Khetanna](https://www.starwars.com/databank/the-khetanna-jabba-s-sail-barge) | Jabba’s sail barge, distinct from the prisoner skiff. |
+| S44 | [Shield generators](https://www.starwars.com/databank/shield-generators) | Planetary protection and the Endor installation. |
+| S45 | [Desert skiff](https://www.starwars.com/databank/desert-skiff) | Tatooine prisoner transport. |
