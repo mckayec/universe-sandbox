@@ -140,3 +140,30 @@ S34, S59, S60, S65 and S78 were consulted for the surviving Jedi, Padmé and Ana
 | S96 | [Revenge of the Sith story gallery](https://www.starwars.com/films/star-wars-episode-3-revenge-of-the-sith-story-gallery) | Opening image caption identifies the Jedi’s pursuit over Coruscant. |
 | S97 | [Mace Windu](https://www.starwars.com/databank/mace-windu) | Confrontation with the chancellor. |
 | S98 | [Emperor Palpatine](https://www.starwars.com/databank/emperor-palpatine-darth-sidious) | Political roles and Sith identity. |
+
+## Episode VII continuation
+
+Lucasfilm’s character and location histories distinguish the parties travelling with the map from those pursuing it. The later Visual Dictionary supplies a cartographic cross-reference.
+
+| ID | Source | Evidence used |
+|---|---|---|
+| S99 | [The Force Awakens film guide](https://www.starwars.com/films/star-wars-episode-vii-the-force-awakens) | Release year and setting. |
+| S100 | [Tuanul](https://www.starwars.com/databank/tuanul) | Jakku settlement where the First Order seeks Lor San Tekka. |
+| S101 | [Niima Outpost](https://www.starwars.com/databank/niima-outpost) | Jakku salvage market, spaceport and Unkar Plutt. |
+| S102 | [Finalizer](https://www.starwars.com/databank/finalizer) | Hux and Kylo Ren’s flagship. |
+| S103 | [The Eravana](https://www.starwars.com/databank/the-eravana) | Han and Chewbacca’s bulk freighter and recovery of the Falcon. |
+| S104 | [Maz’s castle](https://www.starwars.com/databank/mazs-castle) | Lakeside site on Takodana and damage in the raid. |
+| S105 | [Maz Kanata](https://www.starwars.com/databank/maz-kanata) | Han’s purpose in visiting and who takes custody of the lightsaber. |
+| S106 | [D’Qar](https://www.starwars.com/databank/d-qar) | Hidden Resistance headquarters and point of departure for the attack. |
+| S107 | [Hosnian Prime](https://www.starwars.com/databank/hosnian-prime) | New Republic capital at the time of the attack and rotating Senate seat. |
+| S108 | [Starkiller Base](https://www.starwars.com/databank/starkiller-base) | Planetary installation in the Unknown Regions and target of the Resistance. |
+| S109 | [Ahch-To](https://www.starwars.com/databank/ahch-to) | Archipelago, Jedi history and Luke’s refuge. |
+| S110 | [Rey](https://www.starwars.com/databank/rey) | Jakku discovery, Takodana vision and capture, escape and arrival at Luke’s island. |
+| S111 | [Finn](https://www.starwars.com/databank/finn) | Desertion, escape with Poe, travel with Rey, shield mission and injury. |
+| S112 | [Poe Dameron](https://www.starwars.com/databank/poe-dameron) | Map handoff, crash, return to the Resistance and leadership of the fighter raid. |
+| S113 | [BB-8](https://www.starwars.com/databank/bb-8) | Custody of chart fragment, separation from Poe and reunion. |
+| S114 | [Kylo Ren](https://www.starwars.com/databank/kylo-ren) | Capture of Rey and meeting with Han. |
+| S115 | [The Resistance](https://www.starwars.com/databank/the-resistance) | Relationship to the Republic and the status of the D’Qar organization. |
+| S116 | [Blue Squadron](https://www.starwars.com/databank/blue-squadron) | Separate fighter deployments to Takodana and Starkiller. |
+| S117 | [Captain Phasma](https://www.starwars.com/databank/captain-phasma) | Shields at Starkiller Base. |
+| S118 | [Rise of Skywalker Visual Dictionary, official highlights](https://www.starwars.com/news/5-things-we-learned-from-the-star-wars-the-rise-of-skywalker-visual-dictionary) | Later reference confirmation of Ilum and the Finalizer escape. Label the source era when using the name Ilum. |
