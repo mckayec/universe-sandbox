@@ -372,3 +372,13 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S248 | [Lucasfilm, Hutt family history](https://www.starwars.com/news/hutt-history) | The Twins hire Din to track Rotta to a moon. Distinguishes their initial deal from the later forced return. |
 | S249 | [The Credits, interviews with John Knoll and David Acord](https://www.motionpictures.org/2026/09/how-vfx-wizard-john-knoll-sound-master-david-acord-made-the-mandalorian-and-grogu-bigger-than-ever/) | Opening mountain pursuit. Mount Waddington supplies production imagery only. |
 | S250 | [Keeping It Reel, theatrical review](https://keeping-it-reel.com/2026/05/26/star-wars-the-mandalorian-and-grogu-2026-review/) | Independent scene account identifying Barro’s mountain base. No in-story world name supplied. |
+
+## The Clone Wars television series · first five in Lucasfilm story order
+
+| ID | Opened Lucasfilm episode retrospective | Evidence |
+|---|---|---|
+| S251 | [Cat and Mouse](https://www.starwars.com/news/the-clone-wars-rewatch-cat-and-mouse) | Relief mission and Trench’s blockade over Christophsis. |
+| S252 | [The Hidden Enemy](https://www.starwars.com/news/the-clone-wars-rewatch-the-hidden-enemy) | Slick’s role in the ambush on Christophsis. Later-series comparisons in the retrospective are outside this gate. |
+| S253 | [Clone Cadets](https://www.starwars.com/news/the-clone-wars-rewatch-clone-cadets) | Domino Squad’s assessment and 99’s encouragement on Kamino. |
+| S254 | [Supply Lines](https://www.starwars.com/news/the-clone-wars-rewatch-supply-lines) | Di and Cham on Ryloth, Bail and Jar Jar at the Toydarian court. |
+| S255 | [Ambush](https://www.starwars.com/news/the-clone-wars-rewatch-ambush) | The meeting on Rugosa and the stakes for Toydaria. |
