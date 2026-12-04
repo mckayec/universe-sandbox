@@ -326,3 +326,24 @@ The film is a separate work from the television episodes appearing beside it in 
 | S221 | [Ziro the Hutt](https://www.starwars.com/databank/ziro-the-hutt) | Plot with Dooku to discredit the Jedi and secure the Hutt routes. Ziro’s arrest is on Coruscant. |
 | S222 | [Asajj Ventress](https://www.starwars.com/databank/asajj-ventress) | Separatist agent in Rotta’s kidnapping and the attempt to frame the Jedi. |
 | S223 | [Scholastic Readers, Star Wars: The Clone Wars, teacher’s resource](https://d3ddkgxe55ca6c.cloudfront.net/assets/t1238508361/a/5c/47/clonewars-150dpi-27-256951.pdf) | First-page synopsis of the adapted reader corroborates the mission, Rotta’s safe return, Padmé’s intervention and the Republic’s access agreement. |
+
+## Solo · standalone film
+
+S10, S33, S135 and S153 were also reopened for the Falcon, Han, Chewbacca and Lando. Their Solo sections give the party, route, card games and ship ownership.
+
+| ID | Source | Evidence used |
+|---|---|---|
+| S224 | [Corellia](https://www.starwars.com/databank/corellia) | Industrial shipbuilding world in the Core. |
+| S225 | [Coronet Spaceport](https://www.starwars.com/databank/coronet-spaceport) | Imperial oversight at the coastal transport hub. |
+| S226 | [Mimban](https://www.starwars.com/databank/mimban) | Han’s Imperial service and meeting Chewbacca. |
+| S227 | [Vandor](https://www.starwars.com/databank/vandor) | Mountain frontier with growing Imperial presence. |
+| S228 | [Imperial conveyex transport](https://www.starwars.com/databank/imperial-conveyex-transport) | Beckett’s team targets a train carrying coaxium. |
+| S229 | [Kessel](https://www.starwars.com/databank/kessel) | Pyke-controlled mines and forced labor. |
+| S230 | [Savareen](https://www.starwars.com/databank/savareen) | Refinery on the Pnakotic coast, at a spur of the Kessel Run. |
+| S231 | [First Light](https://www.starwars.com/databank/first-light) | Dryden’s mobile yacht and its mooring on Vandor. |
+| S232 | [Qi’ra](https://www.starwars.com/databank/qi-ra) | Separation on Corellia, reunion on Vandor, the Kessel mission and her choice on Savareen. |
+| S233 | [L3-37](https://www.starwars.com/databank/l3-37) | Droid navigator whose systems interface with the Falcon. |
+| S234 | [Coaxium](https://www.starwars.com/databank/coaxium) | Value and volatility of the raw cargo. |
+| S235 | [Numidian Prime](https://www.starwars.com/databank/numidian-prime) | Jungle world at the Mid Rim’s edge. The rematch itself is established by S33 and S153. |
+| S236 | [Dryden Vos](https://www.starwars.com/databank/dryden-vos) | Voyage of his yacht to Savareen and the confrontation in his study. |
+| S237 | [Circarpous system, starwars.run](https://starwars.run/galaxy/circarpous-system/) | Secondary Wookieepedia-derived entry links Mimban to the Circarpous system. S48 supplies the grid under the system name. |
