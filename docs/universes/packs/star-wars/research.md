@@ -20,7 +20,7 @@
 | *The Clone Wars* (2008 animated feature) | In progress. Christophsis, the Teth rescue, the Tatooine return and Padmé’s separate investigation are indexed. In Lucasfilm’s story order the film falls after “Cat and Mouse” and “Hidden Enemy” and before “Clone Cadets.” Selecting the film does not reveal its neighboring TV episodes. [S209, S213–S216] (C) |
 | *Solo: A Star Wars Story* (2018) | In progress. Corellia, Mimban, the Vandor rail heist, Kessel, Savareen and the Numidian Prime rematch are indexed. Film-specific disclosures stay inside this selection. [S33, S153, S210, S224–S236] (C) |
 | *The Mandalorian and Grogu* (2026) | Partial. Adelphi briefing, Shakari arena and Nal Hutta rescue. Keep the film’s outcomes behind its own selection. [S208, S211, S242–S246] (C) |
-| *The Clone Wars* television series | 24/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S281] (C) |
+| *The Clone Wars* television series | 30/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S287] (C) |
 | Other media | Other television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -398,6 +398,10 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `iego` | Iego · planet · S1E18 | Jaybo helps visitors get past a Separatist security system. `iego-departure`. The rewatch also recalls the earlier Episode I dialogue about its moons. [S278] (C) |
 | `nabat` | Town on Ryloth · S1E20 | A network of tunnels allows the rescuers to reach townspeople held prisoner. `nabat-rescue`. [S280] (C) |
 | `lessu` | Capital of Ryloth · S1E21 | The capital is the objective of Windu and his allies. `capital-campaign`. [S281] (C) |
+| `devaron-system` | Devaron system · S2E2 | The opening places Bane’s pursuit of Ropal in this system. Give the encounter aboard ship a system-level marker. `ropal-refuses`. [S283] (C) |
+| `bane-hideout` | Bane’s hidden base · S2E3 | Destination of the holocron recovery party. Exact location unresolved in the opened guide. `holocron-recovery-party`. [S284] (C) |
+| `felucian-farm` | Farming settlement · Felucia · S2E17 | Spice farmers hire four bounty hunters for protection. `farmers-defended`. [S285] (C) |
+| `malastare` | Malastare · Mid Rim · S2E18 battle | Dug homeworld with fuel reserves sought by the Republic. `zillo-awakens`. [S286] (C) |
 
 ## 4. Events
 
@@ -680,6 +684,13 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `ryloth-blockade` | space above ryloth · S1E19 | Ahsoka loses most of her squadron. Anakin gives her another command during the effort to break the blockade. [S279] (C) |
 | `nabat-rescue` | nabat · S1E20 | Waxer and Boil meet Numa. Her knowledge of the tunnels helps Obi-Wan free the townspeople. [S280] (C) |
 | `capital-campaign` | lessu · S1E21 | Mace Windu seeks Cham Syndulla’s help against the occupation of the capital. [S281] (C) |
+| `temple-holocron-theft` | jedi-temple · S2E1 | Bane uses a changeling accomplice impersonating the librarian during the theft. The crystal containing the identities is still a separate target. [S282, S283] (C) |
+| `ropal-refuses` | devaron-system · S2E2 | Ropal dies refusing to open the holocron. Bane subsequently threatens Ahsoka to force Anakin’s cooperation. [S283] (C) |
+| `holocron-recovery-party` | bane-hideout · S2E3 | Bane leads Obi-Wan and Windu toward the stolen holocron. [S284] (C) |
+| `mustafar-children` | mustafar · S2E3 | Anakin and Ahsoka seek the abducted children in parallel with the recovery party. [S284] (C) |
+| `farmers-defended` | felucian-farm · S2E17 | After a crash landing, the Jedi encounter a community already paying bounty hunters to protect it from Hondo’s pirates. [S285] (C) |
+| `zillo-awakens` | malastare · S2E18 | The Republic attack on a droid army exposes a creature beneath the battlefield. [S286] (C) |
+| `zillo-escape` | coruscant · S2E19 | The captive creature escapes a research facility and dies during the emergency that follows. [S287] (C) |
 
 ## 5. Journeys
 
@@ -816,6 +827,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `dooku-pirate-transfer` | Dooku with Hondo · vanqor → florrum → ohnaka-compound | Hondo’s biography gives the interplanetary sequence. The episode guide confirms the detention world. Keep the exact crash site provisional given the conflicting clip caption. Dooku’s next destination after escape is open. [S271–S273] (L) |
 | `quell-to-maridun` | Aayla, Ahsoka, Anakin and surviving clones · quell atmosphere → maridun | The crash ends the shared flight. Only the search party continues to the Lurmen settlement at first. Precise flight track, intermediate vessel transfers and campsite coordinates remain open. [S274, S275] (C) |
 | `iego-relief-flight` | Anakin and Obi-Wan · naboo → iego → naboo | Distinguish the two travelers from the group confined below ground on Naboo. The barrier is encountered on departure from Iego. Exact flight path unresolved. [S277, S278] (C) |
+| `zillo-transfer` | captive Zillo Beast · malastare → coruscant | Palpatine orders the creature transported for study. Reveal the city escape only in the second episode. Intermediate route unknown. [S286, S287] (C) |
 
 ## 6. Codex
 
@@ -964,6 +976,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `hondo-ransom` | Hondo Ohnaka · S1E11–12 | Introduce Hondo as the pirate leader offering Dooku for ransom. The imprisonment of all three Force users is explicit at the opening of S1E12. [S271, S273] (C) |
 | `lurmen-neutrality` | Lurmen colony · S1E13–14 | Tee Watt Kaa grants medical aid while seeking neutrality. Reveal the split over defense only in S1E14. [S274, S275] (C) |
 | `numa-at-nabat` | Numa · S1E20 | Introduce her through her encounter with Waxer and Boil. Her work with an older Cham belongs to Rebels and needs its own gate. [S280] (C) |
+| `ropal-crystal` | Jedi records · S2E1–2 | The holocron stolen at the Temple gives Bane access to data carried by Ropal’s crystal. Opening the holocron requires a Jedi. [S282, S283] (C) |
 
 ## 7. Open questions
 
