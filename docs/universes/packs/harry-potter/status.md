@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Check additional named sites against books 1–3, beginning with school classrooms, the trophy room, the second-floor corridor, and the Shrieking Shack entrances. Retain uncertain positions as schematic.
-updated: 2026-12-04T04:25:12Z
+next-action: Trace the two distinct Hogsmeade tunnels, including the Honeydukes cellar and the Shrieking Shack entrance. Then check North Tower lessons and remaining book-specific place omissions.
+updated: 2026-12-04T04:28:57Z
 idle-runs: 0
-note: 110 place IDs and 241 event IDs across 7/7 novels. Four Department of Mysteries interiors now distinguish firsthand travel from Luna’s report.
+note: 115 places and 243 events across 7/7 novels. Five school sites and two first-year events added.
 
 # The Wizarding World (Harry Potter)
 
@@ -77,3 +77,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T04:23:57Z: Completed the planned four-concept check. Harry’s reported train journey, spell lessons, and travel as Dumbledore’s passenger have separate disclosures. Research 799e589c068f11c0d97802b42995980930ede3ee. Sources 3d60ed39814486f126ccf6701f565950bdfc0caf.
 
 - 2026-12-04T04:25:12Z: Confirmed existing separate Little Hangleton, Riddle House and graveyard entries. Added four Department of Mysteries interiors and three events. Research faa28c9895141ae1751974305edee680e535eb6f. Sources 1fe60bcf00b7eb41a5a28e9efaec258eea40d15d.
+
+- 2026-12-04T04:28:57Z: Checked the first three books. Resolved four event locations, including the cupboard boggart’s staff-room lesson and the second-year Mandrakes in greenhouse three. Research 8fb55bfdff18dba99ea1b00e3775ae4a883e85ad. Sources e4eba522bcf5d6187b892e86fc512ceb73959107.
