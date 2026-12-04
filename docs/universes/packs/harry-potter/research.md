@@ -93,11 +93,11 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | ID and display name | Type and parent | Spoiler-gated description | Event IDs |
 |---|---|---|---|
 | `the-burrow` · The Burrow | Weasley family home | Ch. 3. George places the house outside Ottery St. Catchpole. Ron, Fred and George bring Harry here from the Dursleys’ house. [C2, C3, C21] (C) | `weasley-rescue` |
-| `knockturn-alley` · Knockturn Alley | London shopping area | Ch. 4. Harry’s trip by Floo brings him here before he rejoins the others. [C4] (L) | `wrong-fireplace` |
+| `knockturn-alley` · Knockturn Alley | London shopping area | Ch. 4. Harry’s trip by Floo brings him here before he rejoins the others. [C4, C24] (C) | `wrong-fireplace` |
 | `borgin-and-burkes` · Borgin and Burkes | Shop on Knockturn Alley | Ch. 4. The shop trades in dark magical objects. Harry overhears the Malfoys during his unintended visit. [C4] (C) | `wrong-fireplace` |
 | `whomping-willow` · Whomping Willow | Tree in the Hogwarts grounds | Ch. 5. The tree strikes the car when it crashes. Its later significance remains hidden. [C5] (C) | `willow-crash` |
 | `myrtles-bathroom` · Myrtle’s bathroom | Room in Hogwarts | Ch. 9. The friends consult the ghost. The sink’s function is a separate ch. 16 disclosure. Keep the first-year troll room separate pending evidence of identity. [C9, C16, C19] (C) | `myrtle-interview`, `diary-found`, `chamber-entry` |
-| `headmaster-office` · Dumbledore’s office | Room in Hogwarts | Book 2, ch. 12. Harry questions the Sorting Hat during his first visit. [C12] (L) | `hat-in-office` |
+| `headmaster-office` · Dumbledore’s office | Room in Hogwarts | Book 2, ch. 12. Harry questions the Sorting Hat during his first visit. [C12, C24] (C) | `hat-in-office` |
 | `chamber-tunnel` · Entrance tunnel | Passage below the bathroom | Ch. 16. A collapse separates Harry from Ron and Lockhart. [C16, C19] (C) | `tunnel-blocked` |
 | `chamber-of-secrets` · Inner chamber | Underground chamber at Hogwarts | Ch. 17. Harry finds Ginny and confronts Riddle here. [C17, C20] (C) | `diary-destroyed` |
 | `lockhart-office` · Lockhart’s office | Hogwarts, off the second-floor corridor | Ch. 7. Harry addresses fan mail here during detention. [C22] (C) | `unseen-voice` |
@@ -264,26 +264,26 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `birthday-dinner-plans` | `four-privet-drive` · Dursley household | Ch. 1. Vernon prepares to entertain the Masons while Harry’s birthday goes uncelebrated. [C1, C21] (C) |
 | `dobby-warning` | `four-privet-drive` · Dobby and Harry | Ch. 2. Dobby warns Harry against returning to school. After Dobby disrupts the dinner, a Ministry notice reports a Hover Charm at Harry’s residence. It identifies where magic occurred. The chapter shows who performed it. Vernon confines Harry to his room. [C2, C21] (C) |
 | `weasley-rescue` | `four-privet-drive` → `the-burrow` · Harry and three Weasleys | Ch. 3. The twins and Ron remove the bars from Harry’s bedroom window using the flying car, then take Harry with them. [C2, C3, C21] (C) |
-| `wrong-fireplace` | `borgin-and-burkes` · Harry | Ch. 4. Harry emerges in the wrong shop during the Floo journey. Hagrid finds him in Knockturn Alley. [C4] (L) |
+| `wrong-fireplace` | `borgin-and-burkes` · Harry | Ch. 4. Harry emerges in the wrong shop during the Floo journey. Hagrid finds him in Knockturn Alley. [C4, C24] (C) |
 | `king-cross-barrier` | `platform-nine-three-quarters` · Harry and Ron | Ch. 5. The boys reach the public side of the barrier but cannot cross it. Keep them outside the magical platform. [C5] (C) |
 | `willow-crash` | `whomping-willow` · Harry and Ron | Ch. 5. They fly to Hogwarts in the Anglia and crash in the tree. [C5] (C) |
 | `mandrake-lesson` | `greenhouse-three` | Ch. 6. The pupils encounter mandrakes in Herbology. Sprout identifies the greenhouse before the class enters. [C6, B12] (C) |
 | `unseen-voice` | `lockhart-office` | Ch. 7. Harry hears the voice while addressing fan mail. Ron has a separate detention with Filch in the trophy room. The speaker is unknown to Harry. [C7, C22] (C) |
 | `first-inscription` | `inscription-corridor` | Ch. 8. After the Deathday party the three follow the voice and find Mrs Norris and a message on the wall. [C8, B12] (C) |
-| `myrtle-interview` | `myrtles-bathroom` | Ch. 9. The friends return to investigate after Binns recounts the Chamber legend. They question Myrtle. [C9] (L) |
-| `rogue-bludger` | `quidditch-pitch` | Ch. 10. A Bludger pursues Harry during the match. His injury and Lockhart’s attempted treatment lead to a stay in the hospital wing. [C10] (L) |
-| `duelling-snake` | `hogwarts-castle` | Ch. 11. Harry speaks to the snake conjured at the duelling club. Others interpret what they hear differently. [C11] (L) |
+| `myrtle-interview` | `myrtles-bathroom` | Ch. 9. The friends return to investigate after Binns recounts the Chamber legend. They question Myrtle. [C9, C24] (C) |
+| `rogue-bludger` | `quidditch-pitch` | Ch. 10. A Bludger pursues Harry during the match. His injury and Lockhart’s attempted treatment lead to a stay in the hospital wing. [C10, C24] (C) |
+| `duelling-snake` | `great-hall` | Ch. 11. Harry speaks to the snake conjured at the duelling club. Others interpret what they hear differently. [C11, C24] (C) |
 | `polyjuice-interview` | `slytherin-common-room` | Ch. 12. Harry and Ron leave Myrtle’s bathroom disguised as Goyle and Crabbe, follow Draco and question him in his common room. They return to Hermione in the bathroom. [C12, C22] (C) |
-| `hat-in-office` | `headmaster-office` · Harry | Ch. 12. Alone with the Sorting Hat, Harry asks about his placement in Gryffindor. [C12] (L) |
-| `diary-found` | `myrtles-bathroom` | Ch. 13. Harry and Ron find the diary in the flooded bathroom. Its account of the earlier opening is evidence from Riddle’s perspective. [C13] (L) |
-| `hagrid-removed` | `hagrids-hut` | Ch. 14. Harry and Ron overhear the officials’ visit. Hagrid is taken away and Dumbledore is suspended. [C14] (L) |
-| `spider-colony` | `forbidden-forest` | Ch. 15. Harry and Ron follow spiders and meet the colony. The Anglia carries them away when the spiders threaten them. [C15] (L) |
-| `basilisk-clue` | `hospital-wing` | Ch. 16. Harry and Ron find Hermione’s evidence about the creature while visiting her. [C16] (L) |
+| `hat-in-office` | `headmaster-office` · Harry | Ch. 12. Alone with the Sorting Hat, Harry asks about his placement in Gryffindor. [C12, C24] (C) |
+| `diary-found` | `myrtles-bathroom` | Ch. 13. Harry and Ron find the diary under a sink in the flooded bathroom. Its account of the earlier opening is evidence from Riddle’s perspective. [C13, C24] (C) |
+| `hagrid-removed` | `hagrids-hut` | Ch. 14. Harry and Ron overhear the officials’ visit. Hagrid is taken away and Dumbledore is suspended. [C14, C25] (C) |
+| `spider-colony` | `forbidden-forest` | Ch. 15. Harry and Ron follow spiders and meet the colony. The Anglia carries them away when the spiders threaten them. [C15, C25] (C) |
+| `basilisk-clue` | `hospital-wing` | Ch. 16. Harry and Ron find Hermione’s evidence about the creature while visiting her. [C16, C25] (C) |
 | `chamber-entry` | `myrtles-bathroom` | Ch. 16. Harry opens the passage at the sink using Parseltongue. Ron and Lockhart accompany him down. [C16, C19] (C) |
-| `tunnel-blocked` | `chamber-tunnel` | Ch. 16. Lockhart’s spell backfires. Harry goes on alone after the passage is blocked. [C16] (L) |
+| `tunnel-blocked` | `chamber-tunnel` | Ch. 16. Lockhart’s spell backfires. Harry goes on alone after the passage is blocked. [C16, C25] (C) |
 | `diary-destroyed` | `chamber-of-secrets` | Ch. 17. Fawkes helps Harry face the basilisk. Harry uses a fang to destroy the diary and break Riddle’s hold on Ginny. [C17, C20] (C) |
 | `chamber-reunion` | `mcgonagall-office` | Ch. 17–18. Ginny reaches her parents and the children recount the rescue. [C23] (C) |
-| `dobby-freed` | `hogwarts-castle` | Ch. 18. Harry induces Lucius to free Dobby. Keep the outcome hidden at the summer warning. [C18] (L) |
+| `dobby-freed` | `hogwarts-castle` | Ch. 18. At the top of the stairs Harry hands Lucius the diary inside a sock. Lucius pulls off the sock and throws it. Dobby catches it and is freed. Keep the outcome hidden at the summer warning. [C18, C25] (C) |
 | `lockhart-signing` | `flourish-blotts` · Lockhart and Harry | Ch. 4. Lockhart draws Harry into his publicity appearance and announces his appointment at Hogwarts. [B13] (C) |
 
 ### Gate 3 · Prisoner of Azkaban
