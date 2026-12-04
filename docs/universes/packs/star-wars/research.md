@@ -6,7 +6,7 @@
 |---|---|---|
 | 1 | IV · A New Hope (1977) | Main route and battle verified against official accounts. Secondary sites, scene-level names and map positions remain open. |
 | 2 | V · The Empire Strikes Back (1980) | Principal Hoth, Dagobah and Bespin threads checked. Fleet rendezvous and secondary sites remain open. |
-| 3 | VI · Return of the Jedi (1983) | Pending |
+| 3 | VI · Return of the Jedi (1983) | Tatooine rescue, Dagobah return and Endor ground/space split checked. Local route details remain open. |
 | 4 | I · The Phantom Menace (1999) | Pending |
 | 5 | II · Attack of the Clones (2002) | Pending |
 | 6 | III · Revenge of the Sith (2005) | Pending |
@@ -25,6 +25,8 @@
 Tatooine and the Yavin system both belong to the Outer Rim. Yavin 4 orbits the gas giant Yavin. Alderaan belongs to the Core Worlds. These are official reference classifications; membership in the same region does not establish the distance or direction between systems. The Death Star moves between systems and needs event-specific positions. [S4, S7, S8, S9, S14] (C)
 
 **Episode V.** Hoth is an Outer Rim ice world. Its asteroid belt provides temporary cover after the evacuation. Bespin is a gas giant, and Cloud City floats within a habitable layer of its atmosphere. Dagobah is a separate wetland planet on Luke’s route. These relationships determine nesting and route membership; the sources give no numerical interstellar distances here. [S22, S25–S28, S32] (C)
+
+**Episode VI.** The shield protecting the second Death Star is projected from the forest moon. The ground team attacks the installation while Ackbar commands the fleet and Lando pilots the Falcon inside the station. A single map marker for the battle would give the ground team the wrong destination. [S10, S14, S37–S39, S41, S44] (C)
 
 ## 3. Places
 
@@ -58,6 +60,20 @@ All rows below have `first: 1` within the numbered-film pass. The event IDs refe
 | `bespin` | Bespin · gas giant | The action is in its atmosphere. Cloud City is a floating settlement. [S27, S28] (C) |
 | `cloud-city` | Cloud City · mining colony · Bespin | Lando administers the colony where the Falcon’s passengers seek refuge. `cloud-trap`, `freezing-test`, `bespin-duel`. [S14, S27, S28, S32, S33] (C) |
 | `medical-frigate` | Rebel medical frigate · mobile ship · fleet position unverified | Luke receives treatment here after Bespin. Nebulon-B is the studio’s class label. `fleet-recovery`. [S31] (C) |
+
+### Episode VI places · first: 3
+
+| ID | Name, type and parent | First-gate description and events |
+|---|---|---|
+| `jabba-palace` | Jabba’s palace · residence · Tatooine | A desert palace beyond the Dune Sea. A trap in the audience chamber leads to the rancor pit. `palace-rescue-attempt`. [S32, S42] (C) |
+| `carkoon` | Great Pit of Carkoon · site · Tatooine | The sarlacc occupies the pit. Jabba takes prisoners there for execution. `skiff-escape`. [S32, S36, S45] (C) |
+| `khetanna` | Jabba’s sail barge · vehicle · at the pit during the execution | Jabba’s barge and the skiff carrying Luke are separate vehicles. `skiff-escape`. Use the name Khetanna as a reference label. [S14, S43, S45] (C) |
+| `endor-moon` | Endor · forest moon | Home of the Ewoks. The second Death Star orbits nearby. Keep surface activity separate from the fleet action. `shuttle-landing`, `family-disclosure`, `victory-reunion`. [S14, S37, S38, S40, S44] (C) |
+| `endor-shield` | Shield generator bunker · installation · Endor’s forest moon | The ground party needs local access to the bunker. The facility protects the station in orbit. `bunker-assault`. [S14, S44] (C) |
+| `death-star-2` | Second Death Star · mobile station · at Endor during this battle | The Emperor uses the construction site to lure the fleet. Luke’s audience and the fighters’ reactor attack occur aboard this station. `throne-room`, `reactor-attack`. [S10, S32, S38] (C) |
+| `home-one` | Home One · fleet command ship · at Endor during the battle | Ackbar commands the fleet from this vessel. Treat the ship as a moving headquarters. `fleet-trap`. [S39, S41] (C) |
+
+**Earlier places, new eras.** Gate 3 returns Luke to Dagobah. Yoda’s final conversation and Obi-Wan’s disclosure occur on that return; reserve them for this layer. [S32, S34] (C)
 
 ## 4. Events
 
@@ -94,6 +110,21 @@ The Hoth evacuation separates three parties. Subsequent Dagobah and Falcon scene
 | `bespin-duel` · Luke confronts Vader | cloud-city | Luke loses a hand. Vader claims to be his father. Keep the disclosure at gate 2 and later confirmation at its own gate. [S32, S34] (C) |
 | `fleet-recovery` · aftermath | medical-frigate | Luke receives medical care aboard a Rebel frigate following the encounter. [S31] (C) |
 
+### Episode VI events · gate 3
+
+| ID and film locator | Place IDs | Participants and result |
+|---|---|---|
+| `palace-rescue-attempt` · throne room | jabba-palace | Leia frees Han from carbonite but is captured. Luke bargains with Jabba and survives the rancor pit. [S32, S33, S42] (C) |
+| `skiff-escape` · execution at the pit | carkoon, khetanna | Luke turns the attempted execution into an escape. Leia kills Jabba aboard his barge. [S14, S32, S43, S45] (C) |
+| `dagobah-return` · Yoda’s final conversation | dagobah | Yoda confirms Vader’s paternity. Obi-Wan subsequently identifies Leia as Luke’s sister. Keep the knowledge of the two siblings distinct here. [S32, S34] (C) |
+| `shuttle-landing` · insertion | endor-moon | The Rebels use a captured Imperial shuttle to land on the moon. Wicket meets Leia and helps bring his people into the fight. [S14, S40] (C) |
+| `family-disclosure` · ground-party separation | endor-moon | Luke tells Leia they are siblings, then leaves the group to face Vader. [S14, S32] (C) |
+| `fleet-trap` · Alliance arrival | home-one, death-star-2 | Ackbar recognizes the trap and keeps the fleet engaged while the shield remains a problem. [S38, S39, S41] (C) |
+| `bunker-assault` · ground battle | endor-shield | Paploo draws guards away. Han and Leia’s team and the Ewoks overcome the Imperial defense and bring down the shield. [S14, S44] (C) |
+| `throne-room` · confrontation aboard the station | death-star-2 | Vader takes Luke before the Emperor. Luke refuses to turn. Vader intervenes against the Emperor. [S32, S38] (C) |
+| `reactor-attack` · space battle | death-star-2 | With the shield down, Lando flies the Falcon into the station and attacks the main reactor. The station is destroyed. [S10, S14, S38] (C) |
+| `victory-reunion` · aftermath | endor-moon | Luke rejoins Leia, Han and their friends on the forest moon. [S14] (C) |
+
 ## 5. Journeys
 
 | ID · gate | Travelers and ordered places | What each leg establishes |
@@ -110,6 +141,16 @@ The Hoth evacuation separates three parties. Subsequent Dagobah and Falcon scene
 | `luke-to-bespin` | Luke · hoth → dagobah → cloud-city | After defending Hoth, Luke seeks Yoda. A vision prompts him to leave before finishing his training and seek his friends on Bespin. [S32, S34] (C) |
 
 The escorted transports have a confirmed departure from Echo Base. Their precise destination remains open. Do not attach either character route to the convoy. [S22, S23] (C for departure)
+
+### Episode VI journeys · gate 3
+
+| ID | Party and ordered places | Leg evidence |
+|---|---|---|
+| `prisoners-to-pit` | Luke and Jabba’s other condemned prisoners · jabba-palace → carkoon | Jabba orders the execution. Luke approaches the pit on a skiff. The barge is a separate vehicle at the scene. [S32, S36, S43, S45] (C) |
+| `ground-team-to-shield` | Han and Leia’s commandos · endor-moon → endor-shield | After landing by shuttle, the commandos reach the bunker with Ewok help. Luke has split off before the assault. [S14, S32, S44] (C) |
+| `luke-before-emperor` | Luke and Vader · endor-moon → death-star-2 | Luke leaves his friends to confront his father; Vader takes him to the Emperor. No landing-pad or hangar waypoint is specified here. [S14, S32] (C) |
+
+**Fleet route.** Home One is Ackbar’s headquarters. Lando commands the Falcon on the reactor run. Keep the two craft distinct; the sources do not put Home One inside the station. [S10, S39, S41] (C)
 
 ## 6. Codex
 
@@ -130,9 +171,18 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `rebel-transport` | Evacuation craft. Fighters protect the transports leaving Hoth. GR-75 is a studio reference designation. [S23] (C) |
 | `snowspeeder` | Two-seat airspeeder the Rebels adapted for service on Hoth. It serves on patrol and in the defense of the base. [S24] (C) |
 
+### Episode VI codex · first: 3
+
+| ID | Entry |
+|---|---|
+| `sarlacc` | Organism living in the Great Pit of Carkoon. Give the creature and its habitat distinct IDs. [S36, S45] (C) |
+| `wicket` | Ewok who meets Leia and helps the Rebels on Endor. [S40] (C) |
+| `ackbar` | Alliance admiral commanding the fleet at Endor. Lando commands the Falcon. [S10, S39, S41] (C) |
+| `paploo` | Ewok scout who guides the commandos and creates a diversion at the bunker. [S44] (C) |
+
 ## 7. Open questions
 
-- **Resume at Episode VI.** Distinguish Jabba’s palace, the Great Pit of Carkoon, the Endor shield installation and the second Death Star. Verify separate approaches by the ground party and attacking fleet. Earlier open checks include Episode IV’s secondary sites, Episode V’s fleet rendezvous and licensed map placements.
+- **Resume at Episode I (gate 4).** Verify the Naboo blockade and escape, the Tatooine stop, the Coruscant delegation and the return to Naboo. Separate the ground, palace and orbital battle parties. Earlier open checks include Episode IV’s secondary sites, Episode V’s fleet rendezvous, local Endor stops and licensed map placements.
 - **Positions and names.** Obtain a licensed map or official gazetteer before assigning coordinates or named hyperspace lanes. Verify the earliest spoken or visible names before treating retrospective Databank terminology as dialogue.
 - **Coverage boundary.** Standalone films, television, current-continuity books and comics remain unassessed. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
