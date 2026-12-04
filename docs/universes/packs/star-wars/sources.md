@@ -579,3 +579,15 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | ID | Source | Scope |
 |---|---|---|
 | S402 | [Lucasfilm chronological index](https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder), episode guides for [The Hidden Enemy](https://www.starwars.com/series/clone-wars/the-hidden-enemy-episode-guide), [Heroes on Both Sides](https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide), [Counterattack](https://www.starwars.com/series/clone-wars/counterattack-episode-guide) and [The Disappeared, Part I](https://www.starwars.com/series/clone-wars/the-disappeared-part-i-episode-guide) / [Part II](https://www.starwars.com/series/clone-wars/the-disappeared-part-ii-episode-guide) | Use the numerical codes for identity and ordering. The linked episode guides resolve title variants in the chronological table, including an omitted article, a missing plural and abbreviated part numbers. |
+
+## Tales of the Empire
+
+| ID | Source | Scope |
+|---|---|---|
+| S403 | [Disney+ episode list](https://www.disneyplus.com/browse/entity-b9acb4dc-2c55-4829-9ecf-37d1f96ff29f) · [Lucasfilm series page](https://www.starwars.com/series/tales-of-the-empire) | Release and six episode titles in display order. Disney+ gives short synopses, without precise local geography. |
+| S404 | [Morgan Elsbeth](https://www.starwars.com/databank/morgan-elsbeth) · [Corvus](https://www.starwars.com/databank/corvus) | Lucasfilm identifies Morgan’s clan on Dathomir and her seat in Calodan on Corvus. |
+| S405 | [The Path of Anger recap](https://dorksideoftheforce.com/posts/star-wars-tales-of-the-empire-episode-2-recap-path-of-anger-01hx37bba16s) · [Lucasfilm release story](https://www.starwars.com/news/star-wars-tales-of-the-empire-is-here) | The recap distinguishes the proposal in flight from the confrontation with Wing on the surface. Lucasfilm confirms the alliance with Thrawn. |
+| S406 | [Meredith Salenger interview](https://www.starwars.com/news/tales-of-the-empire-meredith-salenger) · [Barriss Offee](https://www.starwars.com/databank/barriss-offee) | Lucasfilm places recruitment after the Republic’s fall and identifies the Fourth Sister as the visitor to the cell. |
+| S407 | [Fortress Inquisitorius](https://www.starwars.com/databank/fortress-inquisitorius) · [Devoted recap](https://dorksideoftheforce.com/posts/star-wars-tales-of-the-empire-episode-4-recap-devoted-01hx4zz4s5yw) | The recap identifies the training base under construction. The official Databank classifies Nur as a moon in the Mustafar system. |
+| S408 | [Episode summaries for Tales of the Empire](https://en.wikipedia.org/wiki/Star_Wars_Tales_%28TV_anthology%29) | Secondary scene evidence for the Mountain Clan, Nadura’s return to Corvus and the mountain pursuit. Disney+ independently confirms the episode premises. |
+| S409 | [The Way Out recap](https://dorksideoftheforce.com/posts/star-wars-tales-of-the-empire-episode-6-recap-the-way-out-01hx5c87m9v1) | Secondary account distinguishes the escaping family from Lyn and Barriss in the ice caves. The recap leaves Barriss’s eventual fate unresolved. |
