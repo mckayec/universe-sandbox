@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Compare the remaining chapter inventories against named shops, homes and classrooms, especially the book-two and book-three Diagon Alley visits. Also check the mapping of apparitions, messages and memories.
-updated: 2026-12-04T04:32:54Z
+next-action: Reconcile §3–§5 source confidence for book-one scenes still marked likely, beginning with first match, troll encounter and library search. Check later revelations only at their own gates.
+updated: 2026-12-04T04:43:18Z
 idle-runs: 0
-note: 118 places and 245 events across 7/7 novels. The two Hogsmeade passages have verified endpoints.
+note: 124 places and 252 events across 7/7 novels. Six Diagon Alley shops were verified in the first three books.
 
 # The Wizarding World (Harry Potter)
 
@@ -81,3 +81,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T04:28:57Z: Checked the first three books. Resolved four event locations, including the cupboard boggart’s staff-room lesson and the second-year Mandrakes in greenhouse three. Research 8fb55bfdff18dba99ea1b00e3775ae4a883e85ad. Sources e4eba522bcf5d6187b892e86fc512ceb73959107.
 
 - 2026-12-04T04:32:54Z: Added three place IDs and two events. North Tower access and the crystal-ball exam are sourced; the statue-to-cellar route stays distinct from the Willow-to-Shack route. Research 689675948b0c7f41a34f80962f422221a97c1f1e. Sources 96011af3925d79390646f229afa36b1bef7c2b94.
+
+- 2026-12-04T04:43:18Z: Added seven shop events; fitted robes, owl and wand purchases now have distinct stops. The bookshop’s first-year purchase and its second-year publicity event are gated separately. Research 47081d57d9337cd190d744e377764673b02d8151. Sources c95e3c2915fca182014e29a658449f1cdabadae9.
