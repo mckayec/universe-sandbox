@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
-blocked-on: none
-next-action: Review chapter-ordered disclosure within the recurring Hogwarts and Ministry sites, using section 7 Known gaps to bound any later build.
-updated: 2026-12-04T06:23:06Z
+blocked-on: mckay
+next-action: Mckay to resolve D23 for the seven-novel selection. If accepted, ChatGPT hands the saved packet and its Known gaps to Claude for review. If extended, check recurring-site disclosure order.
+updated: 2026-12-04T06:25:21Z
 idle-runs: 0
-note: Closed both remaining likely codex entries from the novel and checked 280/280 physical event links.
+note: Research checkpoint saved. D23 requests scope disposition at the two-run cap.
 
 # The Wizarding World (Harry Potter)
 
@@ -119,3 +119,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T06:21:02Z · Corrected two disclosure gates and distinguished three institutional sites across books four, five and seven. Research cb127817782176f6bd6820d33e50020bb26b3e69 and sources 74ffaff2296fb3f148850c0404c1ef571a367484. Verify remaining template gaps and count place-to-event links, including reports and remembered hearings, before handoff.
 
 - 2026-12-04T06:23:06Z · Closed both remaining likely codex entries from the novel and checked 280/280 physical event links. Research c1323c2b2b46d0078e33299a45d42b1494fab90a and sources 063b37492f5f2e41cecd9c2eeee6d03300a677d0. Review chapter-ordered disclosure within the recurring Hogwarts and Ministry sites, using section 7 Known gaps to bound any later build.
+
+- 2026-12-04T06:25:21Z · Reached the R3 checkpoint cap. D23 (decision commit f9a2e37384242dd5b690e327853d7bce4a070f53) records the scope choice. Retained research / chatgpt per the current incomplete-research instruction. Mckay to resolve D23 for the seven-novel selection. If accepted, ChatGPT hands the saved packet and its Known gaps to Claude for review. If extended, check recurring-site disclosure order.
