@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Expand omitted major concepts, characters and recurring-place eras. Check the chapter inventories for missing scene sites and named routes before handoff.
-updated: 2026-12-04T05:28:35Z
+next-action: Audit the earliest disclosures for the founders, Fidelius Charm, Animagi, Marauders and sword. Expand the recurring-place era records and check remaining broad Hogwarts pins before handoff.
+updated: 2026-12-04T05:36:07Z
 idle-runs: 0
-note: Checked 8/8 remaining likely place rows and 2/2 remaining likely journey records against the novels.
+note: Added three sites, six events, one journey and four codex entries across the novels.
 
 # The Wizarding World (Harry Potter)
 
@@ -101,3 +101,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T05:21:51Z: Located 9/9 outstanding seventh-year events in chapters 2–22. The existing seven-book inventory still contains 135 places, 255 events and 37 journeys. Research 4e0f7dc2b3736b9848494d1bf4a4bee23a040e08. Sources 9089dad800b14d769e3971bcb97ee440e6ac8787.
 
 - 2026-12-04T05:28:35Z: Eight place records and two journeys now have primary locators. The chapter 14 tower descriptor remains the early display label, and chapter 27 of book six identifies the highest tower. The two sixth-year detours distinguish each walk, swim, boat crossing, Apparition and broom flight. Research 5201acc8cfa63bc4a8ec15b54fc95a95e2f0e3e1. Sources 7165954e3f1db51a598740b470fd16dbf8bdf528.
+
+- 2026-12-04T05:36:07Z: 138 place IDs, 261 event IDs, 38 journey IDs and 45 codex IDs now have entries. Both graves, both school notices, the stone in the forest and Harry’s wand repair have direct locators. Research d98949cc57889154d31992526785a46025cd0367. Sources 6ddfc04ba45a956b63cd8ff92527e4412d5a42b2.
