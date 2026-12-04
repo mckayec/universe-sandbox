@@ -1,6 +1,6 @@
 # Star Wars galaxy atlas research
 
-**In progress.** The packet currently covers the principal routes in the first seven numbered releases. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Other screen and publishing branches still need separate coverage decisions. [S1, S2, S16] (C)
+**In progress.** The packet currently covers principal routes through Episode VIII. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Other screen and publishing branches still need separate coverage decisions. [S1, S2, S16] (C)
 
 | Gate | Work and release year [S2] (C) | Coverage |
 |---|---|---|
@@ -11,7 +11,7 @@
 | 5 | II · Attack of the Clones (2002) | Investigation and protection parties traced separately through their reunion on Geonosis. Their return to Naboo is gated here. [S60, S65, S68, S73–S80] (C) |
 | 6 | III · Revenge of the Sith (2005) | Principal missions, four Order 66 cutaways, the Mustafar parties and the twins’ separate destinations checked. [S78, S83–S94, S96] (C) |
 | 7 | VII · The Force Awakens (2015) | Jakku escape, Takodana split, Hosnian destruction, two Starkiller parties and Ahch-To coda checked. [S99–S118] (C) |
-| 8 | VIII · The Last Jedi (2017) | Pending |
+| 8 | VIII · The Last Jedi (2017) | D’Qar evacuation, Cantonica detour, two Supremacy parties, Ahch-To and Crait checked. [S119–S135] (C) |
 | 9 | IX · The Rise of Skywalker (2019) | Pending |
 
 ## 1. Meta
@@ -89,6 +89,8 @@ Kamino is an ocean planet beyond the Outer Rim. Dex places it twelve parsecs sou
 | Ilum | Unknown Regions | G-7 | 24 |
 
 Ilum also appears at G-7 on viewer page 47 of S47. Naboo and D’Qar share O-17 on S48 but belong to different regions. Grid cells do not double as region identifiers. [S47, S48] (C)
+
+**Episode VIII systems.** S48 lists Cantonica at S-4 (viewer page 9, Corporate Sector, Outer Rim) and Crait at N-17 (page 11, Outer Rim). Neither name returned a match in the searchable 2015 appendix. The Raddus and Supremacy are mobile ships involved in the pursuit. Give Cantonica and Crait system markers, and place the ships only at sourced encounters. [S47, S48, S120, S122, S130, S131] (C)
 
 ## 3. Places
 
@@ -202,6 +204,22 @@ Gate 4 marks the first sustained story role of Coruscant in this pass. The city 
 | `dqar` | D’Qar · Resistance base world · Outer Rim | Leia directs the Resistance from this world. Its pilots depart for Starkiller Base. `starkiller-strike`. [S106, S115, S116] (C) |
 | `starkiller` | Starkiller Base · planetary installation · Unknown Regions | The First Order holds Rey here. Finn’s party and Poe’s pilots arrive on different missions. `shield-mission`, `starkiller-strike`, `starkiller-duel`. [S108, S110–S112, S117] (C) |
 | `ahch-to` | Ahch-To · ocean world · Unknown Regions | Luke lives in seclusion on an island. Rey reaches him at the close of this film. `island-meeting`. [S109, S110] (C) |
+
+### Episode VIII places · gate 8
+
+| ID | Name, type and parent | Story role and events |
+|---|---|---|
+| `raddus` | Raddus · mobile Resistance flagship · evacuation fleet | Leia’s ship carries the survivors fleeing D’Qar. Holdo later uses it to protect the escaping transports. `fleet-command`, `transport-evacuation`, `holdo-collision`. [S120, S129, S133] (C) |
+| `fulminatrix` | Fulminatrix · mobile dreadnought · above D’Qar at the opening | The ship is assigned to destroy the evacuated base. Resistance bombers destroy the dreadnought. `dqar-rearguard`. [S106, S112, S121] (C) |
+| `cantonica` | Cantonica · desert planet · Corporate Sector | The resort city is a destination on Finn and Rose’s mission. The planet and its casino occupy different levels of the map. `codebreaker-search`. [S48, S122–S124, S126] (C) |
+| `canto-bight` | Canto Bight · resort city · Cantonica | Maz directs the search for the Master Codebreaker to this city. `codebreaker-search`, `canto-escape`. [S123, S126, S128] (C) |
+| `canto-casino` | Canto Casino · casino and racetrack · Canto Bight | A central racetrack is surrounded by a larger casino complex. The team seeks the contact Maz described. `codebreaker-search`. [S124, S126, S128] (C) |
+| `canto-jail` | Canto Bight jail · detention facility · Canto Bight | The jail stands above Old Town. Finn and Rose are detained, and BB-8 follows. `canto-escape`. [S113, S125] (C) |
+| `supremacy` | Supremacy · mobile capital and flagship · First Order fleet | Snoke’s throne room and the tracker mission are aboard the same vessel. The parties reach it separately. `tracker-mission`, `snoke-falls`, `holdo-collision`. [S114, S126, S130] (C) |
+| `crait` | Crait · mineral planet · Outer Rim | White salt covers the surface. A former Rebel outpost gives the transports a destination. `transport-evacuation`, `crait-projection`. [S48, S131–S133] (C) |
+| `crait-base` | Crait outpost · former mine and Rebel base · Crait | Leia kept the old base’s coordinates. Resistance survivors take shelter here before escaping aboard the Falcon. `crait-defense`, `falcon-rescue`. [S110, S132, S135] (C) |
+
+**Returning world.** Ahch-To was introduced at gate 7. The island teaching scenes and Luke’s final projection belong here. S134 identifies the island temple and meditation ledge. [S32, S109, S110, S134] (C)
 
 ## 4. Events
 
@@ -337,6 +355,24 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `starkiller-strike` | dqar → starkiller · fighter mission | Poe leads the starfighter attack from the Resistance base. The fighters destroy the weapon. [S106, S108, S112, S116] (C) |
 | `island-meeting` | ahch-to · coda | Rey reaches Luke’s island with the Falcon. Reserve Luke’s response and what follows for gate 8. [S10, S109, S110] (C) |
 
+### Episode VIII events · gate 8
+
+| ID | Scene and places | Participants and result |
+|---|---|---|
+| `dqar-rearguard` | dqar, fulminatrix · evacuation | The Resistance abandons D’Qar. Poe continues the bomber attack despite Leia’s order. The dreadnought is destroyed at heavy cost. [S106, S112, S121, S136] (C) |
+| `island-lessons` | ahch-to · Rey’s visit | Luke resists Rey’s request to return. She encounters Jedi history on the island while the fleet is moving elsewhere. [S32, S109, S110, S134] (C) |
+| `fleet-command` | raddus · pursuit | Leia is injured during an attack on the flagship. Holdo takes command. Poe distrusts her handling of the pursuit. [S112, S120, S129] (C) |
+| `codebreaker-search` | canto-bight, canto-casino · side mission | Rose and Finn need the Master Codebreaker to help stop the hyperspace tracker. Maz directs them to Canto Bight. They fail to recruit their intended contact. [S105, S126–S128] (C) |
+| `canto-escape` | canto-jail, canto-bight · detention and flight | Finn and Rose escape and flee on fathiers. BB-8 and DJ acquire a ship and help the pair off the planet. [S113, S125–S127] (C) |
+| `tracker-mission` | supremacy · infiltration | Finn and Rose try to disable the tracker with DJ’s help. They are caught, and DJ makes a deal with the First Order. The tracker stays active. [S111, S126, S127] (C) |
+| `snoke-falls` | supremacy · throne room | Rey seeks Ben Solo. Kylo kills Snoke but asks Rey to join his rule. She refuses. [S110, S114, S130] (C) |
+| `poe-mutiny` | raddus · evacuation dispute | Poe tries to take control of the cruiser. Leia recovers and ends the mutiny. [S112, S129] (C) |
+| `transport-evacuation` | raddus → crait · evacuation | Resistance personnel board transports for Crait. The First Order detects the evacuation and destroys many of the ships. [S129, S131–S133] (C) |
+| `holdo-collision` | raddus, supremacy · fleet action | Holdo stays aboard the Raddus and sends it into the pursuing flagship. The collision breaks the Supremacy apart and gives the transports time to escape. [S120, S129, S130] (C) |
+| `crait-defense` | crait-base, crait · surface battle | Finn and Rose reach Crait and join the defense. Poe orders the speeders back, and Rose intervenes to save Finn. [S112, S126] (C) |
+| `crait-projection` | ahch-to and crait · confrontation | Luke projects an image of himself from Ahch-To to face Kylo on Crait. He buys time for the survivors and subsequently passes into the Force. [S32, S114] (C) |
+| `falcon-rescue` | crait-base, crait · escape | Rey helps Leia and the remaining fighters escape. Chewbacca and the Falcon carry the survivors away. [S10, S110, S114, S135] (C) |
+
 ## 5. Journeys
 
 | ID · gate | Travelers and ordered places | What each leg establishes |
@@ -405,6 +441,17 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `starkiller-ground-party` | Han, Chewbacca and Finn · dqar → starkiller | Finn helps plan the operation, then accompanies the landing party to disable the shields and find Rey. [S106, S111, S117] (C) |
 | `poe-starkiller` | Poe and Resistance pilots · dqar → starkiller | The fighters launch from D’Qar and attack the weapon. Their route does not include the landing party’s interior stops. [S106, S112, S116] (C) |
 | `rey-finds-luke` | Rey and Chewbacca · dqar → ahch-to | The Falcon brings Rey to Luke. The departure waypoint is the Resistance base on D’Qar. Only Rey is placed at the hillside meeting. [S10, S106, S109, S110] (C) |
+
+### Episode VIII journeys · gate 8
+
+| ID | Party and ordered places | Leg evidence |
+|---|---|---|
+| `fleet-evacuation` | Leia and the surviving Resistance · dqar → raddus → crait-base | The fleet leaves D’Qar. Survivors leave the cruiser aboard transports. Holdo stays on the Raddus. [S106, S120, S129, S133] (C) |
+| `canto-mission` | Finn and Rose · raddus → canto-bight → canto-jail → supremacy → crait | The search for a specialist leads to detention. DJ joins after the search goes wrong. The team is captured on the First Order flagship and escapes to Crait. BB-8 aids the escape from Cantonica. [S111–S113, S125–S127] (C) |
+| `rey-to-snoke` | Rey · ahch-to → supremacy → crait | Rey leaves Luke to seek Kylo. After the throne-room confrontation she rejects Kylo’s offer and helps the Resistance escape Crait. These are verified stops, with missing vehicle transfers left open. [S110, S114, S130, S135] (C) |
+| `crait-survivors` | Resistance survivors · crait-base → crait (Falcon departure) | The survivors leave the old outpost with help from Rey and escape on the Falcon. Their next base is a later disclosure. [S10, S110, S114, S135] (C) |
+
+**Projection.** Luke’s body stays on Ahch-To. A connection to the Crait event can represent his appearance there. A travel leg would put him on the wrong world. [S32, S114] (C)
 
 ## 6. Codex
 
@@ -476,11 +523,21 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `kylo-ren` | Kylo Ren · First Order leader in the field | Gate 7 reveals his connection to Han and Leia. Keep that disclosure out of introductory material before the reveal. [S114] (C) |
 | `resistance` | Resistance · organization | Leia founds a small force to monitor the First Order. Its headquarters and the New Republic Senate occupy different systems. [S106, S107, S115] (C) |
 
+### Episode VIII codex · gate 8
+
+| ID | Entry | Scope and disclosure |
+|---|---|---|
+| `rose-tico` | Rose Tico · Resistance maintenance technician | Rose joins Finn to find a way to interrupt the pursuit. She fights on Crait after the tracker mission fails. [S126] (C) |
+| `amilyn-holdo` | Amilyn Holdo · vice admiral | Holdo assumes command while Leia is incapacitated and stays with the flagship during the evacuation. [S129, S133] (C) |
+| `dj-slicer` | DJ · slicer from Canto Bight | Finn and Rose enlist DJ after their initial search fails. The Master Codebreaker recommended by Maz is a different person. [S126–S128] (C) |
+| `master-codebreaker` | Master Codebreaker · intended contact | Maz describes how to recognize him. He does not accompany Finn, Rose and DJ aboard the Supremacy. [S126–S128] (C) |
+| `paige-tico` | Paige Tico · Resistance bomber gunner | Rose’s sister serves on the bomber Cobalt Hammer during the evacuation. [S112, S126, S136] (C) |
+
 ## 7. Open questions
 
-- **Resume at Episode VIII (gate 8).** Trace the D’Qar evacuation, the fleet pursuit, Rose and Finn at Canto Bight, Rey’s departure from Ahch-To, and the Crait evacuation. Distinguish Luke’s physical location from his appearance on Crait.
+- **Resume at Episode IX (gate 9).** Trace the wayfinders and the party from Ajan Kloss to Pasaana, Kijimi, Kef Bir and Exegol. Separate Rey’s Ahch-To return, the Resistance and civilian fleets, and the Tatooine epilogue.
 - **Remaining detail from gates 1–4.** Check Episode IV secondary sites, Episode V’s fleet rendezvous, smaller Endor stops, the Episode I underwater passage, Tatooine departure encounter and the interior duel route. Verify what the film names on screen. The studio accounts supply scene anchors but the films were not screened for dialogue or frame order.
-- **Map precision.** Twenty system cells agree across the two PDFs in §2. Five sequel systems have rows only in the newer index, and Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
+- **Map precision.** Twenty system cells agree across the two PDFs in §2. Seven sequel systems have rows only in the newer index, and Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
 - **Coverage boundary.** Standalone films, television, current-continuity books and comics remain unassessed. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ## 8. Track A additions
