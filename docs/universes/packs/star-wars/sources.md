@@ -95,3 +95,25 @@ References below were opened for the named scenes and locations. The full film a
 | S65 | [Anakin Skywalker](https://www.starwars.com/databank/anakin-skywalker) | Shop, race, Council, return to Naboo, orbital battle and apprenticeship. |
 | S66 | [Naboo N-1 starfighter](https://www.starwars.com/databank/naboo-n-1-starfighter) | Single pilot with astromech socket. |
 | S67 | [Gungan Grand Army](https://www.starwars.com/databank/gungan-grand-army) | Ground force and transport of its shield generators. |
+
+## Episode II continuation
+
+Official source text was checked for the scene anchors below. S11, S34, S58, S60, S62 and S65 also cover the Episode II events cited in the packet. The two map editions are S47 and S48.
+
+| ID | Source | Evidence used |
+|---|---|---|
+| S68 | [Attack of the Clones film guide](https://www.starwars.com/films/star-wars-episode-ii-attack-of-the-clones) | Release and story premise. |
+| S69 | [Zam Wesell](https://www.starwars.com/databank/zam-wesell) | Two attempts on Padmé, Coruscant pursuit and source of the dart. |
+| S70 | [The Outlander Club](https://www.starwars.com/databank/the-outlander-club) | Location in the entertainment district, capture inside and questioning outside. |
+| S71 | [Dex’s Diner](https://www.starwars.com/databank/dexs-diner) | Dex’s workplace in CoCo Town. |
+| S72 | [Dexter Jettster](https://www.starwars.com/databank/dexter-jettster) | Identifies the dart and describes Kamino relative to the Rishi Maze. |
+| S73 | [Kamino](https://www.starwars.com/databank/kamino) | Ocean, stilt cities, missing archive record, Obi-Wan’s tour and Yoda’s departure with the clones. |
+| S74 | [Tipoca City](https://www.starwars.com/databank/tipoca-city) | Government and cloning facilities on Kamino. |
+| S75 | [Geonosis](https://www.starwars.com/databank/geonosis) | Distance relative to Tatooine, terrain, industry, Separatist meeting and opening battle of the Clone Wars. |
+| S76 | [Jango Fett](https://www.starwars.com/databank/jango-fett) | Pursuit from Kamino through the Geonosis system and his connection to the clone army. |
+| S77 | [Count Dooku](https://www.starwars.com/databank/count-dooku) | Meeting, capture, hangar duel and withdrawal. |
+| S78 | [Obi-Wan Kenobi](https://www.starwars.com/databank/obi-wan-kenobi) | Detective mission, capture during transmission and arena battle. |
+| S79 | [Geonosis Droid Factory](https://www.starwars.com/databank/geonosis-droid-factory) | Underground factory encountered by the would-be rescuers. |
+| S80 | [Droid Factory, Episode II scene](https://www.starwars.com/video/droid-factory) | Official scene description identifies Padmé and Anakin as the rescue party. Text checked, footage not screened. |
+| S81 | [Acklay](https://www.starwars.com/databank/acklay) | Arena and the three prisoners. |
+| S82 | [Cliegg Lars](https://www.starwars.com/databank/cliegg-lars) | Shmi’s freedom, marriage and home near Anchorhead. |
