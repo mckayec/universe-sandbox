@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue with story-order entry 86 and the subsequent Ventress, Savage and Maul episodes. Eight DK date spreads and the Ahch-To recovery remain open.
-updated: 2026-12-04T04:35:54Z
+next-action: Resume at entry 102 with Maul’s alliance and the Mandalore coup. Keep the Onderon victory, Ahsoka’s separate Florrum visit and the brothers’ return in their own episode layers.
+updated: 2026-12-04T04:37:23Z
 idle-runs: 0
-note: 13/13 films and 85/133 Clone Wars episodes have initial coverage. DK battle-date spreads directly checked 1/9.
+note: 13/13 films and 101/133 Clone Wars episodes have initial coverage. DK battle-date spreads directly checked 1/9.
 
 # Star Wars
 
@@ -78,3 +78,5 @@ Track C · view: Galaxy
 - 2026-12-04T04:34:06Z: Added story-order entries 54–69. Mortis has a schematic realm link. The Citadel is distinct from its world. The first shuttle is lost before the successful extraction. Research e874f6fb4e466972c014420f9bf5ff2daef22eb6. Sources ebab24a5c8bc744ad1b6aa41072abdf0e0410230.
 
 - 2026-12-04T04:35:54Z: Added 16 episodes and identified Wasskah from two opened official entries. No verified orbital parent for the moon. Research 7d1c82c6897c6abf9a573bdefd5c3d709cf1daad. Sources 4f0d15f90e58563827470a832cf3482c7081fd32.
+
+- 2026-12-04T04:37:23Z: Covered 16 episodes with explicit story order, including late-broadcast-order Revival. Added direct references for Ilum, the Crucible, Abafar and Pons Ora. Research 2a9d43f464a225ff19610ba01059a5c6c07b5ebd. Sources cee826027384446e64445092a41a60020bd80f0b.
