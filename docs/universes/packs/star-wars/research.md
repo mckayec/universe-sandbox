@@ -25,6 +25,10 @@
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
 
+### Television coverage check
+
+The §4 event rows contain all 133 distinct season/episode identifiers. The per-season counts are 22, 22, 22, 22, 20, 13 and 12. This checks episode presence, not completeness of every site, journey or character. The 2008 film is counted only in the film table. In season seven, use episodes 5–8, then 1–4, then 9–12 for story order; preserve the broadcast numbers as identifiers. [S213, S393] (C)
+
 ## 1. Meta
 
 - **ID and view.** `star-wars`, Star Wars, Track C galaxy view. Explore the planets, bases and moving ships visited by the three generations in the numbered films. At the first release gate, follow the stolen plans from the encounter above Tatooine to the Rebel base on Yavin 4. [S3, S9, S13, S14, S181] (C)
@@ -403,7 +407,7 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `felucian-farm` | Farming settlement · Felucia · S2E17 | Spice farmers hire four bounty hunters for protection. `farmers-defended`. [S285] (C) |
 | `malastare` | Malastare · Mid Rim · S2E18 battle | Dug homeworld with fuel reserves sought by the Republic. `zillo-awakens`. [S286] (C) |
 | `geonosian-foundry` | Droid factory · Geonosis · S2E6 | The Padawans’ underground objective during the renewed Republic campaign. `padawans-foundry`. [S291] (C) |
-| `medical-frigate` | Mobile supply vessel · S2E8 | Carries the Padawans after the Geonosis battle. Use a vessel marker for `medical-frigate-escort`. [S293] (C) |
+| `republic-supply-frigate` | Mobile supply vessel · S2E8 | Carries the Padawans after the Geonosis battle. Use a vessel marker for `medical-frigate-escort`. [S293] (C) |
 | `mandalore` | Mandalore · world · S2E12 | Satine seeks to keep the planet outside the war. `satine-inquiry`. [S297] (C) |
 | `coronet` | Satine’s diplomatic starship · S2E13 | Setting for `coronet-voyage`. [S298] (C) |
 | `endurance` | Republic cruiser · S2E20 | Identified by name as the cadets come aboard. `endurance-sabotage`. [S300] (C) |
@@ -735,7 +739,7 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `point-rain-landing` | geonosis · S2E5 · Landing at Point Rain | The Republic landing forces scatter when transports are hit. Anakin, Obi-Wan and Ki-Adi-Mundi face different approaches to the shield. [S290] (C) |
 | `padawans-foundry` | geonosian-foundry · S2E6 · Weapons Factory | Ahsoka and Barriss take the underground route while Anakin and Luminara draw attention above. [S291] (C) |
 | `karina-lair` | geonosis · S2E7 · Legacy of Terror | The search for Luminara leads Obi-Wan and Anakin into Karina’s hive after the factory battle. [S292] (C) |
-| `medical-frigate-escort` | medical-frigate · S2E8 · Brain Invaders | Ahsoka and Barriss face a threat aboard the supply vessel. Poggle’s prisoner transport to Coruscant is a different assignment. [S293] (C) |
+| `medical-frigate-escort` | republic-supply-frigate · S2E8 · Brain Invaders | Ahsoka and Barriss face a threat aboard the supply vessel. Poggle’s prisoner transport to Coruscant is a different assignment. [S293] (C) |
 | `koth-rescue` | space above saleucami · S2E9 · Grievous Intrigue | The rescue of Eeth Koth brings the Jedi into a confrontation with Grievous aboard ships. [S294] (C) |
 | `rex-meets-cut` | saleucami · S2E10 · The Deserter | While Obi-Wan pursues Grievous on the ground, the injured Rex recuperates with Cut Lawquane’s family. [S295] (C) |
 | `ahsoka-lost-saber` | coruscant · S2E11 · Lightsaber Lost | Ahsoka seeks Tera Sinube’s help after someone steals her lightsaber in the lower city. [S296] (C) |
@@ -833,7 +837,7 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `mandalore-reunion` | Republic rendezvous and Mandalore · S7E9 · Old Friends Not Forgotten | Ahsoka asks Anakin and Obi-Wan for help. The ensuing siege takes her to Mandalore. [S389] (C) |
 | `maul-offer` | mandalore · S7E10 · The Phantom Apprentice | Maul offers Ahsoka an alliance against Sidious. Keep their encounter separate from the duel between Maul and Obi-Wan in the earlier siege of power. [S390] (C) |
 | `order-aboard-ship` | Republic cruiser · S7E11 · Shattered | Order 66 reaches Rex aboard ship. The order threatens Ahsoka despite her departure from the Jedi Order. [S391] (C) |
-| `ahsoka-rex-survive` | Republic cruiser and crash aftermath · S7E12 · Victory and Death | Ahsoka and Rex try to survive the mutiny against them. The finale’s later Vader scene requires its own time layer. [S392] (C) |
+| `ahsoka-rex-survive` | Republic cruiser and crash aftermath · S7E12 · Victory and Death | Ahsoka and Rex escape in a Y-wing after the cruiser loses its hyperdrive. The cruiser strikes a moon. The two survivors bury the dead there. Keep the later Vader scene in a separate time layer. [S392, S393] (C) |
 
 ## 5. Journeys
 
