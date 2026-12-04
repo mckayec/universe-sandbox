@@ -83,6 +83,10 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `trophy-room` · Trophy room | Hogwarts, third floor | Ch. 9. The students wait among the trophy cases for a duel that never takes place. [B12] (C) | `corridor-discovery` |
 | `staff-room` · Staff room | Hogwarts castle | Ch. 8 mentions the room in Binns’s history. In ch. 11 Harry looks for Snape here. Gate Lupin’s lesson to book three. [B12] (C) | `staff-room-visit` |
 | `greenhouses` · Herbology greenhouses | School grounds behind the castle | Ch. 8. Sprout teaches the first years here. Introduce numbered greenhouse three with the second-year Mandrake lesson. [B12] (C) | `herbology-begins` |
+| `madam-malkins` · Madam Malkin’s | Robe shop in Diagon Alley | Ch. 5. Harry enters alone for his fitting while Hagrid steps away. [B13] (C) | `first-robe-fitting` |
+| `flourish-blotts` · Flourish and Blotts | Bookshop in Diagon Alley | Ch. 5. Harry buys the first-year books here. Gate Lockhart’s publicity appearance to book two. [B13] (C) | `school-books`, `lockhart-signing` |
+| `alley-apothecary` · Apothecary | Shop in Diagon Alley | Ch. 5. Hagrid obtains potion supplies while Harry looks around. Use the generic shop label. [B13] (C) | `potion-supplies` |
+| `eeylops` · Eeylops Owl Emporium | Owl shop in Diagon Alley | Ch. 5. Harry leaves with a snowy owl. [B13] (C) | `birthday-owl` |
 
 ### Gate 2 · Chamber of Secrets
 
@@ -120,6 +124,8 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `witch-statue` · One-eyed witch statue | Hogwarts castle | Ch. 10. The concealed entrance leads towards Honeydukes. [A5, A12] (C) | `honeydukes-passage` |
 | `honeydukes-cellar` · Honeydukes cellar | Within `honeydukes` | Ch. 10. Harry opens the trapdoor from below and reaches the shop through its cellar. [A5, A12] (C) | `honeydukes-passage` |
 | `north-tower-classroom` · Divination classroom | At the top of North Tower, Hogwarts | Ch. 6. A ladder descends from a trapdoor for students to enter Trelawney’s classroom. The end-of-year exam has its own gate. [A12] (C) | `divination-arrival`, `crystal-exam` |
+| `fortescue-parlour` · Florean Fortescue’s Ice-Cream Parlour | Business in Diagon Alley | Ch. 4. Harry studies outside during his summer stay in London. [B13] (C) | `summer-essays` |
+| `magical-menagerie` · Magical Menagerie | Animal shop in Diagon Alley | Ch. 4. The friends look for help for Scabbers. Hermione buys a cat. [B13] (C) | `hermione-buys-cat` |
 
 ### Gate 4 · Goblet of Fire
 
@@ -246,6 +252,10 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `paddington-farewell` | `paddington` · Harry and Hagrid | Ch. 5. They eat while waiting for Harry’s train home. His September departure for school occurs at King’s Cross. [P6, P7, P30] (C) |
 | `herbology-begins` | `greenhouses` · Sprout and the first years | Ch. 8. Herbology takes the students out of the castle to the greenhouses. [B12] (C) |
 | `staff-room-visit` | `staff-room` · Harry | Ch. 11. Looking for Snape to recover a book, Harry goes to the staff room. [B12] (C) |
+| `first-robe-fitting` | `madam-malkins` · Harry and another prospective pupil | Ch. 5. They discuss Hogwarts while their robes are fitted. Give the other boy’s name only once the text does. [B13] (C) |
+| `school-books` | `flourish-blotts` · Harry and Hagrid | Ch. 5. They buy books for Harry’s first term. [B13] (C) |
+| `potion-supplies` | `alley-apothecary` · Harry and Hagrid | Ch. 5. The shopping list takes them to the apothecary for ingredients. [B13] (C) |
+| `birthday-owl` | `eeylops` · Harry and Hagrid | Ch. 5. Hagrid gives Harry a snowy owl before the wand-shop visit. [B13] (C) |
 
 ### Gate 2 · Chamber of Secrets
 
@@ -274,7 +284,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `diary-destroyed` | `chamber-of-secrets` | Ch. 17. Fawkes helps Harry face the basilisk. Harry uses a fang to destroy the diary and break Riddle’s hold on Ginny. [C17, C20] (C) |
 | `chamber-reunion` | `mcgonagall-office` | Ch. 17–18. Ginny reaches her parents and the children recount the rescue. [C23] (C) |
 | `dobby-freed` | `hogwarts-castle` | Ch. 18. Harry induces Lucius to free Dobby. Keep the outcome hidden at the summer warning. [C18] (L) |
-
+| `lockhart-signing` | `flourish-blotts` · Lockhart and Harry | Ch. 4. Lockhart draws Harry into his publicity appearance and announces his appointment at Hogwarts. [B13] (C) |
 
 ### Gate 3 · Prisoner of Azkaban
 
@@ -307,6 +317,8 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `third-year-return` | `hospital-wing` | Ch. 22. Harry and Hermione are back in the infirmary when Snape complains about Black’s escape. Later the friends return to London aboard the school train. [A3] (L) |
 | `divination-arrival` | `north-tower-classroom` · Harry, Ron and Hermione | Ch. 6. On their first visit the students have to find the unfamiliar tower, then climb the ladder into class. [A12] (C) |
 | `crystal-exam` | `north-tower-classroom` · Harry and Trelawney | Ch. 16. Harry improvises his reading of the crystal ball during his exam. Keep the subsequent prediction distinct from his answer. [A12] (C) |
+| `summer-essays` | `fortescue-parlour` · Harry and Florean Fortescue | Ch. 4. During the summer Harry works on essays outside the parlour with occasional help from Fortescue. [B13] (C) |
+| `hermione-buys-cat` | `magical-menagerie` · Harry, Ron and Hermione | Ch. 4. Ron seeks help for Scabbers. Hermione emerges with Crookshanks. Keep what the cat later knows behind its own reveal. [B13] (C) |
 
 ### Gate 4 · Goblet of Fire
 
@@ -494,7 +506,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 **`letters-follow-harry` · gate 1, chapter 3.** The Dursleys take Harry from `four-privet-drive` to `railview-hotel`, then drive to the coast and cross by boat to `hut-on-rock`. Use ordered stops. The chapter gives neither an identifiable port nor a route suitable for plotting road geometry. [P4] (C)
 
-**`first-shopping-trip` · gate 1, chapter 5.** Harry and Hagrid leave `hut-on-rock` by boat, travel to London and enter `diagon-alley` through `leaky-cauldron`. Their errands include `gringotts` and later `ollivanders`. They return through the pub and take the Underground to `paddington` for Harry’s train home. [P6] (C)
+**`first-shopping-trip` · gate 1, chapter 5.** Harry and Hagrid leave `hut-on-rock` by boat, travel to London and enter `diagon-alley` through `leaky-cauldron`. Named stops include `gringotts`, `madam-malkins`, `flourish-blotts`, `alley-apothecary`, `eeylops` and `ollivanders`. Hagrid steps away during the robe fitting. [B13] (C) They return through the pub and take the Underground to `paddington` for Harry’s train home. [P6] (C)
 
 **`first-trip-to-hogwarts` · gate 1, chapters 6–7.** From `kings-cross`, Harry reaches `platform-nine-three-quarters` and takes the Hogwarts Express. After leaving the train at a small station, the first years follow Hagrid to `hogwarts-lake`, cross by boat and walk up to `hogwarts-castle`. The scene supplies the order and travel modes. Keep the arrival station unnamed at this point. [P7, P8] (C)
 
