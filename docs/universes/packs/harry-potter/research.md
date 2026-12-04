@@ -1,12 +1,12 @@
 # Harry Potter atlas research
 
-**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
+**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, plus the opening of book 3. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
 
 | Gate | Work | Year | Scene coverage |
 |---|---|---|---|
 | 1 | Harry Potter and the Philosopher’s Stone | 1997 | 17/17 chapters have partial coverage. Later chapters mix official editorial and secondary scene evidence. |
 | 2 | Harry Potter and the Chamber of Secrets | 1998 | 18/18 chapters have partial coverage. Direct text and exact room evidence remain uneven. |
-| 3 | Harry Potter and the Prisoner of Azkaban | 1999 | Not started |
+| 3 | Harry Potter and the Prisoner of Azkaban | 1999 | Chapters 1–3 of 22 checked against the publisher’s excerpt |
 | 4 | Harry Potter and the Goblet of Fire | 2000 | Not started |
 | 5 | Harry Potter and the Order of the Phoenix | 2003 | Not started |
 | 6 | Harry Potter and the Half-Blood Prince | 2005 | Not started |
@@ -70,6 +70,17 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `myrtles-bathroom` · Myrtle’s bathroom | Room in Hogwarts | Ch. 9. The friends consult the ghost. The sink’s function is a separate ch. 16 disclosure. Keep the first-year troll room separate pending evidence of identity. [C9, C16, C19] (C) | `myrtle-interview`, `diary-found`, `chamber-entry` |
 | `chamber-tunnel` · Entrance tunnel | Passage below the bathroom | Ch. 16. A collapse separates Harry from Ron and Lockhart. [C16, C19] (C) | `tunnel-blocked` |
 | `chamber-of-secrets` · Inner chamber | Underground chamber at Hogwarts | Ch. 17. Harry finds Ginny and confronts Riddle here. [C17, C20] (C) | `diary-destroyed` |
+
+
+### Gate 3 · Prisoner of Azkaban
+
+| ID and display name | Type and parent | Chapter evidence | Event IDs |
+|---|---|---|---|
+| `weasley-egypt-trip` · Egypt | Country · reported holiday | Ch. 1. The report and Ron’s letter reach Harry at home. Harry is never placed in Egypt by this scene. [A1] (C) | `birthday-owl-post` |
+| `magnolia-crescent` · Magnolia Crescent | Street near Privet Drive | Ch. 3. Harry rests here after leaving home and boards the Knight Bus. Leave the dark animal unidentified. [A1, A2] (C) | `night-bus-pickup` |
+| `abergavenny-stop` · Abergavenny | Named bus stop | Ch. 3. The crew announces the stop for Madam Marsh. [A1] (C) | `knight-bus-service` |
+| `anglesea-waypoint` · Anglesea | Named bus waypoint · US edition spelling | Ch. 3. Named immediately before the jump to Aberdeen. Use a label until the geographic referent is independently checked. [A1] (C) | `knight-bus-service` |
+| `aberdeen-stop` · Aberdeen | Named bus waypoint | Ch. 3. Harry remains aboard during this jump. [A1] (C) | `knight-bus-service` |
 
 
 ## 4. Events
@@ -144,6 +155,17 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `dobby-freed` | `hogwarts-castle` | Ch. 18. Harry induces Lucius to free Dobby. Keep the outcome hidden at the summer warning. [C18] (L) |
 
 
+### Gate 3 · Prisoner of Azkaban
+
+| ID | Place and participants | Scene |
+|---|---|---|
+| `birthday-owl-post` | `four-privet-drive` · Harry | Ch. 1. Birthday deliveries include news of the Weasleys’ holiday. Show Egypt as the subject of correspondence. [A1] (C) |
+| `marge-departure` | `four-privet-drive` · Harry and the Dursleys | Ch. 2. After the confrontation with Marge, Harry leaves with his belongings. Vernon has not signed the Hogsmeade permission form. [A1, A3] (C) |
+| `night-bus-pickup` | `magnolia-crescent` · Harry, Stan and Ernie | Ch. 3. The Knight Bus arrives after Harry catches sight of a large shape. He buys passage to London. [A1, A2] (C) |
+| `knight-bus-service` | `abergavenny-stop`, `anglesea-waypoint`, `aberdeen-stop` · Knight Bus | Ch. 3. The bus serves other travelers before Harry becomes its last passenger. [A1] (C) |
+| `fudge-at-pub` | `leaky-cauldron` · Harry and Fudge | Ch. 3. Fudge meets Harry at the London stop and arranges for him to stay at the pub until term. [A1] (C) |
+
+
 ## 5. Journeys
 
 **`harry-to-privet-drive` · gate 1, chapter 1.** Hagrid and infant Harry, by flying motorcycle. [P2] (C)
@@ -172,6 +194,11 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`chamber-descent` · chapters 16–17.** `myrtles-bathroom` → `chamber-tunnel` → `chamber-of-secrets`. Three travelers enter. Harry reaches the inner chamber alone after the collapse. [C16, C17, C19] (C)
 
 
+### Gate 3 · Prisoner of Azkaban
+
+**`knight-bus-to-london` · chapter 3.** `magnolia-crescent` → `abergavenny-stop` → `anglesea-waypoint` → `aberdeen-stop` → `leaky-cauldron`. These are ordered named stops and waypoints. The passage gives no complete street itinerary or measured distances. [A1] (C)
+
+
 ## 6. Codex
 
 - **`hagrid` · gate 1, chapter 1.** Dumbledore entrusts Harry’s transport to Hagrid. Sirius Black is identified as the lender of the motorcycle. Pin the journey to Hagrid. [P2] (C)
@@ -192,9 +219,14 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`riddle-diary` · chapters 13 and 17.** Harry first finds a seemingly blank diary. Only the later confrontation establishes how Riddle used it. Keep the object’s later-series classification out of this book gate. [C13, C17, C20] (C)
 
 
+### Gate 3 · Prisoner of Azkaban
+
+- **`knight-bus` · chapter 3.** This is a passenger service. The presence of stops far from London records other passengers’ needs and does not imply Harry visited those towns on foot. [A1] (C)
+
+
 ## 7. Open questions and continuation
 
-Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Books 3–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Begin book 3 chapter 4 at the Leaky Cauldron. Books 4–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
