@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Audit high-risk episode routes against scene evidence and check additional screen works against the agreed catalogue. Next verify exact departure and recovery parties in the 2026 film and source status for Ahch-To. Eight DK dates remain open.
-updated: 2026-12-04T04:42:05Z
+next-action: Check the palace pickup and the Ahch-To wayfinder recovery against licensed scene evidence. Look for the remaining eight DK date spreads. Continue the screen catalogue with episode-level sources for an uncovered series.
+updated: 2026-12-04T04:52:39Z
 idle-runs: 0
-note: 133/133 distinct Clone Wars season/episode identifiers checked. Initial films 13/13. DK battle-date spreads directly inspected 1/9.
+note: 133/133 Clone Wars episodes and 13/13 films have initial event coverage. The 2026 film has separate first landing, tanker departure, Anzellan flight and palace pickup entries.
 
 # Star Wars
 
@@ -86,3 +86,5 @@ Track C · view: Galaxy
 - 2026-12-04T04:40:29Z: Completed the initial episode inventory, including story order of the two opening season-seven arcs and the siege finale. Research remains open for coverage of other works and deeper verification. Research 5087af102f5a41aadc4680cb05ba3086c8b2ab85. Sources 2bd31f0c4f95af28087661781637c26bd0304cb5.
 
 - 2026-12-04T04:42:05Z: Confirmed 22/22, 22/22, 22/22, 22/22, 20/20, 13/13 and 12/12 episode identifiers. Separated Republic supply frigate from Rebel medical frigate and verified the finale’s Y-wing escape. Research 25b0555c553c4a901abfee0d985be22696c1ffb1. Sources 13f2997205535437de2d5661b23ae7c1637e4d01.
+
+- 2026-12-04T04:52:39Z: Separated the named travelers at four points in the 2026 film. Official evidence supports the first landing and Rotta’s departure craft. The final three-passenger pickup is explicitly secondary. DK date evidence remains 1/9 directly inspected. Research 218c5a6580c4d0f6710efd35a32901f0c55d72e1. Sources 4dfafbd7cf59e4c41b4378509ef4a5959b9accd1.
