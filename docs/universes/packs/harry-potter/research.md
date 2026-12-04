@@ -152,6 +152,10 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `hollow-churchyard` · Village churchyard | Within `godrics-hollow` | Ch. 16. Harry finds his parents’ graves on Christmas Eve. [D7] (C) | `christmas-graves` |
 | `bathilda-home` · Bathilda Bagshot’s house | Within `godrics-hollow` | Ch. 17. A separate house from the ruined Potter cottage. [D7] (C) | `bathilda-trap` |
 | `forest-of-dean` · Forest of Dean | Named forest, individual campsite unlocated | Ch. 19. Hermione identifies the forest on arrival. It contains the pool where Harry finds the sword. [D8] (C) | `sword-in-pool` |
+| `lovegood-house` · Lovegood family home | Family home in the vicinity of the Burrow | Ch. 20–21. Xenophilius receives the trio. Luna’s decorated bedroom is here even though she is absent. [D9] (L) | `visit-xenophilius` |
+| `shell-cottage` · Shell Cottage | Bill and Fleur’s coastal home outside Tinworth, Cornwall | Ch. 16 names the county in an embedded history. Ch. 23 names the village when Ron directs Dobby there. [D7, D10, D11] (C) | `manor-escape`, `cottage-interviews` |
+| `lestrange-vault` · Lestrange family vault | Inside `gringotts` | Ch. 26. Separate from vault 713 and Harry’s vault on the first shopping trip. [D12] (C) | `vault-cup` |
+| `dragon-flight-lake` · Unnamed lake | Northbound flight from London, location uncertain | Ch. 27. The trio drop into the water. No evidence identifies this as the Hogwarts lake. [D12] (C) | `lake-landing` |
 
 ## 4. Events
 
@@ -407,6 +411,14 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `bathilda-trap` | `bathilda-home` | Ch. 17. The pair escape Nagini. Harry also sees his parents’ last night from Voldemort’s perspective. Use separate times and viewpoints. [D7] (C) |
 | `read-skeeter-account` | Tent after escaping the village | Ch. 18. Harry reads about Dumbledore and Grindelwald. Keep Skeeter’s reconstruction attributed to her. [D8] (L) |
 | `sword-in-pool` | `forest-of-dean` | Ch. 19. Harry follows a doe to the pool, Ron rescues him and uses the sword on the locket. The doe’s caster is disclosed later. [D8] (C) |
+| `visit-xenophilius` | `lovegood-house` | Ch. 20. The trio visit Luna’s father to ask about a symbol. [D9] (L) |
+| `three-brothers-reading` | `lovegood-house` | Ch. 21. Hermione reads aloud. Xenophilius explains his interpretation. His betrayal and the trio’s escape happen at the house. [D9] (L) |
+| `potterwatch-at-camp` | Tent, unnamed site | Ch. 22. They hear a Potterwatch broadcast. Saying Voldemort’s name compromises the camp. [D9] (L) |
+| `manor-escape` | `malfoy-manor` → `shell-cottage` | Ch. 23. After capture by Snatchers, the prisoners reach the manor. Dobby returns after the first rescue and is mortally wounded during the escape. [D10] (C) |
+| `cottage-interviews` | `shell-cottage` | Ch. 24. Harry buries Dobby and questions Griphook and Ollivander. The opening of Dumbledore’s tomb takes place elsewhere. [D11] (C) |
+| `sword-bargain` | `shell-cottage` | Ch. 25. Griphook names the sword as his price. Lupin brings news of Teddy’s birth to the cottage. [D11] (C) |
+| `vault-cup` | `lestrange-vault` | Ch. 26. Harry gets the cup. Griphook takes the sword and separates from the others before the dragon escapes. [D12] (C) |
+| `lake-landing` | `dragon-flight-lake` | Ch. 27. The trio swim ashore. Harry’s insight about Hogwarts guides their next move. They have yet to reach the school. [D12] (C) |
 
 ## 5. Journeys
 
@@ -476,6 +488,8 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`kreacher-cave-visits` · chapter 10.** First visit to `sea-cave` with Voldemort, then a separate visit with Regulus. Kreacher returns home both times. Regulus stays behind on the second visit and Kreacher carries away the original locket. [D5] (C)
 - **`failed-headquarters-return` · chapters 12–14.** Staff toilets → Ministry → attempted return to `number-twelve` → `cup-woods`. Yaxley holds Hermione when she reaches the protected doorstep. The novel establishes why she abandons the house. It does not show him entering its rooms. [D6] (C)
 - **`christmas-village-walk` · chapters 16–17.** Harry and Hermione visit the churchyard, reach the ruined Potter cottage, then follow the apparent Bathilda to `bathilda-home`. Ron is absent. Keep the pool in `forest-of-dean` as a later stop after the village escape. [D7, D8] (C)
+- **`manor-rescue-parties` · chapter 23.** From the cellar Dobby first takes Luna, Dean and Ollivander to `shell-cottage`. After his return, Harry leaves the drawing room holding Dobby’s hand and carrying Griphook. Ron and Hermione also reach the refuge. Preserve the separate departures and avoid assigning everybody to Harry’s Apparition. [D10, D11] (C)
+- **`vault-dragon-flight` · chapters 26–27.** The trio and Griphook go from `shell-cottage` to `gringotts` and its `lestrange-vault`. Only Harry, Ron and Hermione ride the dragon from the bank and jump into `dragon-flight-lake`. The flight has a direction and an endpoint description but no measured track. [D12] (C)
 
 ## 6. Codex
 
@@ -532,10 +546,12 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 - **`seven-potters-plan` · chapter 4.** Moody distinguishes twelve homes suggested as destinations from the seven pairs actually dispatched. Display the real Harry’s route separately from decoy assignments. [D1] (C)
 - **`locket-custody` · chapters 10–19.** Regulus directs the exchange in the cave. Kreacher keeps the original, Mundungus steals it, Umbridge obtains it, and the trio recover it at the Ministry. Only after Ron’s return does he destroy it. Use each chapter’s knowledge state for intermediate labels. [D5, D6, D8] (C)
+- **`hallows-symbol` · chapter 21.** Xenophilius interprets the triangle, circle and line through the Elder Wand, Resurrection Stone and Invisibility Cloak. The crossing in Hermione’s reading belongs to the tale. It supplies no location for the present-day travelers. [D9] (L)
+- **`goblin-ownership` · chapter 25.** Bill explains why a purchaser and a goblin maker can understand the ownership of the same object differently. This matters to the sword bargain before the vault entry. [D11] (L)
 
 ## 7. Open questions and continuation
 
-Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Check the full newspaper scene, tower handoff and transfer from the first-year boats to the train against the novel before adding a detailed route. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Continue Deathly Hallows at chapter 20 with the visit to Xenophilius. Keep the embedded tale and the later capture at Malfoy Manor distinct. Check the boundary between what Morfin remembers and what Dumbledore reconstructs before mapping the Riddle murders. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Check the later arrivals after the seven flights before drawing any additional Portkey legs. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Check the full newspaper scene, tower handoff and transfer from the first-year boats to the train against the novel before adding a detailed route. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Resume Deathly Hallows at chapter 28. Check the Hogsmeade tunnel and which parties enter the Chamber, the Shrieking Shack and the forest. The epilogue needs its own time layer. Check the boundary between what Morfin remembers and what Dumbledore reconstructs before mapping the Riddle murders. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Check the later arrivals after the seven flights before drawing any additional Portkey legs. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
