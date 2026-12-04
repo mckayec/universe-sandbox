@@ -472,7 +472,7 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S308 | [Lucasfilm, Evil Plans](https://www.starwars.com/series/clone-wars/evil-plans-episode-guide) | Story order 50. The episode guide supports the scene at coruscant. |
 | S309 | [Lucasfilm, Hostage Crisis](https://www.starwars.com/series/clone-wars/hostage-crisis-episode-guide) | Story order 51. The episode guide supports the scene at coruscant. |
 | S310 | [Lucasfilm, Hunt for Ziro](https://www.starwars.com/series/clone-wars/hunt-for-ziro-episode-guide) | Story order 52. The episode guide supports the scene at nal-hutta → teth. |
-| S311 | [Lucasfilm, Heroes on Both Side](https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide) | [Raxus](https://www.starwars.com/databank/raxus) identifies the capital and the meeting between the senators. |
+| S311 | [Lucasfilm, Heroes on Both Sides](https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide) | [Raxus](https://www.starwars.com/databank/raxus) identifies the capital and the meeting between the senators. |
 | S312 | [Lucasfilm, Pursuit of Peace](https://www.starwars.com/series/clone-wars/pursuit-of-peace-episode-guide) | Story order 54. The episode guide supports the scene at coruscant. |
 | S313 | [Lucasfilm, Senate Murders](https://www.starwars.com/series/clone-wars/senate-murders-episode-guide) | Story order 55. The episode guide supports the scene at coruscant. |
 | S314 | [Lucasfilm, Nightsisters](https://www.starwars.com/series/clone-wars/nightsisters-episode-guide) | [Serenno](https://www.starwars.com/databank/serenno) confirms the palace’s homeworld. |
@@ -482,7 +482,7 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S318 | [Lucasfilm, Altar of Mortis](https://www.starwars.com/series/clone-wars/altar-of-mortis-episode-guide) | Story order 60. The episode guide supports the scene at mortis. |
 | S319 | [Lucasfilm, Ghosts of Mortis](https://www.starwars.com/series/clone-wars/ghosts-of-mortis-episode-guide) | Story order 61. The episode guide supports the scene at mortis. |
 | S320 | [Lucasfilm, The Citadel](https://www.starwars.com/series/clone-wars/the-citadel-episode-guide) | [The Citadel](https://www.starwars.com/databank/the-citadel) places the prison on Lola Sayu. |
-| S321 | [Lucasfilm, Counter Attack](https://www.starwars.com/series/clone-wars/counterattack-episode-guide) | Story order 63. The episode guide supports the scene at lola-citadel. |
+| S321 | [Lucasfilm, Counterattack](https://www.starwars.com/series/clone-wars/counterattack-episode-guide) | Story order 63. The episode guide supports the scene at lola-citadel. |
 | S322 | [Lucasfilm, Citadel Rescue](https://www.starwars.com/series/clone-wars/citadel-rescue-episode-guide) | Story order 64. The episode guide supports the scene at lola-sayu → coruscant. |
 | S323 | [Lucasfilm, Padawan Lost](https://www.starwars.com/series/clone-wars/padawan-lost-episode-guide) | Story order 65. The episode guide supports the scene at hunting-moon. |
 | S324 | [Lucasfilm, Wookiee Hunt](https://www.starwars.com/series/clone-wars/wookiee-hunt-episode-guide) | Story order 66. The episode guide supports the scene at hunting-moon → jedi-temple. |
@@ -499,7 +499,7 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S335 | [Lucasfilm, Kidnapped](https://www.starwars.com/series/clone-wars/kidnapped-episode-guide) | Story order 77. The episode guide supports the scene at kiros. |
 | S336 | [Lucasfilm, Slaves of the Republic](https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide) | Story order 78. The episode guide supports the scene at zygerria. |
 | S337 | [Lucasfilm, Escape from Kadavo](https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide) | Story order 79. The episode guide supports the scene at kadavo. |
-| S338 | [Lucasfilm, A Friend In Need](https://www.starwars.com/series/clone-wars/-episode-guidea-friend-in-need) | [Carlac](https://www.starwars.com/databank/carlac) locates the Death Watch camp among the Ming Po. |
+| S338 | [Lucasfilm, A Friend in Need](https://www.starwars.com/series/clone-wars/-episode-guidea-friend-in-need) | [Carlac](https://www.starwars.com/databank/carlac) locates the Death Watch camp among the Ming Po. |
 | S339 | [Lucasfilm, Deception](https://www.starwars.com/series/clone-wars/deception-episode-guide) | Story order 81. The episode guide supports the scene at coruscant. |
 | S340 | [Lucasfilm, Friends and Enemies](https://www.starwars.com/series/clone-wars/friends-and-enemies-episode-guide) | Story order 82. The episode guide supports the scene at fugitives’ ship and pursuit. |
 | S341 | [Lucasfilm, The Box](https://www.starwars.com/series/clone-wars/the-box-episode-guide) | Story order 83. The episode guide supports the scene at serenno. |
@@ -536,8 +536,8 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S372 | [Lucasfilm, An Old Friend](https://www.starwars.com/series/clone-wars/an-old-friend-episode-guide) | Story order 113. The episode guide supports the scene at scipio. |
 | S373 | [Lucasfilm, The Rise of Clovis](https://www.starwars.com/series/clone-wars/the-rise-of-clovis-episode-guide) | Story order 114. The episode guide supports the scene at coruscant. |
 | S374 | [Lucasfilm, Crisis at the Heart](https://www.starwars.com/series/clone-wars/crisis-at-the-heart-episode-guide) | [scipio](https://www.starwars.com/databank/scipio) identifies the outcome of the battle and change of banking control. |
-| S375 | [Lucasfilm, The Disappeared](https://www.starwars.com/series/clone-wars/the-disappeared-part-i-episode-guide) | [bardotta](https://www.starwars.com/databank/bardotta) explains the diplomatic reason for calling Jar Jar. |
-| S376 | [Lucasfilm, The Disappeared: Pt. II](https://www.starwars.com/series/clone-wars/the-disappeared-part-ii-episode-guide) | Story order 117. The episode guide supports the scene at Bardottan royal rescue party. |
+| S375 | [Lucasfilm, The Disappeared, Part I](https://www.starwars.com/series/clone-wars/the-disappeared-part-i-episode-guide) | [bardotta](https://www.starwars.com/databank/bardotta) explains the diplomatic reason for calling Jar Jar. |
+| S376 | [Lucasfilm, The Disappeared, Part II](https://www.starwars.com/series/clone-wars/the-disappeared-part-ii-episode-guide) | Story order 117. The episode guide supports the scene at Bardottan royal rescue party. |
 | S377 | [Lucasfilm, The Lost One](https://www.starwars.com/series/clone-wars/the-lost-one-episode-guide) | [Oba Diah](https://www.starwars.com/databank/oba-diah) identifies the investigation site. |
 | S378 | [Lucasfilm, Voices](https://www.starwars.com/series/clone-wars/voices-episode-guide) | See also [Lucasfilm’s scene discussion](https://www.starwars.com/news/the-clone-wars-rewatch-voices). |
 | S379 | [Lucasfilm, Destiny](https://www.starwars.com/series/clone-wars/destiny-episode-guide) | Story order 120. The episode guide supports the scene at force-wellspring. |
@@ -573,3 +573,9 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S399 | [Life and Death story gallery](https://www.starwars.com/star-wars-tales-of-the-jedi-life-and-death-story-gallery), [Ahsoka retrospective](https://www.starwars.com/news/ahsoka-tano-greatest-moments) and [Togruta Databank](https://www.starwars.com/databank/Togruta) | Family and forest setting. The species page identifies Shili and colonies elsewhere. Species origin alone cannot locate this village. |
 | S400 | [Justice story gallery](https://www.starwars.com/star-wars-tales-of-the-jedi-justice-story-gallery) and [Coruscant Databank](https://www.starwars.com/databank/Coruscant) | The first source places the initial questioning inside a village cantina. The latter places the Jedi Archives in the Coruscant Temple. |
 | S401 | [Resolve story gallery](https://www.starwars.com/star-wars-tales-of-the-jedi-resolve-story-gallery) and [Lucasfilm episode retrospective](https://www.starwars.com/news/star-wars-tales-of-the-jedi-highlights) | Bail gives Ahsoka a comlink on a private balcony on Naboo. In the later village sequence he responds to her call. Neither page supplies transit coordinates or the evacuees’ destination. |
+
+## Clone Wars · display titles
+
+| ID | Source | Scope |
+|---|---|---|
+| S402 | [Lucasfilm chronological index](https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder), episode guides for [The Hidden Enemy](https://www.starwars.com/series/clone-wars/the-hidden-enemy-episode-guide), [Heroes on Both Sides](https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide), [Counterattack](https://www.starwars.com/series/clone-wars/counterattack-episode-guide) and [The Disappeared, Part I](https://www.starwars.com/series/clone-wars/the-disappeared-part-i-episode-guide) / [Part II](https://www.starwars.com/series/clone-wars/the-disappeared-part-ii-episode-guide) | Use the numerical codes for identity and ordering. The linked episode guides resolve title variants in the chronological table, including an omitted article, a missing plural and abbreviated part numbers. |
