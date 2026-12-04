@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Begin book 4 with the Riddle House and the trip to the Quidditch World Cup. Keep books 1–3 scene verification open, especially the rescue window and return journeys.
-updated: 2026-12-04T02:35:40Z
+next-action: Continue book 4 at chapter 11 and track the Triwizard tasks and the return journey separately. Verify previously marked chapter and room locators.
+updated: 2026-12-04T02:37:41Z
 idle-runs: 0
-note: Books 1–3 have partial coverage of 17/17, 18/18 and 22/22 chapters respectively. Books 4–7 are pending. Secondary scene evidence and map precision gaps are marked in research.
+note: Four of seven novels have scene records. Book 4 has 10/37 chapters partially covered, including six chapters checked against the publisher excerpt.
 
 # The Wizarding World (Harry Potter)
 
@@ -29,3 +29,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T02:32:50Z: Verified the Burrow’s relation to Ottery St. Catchpole, the window escape and what the Ministry notice establishes. Sources 39e44970d34f3340e804bfd67f1aff0b5b5542d6 and research 1e945c13827608b0af6004beda8274a1a1f444f5.
 
 - 2026-12-04T02:35:40Z: Mapped the school rail terminus, both Hogsmeade passages and two perspectives on the lakeside rescue. Identified Flitwick’s office with a secondary chapter locator. Sources 4e8093b7b8bd9bc7d8648819860ffbc9d66caa2e and research 69c676eef8b7189602cd400fcdd88c84bd51ea9e.
+
+- 2026-12-04T02:37:41Z: Verified the distinct opening viewpoints, hearth collection, nine-person Portkey departure and the author’s later Dartmoor attribution. Sources c2717db799d9525710e8eb5e16c2e0af4d7bacd3 and research c580379d0f81eba87a83cd93ea826ce30cfb0656.
