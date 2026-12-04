@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume at story-order entries 20–21, S1E17–18. Trace the separate Naboo and Iego parties. Direct DK map page and Ahch-To recovery evidence remain open.
-updated: 2026-12-04T03:54:58Z
+next-action: Resume official story order at 25, S2E1 Holocron Heist. Separate the temple theft from the pursuit in subsequent episodes. Direct DK spread and Ahch-To recovery evidence remain open.
+updated: 2026-12-04T04:19:26Z
 idle-runs: 0
-note: 13/13 films and 19/133 Clone Wars episodes have initial coverage. Direct DK spread checks remain 0/9.
+note: 13/13 films and 24/133 Clone Wars episodes have initial coverage. DK spreads directly checked 0/9.
 
 # Star Wars
 
@@ -64,3 +64,5 @@ Track C · view: Galaxy
 - 2026-12-04T03:41:37Z: Recorded the two Florrum ransom episodes and the conflicting official crash captions. Sources 41932c5ed876cc163c4d0743df329cb52f72bcc9. Research 9a5fb0efa16e6ea6b4b5aca20a13773a434da252.
 
 - 2026-12-04T03:54:58Z: Recorded story-order entries 17–19, distinguishing the Maridun crash party from the search party and Pantora from the surface outpost. Sources 6388e502e76879a8df98af6cd076d50a8f56ede8. Research 384248c52e66e28a09c08efd3a84b540eeb81f11.
+
+- 2026-12-04T04:19:26Z: Added story-order entries 20–24, S1E17–21. The Ryloth blockade, Nabat tunnels and Lessu capital campaign have separate gates. Research d84ed491cfd032b80586d540ad766aa765d147cb. Sources ae6079d1c86307ddb3bd375d998ce5829252bda9.
