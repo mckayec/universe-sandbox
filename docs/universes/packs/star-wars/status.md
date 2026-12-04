@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume at entry 102 with Maul’s alliance and the Mandalore coup. Keep the Onderon victory, Ahsoka’s separate Florrum visit and the brothers’ return in their own episode layers.
-updated: 2026-12-04T04:37:23Z
+next-action: Resume at story-order entry 118 with The Lost One and the three Yoda episodes. Then follow the official order for season seven.
+updated: 2026-12-04T04:38:52Z
 idle-runs: 0
-note: 13/13 films and 101/133 Clone Wars episodes have initial coverage. DK battle-date spreads directly checked 1/9.
+note: 13/13 films and 117/133 Clone Wars episodes have initial coverage. DK battle-date spreads directly checked 1/9.
 
 # Star Wars
 
@@ -80,3 +80,5 @@ Track C · view: Galaxy
 - 2026-12-04T04:35:54Z: Added 16 episodes and identified Wasskah from two opened official entries. No verified orbital parent for the moon. Research 7d1c82c6897c6abf9a573bdefd5c3d709cf1daad. Sources 4f0d15f90e58563827470a832cf3482c7081fd32.
 
 - 2026-12-04T04:37:23Z: Covered 16 episodes with explicit story order, including late-broadcast-order Revival. Added direct references for Ilum, the Crucible, Abafar and Pons Ora. Research 2a9d43f464a225ff19610ba01059a5c6c07b5ebd. Sources cee826027384446e64445092a41a60020bd80f0b.
+
+- 2026-12-04T04:38:52Z: Added Mandalore’s coup, Ahsoka’s trial, the orbital Ringo Vinda incident, the Scipio bank crisis and the Bardotta rescue. Research 95781894c6083caaeea0dac59150942fc02a6952. Sources f26cea99a8a7034059c90424c9750fbd648337b4.
