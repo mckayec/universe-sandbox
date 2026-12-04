@@ -20,7 +20,8 @@
 | *The Clone Wars* (2008 animated feature) | In progress. Christophsis, the Teth rescue, the Tatooine return and Padmé’s separate investigation are indexed. In Lucasfilm’s story order the film falls after “Cat and Mouse” and “Hidden Enemy” and before “Clone Cadets.” Selecting the film does not reveal its neighboring TV episodes. [S209, S213–S216] (C) |
 | *Solo: A Star Wars Story* (2018) | In progress. Corellia, Mimban, the Vandor rail heist, Kessel, Savareen and the Numidian Prime rematch are indexed. Film-specific disclosures stay inside this selection. [S33, S153, S210, S224–S236] (C) |
 | *The Mandalorian and Grogu* (2026) | Partial. Adelphi briefing, Shakari arena and Nal Hutta rescue. Keep the film’s outcomes behind its own selection. [S208, S211, S242–S246] (C) |
-| Other media | Television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
+| *The Clone Wars* television series | 5/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S255] (C) |
+| Other media | Other television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
 
@@ -365,6 +366,14 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `nal-hutta` | Nal Hutta · world | Ringed world with extensive swamps under Hutt control. [S245] (C) |
 | `nal-hutta-palace` | Hutt Palace · Nal Hutta | The clan leaders occupy the swamp palace. `palace-rescue`. [S245, S246] (C) |
 
+### The Clone Wars · episode-specific television gates
+
+| ID | Location and episode | Visible evidence |
+|---|---|---|
+| `ryloth` | Ryloth · S3E3, Supply Lines | Di and Cham are on the besieged planet while the aid negotiations take place elsewhere. `ryloth-rearguard`. [S254] (C) |
+| `toydaria` | Toydaria · S3E3, Supply Lines | Bail Organa and Jar Jar seek aid from King Katuunko. `toydarian-aid`. [S254] (C) |
+| `rugosa` | Rugosa · S1E1, Ambush | Coral moon where Yoda seeks a meeting with the king. The negotiations concern Toydaria. `rugosa-wager`. [S255] (C) |
+
 ## 4. Events
 
 Gate 1, Episode IV. The ordered scene locators below avoid assigning dates or elapsed travel times unsupported by the sources. Tarkin’s interrogation and the port departure follow separate parties.
@@ -610,6 +619,17 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `pits-escape` | shakari-pits · staged match | Din and Rotta cooperate during the fight and escape with Grogu. [S246] (L) |
 | `embo-capture` | nevarro-homestead · after the mission | Embo captures Din. Grogu follows separately with the Anzellans. [S246] (L) |
 | `palace-rescue` | nal-hutta-palace · return to the Twins | Grogu saves Rotta from the drop into the enclosure. Zeb evacuates the group. [S246] (L) |
+
+### The Clone Wars · episode-specific television gates
+
+| ID | Location · episode | Action |
+|---|---|---|
+| `trench-blockade` | christophsis · S2E16 | Anakin and Admiral Yularen take a stealth ship against the blockade on a mission to bring relief supplies to the surface. [S251] (C) |
+| `slick-betrayal` | christophsis · S1E16 | Republic troops retreat after an ambush. Rex and Cody investigate the leak from their ranks and identify Slick. [S252] (C) |
+| `domino-retest` | kamino · S3E1 | After 99 encourages Hevy to stay, the five cadets overcome a setback and pass their assessment together. [S253] (C) |
+| `ryloth-rearguard` | ryloth · S3E3 | Di holds off the attackers to help Cham’s people escape. [S254] (C) |
+| `toydarian-aid` | toydaria · S3E3 | Bail Organa and Jar Jar ask the neutral king to help supply Ryloth. The diplomats and defenders are different parties. [S254] (C) |
+| `rugosa-wager` | rugosa · S1E1 | Dooku turns the meeting into a contest over Toydaria’s allegiance. Yoda and three clones face Ventress’s forces. [S255] (C) |
 
 ## 5. Journeys
 
@@ -874,13 +894,20 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `rotta-arena-champion` | Rotta · adult fighter | Rotta seeks to make his own name outside Jabba’s organization. His adult career belongs behind the 2026 film gate. [S243] (C) |
 | `lord-janu-coin` | Janu · arena patron | Rotta identifies Janu as Commander Coin. Keep this disclosure out of the opening briefing. [S243, S246] (L) |
 
+### The Clone Wars · episode-specific television gates
+
+| ID | Entry · episode | Disclosure |
+|---|---|---|
+| `cw-stealth-ship` | Republic stealth vessel · S2E16 | Anakin and Yularen use its concealment to challenge Trench above Christophsis. [S251] (C) |
+| `domino-squad` | Clone cadets · S3E1 | Hevy, Cutup, Droidbait, Fives and Echo train together. Keep each trooper’s later posting outside this selection. [S253] (C) |
+
 ## 7. Open questions
 
 - **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level source evidence for the numerical dates. Check the return flight in the 2026 film and seek evidence for Shakari’s orbital parent. The opening sabacc venue and the final summons in Solo are indexed. The destination named in Qi’ra’s call still rests on a secondary account. For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only.
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Four additional feature films have partial standalone passes. Television, current-continuity books and comics remain unassessed as independent works. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. The first five Clone Wars episodes in Lucasfilm story order have a separate pass. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
