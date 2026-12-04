@@ -1,12 +1,12 @@
 # Harry Potter atlas research
 
-**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, plus the opening of book 3. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
+**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, plus principal scenes of book 3. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
 
 | Gate | Work | Year | Scene coverage |
 |---|---|---|---|
 | 1 | Harry Potter and the Philosopher’s Stone | 1997 | 17/17 chapters have partial coverage. Later chapters mix official editorial and secondary scene evidence. |
 | 2 | Harry Potter and the Chamber of Secrets | 1998 | 18/18 chapters have partial coverage. Direct text and exact room evidence remain uneven. |
-| 3 | Harry Potter and the Prisoner of Azkaban | 1999 | Chapters 1–3 of 22 checked against the publisher’s excerpt |
+| 3 | Harry Potter and the Prisoner of Azkaban | 1999 | 22/22 chapters have partial coverage. Chapters 1–3 checked against Scholastic’s excerpt. |
 | 4 | Harry Potter and the Goblet of Fire | 2000 | Not started |
 | 5 | Harry Potter and the Order of the Phoenix | 2003 | Not started |
 | 6 | Harry Potter and the Half-Blood Prince | 2005 | Not started |
@@ -81,6 +81,12 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `abergavenny-stop` · Abergavenny | Named bus stop | Ch. 3. The crew announces the stop for Madam Marsh. [A1] (C) | `knight-bus-service` |
 | `anglesea-waypoint` · Anglesea | Named bus waypoint · US edition spelling | Ch. 3. Named immediately before the jump to Aberdeen. Use a label until the geographic referent is independently checked. [A1] (C) | `knight-bus-service` |
 | `aberdeen-stop` · Aberdeen | Named bus waypoint | Ch. 3. Harry remains aboard during this jump. [A1] (C) | `knight-bus-service` |
+
+| `hogsmeade-station` · Hogsmeade station | Rail terminus by the school | The London train ends here. The name comes from a reference entry. Do not retroactively name the first-year landing in Harry’s voice. [A4] (C) | `third-year-train` |
+| `hogsmeade` · Hogsmeade | Village near Hogwarts | Third-years may visit with permission. Ch. 8. Harry initially stays behind. [A3, A5] (C) | `visit-refused` |
+| `honeydukes` · Honeydukes | Shop in Hogsmeade | Ch. 10. The cellar is the far end of a passage from a statue inside the castle. [A5, A6] (C) | `honeydukes-passage` |
+| `shrieking-shack` · Shrieking Shack | House on the outskirts of Hogsmeade | Keep its public reputation separate from Lupin’s explanation in ch. 18. [A3, A7] (C) | `shack-reunion` |
+| `flitwick-office` · Flitwick’s office | Room within Hogwarts | Ch. 21. A chapter reference places the window on the seventh floor relative to the West Tower. Use a room marker pending a direct-text check. [A8, A10] (L) | `window-escape` |
 
 
 ## 4. Events
@@ -165,6 +171,25 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `knight-bus-service` | `abergavenny-stop`, `anglesea-waypoint`, `aberdeen-stop` · Knight Bus | Ch. 3. The bus serves other travelers before Harry becomes its last passenger. [A1] (C) |
 | `fudge-at-pub` | `leaky-cauldron` · Harry and Fudge | Ch. 3. Fudge meets Harry at the London stop and arranges for him to stay at the pub until term. [A1] (C) |
 
+| `pub-warning` | `leaky-cauldron` | Ch. 4. Harry overhears the Weasleys discussing the danger posed by Sirius Black. The warning belongs to the pub, not Harry’s earlier encounter with the dog. [A3] (L) |
+| `third-year-train` | `hogsmeade-station` | Ch. 5. A dementor boards the Hogwarts Express en route. Mark the encounter on the train before the terminus. Its position along the line is unknown. [A3, A4] (L) |
+| `hippogriff-lesson` | `hogwarts-castle` | Ch. 6. During Hagrid’s class, Buckbeak injures Draco. The hearing comes later. Use the school grounds as the area. [A3] (L) |
+| `boggart-class` | `hogwarts-castle` | Ch. 7. Lupin teaches students to confront a boggart. [A3] (L) |
+| `visit-refused` | `hogwarts-castle` | Ch. 8. Harry stays at school during the village visit. Later the damaged portrait prevents ordinary access to Gryffindor quarters. [A3, A5] (L) |
+| `storm-match` | `quidditch-pitch` | Ch. 9. Dementors appear during the Hufflepuff match. Harry falls and wakes in the hospital wing. [A3] (L) |
+| `honeydukes-passage` | `honeydukes` | Ch. 10. Using the map from the twins, Harry enters the village through the shop’s cellar. What he hears about Black is the adults’ account at this point. [A3, A5, A6] (C) |
+| `hippogriff-appeal` | `hagrids-hut` | Ch. 11. The friends learn that Buckbeak faces a hearing and begin looking for a defense. [A3] (L) |
+| `patronus-practice` | `hogwarts-castle` | Ch. 12. Lupin coaches Harry in the Patronus Charm. Separate the practice sessions from its later use. [A3] (L) |
+| `dormitory-intruder` | `gryffindor-common-room` | Ch. 13. After the Ravenclaw match Black enters the boys’ dormitory beyond the common room. Keep the dormitory as the event site within Gryffindor quarters. [A3] (L) |
+| `cloak-exposed` | `hogsmeade` | Ch. 14. Harry risks another unauthorized trip. His concealment fails in front of Draco. He returns to the school. [A3, A7] (L) |
+| `cup-final` | `quidditch-pitch` | Ch. 15. Gryffindor defeats Slytherin to win the Quidditch Cup. [A3] (L) |
+| `hut-last-visit` | `hagrids-hut` | Ch. 16. The friends come to see Hagrid before the scheduled execution. Finding Scabbers sets the next pursuit in motion. [A3] (L) |
+| `shack-reunion` | `shrieking-shack` | Ch. 17–19. A dog drags Ron under the Willow. Harry and Hermione follow. Lupin explains his school history. The confrontation identifies Pettigrew and overturns the earlier account of the betrayal. Reveal each explanation only in its chapter. [A3, A7] (L) |
+| `lakeside-first-pass` | `hogwarts-lake` | Ch. 20. After the group leaves the Shack, Lupin transforms and Pettigrew escapes. Harry experiences a rescue whose source he does not initially understand. [A3, A8] (L) |
+| `lakeside-second-pass` | `hogwarts-lake` | Ch. 21. Having gone back with Hermione, Harry casts the Patronus he previously witnessed. This is the same encounter seen from a second position. [A3, A8, A9] (C) |
+| `window-escape` | `flitwick-office` | Ch. 21. Harry and Hermione bring Buckbeak to the window. Black escapes on the hippogriff. The students return without him. [A3, A8, A10] (L) |
+| `third-year-return` | `hospital-wing` | Ch. 22. Harry and Hermione are back in the infirmary when Snape complains about Black’s escape. Later the friends return to London aboard the school train. [A3] (L) |
+
 
 ## 5. Journeys
 
@@ -199,6 +224,11 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 **`knight-bus-to-london` · chapter 3.** `magnolia-crescent` → `abergavenny-stop` → `anglesea-waypoint` → `aberdeen-stop` → `leaky-cauldron`. These are ordered named stops and waypoints. The passage gives no complete street itinerary or measured distances. [A1] (C)
 
 
+- **`honeydukes-shortcut` · chapter 10.** `hogwarts-castle` → `honeydukes` → `hogsmeade`. The one-eyed witch statue and the shop cellar are opposite ends of one route. [A5, A6] (C)
+- **`willow-to-shack` · chapters 17–20.** `whomping-willow` → `shrieking-shack`, then back through the same passage. This entrance is distinct from the shop route. [A3, A7, A8] (C)
+- **`rescue-night-revisited` · chapters 21–22.** Harry and Hermione leave the infirmary by traveling back in time. They free Buckbeak, Harry acts at the lake, and both fly to `flitwick-office`. Black leaves separately on Buckbeak. The students return to `hospital-wing`. Preserve both perspectives on the lakeside rescue. [A3, A8–A10] (L)
+
+
 ## 6. Codex
 
 - **`hagrid` · gate 1, chapter 1.** Dumbledore entrusts Harry’s transport to Hagrid. Sirius Black is identified as the lender of the motorcycle. Pin the journey to Hagrid. [P2] (C)
@@ -224,9 +254,13 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`knight-bus` · chapter 3.** This is a passenger service. The presence of stops far from London records other passengers’ needs and does not imply Harry visited those towns on foot. [A1] (C)
 
 
+- **`marauders-map` · chapter 10.** Fred and George give Harry a map that shows people moving through Hogwarts. Its makers’ identities are later disclosures. [A3, A6] (C)
+- **`hermione-time-turner` · chapter 21.** The device explains Hermione’s schedule and enables the rescue. Keep this explanation hidden during the early classroom scenes. [A3, A8, A9] (C)
+
+
 ## 7. Open questions and continuation
 
-Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Begin book 3 chapter 4 at the Leaky Cauldron. Books 4–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. Books 4–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
