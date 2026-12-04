@@ -148,7 +148,7 @@ The systems indexes agree on Christophsis (Savareen sector, Q-16, viewer pp. 19 
 | System | S48 grid and viewer page | Check against S47 |
 |---|---|---|
 | Corellia | M-11, p. 11 | M-11, p. 21 |
-| Circarpous | O-12, p. 10 | S237 provides the secondary link to Mimban. The direct name search for Mimban did not identify a row. |
+| Circarpous | O-12, p. 10 | O-12, p. 20. S237 provides the secondary link to Mimban. The direct name search for Mimban did not identify a row. |
 | Vandor | P-14, p. 56 | No direct name match. |
 | Kessel | T-10, p. 28 | T-10, p. 54 |
 | Savareen | Q-16, p. 47 | Q-16, p. 93 |
@@ -346,7 +346,8 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `coronet-spaceport` | Coronet Spaceport · port · Corellia | Imperial officers watch the gates of this coastal transport hub. Han makes it away but Qi’ra is left behind. `coronet-separation`. [S33, S225, S232] (C) |
 | `mimban` | Mimban · battlefield · Circarpous system (secondary identification) | Han serves in the Imperial army on the mud-covered world. Here he meets Chewbacca. `mimban-escape`. [S33, S135, S226, S237] (C) |
 | `vandor` | Vandor · mountainous world · Mid Rim | Beckett’s crew attempts to take a shipment from an Imperial train. Han also meets Lando here. `vandor-heist`, `vandor-sabacc`. [S33, S48, S153, S227, S228] (C) |
-| `first-light` | First Light · mobile yacht · at Vandor, later Savareen | Dryden receives visitors aboard his yacht. His study is the site of a later confrontation after the refinery run. `vos-proposal`, `vos-falls`. [S231, S232, S236] (C) |
+| `fort-ypso-lodge` | The Lodge · gambling hall · Fort Ypso, Vandor | The Lodge serves the mountain settlement. Lando plays sabacc here during the crew’s search for a ship. `vandor-sabacc`. [S153, S227, S233, S238, S239] (C) |
+| `first-light` | First Light · mobile yacht · at Vandor, later Savareen | Dryden receives visitors aboard his yacht. His study is the site of a later confrontation after the refinery run. `vos-proposal`, `vos-falls`, `qira-reports`. [S231, S232, S236] (C) |
 | `kessel` | Kessel · mining world · Outer Rim | The Pyke Syndicate exploits prisoners in mines that produce spice and coaxium. The crew’s target is the unrefined fuel. `kessel-mine`. [S33, S48, S135, S229, S234] (C) |
 | `savareen` | Savareen · planet · Outer Rim | The Falcon heads here to stabilize the cargo. Dryden comes separately aboard the First Light. `refinery-arrival`, `coaxium-choice`. [S33, S48, S230, S236] (C) |
 | `pnakotic-refinery` | Pnakotic coast refinery · industrial site · Savareen | This coastal refinery takes mineral shipments from Kessel. It is the Falcon’s destination on the run. `refinery-arrival`. [S33, S230, S232] (C) |
@@ -577,12 +578,13 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `mimban-escape` | mimban · Imperial service | Han and Chewbacca escape captivity together and join Beckett’s crew. [S33, S135, S226] (C) |
 | `vandor-heist` | vandor · rail operation | The crew fails to secure the coaxium carried by the conveyex. The loss leaves them owing Dryden Vos. [S33, S135, S228] (C) |
 | `vos-proposal` | first-light, vandor · audience | Han finds Qi’ra working for Dryden. He proposes stealing unrefined fuel from Kessel to settle the debt. [S33, S231, S232, S236] (C) |
-| `vandor-sabacc` | vandor · first card game | Lando wins the game and then agrees to take the team to Kessel in his own ship. Han has yet to acquire the Falcon. [S10, S33, S153] (C) |
+| `vandor-sabacc` | fort-ypso-lodge · first card game | Lando wins the game and then agrees to take the team to Kessel in his own ship. Han has yet to acquire the Falcon. [S10, S33, S153] (C) |
 | `kessel-mine` | kessel · mine infiltration | Han and Chewbacca enter the lower workings. L3-37 helps set off a revolt. Prisoners escape and the crew removes raw coaxium. [S33, S135, S153, S229, S232] (C) |
 | `falcon-shortcut` | kessel · departure and passage | Faced with a blockade, Han pilots the Falcon through the maelstrom. The crew uses L3’s navigation data after she is irreparably damaged. [S33, S135, S153, S233] (C) |
 | `refinery-arrival` | pnakotic-refinery · landfall | The Falcon reaches the refinery before the unstable shipment explodes. Dryden has travelled to Savareen in another ship. [S33, S230, S232, S234, S236] (C) |
 | `vos-falls` | first-light, savareen · confrontation | Han’s deception comes to light aboard the yacht. Qi’ra turns on Dryden and kills him. [S232, S236] (C) |
 | `coaxium-choice` | savareen · aftermath | Han sides with Enfys Nest and gives the fuel to the emerging rebellion. He and Qi’ra go separate ways. [S33, S232] (C) |
+| `qira-reports` | first-light · after Dryden’s death | Qi’ra reports to Maul, the power behind Dryden. He summons her to Dathomir. The communication establishes an intended destination only. Her arrival is unverified in this film. [S232, S236, S240, S241] (C, destination from secondary scene account) |
 | `falcon-rematch` | numidian-prime · closing game | Han wins Lando’s ship in a second sabacc game. This changes ownership after the Kessel Run. [S10, S33, S153, S235] (C) |
 
 ## 5. Journeys
@@ -836,11 +838,21 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 
 ## 7. Open questions
 
-- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level source evidence for the numerical dates. Research The Mandalorian and Grogu as the remaining released catalogue film. Check Solo’s smaller named sites and the late Qi’ra communication scene independently. For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only.
+- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level source evidence for the numerical dates. Research The Mandalorian and Grogu as the remaining released catalogue film. The opening sabacc venue and the final summons in Solo are indexed. The destination named in Qi’ra’s call still rests on a secondary account. For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only.
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
-- **Map precision.** Twenty system cells agree across the two PDFs in §2. Eleven sequel systems have rows only in the newer index, and Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
+- **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
 - **Coverage boundary.** Rogue One, Solo and the 2008 Clone Wars film have partial standalone passes. The Mandalorian and Grogu, television, current-continuity books and comics remain unassessed as independent works. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+
+### Known gaps before handoff
+
+| Evidence gap | Effect on the atlas | Next check or disposition |
+|---|---|---|
+| 1/13 released catalogue films has no narrative rows. | The current screen layer omits *The Mandalorian and Grogu*. | Start with S211 and scene-specific references. Track what the 2026 film itself reveals separately from the series. |
+| The date list has secondary corroboration at year resolution. | Individual events cannot inherit a precise date from a film year. | Check the corresponding pages of S185 for each date, or retain an attributed approximate chronology. |
+| The Ahch-To recovery, the Dathomir summons and several local transitions have only secondary scene evidence. | The packet supports some endpoints more strongly than the mechanics or timing of travel. | Check a licensed scene or excerpt for each disputed action. Withhold unverified arrival and hardware details. |
+| Within-cell positions and several local routes have no measured coordinates. | Exact pins or distances would suggest precision the maps lack. | Use named sites and schematic connections. Preserve the system, moon, surface and ship distinctions in §2. |
+| Television and publishing cover additional works and may disclose facts later than the films. | A film-only selection cannot expose those additions automatically. | Inventory the next branch separately, then check disclosure at each work boundary before certifying scope. |
 
 ## 8. Track A additions
 
