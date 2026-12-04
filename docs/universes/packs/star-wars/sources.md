@@ -414,3 +414,11 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 |---|---|---|
 | S266 | [StarWars.com, How Darth Maul: Son of Dathomir Connects to Solo](https://www.starwars.com/news/how-darth-maul-son-of-dathomir-connects-to-solo-a-star-wars-story), section “Why Dathomir?” | The retrospective explicitly identifies Maul’s invitation to Qi’ra and its destination. It gives no witnessed arrival or intervening journey in the film. |
 | S267 | [Jody Houser and Will Sliney, Marvel’s Episode IX adaptation, issue 4, recap page](https://www.previewsworld.com/Catalog/Prevue/MAR250593#page=2) | The licensed adaptation identifies the Death Star II wreck on Kef Bir and the destruction of the Emperor’s wayfinder by Kylo there. The accessible recap does not show Rey retrieving the separate device from the burnt TIE. |
+
+## The Gunray pursuit · S1E8–10
+
+| ID | Opened Lucasfilm source | Scene evidence |
+|---|---|---|
+| S268 | [Bombad Jedi guide](https://www.starwars.com/series/clone-wars/bombad-jedi-episode-guide), [gallery](https://www.starwars.com/series/clone-wars/bombad-jedi-episode-gallery) and [Gunray](https://www.starwars.com/databank/nute-gunray) | The Naboo diplomatic vessel arrives on Rodia. Farr wants supplies for his people. Gunray is taken into custody. |
+| S269 | [Cloak of Darkness gallery](https://www.starwars.com/series/clone-wars/cloak-of-darkness-episode-gallery), [guide](https://www.starwars.com/series/clone-wars/cloak-of-darkness-episode-guide) and [Argyus](https://www.starwars.com/databank/captain-argyus) | The frigate carries the Jedi escort from Rodia to the cruiser. Argyus helps Gunray escape before trial. |
+| S270 | [Arriving in the Fog, official clip description](https://www.starwars.com/video/arriving-in-the-fog) and [Lair of Grievous retrospective](https://www.starwars.com/news/the-clone-wars-rewatch-lair-of-grievous) | Fisto lands on the third moon of Vassek. The retrospective explains the trap. Tracking Gunray there does not establish his physical presence. |
