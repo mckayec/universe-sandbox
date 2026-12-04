@@ -167,3 +167,28 @@ Lucasfilm’s character and location histories distinguish the parties travellin
 | S116 | [Blue Squadron](https://www.starwars.com/databank/blue-squadron) | Separate fighter deployments to Takodana and Starkiller. |
 | S117 | [Captain Phasma](https://www.starwars.com/databank/captain-phasma) | Shields at Starkiller Base. |
 | S118 | [Rise of Skywalker Visual Dictionary, official highlights](https://www.starwars.com/news/5-things-we-learned-from-the-star-wars-the-rise-of-skywalker-visual-dictionary) | Later reference confirmation of Ilum and the Finalizer escape. Label the source era when using the name Ilum. |
+
+## Episode VIII continuation
+
+The story crosses three simultaneous routes. S32, S106 and S110–S114 were checked alongside the sources below.
+
+| ID | Source | Evidence used |
+|---|---|---|
+| S119 | [The Last Jedi film guide](https://www.starwars.com/films/star-wars-episode-viii-the-last-jedi) | Release and principal conflict. |
+| S120 | [The Raddus](https://www.starwars.com/databank/the-raddus) | Mobile Resistance headquarters, flight from D’Qar and loss. |
+| S121 | [The Fulminatrix](https://www.starwars.com/databank/first-order-dreadnought) | Dreadnought over D’Qar and its destruction. |
+| S122 | [Cantonica](https://www.starwars.com/databank/cantonica) | Desert planet in the Corporate Sector, host to the resort. |
+| S123 | [Canto Bight](https://www.starwars.com/databank/canto-bight) | Gambling city on Cantonica. |
+| S124 | [Canto Casino](https://www.starwars.com/databank/canto-casino) | Casino, racetrack and game rooms. |
+| S125 | [Canto Bight jail](https://www.starwars.com/databank/canto-bight-jail) | Jail’s location above Old Town. S113 confirms the prisoners and BB-8’s involvement. |
+| S126 | [Rose Tico](https://www.starwars.com/databank/rose-tico) | Mission objective, escape from the city and subsequent defense of Crait. |
+| S127 | [DJ](https://www.starwars.com/databank/dj) | Slicer in Canto Bight who betrays the infiltration party. |
+| S128 | [Master Codebreaker](https://www.starwars.com/databank/master-codebreaker) | Maz’s intended contact, with a distinctive lapel flower. |
+| S129 | [Amilyn Holdo](https://www.starwars.com/databank/amilyn-holdo) | Assumes command after Leia’s injury and protects the transports. |
+| S130 | [The Supremacy](https://www.starwars.com/databank/the-supremacy) | First Order mobile capital, throne room and collision. |
+| S131 | [Crait](https://www.starwars.com/databank/crait) | Salt-covered mineral world with an old Rebel outpost. |
+| S132 | [Crait Rebel base](https://www.starwars.com/databank/crait-rebel-base) | Former mine and haven for Resistance survivors. |
+| S133 | [Resistance transport](https://www.starwars.com/databank/resistance-transport) | Evacuation from the Raddus and loss of several transports. |
+| S134 | [Ahch-To Jedi Temple](https://www.starwars.com/databank/ahch-to-jedi-temple) | First temple, island and meditation ledge. |
+| S135 | [Chewbacca](https://www.starwars.com/databank/chewbacca) | Falcon journey to Ahch-To and rescue at Crait. |
+| S136 | [Paige Tico](https://www.starwars.com/databank/paige-tico) | Resistance bomber crew and loss during D’Qar evacuation. |
