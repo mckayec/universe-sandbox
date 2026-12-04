@@ -1,10 +1,10 @@
 # Harry Potter atlas research
 
-**In progress.** This checkpoint covers the opening eight chapters of book 1. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
+**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
 
 | Gate | Work | Year | Scene coverage |
 |---|---|---|---|
-| 1 | Harry Potter and the Philosopher’s Stone | 1997 | Chapters 1–8 of 17 have entries. Chapter 8 scene order uses secondary guides. |
+| 1 | Harry Potter and the Philosopher’s Stone | 1997 | 17/17 chapters have partial coverage. Later chapters mix official editorial and secondary scene evidence. |
 | 2 | Harry Potter and the Chamber of Secrets | 1998 | Not started |
 | 3 | Harry Potter and the Prisoner of Azkaban | 1999 | Not started |
 | 4 | Harry Potter and the Goblet of Fire | 2000 | Not started |
@@ -49,6 +49,15 @@ All entries belong to gate 1. The opening four use chapter 1 evidence. Later row
 | `gryffindor-common-room` · Gryffindor common room | House quarters within Hogwarts castle | Ch. 7. A portrait guards the entry. A staircase beyond the common room leads to the boys’ dormitory. [P8] (C) | `gryffindor-arrival` |
 | `potions-classroom` · Potions classroom | Classroom in the Hogwarts dungeons | Ch. 8. Snape teaches Harry here during the first week. [P10, P11] (C) | `first-potions` |
 | `hagrids-hut` · Hagrid’s hut | Cabin on the school grounds | Ch. 8. Hagrid lives near the forest. Harry visits with Ron. [P10, P11] (C) | `bank-report-at-tea` |
+| `third-floor-corridor` · Forbidden third-floor corridor | Passage in Hogwarts | Ch. 7 introduces the warning. Ch. 9 reveals a three-headed guard dog behind the locked door. [P8, P12, P21] (C) | `corridor-discovery` |
+| `girls-bathroom` · Girls’ bathroom | Room in Hogwarts | Ch. 10. The children find the troll here. [P13, P23] (C) | `halloween-rescue` |
+| `quidditch-pitch` · School Quidditch pitch | School grounds | Ch. 10–13. Training precedes the matches against Slytherin and Hufflepuff. [P13, P14, P16] (L) | `first-match`, `second-match` |
+| `school-library` · Hogwarts library | Castle library | Ch. 12. Harry and his friends search for information about Flamel. [P15] (L) | `flamel-search` |
+| `tower-handoff` · Tallest tower | Castle tower | Ch. 14. Harry and Hermione bring Norbert here for collection. The guide’s tallest-tower description is sufficient for a schematic marker. [P17] (L) | `norbert-departs` |
+| `forbidden-forest` · Forbidden Forest | Beside Hogwarts grounds | Ch. 7 gives the warning. Ch. 15 supplies the detention journey into the forest. [P8, P18, P25] (C) | `forest-detention` |
+| `stone-chambers` · Chambers beneath the trapdoor | Connected rooms beneath Hogwarts | Ch. 16–17. The defenses lead toward the room containing the mirror. [P19, P20, P23] (C) | `chess-sacrifice`, `potion-choice`, `stone-recovered` |
+| `hospital-wing` · Hospital wing | School infirmary | Ch. 17. Harry recovers here after the confrontation. [P20] (L) | `hospital-explanation` |
+
 
 ## 4. Events
 
@@ -78,6 +87,22 @@ All are gate 1. The first five occur in or are reported in chapter 1. The order 
 | `gryffindor-arrival` | `gryffindor-common-room` · Percy and the new Gryffindors | Ch. 7. Percy gives the portrait the password and shows the first years into their house quarters. [P8] (C) |
 | `first-potions` | `potions-classroom` · Harry and Snape | Ch. 8. Snape questions Harry during their first lesson. [P11] (L) |
 | `bank-report-at-tea` | `hagrids-hut` · Harry, Ron and Hagrid | Ch. 8. At tea Harry reads about the break-in at Gringotts and connects its date to his shopping trip. The discovery occurs at Hogwarts. Leave the culprit undisclosed. [P11] (L) |
+| `seeker-selection` | `hogwarts-castle` | Ch. 9. Harry’s flying during the dispute over Neville’s Remembrall earns him the Seeker position. Use the school as an area marker. [P12] (L) |
+| `corridor-discovery` | `third-floor-corridor` | Ch. 9. Harry, Ron, Hermione and Neville evade Filch and encounter the dog while looking for cover. The proposed duel never happens. [P12, P21] (C) |
+| `halloween-rescue` | `girls-bathroom` | Ch. 10. Harry and Ron go to help Hermione. The three overcome the troll and become friends. [P13, P23] (C) |
+| `first-match` | `quidditch-pitch` | Ch. 11. Harry catches the Snitch against Slytherin despite interference with his broom. Withhold the culprit at this point. [P14] (L) |
+| `flamel-search` | `school-library` | Ch. 12. The search for Nicolas Flamel starts before the friends identify him in ch. 13. [P15, P16] (L) |
+| `mirror-family` | `hogwarts-castle` | Ch. 12. During a nighttime excursion Harry sees his family in the mirror. Ron’s experience later demonstrates that its image depends on the viewer. [P15, P22] (C) |
+| `second-match` | `quidditch-pitch` | Ch. 13. With Snape refereeing, Harry catches the Snitch against Hufflepuff. [P16] (L) |
+| `norbert-hatches` | `hagrids-hut` | Ch. 14. Hagrid’s dragon hatches. Its rapid growth makes the cabin an untenable hiding place. [P17] (L) |
+| `norbert-departs` | `tower-handoff` | Ch. 14. Harry and Hermione hand over the dragon for transport to Charlie in Romania. Their own trip ends at Hogwarts. [P17] (L) |
+| `forest-detention` | `forbidden-forest` | Ch. 15. Hagrid leads the detention party in search of an injured unicorn. Firenze helps Harry after he encounters the dead animal. [P18, P25] (C) |
+| `chess-sacrifice` | `stone-chambers` | Ch. 16. Ron directs the game and sacrifices his own piece so that Harry and Hermione can continue. [P19, P23] (C) |
+| `potion-choice` | `stone-chambers` | Ch. 16. After passing an unconscious troll, Hermione solves the potion puzzle. Harry proceeds toward the Stone. These two obstacles appear in the book. [P19, P23, P24] (C) |
+| `stone-recovered` | `stone-chambers` | Ch. 17. Harry finds Quirrell waiting. The mirror yields the Stone to Harry. [P20, P23] (C) |
+| `hospital-explanation` | `hospital-wing` | Ch. 17. Harry regains consciousness and talks with Dumbledore. Keep these explanations behind the final chapter’s disclosure. [P20] (L) |
+| `term-end-cup` | `great-hall` | Ch. 17. Gryffindor wins the House Cup at the closing feast. [P20] (L) |
+
 
 ## 5. Journeys
 
@@ -96,6 +121,9 @@ All are gate 1. The first five occur in or are reported in chapter 1. The order 
 
 **`first-week-tea` · gate 1, chapter 8.** Harry and Ron visit `hagrids-hut` after the lesson in `potions-classroom`. These are ordered scenes. The route between them is unspecified. [P10, P11] (L)
 
+**`trapdoor-descent` · gate 1, chapters 16–17.** From `third-floor-corridor` to `stone-chambers`. The party passes the dog, plant, keys and chessboard. Ron stays behind. Harry and Hermione pass the unconscious troll and reach the potions. Harry goes forward alone to the mirror. [P19, P20, P23, P24] (C)
+
+
 ## 6. Codex
 
 - **`hagrid` · gate 1, chapter 1.** Dumbledore entrusts Harry’s transport to Hagrid. Sirius Black is identified as the lender of the motorcycle. Pin the journey to Hagrid. [P2] (C)
@@ -105,9 +133,13 @@ All are gate 1. The first five occur in or are reported in chapter 1. The order 
 - **`hogwarts-letter` · gate 1, chapters 3–4.** Harry sees his name and changing address on the envelopes before he can read one. At the hut, the letter signed by Deputy Headmistress McGonagall gives September 1 as the start of term. [P4, P5] (C)
 - **`sorting-hat` · gate 1, chapter 7.** The Hat assigns each new pupil to a house. Attach Harry’s assignment to the Great Hall ceremony. [P8] (C)
 
+- **`mirror-of-erised` · gate 1, chapter 12.** The mirror shows what its viewer longs for. Gate its later use as a hiding place to chapter 17. [P15, P20, P22] (C)
+- **`norbert` · gate 1, chapter 14.** Hagrid raises a dragon at home and entrusts it to Charlie’s contacts. The intended destination is Romania. [P17] (L)
+
+
 ## 7. Open questions and continuation
 
-Cross-check the chapter 8 lesson and newspaper scene against the novel. Next distinguish the chapter 7 corridor warning from the chapter 9 visit, and locate the Halloween troll and first Quidditch match in chapters 10–11. Verify each scene before adding it. No scene inventory yet for chapters 9–17 or books 2–7. The zoo’s city, the coastal departure point and the rail line used by the Hogwarts Express remain unresolved.
+Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. Books 2–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
