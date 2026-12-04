@@ -1,6 +1,6 @@
 # Harry Potter atlas research
 
-**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, plus principal scenes in books 3 and 4 and the opening of book 5. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
+**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, plus principal scenes in books 3 and 4 and the first 23 chapters of book 5. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
 
 | Gate | Work | Year | Scene coverage |
 |---|---|---|---|
@@ -8,7 +8,7 @@
 | 2 | Harry Potter and the Chamber of Secrets | 1998 | 18/18 chapters have partial coverage. Direct text and exact room evidence remain uneven. |
 | 3 | Harry Potter and the Prisoner of Azkaban | 1999 | 22/22 chapters have partial coverage. Chapters 1–3 checked against Scholastic’s excerpt. |
 | 4 | Harry Potter and the Goblet of Fire | 2000 | 37/37 chapters have partial coverage. Publisher excerpt for chapters 1–6. |
-| 5 | Harry Potter and the Order of the Phoenix | 2003 | Chapters 1–8 of 38 have partial coverage, with chapters 1–4 checked against the publisher excerpt. |
+| 5 | Harry Potter and the Order of the Phoenix | 2003 | Chapters 1–23 of 38 have partial coverage, with chapters 1–4 checked against the publisher excerpt. |
 | 6 | Harry Potter and the Half-Blood Prince | 2005 | Not started |
 | 7 | Harry Potter and the Deathly Hallows | 2007 | Not started |
 
@@ -43,6 +43,7 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `ollivanders` · Ollivanders | Wand shop on Diagon Alley | Ch. 5. Ollivander fits Harry for his first wand. [P6] (C) | `wand-purchase` |
 | `kings-cross` · King’s Cross | Railway station in London | Ch. 6. Harry arrives with his trunk to catch the school train. [P7] (C) | `platform-crossing` |
 | `platform-nine-three-quarters` · Platform Nine and Three-Quarters | Departure platform at King’s Cross | Ch. 6. Mrs. Weasley explains how to pass the barrier between platforms nine and ten. [P7] (C) | `platform-crossing`, `train-departure` |
+| `hogwarts-express` · Hogwarts Express | Train · moving location | Book 1, ch. 6. Harry and Ron share a compartment on the ride to school. Place the encounter aboard the train without assigning an intermediate track coordinate. [P7] (C) | `train-departure` |
 | `hogwarts-lake` · Hogwarts lake | Water crossing beside the castle | Ch. 6. The boats approach the cliff and enter a covered passage to the landing. [P7] (C) | `first-year-boats` |
 | `hogwarts-castle` · Hogwarts castle | School building | Ch. 6–7. Hagrid brings the newcomers to the door. McGonagall receives them. [P7, P8] (C) | `first-year-boats`, `first-year-welcome` |
 | `great-hall` · Great Hall | Hall within Hogwarts castle | Ch. 7. The first years enter for their Sorting and the start-of-term feast. [P8] (C) | `house-sorting`, `term-warnings` |
@@ -68,6 +69,7 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `borgin-and-burkes` · Borgin and Burkes | Shop on Knockturn Alley | Ch. 4. The shop trades in dark magical objects. Harry overhears the Malfoys during his unintended visit. [C4] (C) | `wrong-fireplace` |
 | `whomping-willow` · Whomping Willow | Tree in the Hogwarts grounds | Ch. 5. The tree strikes the car when it crashes. Its later significance remains hidden. [C5] (C) | `willow-crash` |
 | `myrtles-bathroom` · Myrtle’s bathroom | Room in Hogwarts | Ch. 9. The friends consult the ghost. The sink’s function is a separate ch. 16 disclosure. Keep the first-year troll room separate pending evidence of identity. [C9, C16, C19] (C) | `myrtle-interview`, `diary-found`, `chamber-entry` |
+| `headmaster-office` · Dumbledore’s office | Room in Hogwarts | Book 2, ch. 12. Harry questions the Sorting Hat during his first visit. [C12] (L) | `hat-in-office` |
 | `chamber-tunnel` · Entrance tunnel | Passage below the bathroom | Ch. 16. A collapse separates Harry from Ron and Lockhart. [C16, C19] (C) | `tunnel-blocked` |
 | `chamber-of-secrets` · Inner chamber | Underground chamber at Hogwarts | Ch. 17. Harry finds Ginny and confronts Riddle here. [C17, C20] (C) | `diary-destroyed` |
 
@@ -81,7 +83,6 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `abergavenny-stop` · Abergavenny | Named bus stop | Ch. 3. The crew announces the stop for Madam Marsh. [A1] (C) | `knight-bus-service` |
 | `anglesea-waypoint` · Anglesea | Named bus waypoint · US edition spelling | Ch. 3. Named immediately before the jump to Aberdeen. Use a label until the geographic referent is independently checked. [A1] (C) | `knight-bus-service` |
 | `aberdeen-stop` · Aberdeen | Named bus waypoint | Ch. 3. Harry remains aboard during this jump. [A1] (C) | `knight-bus-service` |
-| `hogwarts-express` · Hogwarts Express | Train · moving location | Introduced in book 1, chapter 6. In book 3, chapter 5 the encounter occurs aboard the train. The precise point along the track is unknown. [P7, A4] (C) | `third-year-train` |
 | `hogsmeade-station` · Hogsmeade station | Rail terminus by the school | The London train ends here. The name comes from a reference entry. Do not retroactively name the first-year landing in Harry’s voice. [A4] (C) | `third-year-arrival` |
 | `hogsmeade` · Hogsmeade | Village near Hogwarts | Third-years may visit with permission. Ch. 8. Harry initially stays behind. [A3, A5] (C) | `visit-refused` |
 | `honeydukes` · Honeydukes | Shop in Hogsmeade | Ch. 10. The cellar is the far end of a passage from a statue inside the castle. [A5, A6] (C) | `honeydukes-passage` |
@@ -102,9 +103,9 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `dragon-arena` · First-task enclosure | Temporary arena on school grounds | Ch. 20. One nesting dragon and its clutch face each champion. Keep the arena schematic. [G4, G6, G7] (C) | `golden-egg` |
 | `hogwarts-kitchens` · School kitchens | Rooms below the Great Hall | Ch. 21. The entrance is concealed by a painting of fruit. [G4, G8] (C) | `kitchen-reunion` |
 | `prefects-bathroom` · Prefects’ bathroom | Room at Hogwarts | Ch. 25. Harry takes the golden egg here to solve its clue. This is a different room from Myrtle’s own bathroom. [G4] (L) | `egg-underwater` |
-| `headmaster-office` · Dumbledore’s office | Room in Hogwarts | Already visited in book 2, ch. 12. Book 4, ch. 30 adds the Pensieve scene. [C12, G4, G12] (C) | `pensieve-trials` |
 | `triwizard-maze` · Third-task maze | Temporary overlay on the Quidditch pitch | Ch. 28 introduces the site. Ch. 31 reveals the obstacles and what happens at the Cup. [G4, G6, G10] (C) | `maze-cup` |
 | `hangleton-graveyard` · Little Hangleton graveyard | Burial ground in Little Hangleton | Ch. 1 refers to the family burials. Harry’s own arrival is a ch. 32 disclosure. [G1, G6, G11] (C) | `graveyard-arrival`, `followers-summoned`, `cup-escape` |
+| `st-mungos` · St Mungo’s Hospital | London hospital, reported location | Book 4, ch. 30. Dumbledore tells Harry that Neville’s parents live here. The later visit has its own event gate. [G4, O4] (C) | `longbottom-report` |
 
 ### Gate 5 · Order of the Phoenix
 
@@ -115,6 +116,10 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `number-twelve` · Number Twelve, Grimmauld Place | House in the square | Ch. 4. The door becomes visible between numbers eleven and thirteen. It leads to the Order’s headquarters. [O1] (C) | `headquarters-entry`, `black-tapestry` |
 | `ministry-phone-box` · Visitors’ entrance | Street entrance in London | Ch. 7. Arthur takes Harry to the Ministry through the telephone box. [O3] (C) | `ministry-arrival` |
 | `courtroom-ten` · Courtroom Ten | Courtroom in the Ministry | Ch. 7–8. The hearing moves from its planned office to this courtroom. [O3] (C) | `underage-hearing` |
+| `hogs-head` · Hog’s Head | Pub in Hogsmeade | Ch. 16. Hermione assembles students here to discuss learning practical defence. [O2, O6] (C) | `village-signup` |
+| `room-of-requirement` · Room of Requirement | Room on the seventh floor of Hogwarts | Ch. 18. Dobby explains where the group can practise. The room provides space and equipment suited to the lesson. [O6, O7] (C) | `defence-practice` |
+| `hospital-shopfront` · Disused department store | Visitor entrance to St Mungo’s, London | Ch. 22. The party enters through the shop window after the mannequin responds. The street is unnamed in the evidence. [O8] (C) | `first-hospital-visit` |
+| `closed-ward` · Closed ward | Ward in St Mungo’s | Ch. 23. During the Christmas visit the children encounter Lockhart and the Longbottom family. [O2, O4, O8] (C) | `christmas-ward` |
 
 ## 4. Events
 
@@ -136,7 +141,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `two-vaults` | `gringotts` · Harry, Hagrid and Griphook | Ch. 5. Harry collects money from his family vault. At a second stop, vault 713, Hagrid retrieves a package. Keep its contents undisclosed here. [P6] (C) |
 | `wand-purchase` | `ollivanders` · Harry and Ollivander | Ch. 5. Harry tries several wands before one responds. [P6] (C) |
 | `platform-crossing` | `kings-cross`, `platform-nine-three-quarters` · Harry and Mrs. Weasley | Ch. 6. Her directions get Harry onto the hidden platform. [P7] (C) |
-| `train-departure` | `platform-nine-three-quarters` · Harry and Ron | Ch. 6. Harry leaves London aboard the Hogwarts Express and shares a compartment with Ron. [P7] (C) |
+| `train-departure` | `platform-nine-three-quarters`, `hogwarts-express` · Harry and Ron | Ch. 6. Harry leaves London aboard the Hogwarts Express and shares a compartment with Ron. [P7] (C) |
 | `first-year-boats` | `hogwarts-lake`, `hogwarts-castle` · Hagrid and the first years | Ch. 6. Harry, Ron, Hermione and Neville share a boat. The party lands underground and walks to the castle door. [P7] (C) |
 | `first-year-welcome` | `hogwarts-castle` · McGonagall and the first years | Ch. 7. McGonagall explains the houses in a side chamber before taking the students into the Great Hall. [P8] (C) |
 | `house-sorting` | `great-hall` · Harry and the Sorting Hat | Ch. 7. The Hat places Harry in Gryffindor. [P8] (C) |
@@ -178,6 +183,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `rogue-bludger` | `quidditch-pitch` | Ch. 10. A Bludger pursues Harry during the match. His injury and Lockhart’s attempted treatment lead to a stay in the hospital wing. [C10] (L) |
 | `duelling-snake` | `hogwarts-castle` | Ch. 11. Harry speaks to the snake conjured at the duelling club. Others interpret what they hear differently. [C11] (L) |
 | `polyjuice-interview` | `hogwarts-castle` | Ch. 12. Disguised as Crabbe and Goyle, Harry and Ron question Draco. Hermione does not accompany them. [C12] (L) |
+| `hat-in-office` | `headmaster-office` · Harry | Ch. 12. Alone with the Sorting Hat, Harry asks about his placement in Gryffindor. [C12] (L) |
 | `diary-found` | `myrtles-bathroom` | Ch. 13. Harry and Ron find the diary in the flooded bathroom. Its account of the earlier opening is evidence from Riddle’s perspective. [C13] (L) |
 | `hagrid-removed` | `hagrids-hut` | Ch. 14. Harry and Ron overhear the officials’ visit. Hagrid is taken away and Dumbledore is suspended. [C14] (L) |
 | `spider-colony` | `forbidden-forest` | Ch. 15. Harry and Ron follow spiders and meet the colony. The Anglia carries them away when the spiders threaten them. [C15] (L) |
@@ -251,6 +257,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `crouch-disappears` | `hogwarts-castle` | Ch. 28. Harry and Krum encounter a disoriented Crouch on the grounds. Harry seeks Dumbledore. Crouch is gone when help arrives. [G4] (L) |
 | `fourth-year-vision` | `hogwarts-castle` | Ch. 29. Harry dreams in Divination and takes his concerns to Dumbledore. His body remains at school. [G4] (L) |
 | `pensieve-trials` | `headmaster-office` | Ch. 30. Harry views past hearings through the Pensieve while in the office. Give each recollection its own time and viewpoint. [G4, G12] (C) |
+| `longbottom-report` | `headmaster-office` · Dumbledore and Harry | Ch. 30. After the memories Dumbledore identifies St Mungo’s as the Longbottoms’ hospital. Show the conversation at Hogwarts. [G4, O4] (C) |
 | `maze-cup` | `triwizard-maze` | Ch. 31. The maze occupies the pitch. Harry and Cedric agree to take the Cup together. [G4, G6, G10] (C) |
 | `graveyard-arrival` | `hangleton-graveyard` | Ch. 32. The Cup carries both champions to the graveyard. Pettigrew kills Cedric and restores Voldemort to a body. [G4, G6, G11] (C) |
 | `followers-summoned` | `hangleton-graveyard` | Ch. 33. Voldemort calls his followers and addresses them at the place of his return. [G4] (L) |
@@ -271,6 +278,19 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `black-tapestry` | `number-twelve` · Sirius and Harry | Ch. 6. Harry learns family relationships from the Black family tree during the stay at headquarters. [O2] (L) |
 | `ministry-arrival` | `ministry-phone-box` · Arthur and Harry | Ch. 7. Their visit begins through the visitor entrance. The changed time and venue prompt a hurried trip downstairs. [O3] (C) |
 | `underage-hearing` | `courtroom-ten` · Harry, Dumbledore and Mrs Figg | Ch. 8. Dumbledore assists the defense. Figg testifies about the dementors. Harry is cleared. [O3] (C) |
+| `order-photo` | `number-twelve` · Moody and Harry | Ch. 9. Moody shows Harry an old group photograph. Its subjects belong to the earlier Order. [O4] (C) |
+| `fifth-year-train` | `hogwarts-express` · Harry and Luna | Ch. 10. Harry meets Luna on the journey. By the carriages he sees animals where he previously saw none. [O2] (L) |
+| `umbridge-at-feast` | `great-hall` · Umbridge and the students | Ch. 11. The new Defence teacher speaks at the opening feast. [O2] (L) |
+| `quill-detention` | `hogwarts-castle` · Harry and Umbridge | Ch. 12–13. A disagreement in class leads to detention. Writing with Umbridge’s quill cuts Harry’s hand. [O2, O5] (C) |
+| `fireplace-contact` | `gryffindor-common-room` · Harry and Sirius | Ch. 14 and 17. Sirius uses the fire to speak from elsewhere. On the later occasion someone almost catches him. These are remote conversations. [O2] (L) |
+| `defence-proposal` | `hogwarts-castle` · Hermione, Ron and Harry | Ch. 15. As Umbridge inspects classes, Hermione and Ron ask Harry to teach practical defence. [O2, O6] (L) |
+| `village-signup` | `hogs-head` · Hermione, Harry and interested students | Ch. 16. Students meet to discuss the group before regular practice begins. [O2, O6] (C) |
+| `defence-practice` | `room-of-requirement` · Dobby, Harry and students | Ch. 18. Dobby points Harry to the room. Harry teaches the students there. Dobby supplies the lead in the novel. [O2, O6, O7] (C) |
+| `match-and-ban` | `quidditch-pitch` · Gryffindor and Slytherin | Ch. 19. Gryffindor wins the match. The subsequent fight prompts Umbridge to bar players from the sport. [O2] (L) |
+| `giants-report` | `hagrids-hut` · Hagrid and his visitors | Ch. 20. Hagrid describes his and Madame Maxime’s attempt to win over the giants. Harry hears the story at Hogwarts. The giants’ camp has no verified coordinate. [O2, O7] (L) |
+| `arthur-warning` | `hogwarts-castle` · Harry | Ch. 21. Harry perceives the snake attacking Arthur from the snake’s viewpoint while Harry himself is at school. The following chapter corroborates Arthur’s injury. [O2, O8] (C) |
+| `first-hospital-visit` | `hospital-shopfront`, `st-mungos` · Harry and the Weasleys | Ch. 22. After going to headquarters, Harry and the family visit Arthur. His transport as a patient is a separate journey. [O8] (C) |
+| `christmas-ward` | `st-mungos`, `closed-ward` · Harry, Neville and family | Ch. 23. On a later visit Harry sees Neville with his grandmother and his parents. The fourth-book disclosure preceded this meeting. [O2, O4, O8] (C) |
 
 ## 5. Journeys
 
@@ -321,6 +341,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 - **`advance-guard-flight` · chapters 3–4.** `four-privet-drive` → `grimmauld-square` by broom → `number-twelve` on foot. The residence only appears to Harry after the address is shared. Use schematic air travel. [O1] (C)
 - **`hearing-visit` · chapters 7–8.** Harry and Arthur travel from `number-twelve` to `ministry-phone-box`. The hearing takes place at `courtroom-ten`. Do not draw a trip to the office where it had originally been scheduled. [O2, O3] (C)
+- **`arthur-hospital-visit` · chapter 22.** Harry and the Weasley children leave `hogwarts-castle` for `number-twelve`. Later the visitors take the Underground and reach `hospital-shopfront`, then `st-mungos`. Use the named endpoints and omit speculative stations. [O2, O8] (C)
 
 ## 6. Codex
 
@@ -364,10 +385,11 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 ### Gate 5 · Order of the Phoenix
 
 - **`headquarters-secret` · chapters 3–4.** Knowing the square does not let Harry see the entrance. The sequence of the note, visible house and entry is explicit. [O1] (C)
+- **`dumbledores-army` · chapters 16–18.** The village gathering brings the students together. A school decree intervenes before their first practical lesson in the castle. [O2, O6, O7] (C)
 
 ## 7. Open questions and continuation
 
-Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Continue book 5 at chapter 9. Books 6–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Cross-check chapters 8–17 against a readable edition, beginning with the lesson, newspaper scene and tower handoff. Verify the return route to King’s Cross before drawing it. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Continue book 5 at chapter 24. Cross-check train arrival, Hagrid’s reported expedition and the Christmas return against the novel. Books 6–7 have no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
