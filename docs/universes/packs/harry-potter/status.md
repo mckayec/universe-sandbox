@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue Order of the Phoenix from chapter 9. Revisit indirect chapter evidence and verify remaining early-book routes before handoff.
-updated: 2026-12-04T02:45:48Z
+next-action: Resume book 5 at chapter 24. Check the Ministry journey against the hearing route and separate Arthur’s verified injury from the later vision. Verify secondary-only details and earlier journey gaps.
+updated: 2026-12-04T02:48:43Z
 idle-runs: 0
-note: Research checkpoint. Five of seven novels started. First-pass chapter coverage 17/17, 18/18, 22/22, 37/37 and 8/38 respectively. Later books pending.
+note: Five of seven books started. Partial chapters by gate: 17/17, 18/18, 22/22, 37/37, 23/38. Books 6–7 pending.
 
 # The Wizarding World (Harry Potter)
 
@@ -37,3 +37,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T02:42:37Z: Separated the Quidditch pitch from its temporary maze, the two Portkey legs from the opening vision, and the Pensieve hearings from physical travel. Sources 8572bab40dcec109f783fd8341107ad457a901b7 and research 9addd6761c895a3f4193f5bc11e8766a2d095390.
 
 - 2026-12-04T02:45:48Z: Mapped the first eight chapters of Order of the Phoenix, with separate journeys for the Advance Guard and the Ministry hearing. The publisher excerpt covers chapters 1–4. Sources 37a63aea8040016ec19c632cb31c245c5e445c2e and research e1360c6ace3910e96bbbef4b0340c46b077ded02.
+
+- 2026-12-04T02:48:43Z: Mapped chapters 9–23 through the two St Mungo’s visits, corrected first-appearance gates for the train, headmaster’s office and hospital, and retained weaker evidence labels. Sources 9b140a6fceaae13c04836df7513e1341c517e391 and research bfdc402a72217ab9ded432cd932bd7dab79e563f.
