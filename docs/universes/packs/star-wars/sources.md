@@ -23,3 +23,25 @@ Research checkpoint, 2026-12-04 UTC. Each page below was opened. The film guide 
 | S17 | [Base One](https://www.starwars.com/databank/base-one) | Temple facilities on Yavin 4 and earlier Dantooine headquarters. |
 | S18 | [Garindan](https://www.starwars.com/databank/garindan) | Docking Bay 94, informant and Imperial pursuit. |
 | S19 | [Medal of Yavin](https://www.starwars.com/databank/medal-of-yavin) | Named medal, recipients and ceremony. |
+
+## Episode V continuation
+
+The official biographies span multiple films. Use the scenes specified below for gate 2. The study used the film guide and reference accounts; no full-film screening was performed.
+
+| ID | Source | Evidence used |
+|---|---|---|
+| S20 | [Episode V film guide](https://www.starwars.com/films/star-wars-episode-v-the-empire-strikes-back) | Film and era. |
+| S21 | [Hoth](https://www.starwars.com/databank/hoth) | Ice world and local fauna. |
+| S22 | [Echo Base](https://www.starwars.com/databank/echo-base) | Detection, command decision, defense and evacuation. |
+| S23 | [GR-75 transport](https://www.starwars.com/databank/gr-75-medium-transport) | Transports and fighter escorts; destination unspecified here. |
+| S24 | [Snowspeeder](https://www.starwars.com/databank/snowspeeder) | Hoth patrol and defense. |
+| S25 | [Dagobah](https://www.starwars.com/databank/dagobah) | Wetlands and Yoda’s refuge. |
+| S26 | [Space slug](https://www.starwars.com/databank/space-slug) | Falcon shelter in the Hoth asteroid belt. |
+| S27 | [Bespin](https://www.starwars.com/databank/bespin) | Gas giant and habitable atmospheric layer. |
+| S28 | [Cloud City](https://www.starwars.com/databank/cloud-city) | Floating mining colony and administrator. |
+| S29 | [Yoda’s hut](https://www.starwars.com/databank/yodas-hut) | Dwelling in tree roots. |
+| S30 | [Cave of Evil](https://www.starwars.com/databank/cave-of-evil) | Luke’s test; exclude earlier visits from this layer. |
+| S31 | [Nebulon-B frigate](https://www.starwars.com/databank/nebulon-b-frigate) | Luke’s recovery; ship class is a Databank label. |
+| S32 | [Luke Skywalker](https://www.starwars.com/databank/luke-skywalker) | Hoth rescue and defense, interrupted training and Bespin duel. |
+| S33 | [Han Solo](https://www.starwars.com/databank/han-solo) | Hoth rescue, evacuation with Leia and carbonite scene. |
+| S34 | [Yoda](https://www.starwars.com/databank/yoda) | First meeting, decision to train Luke and departure before completion. |
