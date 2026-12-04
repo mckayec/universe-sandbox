@@ -110,3 +110,12 @@ The chapter guides are secondary. Contemporary chapter numbering follows the boo
 | G3 | [Rowling, History of the Quidditch World Cup](https://www.harrypotter.com/writing-by-jk-rowling/history-of-the-quidditch-world-cup) | The author identifies Dartmoor as the region for the 1994 Ireland–Bulgaria final in later supplementary writing. Keep that attribution visible in the book layer. |
 | G4 | [Lexicon, Goblet of Fire chapter guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/gf/) and [chapter 7](https://www.hp-lexicon.org/source/the-harry-potter-novels/gf/gf7/) | Camp arrival, match, return to the Burrow and start of term. Secondary scene sequence. |
 | G5 | [Lexicon, chapter 9](https://www.hp-lexicon.org/source/the-harry-potter-novels/gf/gf9/) | Flight to the woods, appearance of the Mark and discovery of Winky. What onlookers infer is separate from what the chapter establishes. |
+
+## Book 4 · tournament evidence
+
+| ID | Opened source | Evidence and limits |
+|---|---|---|
+| G6 | [Official Triwizard retrospective](https://www.harrypotter.com/features/triwizard-tournament-retrospective) | Champions, task dates, lake, maze and Cup transfer. |
+| G7 | [Official guide with novel extracts](https://www.harrypotter.com/features/twelve-of-our-favourite-moments-from-the-triwizard-tournament-tasks) | Harry’s broom and golden egg, Dobby’s gillyweed, and Harry and Cedric reaching the Cup. Use the book account for the source of the gillyweed. |
+| G8 | [Great Lake](https://www.harrypotter.com/fact-file/locations/the-great-lake) and [Hogwarts kitchens](https://www.harrypotter.com/fact-file/locations/hogwarts-kitchens) | Second-task water location and the kitchens beneath the Great Hall, accessed through the fruit painting. |
+| G9 | [Rowling, Durmstrang Institute](https://www.harrypotter.com/writing-by-jk-rowling/durmstrang-institute) and [Beauxbatons Academy](https://www.harrypotter.com/fact-file/locations/beauxbatons-academy) | School affiliations and region-level background. These locations are distinct from where the foreign delegations stay during the tournament. |
