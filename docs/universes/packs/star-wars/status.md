@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume Rebels season 3 at Steps Into Shadow. The eight DK spreads, Shakari’s orbital parent and independent footage of the palace pickup remain open.
-updated: 2026-12-04T05:46:05Z
+next-action: Continue with Rebels season four. Retain unresolved film geography, timeline spread and wider TV/publication checks.
+updated: 2026-12-04T05:54:02Z
 idle-runs: 0
-note: Added 22/22 Rebels season-two streaming episodes.
+note: Rebels season three initial pass saved for 22/22 episodes across 19 official guides.
 
 # Star Wars
 
@@ -102,3 +102,5 @@ Track C · view: Galaxy
 - 2026-12-04T05:42:49Z: The two Episode IX wayfinders now have distinct outcomes traced to licensed works. The novelization confirms the discovery in the TIE debris. Neither film timing nor the previously suggested print page was verified. Research ff2416d41d77a842868f3e1426e8be85fc0d51d7. Sources b7993583093bf430610241922ecf5e40f4103b95.
 
 - 2026-12-04T05:46:05Z: Season two adds 22 events, twelve places, four journeys and four codex entries. The first two seasons now have 37/37 streaming episodes indexed, alongside four separately counted introductory shorts. Research 27e6c2c7fb64b8b988df5ba473953564aab82bce. Sources 521da0c90e6ca185a02f273e4d19f267a43ab02d.
+
+- 2026-12-04T05:54:02Z: Added 6 location records, 22 numbered events, 4 journeys and 4 codex entries. Rebels now covers 59/59 numbered slots across seasons one through three plus 4/4 introductory shorts. Secondary scene evidence and combined-guide boundaries are labeled. Research e0effd995f4f8a80a8f48c0e676ecfdb470a98ad. Sources 0e62263489c9e4fca3491d021beecf020d03e7e8.
