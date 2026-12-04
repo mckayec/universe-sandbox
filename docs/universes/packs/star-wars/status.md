@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Begin Episode III at release-order gate 6. Trace the Coruscant rescue, Utapau and Kashyyyk assignments, separate arrivals on Mustafar and Polis Massa aftermath.
-updated: 2026-12-04T01:23:39Z
+next-action: Begin Episode VII at gate 7. Verify Jakku to Takodana, the Resistance base, both Starkiller missions and the Ahch-To coda.
+updated: 2026-12-04T01:26:19Z
 idle-runs: 0
-note: 5/9 numbered films have partial source coverage. 47 places, 58 events, 17 journeys and 24 codex entries. The two map editions agree for 11 of 12 researched systems. Kamino has a historical entry only in the checked PDFs.
+note: 6/9 numbered films have partial source coverage. 57 places, 76 events, 24 journeys and 28 codex entries. Grid evidence matches for 19/20 researched systems across the two editions.
 
 # Star Wars
 
@@ -20,3 +20,5 @@ Track C · view: Galaxy
 - 2026-12-04T01:20:44Z: ChatGPT saved the Episode I delegation and battle checkpoint. Sources 6a9ef8fd67efae2e05b2c135b3233b85c4462ddc and research 04760f674ef2fb4336724e174311664f9713c8a9. Added 10 places, 12 events, 4 journeys and 6 codex entries. Source register now contains 67 entries. The PDF page pairs in §2 identify the ten matched system cells. Within-cell positions and routes remain open.
 
 - 2026-12-04T01:23:39Z: Saved the Episode II investigation and protection routes. Added 9 places, 15 events, 5 journeys and 5 codex entries. The register has 82 sources. Sources 734df439b62a249db08415f86e32e13ce80fbbd2 and research 657d74d8654543c2203e758210a43cbdc9898b91.
+
+- 2026-12-04T01:26:19Z: Saved the Episode III checkpoint, including 4/4 individual Order 66 cutaway sites checked here, 8/8 new matching system cells and separate destinations for Luke and Leia. The source register now holds 98 entries. Sources e878a0542e48794c3f2e93b737e1ab4cac6d4082 and research 64f403f3e73d293658ab9a5a2d8454b5e72e303c.
