@@ -358,3 +358,13 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S239 | [The Lodge](https://www.starwars.com/databank/the-lodge) | Gambling hall serving Fort Ypso. Read alongside S153 and S233 for the first game. |
 | S240 | [How Son of Dathomir connects to Solo](https://www.starwars.com/news/how-darth-maul-son-of-dathomir-connects-to-solo-a-star-wars-story) | The film reveals that Dryden answers to Maul. Later works and earlier television history have different spoiler scopes. |
 | S241 | [Nerdist, Watch Darth Maul’s cameo in Solo](https://archive.nerdist.com/solo-star-wars-how-is-darth-maul-alive/) | Secondary account accompanying the released clip. Identifies Qi’ra’s report and the summons to Dathomir. Embedded video playback was not independently verified. |
+
+## The Mandalorian and Grogu · standalone film
+
+| ID | Opened source | Evidence and limits |
+|---|---|---|
+| S242 | [Adelphi Base set visit](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-set-visit) | The filmmakers identify the lounge booth where Din and Grogu meet Ward. |
+| S243 | [An Ode to Rotta](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-rotta-the-hutt) | Lucasfilm distinguishes the adult champion’s choice to fight for Janu from his childhood kidnapping. |
+| S244 | [Shakari](https://www.starwars.com/databank/Shakari) and [the Pits](https://www.starwars.com/databank/The-Pits) | The city and its arena. The Databank calls Shakari a world. S243 calls it a planet, S246 a moon. No orbital parent established here. |
+| S245 | [Nal Hutta](https://www.starwars.com/databank/nal-hutta) and [Hutt Palace](https://www.starwars.com/databank/the-hutt-palace) | The ringed swamp world and the clan leaders’ palace. Distinct from Jabba’s Tatooine palace. |
+| S246 | [GamesRadar+, film ending explained](https://www.gamesradar.com/entertainment/star-wars-movies/the-mandalorian-and-grogu-ending-explained-star-wars-spoilers/) | Secondary scene account for the arena escape, Coin disclosure, capture on Nevarro and return to the Twins’ palace. Travel order only. |
