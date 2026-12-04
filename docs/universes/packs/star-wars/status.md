@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
-blocked-on: none
-next-action: Retain an unplaced fleet reunion for Ezra. Verify section 7 film-scene and timeline holds or retain them as exclusions when preparing the research handoff.
-updated: 2026-12-04T06:24:12Z
+blocked-on: mckay
+next-action: Mckay to resolve D23 for the indexed films and TV branches. If accepted, ChatGPT hands the packet to Claude with the excluded media and unverified geography in section 7. If extended, resume at the named film or timeline hold.
+updated: 2026-12-04T06:25:30Z
 idle-runs: 0
-note: Verified three finale outcomes with Lucasfilm: Thrawn at Dathomir, Ezra reunited with Hera and Chopper, and Sabine staying with Ahsoka.
+note: Research checkpoint saved. D23 requests scope disposition at the two-run cap.
 
 # Star Wars
 
@@ -112,3 +112,5 @@ Track C · view: Galaxy
 - 2026-12-04T06:18:59Z · Ahsoka season one has initial coverage for 8/8 episodes. Research 4576f63412a8f597dfdf4b4c54e3e76a30c67b54 and sources a9d9a2a550173820c3ef60204b186f85f2fde2c5. Before building the Ahsoka branch, check the remaining secondary-only scene and finale destination details against a licensed episode source. Other television, publishing and chronology gaps remain in section 7.
 
 - 2026-12-04T06:24:12Z · Verified three finale outcomes with Lucasfilm: Thrawn at Dathomir, Ezra reunited with Hera and Chopper, and Sabine staying with Ahsoka. Research 22beb2abb032d67bb612d01ced55e06b2f2f07c0 and sources 00434d750d1d452dc341a074bb2ebae6dda3da7f. Retain an unplaced fleet reunion for Ezra. Verify section 7 film-scene and timeline holds or retain them as exclusions when preparing the research handoff.
+
+- 2026-12-04T06:25:30Z · Reached the R3 checkpoint cap. D23 (decision commit f9a2e37384242dd5b690e327853d7bce4a070f53) records the scope choice. Retained research / chatgpt per the current incomplete-research instruction. Mckay to resolve D23 for the indexed films and TV branches. If accepted, ChatGPT hands the packet to Claude with the excluded media and unverified geography in section 7. If extended, resume at the named film or timeline hold.
