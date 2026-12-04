@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Audit the outstanding named cast and Hogwarts scene locations against all seven chapter inventories. Reconcile new event IDs with place cards and verify earliest reader-visible labels before considering handoff.
-updated: 2026-12-04T06:00:29Z
+next-action: Check remaining supporting cast and underrepresented chapter scenes, especially pre-Hogwarts family history and institutional settings. Compare the full inventory with the research template before handoff.
+updated: 2026-12-04T06:02:34Z
 idle-runs: 0
-note: Expanded the character table from 9 to 18 and checked three additional Hogwarts events.
+note: Linked 274/274 geographically anchored events and verified the one non-geographic scene.
 
 # The Wizarding World (Harry Potter)
 
@@ -111,3 +111,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T05:56:06Z: Recorded five places, five events and a codex entry. The chapter 6–7 arrival route now follows the harbour and waiting chamber. Book 6 reveals the tiara as a cupboard marker. Its identification belongs to book 7. Inventory now has 148 places, 272 events, 38 journeys and 51 codex entries. Research 756726d4e181a16fe9f7e360c016bafbdc55b220. Sources 3bac003b5bf67ccc19fc514e7d14b877ee0fda91.
 
 - 2026-12-04T06:00:29Z: Added nine character histories and three Hogwarts events. Current inventory is 148 places, 275 events, 38 journeys and 60 codex entries, including 18 named character histories. All 198 chapters and the epilogue have partial coverage. Research c2cf94335c2229cd356461982ed2180d6aaac98b. Sources aa3a40fe87f605bdf2ba30533caa4dd0de43411d.
+
+- 2026-12-04T06:02:34Z: Added 148 missing place-to-event links with book gates. All 274 geographically anchored events now resolve from place cards. The remaining 1/275 is the station-like conversation in chapter 35. The packet contains 148 distinct places, 275 events, 38 journeys, 60 distinct codex IDs and 23 place-era records. Research 3b953760fac1000cab4d67121725f472fab4887f. Sources 7070164b68ed3f93b5f6a77ec9b75f1a5be301b8.
