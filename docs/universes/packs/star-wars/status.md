@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume with Boba Fett’s S2E20–22 arc at story-order entry 42. Check objectives on the Endurance and subsequent travel. Eight DK battle-date spreads still need inspection.
-updated: 2026-12-04T04:31:01Z
+next-action: Resume at story order 54, Pursuit of Peace. Check the later Nightsisters and Mortis arcs at their own gates. Eight DK spreads and Ahch-To recovery evidence remain open.
+updated: 2026-12-04T04:32:03Z
 idle-runs: 0
-note: 13/13 films and 41/133 Clone Wars episodes have initial coverage. DK battle-date spreads directly checked 1/9.
+note: 13/13 films and 53/133 Clone Wars episodes have initial coverage. DK battle-date spreads directly checked 1/9.
 
 # Star Wars
 
@@ -72,3 +72,5 @@ Track C · view: Galaxy
 - 2026-12-04T04:27:03Z: Verified the Battle of Yavin spread on printed pages 194–195. The DK page check concerns chronology. Eight numerical film dates still lack a direct DK spread check. Research 6698c9b9fe9617117650da81e0307aa04acd9a18. Sources 4f234403e44e1e17eae52c41931199b7ccc7014a.
 
 - 2026-12-04T04:31:01Z: Covered the separate Geonosis parties, the Saleucami rescue and surface pursuit, and Satine’s shipboard and Coruscant stories. Research 22cadc2a257e3c9fd49f465abd80471ac92a5385. Sources 288782da8f34de23f03d2f447c57b61c2e50ab3e.
+
+- 2026-12-04T04:32:03Z: Added entries 42–53, distinguishing the two Pantoran rescues, R2’s distress journey, the Senate hostage chronology and the two capitals. Research af01eebdef9a1a41cdcaeb796c9201b225833100. Sources 906d3beb285583be667ab1f82481f30c72bdcdb3.
