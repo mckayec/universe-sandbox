@@ -4,10 +4,10 @@
 
 | Gate | Work and release year [S2] (C) | Coverage |
 |---|---|---|
-| 1 | IV · A New Hope (1977) | Main route and battle verified against official accounts. Secondary sites, scene-level names and map positions remain open. |
+| 1 | IV · A New Hope (1977) | Main route and battle checked against official accounts. System cells verified in §2. Secondary sites and scene-level names remain open. |
 | 2 | V · The Empire Strikes Back (1980) | Principal Hoth, Dagobah and Bespin threads checked. Fleet rendezvous and secondary sites remain open. |
 | 3 | VI · Return of the Jedi (1983) | Tatooine rescue, Dagobah return and Endor ground/space split checked. Local route details remain open. |
-| 4 | I · The Phantom Menace (1999) | Blockade, repair stop, Senate and Council audiences, return and concurrent battle parties checked against studio accounts. [S49, S53, S60, S61, S65] (C) |
+| 4 | I · The Phantom Menace (1999) | Blockade, underwater leg, Tatooine stop, Senate and Council audiences and return battles covered. The underwater leg’s endpoints also use a secondary synopsis. [S49, S53, S60, S61, S65] (C) |
 | 5 | II · Attack of the Clones (2002) | Investigation and protection parties traced separately through their reunion on Geonosis. Their return to Naboo is gated here. [S60, S65, S68, S73–S80] (C) |
 | 6 | III · Revenge of the Sith (2005) | Principal missions, four Order 66 cutaways, the Mustafar parties and the twins’ separate destinations checked. [S78, S83–S94, S96] (C) |
 | 7 | VII · The Force Awakens (2015) | Jakku escape, Takodana split, Hosnian destruction, two Starkiller parties and Ahch-To coda checked. [S99–S118] (C) |
@@ -145,11 +145,13 @@ All rows below have `first: 1` within the numbered-film pass. The event IDs refe
 
 ### Episode I places · gate 4
 
-Gate 4 marks the first sustained story role of Coruscant in this pass. The city already appeared in the 1997 Special Edition of Episode VI. Keep that edition-specific glimpse separate from the Senate and Jedi Council scenes. [S57–S61] (C)
+Gate 4 uses the original releases to date the first sustained story roles of Coruscant and Naboo. Coruscant had already appeared in the 1997 Special Edition of Episode VI. Naboo was added to the Episode VI celebration in the 2004 edition, after Episode I came out. Record those cameos by edition and keep the plot details gated to the film where viewers learned them. [S49, S50, S57, S60, S162] (C)
 
 | ID | Name, type and parent | Story role and event links |
 |---|---|---|
 | `naboo` | Naboo · planet · Mid Rim | Home of the Naboo and Gungans. The blockade takes place above the world and the invading army lands on its surface. `naboo-parley`, `gungan-field-battle`. [S48, S50, S60] (C) |
+| `theed` | Theed · capital city · Naboo | Destination of the Jedi’s underwater trip. The palace is a local site within the city. `core-passage`, `palace-recapture`. [S51, S156, S161] (C) |
+| `naboo-reactor` | Naboo reactor core · installation · Theed battle | The duel reaches a melting pit. Preserve the reactor as a scene site distinct from Padmé’s palace objective. The exact passage geometry remains unknown. `naboo-duel`. [S51, S60, S78, S158] (C) |
 | `otoh-gunga` | Otoh Gunga · underwater city · Naboo | Breathable enclosures beneath Lake Paonga house the Gungan community. Jar Jar brings two Jedi to Boss Nass here. `first-nass-audience`. [S52, S63] (C) |
 | `theed-palace` | Theed Royal Palace · government seat · Naboo | The queen’s residence and seat of government in the capital. Her party recaptures the palace during the liberation. `palace-recapture`. [S51, S60, S64] (C) |
 | `gungan-sacred-place` | Gungan Sacred Place · refuge · Naboo | Boss Nass shelters here after the occupation. This is where Padmé asks for his help. `naboo-alliance`. [S63] (C) |
@@ -297,15 +299,17 @@ The Hoth evacuation separates three parties. Subsequent Dagobah and Falcon scene
 |---|---|---|
 | `naboo-parley` · opening mission | naboo (blockade above) | TC-14 receives Qui-Gon and Obi-Wan aboard a Trade Federation ship. Negotiations collapse and the Jedi escape to the planet. [S60, S64] (C) |
 | `first-nass-audience` · after the invasion | otoh-gunga | Jar Jar brings the Jedi before Nass. Nass initially dismisses the danger to the underwater city. [S63] (C) |
+| `core-passage` · after the Gungan audience | otoh-gunga, theed | Jar Jar guides the Jedi to Theed. The studio clip places the submarine amid creatures in the flooded core. The secondary synopsis supplies the destination of the leg. [S52, S63, S155, S156, S161] (C) |
 | `royal-escape` · departure from Naboo | naboo, tatooine | Ric Olié flies the queen’s party through the blockade. Damage to the hyperdrive forces a repair stop on Tatooine. [S53, S60] (C) |
 | `parts-search` · Mos Espa stop | mos-espa | Qui-Gon, Jar Jar and Padmé meet Anakin at Watto’s shop. Anakin proposes using the race to pay for repairs. [S54, S65] (C) |
 | `boonta-wager` · race and departure | mos-espa-arena, mos-espa | Anakin wins the race. The outcome pays for the parts and wins his freedom under Qui-Gon’s wager with Watto. Shmi remains behind. [S55, S56, S60, S65] (C) |
+| `maul-at-departure` · leaving Tatooine | tatooine | Maul approaches the royal ship and confronts Qui-Gon during the party’s departure. Obi-Wan meets Anakin after the encounter. [S53, S78, S157, S159] (C) |
 | `senate-appeal` · delegation on Coruscant | senate-rotunda | At Palpatine’s urging Padmé moves for a vote of no confidence in Chancellor Valorum. She chooses to return to Naboo. [S58, S60] (C) |
 | `council-hearing` · Jedi audience on Coruscant | coruscant, jedi-temple | Qui-Gon presents Anakin. The Council initially declines to train him. [S59, S61, S65] (C) |
 | `naboo-alliance` · return to the Gungans | gungan-sacred-place | Padmé appeals to Nass in person. He agrees to help liberate the planet. [S60, S63] (C) |
 | `gungan-field-battle` · surface battle | naboo (surface) | The Gungan army engages the invading droids while the queen and pilots pursue their own objectives. [S60, S63, S67] (C) |
 | `palace-recapture` · royal party | theed-palace | Padmé and her party retake the palace and capture Viceroy Gunray. [S51, S60, S64] (C) |
-| `naboo-duel` · Jedi party | naboo | Maul mortally wounds Qui-Gon. Qui-Gon asks Obi-Wan to train Anakin. Use a planet-level anchor until the interior route is sourced. [S61, S65] (C) |
+| `naboo-duel` · Jedi party | naboo-reactor | Maul mortally wounds Qui-Gon. Obi-Wan defeats Maul at the melting pit and promises the dying Qui-Gon to train Anakin. Hold detailed corridors and barriers for a scene check. [S61, S65, S78, S158] (C) |
 | `control-ship-loss` · orbital battle | naboo-control-ship | Anakin joins the fighting in a Naboo starfighter and destroys the droid control ship. [S60, S65, S66] (C) |
 
 The final four rows describe overlapping action. Their table order carries no claim about intercut timing. [S60, S61, S65] (C)
@@ -404,14 +408,14 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `chewbacca-captured` | pasaana · separation | The Knights of Ren capture Chewbacca. He survives the apparent destruction of his transport, though his friends initially believe him dead. [S135, S154] (C) |
 | `kijimi-translation` | kijimi-city · droidsmith | C-3PO consents to the memory operation needed for Babu Frik to recover the inscription. It gives the location of the lost wayfinder. [S145, S148, S154] (C) |
 | `chewbacca-rescue` | kijimi (ship overhead) · rescue | Zorii’s data-medallion gives Poe access to the ship. Poe and Finn recover Chewbacca. Rey learns her family’s connection to Palpatine during this part of the quest. [S110, S112, S135, S147, S154] (C) |
-| `second-wayfinder` | throne-room-wreck · search | Rey finds the second device in the wreckage. Kylo destroys it. The device from Mustafar still exists. [S110, S138, S139, S150, S154] (C) |
+| `second-wayfinder` | throne-room-wreck · search | The dagger identifies the wreck on the Endor moon. Rey finds the second device there. Kylo destroys it. The device from Mustafar still exists. [S110, S138, S139, S150, S154, S164] (C) |
 | `kef-bir-duel` | kef-bir · duel | Leia reaches out to her son. Rey wounds him and then heals him. She leaves the moon, while Ben discards his Sith weapon. [S110, S114] (C) |
 | `kijimi-destroyed` | kijimi · demonstration | Palpatine sends a Sith warship to destroy Kijimi. The travelling party has already left. [S151, S154] (C) |
 | `rey-returns-to-ahch-to` | ahch-to · retreat | Rey returns to Luke’s island. His spirit encourages her to face Palpatine, and she takes his X-wing on the next leg. [S32, S110, S154] (C) |
-| `exegol-path` | ahch-to → exegol · navigation | Rey uses the surviving device from Ben’s ship and transmits a course the Resistance can follow. The transfer and transmission are checked against the secondary synopsis. [S110, S139, S154] (C) |
+| `exegol-path` | ahch-to → exegol · navigation | Rey reaches Exegol in Luke’s X-wing. The Resistance receives the transmitted course and follows it. Marvel’s licensed adaptation shows the transmission and briefing. The hardware transfer from Ben’s ship still relies on the secondary synopsis. [S110, S139, S154, S163] (C) |
 | `exegol-fleet` | exegol · fleet engagement | Poe leads the Resistance attack. Finn and Jannah act against a command ship. Lando and Chewbacca bring civilian reinforcements. [S111, S112, S135, S151–S153] (C) |
 | `citadel-confrontation` | sith-citadel · separate confrontation | Rey faces Palpatine with help from the Jedi who came before her. Ben gives his life to restore hers after she defeats Palpatine. [S110, S114, S140, S141] (C) |
-| `tatooine-tribute` | lars-farm · epilogue | Rey buries Luke and Leia’s lightsabers at the abandoned homestead. She gives her name as Skywalker. [S11, S110, S154] (C) |
+| `tatooine-tribute` | lars-farm · epilogue | Rey buries Luke and Leia’s lightsabers at the abandoned homestead. She gives her name as Skywalker. The studio’s discussion identifies the homestead and both lightsabers. [S11, S110, S154, S160] (C) |
 
 ## 5. Journeys
 
@@ -445,6 +449,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | ID | Party and ordered places | Leg evidence |
 |---|---|---|
 | `jar-jar-to-nass` | Jar Jar, Qui-Gon and Obi-Wan · naboo → otoh-gunga | Jar Jar guides the Jedi to his underwater home for their first audience with Nass. [S52, S63] (C) |
+| `nass-to-theed` | Jar Jar, Qui-Gon and Obi-Wan · otoh-gunga → theed | Nass provides underwater transport after the audience. The Naboo core is a scene anchor between endpoints, with no tunnel geometry assigned. [S63, S155, S156, S161] (C) |
 | `queens-delegation` | Padmé and party · naboo → tatooine → coruscant → naboo | The planned appeal requires an unplanned stop for parts. Padmé returns when the Senate offers no timely relief. On Tatooine, cabin occupants and the group visiting Watto’s shop are separate participant lists. [S53, S60, S65] (C) |
 | `anakin-leaves-home` | Anakin with Qui-Gon · mos-espa → coruscant → naboo | Anakin leaves Shmi after winning his freedom. The Jedi bring him before the Council, then he accompanies them to Naboo. [S61, S65] (C) |
 | `naboo-fighter-sortie` | Anakin · naboo → naboo-control-ship | His fighter reaches the orbital target. Padmé’s goal is the viceroy on the ground. The Gungans fight the droids on the surface. [S60, S65, S66] (C) |
@@ -594,8 +599,8 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 
 ## 7. Open questions
 
-- **Resume at the Episode I scene checks in §7.** Resolve the underwater trip, the Tatooine departure encounter and the Theed duel site. Then verify the Episode IX transfer of the surviving wayfinder against a scene-level or licensed primary source.
-- **Remaining detail from gates 1–4.** Check Episode IV secondary sites, Episode V’s fleet rendezvous, smaller Endor stops, the Episode I underwater passage, Tatooine departure encounter and the interior duel route. Verify what the film names on screen. The studio accounts supply scene anchors but the films were not screened for dialogue or frame order.
+- **Resume at Episode IV local sites.** Check the Jundland encounter, Obi-Wan’s home and the Yavin briefing. Then check the Episode V fleet rendezvous and the Episode VI Ewok village.
+- **Remaining detail from gates 1–4.** Check Episode IV secondary sites, Episode V’s fleet rendezvous, smaller Endor stops, the exact interior route of the Episode I duel, and the transfer of the working wayfinder from Ben’s ship in Episode IX. Verify what the film names on screen. The studio accounts supply scene anchors but the films were not screened for dialogue or frame order.
 - **Map precision.** Twenty system cells agree across the two PDFs in §2. Eleven sequel systems have rows only in the newer index, and Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
 - **Coverage boundary.** Standalone films, television, current-continuity books and comics remain unassessed. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
