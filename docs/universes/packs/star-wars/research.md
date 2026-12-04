@@ -1,6 +1,6 @@
 # Star Wars galaxy atlas research
 
-**In progress.** The packet currently covers principal journeys in the original and prequel trilogies. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Other screen and publishing branches still need separate coverage decisions. [S1, S2, S16] (C)
+**In progress.** The packet currently covers the principal routes in the first seven numbered releases. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Other screen and publishing branches still need separate coverage decisions. [S1, S2, S16] (C)
 
 | Gate | Work and release year [S2] (C) | Coverage |
 |---|---|---|
@@ -10,7 +10,7 @@
 | 4 | I · The Phantom Menace (1999) | Blockade, repair stop, Senate and Council audiences, return and concurrent battle parties checked against studio accounts. [S49, S53, S60, S61, S65] (C) |
 | 5 | II · Attack of the Clones (2002) | Investigation and protection parties traced separately through their reunion on Geonosis. Their return to Naboo is gated here. [S60, S65, S68, S73–S80] (C) |
 | 6 | III · Revenge of the Sith (2005) | Principal missions, four Order 66 cutaways, the Mustafar parties and the twins’ separate destinations checked. [S78, S83–S94, S96] (C) |
-| 7 | VII · The Force Awakens (2015) | Pending |
+| 7 | VII · The Force Awakens (2015) | Jakku escape, Takodana split, Hosnian destruction, two Starkiller parties and Ahch-To coda checked. [S99–S118] (C) |
 | 8 | VIII · The Last Jedi (2017) | Pending |
 | 9 | IX · The Rise of Skywalker (2019) | Pending |
 
@@ -76,6 +76,19 @@ Kamino is an ocean planet beyond the Outer Rim. Dex places it twelve parsecs sou
 | Felucia | Outer Rim | R-6 | 35 | 18 |
 | Cato Neimoidia | Colonies | N-11 | 17 | 9 |
 | Saleucami | Outer Rim | S-8 | 92 | 46 |
+
+**Episode VII systems.** The newer index adds five searchable system names for which the 2015 index returned no match. The sixth row uses the later licensed identification of Starkiller’s host world as Ilum. Keep that alias in the edition note. The Episode VII story label is Starkiller Base. [S46–S48, S108, S118] (C)
+
+| System in S48 | Region | Grid | 61-page PDF page |
+|---|---|---|---:|
+| Jakku | Inner Rim | I-13 | 25 |
+| Takodana | Mid Rim | J-16 | 51 |
+| D’Qar | Outer Rim | O-17 | 12 |
+| Hosnian Prime | Core Worlds | M-12 | 23 |
+| Ahch-To | Unknown Regions | F-13 | 1 |
+| Ilum | Unknown Regions | G-7 | 24 |
+
+Ilum also appears at G-7 on viewer page 47 of S47. Naboo and D’Qar share O-17 on S48 but belong to different regions. Grid cells do not double as region identifiers. [S47, S48] (C)
 
 ## 3. Places
 
@@ -173,6 +186,22 @@ Gate 4 marks the first sustained story role of Coruscant in this pass. The city 
 | `polis-massa-outpost` | Polis Massa · medical outpost on a planetoid · Polis Massa asteroid field | The original world broke apart. The medical facility serves the research base in the surviving field. `birth-of-twins`. [S89] (C) |
 
 **Earlier places, new eras.** Gate 6 adds the raid on the Jedi Temple, the declaration of Empire in the Senate and the infant arrivals on Alderaan and Tatooine. These details belong to the prequel layer of each place. [S58–S60, S78, S89, S90] (C)
+
+### Episode VII places · gate 7
+
+| ID | Name, type and parent | Story role and events |
+|---|---|---|
+| `jakku` | Jakku · desert planet · Inner Rim | Rey makes a living recovering salvage from old wrecks. Two local settlements anchor different parts of the opening story. `jakku-chart`, `falcon-escape`. [S48, S100, S101, S110] (C) |
+| `tuanul` | Tuanul · village · Jakku | Poe meets Lor San Tekka here. The First Order’s arrival separates Poe from the chart. `jakku-chart`. [S100, S112–S114] (C) |
+| `niima` | Niima Outpost · settlement · Jakku | Unkar Plutt controls the salvage market. Rey, Finn and BB-8 escape the planet aboard the Falcon. `falcon-escape`. [S10, S101, S110, S111] (C) |
+| `finalizer` | Finalizer · mobile flagship · at Jakku during the opening | Poe is taken prisoner aboard the ship. Finn frees him and they try to escape together. `tie-escape`. [S102, S111, S112, S118] (C) |
+| `eravana` | Eravana · mobile freighter · position after Jakku | Han and Chewbacca recover the Falcon aboard their bulk freighter. Its system cell is unknown. `falcon-recovered`. [S10, S103] (C) |
+| `takodana` | Takodana · planet · Mid Rim | Han brings the party to Maz for help getting the droid to the Resistance. Rey’s route diverges here. `raid-on-takodana`. [S48, S104, S105, S110] (C) |
+| `maz-castle` | Maz’s castle · lakeshore stronghold · Takodana | Travellers gather under Maz’s protection. Rey encounters the Skywalker lightsaber here before the First Order raid. `castle-vision`. [S104, S105, S110] (C) |
+| `hosnian-prime` | Hosnian Prime · capital world at gate 7 · Core Worlds | The New Republic Senate meets on this world when Starkiller Base fires. `hosnian-destruction`. [S48, S107, S108] (C) |
+| `dqar` | D’Qar · Resistance base world · Outer Rim | Leia directs the Resistance from this world. Its pilots depart for Starkiller Base. `starkiller-strike`. [S106, S115, S116] (C) |
+| `starkiller` | Starkiller Base · planetary installation · Unknown Regions | The First Order holds Rey here. Finn’s party and Poe’s pilots arrive on different missions. `shield-mission`, `starkiller-strike`, `starkiller-duel`. [S108, S110–S112, S117] (C) |
+| `ahch-to` | Ahch-To · ocean world · Unknown Regions | Luke lives in seclusion on an island. Rey reaches him at the close of this film. `island-meeting`. [S109, S110] (C) |
 
 ## 4. Events
 
@@ -290,6 +319,24 @@ The investigation and protection assignment run concurrently after the pursuit o
 
 The Order 66 entries identify concurrent deployments. The list does not assert a strict shooting order among the four cutaways.
 
+### Episode VII events · gate 7
+
+| ID | Scene and places | Participants and result |
+|---|---|---|
+| `jakku-chart` | tuanul · opening | Lor San Tekka gives Poe a chart fragment. BB-8 escapes with it. Poe is captured and Kylo kills the explorer. [S100, S112–S114] (C) |
+| `bb8-finds-rey` | jakku · after the raid | Rey encounters the droid in the desert. BB-8 is carrying a clue to Luke’s whereabouts. [S110, S113] (C) |
+| `tie-escape` | finalizer → jakku · prison escape | The deserting FN-2187 frees Poe. Poe gives him the name Finn. The two crash on Jakku and are separated. [S111, S112, S118] (C) |
+| `falcon-escape` | niima, jakku · pursuit | Finn joins Rey and BB-8. They get off Jakku in the Millennium Falcon, then still in Unkar Plutt’s possession. [S10, S101, S110, S111] (C) |
+| `falcon-recovered` | eravana · encounter in space | Han and Chewbacca recover their former ship. The two freighters have distinct paths after the encounter. [S10, S103] (C) |
+| `castle-vision` | maz-castle · stop for help | Rey experiences a vision when the Skywalker lightsaber calls to her. She refuses it. Maz entrusts the weapon to Finn. [S105, S110] (C) |
+| `hosnian-destruction` | starkiller, hosnian-prime · first firing | The First Order destroys the New Republic capital with its planetary weapon. The Resistance headquarters remains on D’Qar. [S106–S108, S115] (C) |
+| `raid-on-takodana` | takodana, maz-castle · attack | First Order forces raid the castle. Poe’s Resistance pilots engage them, but Kylo captures Rey and takes her away. [S104, S110, S114, S116] (C) |
+| `shield-mission` | starkiller · landing party | Han, Chewbacca and Finn go to the base while the pilots prepare their attack. Phasma lowers the shields under duress. Rey escapes captivity. [S110, S111, S117] (C) |
+| `han-confronts-ben` | starkiller · meeting inside the base | Han tries to bring his son Ben home. Kylo kills him. [S114] (C) |
+| `starkiller-duel` | starkiller · lightsaber confrontation | Kylo wounds Finn. Rey takes up the lightsaber and defeats Kylo. [S110, S111, S114] (C) |
+| `starkiller-strike` | dqar → starkiller · fighter mission | Poe leads the starfighter attack from the Resistance base. The fighters destroy the weapon. [S106, S108, S112, S116] (C) |
+| `island-meeting` | ahch-to · coda | Rey reaches Luke’s island with the Falcon. Reserve Luke’s response and what follows for gate 8. [S10, S109, S110] (C) |
+
 ## 5. Journeys
 
 | ID · gate | Travelers and ordered places | What each leg establishes |
@@ -347,6 +394,17 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `padme-to-polis-massa` | Padmé and Obi-Wan · coruscant → mustafar → polis-massa-outpost | Obi-Wan travels hidden on Padmé’s outbound ship. After the duel he takes her for medical aid. Anakin stays behind on Mustafar. [S60, S65, S78, S89] (C) |
 | `leia-to-alderaan` | Leia with Bail · polis-massa-outpost → alderaan | Bail takes the infant home to his family. [S89, S90] (C) |
 | `luke-to-lars` | Luke with Obi-Wan · polis-massa-outpost → tatooine → lars-farm | Obi-Wan takes the infant to the Lars family. The final two markers represent arrival at a world and its local destination. [S11, S78, S89] (C) |
+
+### Episode VII journeys · gate 7
+
+| ID | Party and ordered places | Leg evidence |
+|---|---|---|
+| `poe-and-finn-escape` | Poe, then Finn and Poe · tuanul → finalizer → jakku | Poe is captured on the first leg. Finn frees him for the second. Their paths separate at the crash. [S100, S111, S112, S118] (C) |
+| `jakku-to-maz` | Rey, Finn and BB-8 · niima → eravana → maz-castle | They leave Jakku in the Falcon. Han and Chewbacca join the onward mission after recovering their ship. [S10, S101, S103, S105, S110, S111] (C) |
+| `rey-in-custody` | Rey with Kylo · takodana → starkiller | Kylo takes Rey as his prisoner before she can accompany the others to Resistance headquarters. [S110, S111, S114] (C) |
+| `starkiller-ground-party` | Han, Chewbacca and Finn · dqar → starkiller | Finn helps plan the operation, then accompanies the landing party to disable the shields and find Rey. [S106, S111, S117] (C) |
+| `poe-starkiller` | Poe and Resistance pilots · dqar → starkiller | The fighters launch from D’Qar and attack the weapon. Their route does not include the landing party’s interior stops. [S106, S112, S116] (C) |
+| `rey-finds-luke` | Rey and Chewbacca · dqar → ahch-to | The Falcon brings Rey to Luke. The departure waypoint is the Resistance base on D’Qar. Only Rey is placed at the hillside meeting. [S10, S106, S109, S110] (C) |
 
 ## 6. Codex
 
@@ -406,11 +464,23 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `tion-medon` | Port administrator on Utapau. He warns Obi-Wan about the Separatist presence while the planet is under occupation. [S85, S95] (C) |
 | `tarfful` | Wookiee leader on Kashyyyk. He helps defend Kachirho and aids Yoda’s evacuation. [S86, S87] (C) |
 
+### Episode VII codex · gate 7
+
+| ID | Entry | Scope and disclosure |
+|---|---|---|
+| `rey` | Rey · Jakku scavenger | She helps BB-8 and leaves Jakku with Finn. Defer later family disclosures. [S110, S113] (C) |
+| `finn` | Finn · former First Order stormtrooper | Known as FN-2187 before Poe names him. He helps Rey and returns to Starkiller to find her. [S111, S112] (C) |
+| `poe-dameron` | Poe Dameron · Resistance pilot | Leia sends Poe for the chart fragment. He leaves the fragment in BB-8’s care. [S112, S113] (C) |
+| `bb8` | BB-8 · astromech | Poe’s droid safeguards the fragment and later rejoins him. [S112, S113] (C) |
+| `maz-kanata` | Maz Kanata · host on Takodana | Han turns to Maz for help. Her possession of the lightsaber is established here. Its earlier chain of custody remains open. [S104, S105] (C) |
+| `kylo-ren` | Kylo Ren · First Order leader in the field | Gate 7 reveals his connection to Han and Leia. Keep that disclosure out of introductory material before the reveal. [S114] (C) |
+| `resistance` | Resistance · organization | Leia founds a small force to monitor the First Order. Its headquarters and the New Republic Senate occupy different systems. [S106, S107, S115] (C) |
+
 ## 7. Open questions
 
-- **Resume at Episode VII (gate 7).** Verify the Jakku parties and Falcon departure, Takodana capture, D’Qar, Starkiller Base and the Ahch-To coda. Distinguish the Hosnian system from Coruscant, and the Resistance base from the New Republic capital.
+- **Resume at Episode VIII (gate 8).** Trace the D’Qar evacuation, the fleet pursuit, Rose and Finn at Canto Bight, Rey’s departure from Ahch-To, and the Crait evacuation. Distinguish Luke’s physical location from his appearance on Crait.
 - **Remaining detail from gates 1–4.** Check Episode IV secondary sites, Episode V’s fleet rendezvous, smaller Endor stops, the Episode I underwater passage, Tatooine departure encounter and the interior duel route. Verify what the film names on screen. The studio accounts supply scene anchors but the films were not screened for dialogue or frame order.
-- **Map precision.** Nineteen system cells agree across the two PDFs in §2. Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
+- **Map precision.** Twenty system cells agree across the two PDFs in §2. Five sequel systems have rows only in the newer index, and Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
 - **Coverage boundary.** Standalone films, television, current-continuity books and comics remain unassessed. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ## 8. Track A additions
