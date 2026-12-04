@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Reconcile repeated sites across book gates and extend the remaining country, school and prison reference sites. Check exact textual mentions before assigning a first book.
-updated: 2026-12-04T05:39:46Z
+next-action: Check the Hogwarts storage-room visit in book six against its book-seven identification, the lake and castle approach routes, and remaining castle-level pins. Continue the major-character inventory before build handoff.
+updated: 2026-12-04T05:48:47Z
 idle-runs: 0
-note: Added two Godric’s Hollow sites, three witnessed events and five spoiler-gated concepts.
+note: Added three offstage sites, three events and sixteen recurring-place era records.
 
 # The Wizarding World (Harry Potter)
 
@@ -105,3 +105,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T05:36:07Z: 138 place IDs, 261 event IDs, 38 journey IDs and 45 codex IDs now have entries. Both graves, both school notices, the stone in the forest and Harry’s wand repair have direct locators. Research d98949cc57889154d31992526785a46025cd0367. Sources 6ddfc04ba45a956b63cd8ff92527e4412d5a42b2.
 
 - 2026-12-04T05:39:46Z: 140 places, 264 events, 38 journeys and 50 codex entries. The village memorial and cottage gate have separate stops, and the school visions now have physical witness locations. Lupin’s confirmation of the stag form is gated to book three, chapter 22. Research b8d5e0343aab2b7c0b25ed30840c6e1254d78c33. Sources 087cfd83a027dd7c88a9a179c6bac723fa4ef8f1.
+
+- 2026-12-04T05:48:47Z: 143 places, 267 events, 38 journeys, 50 codex entries and 23 recurring-place era records. The school references first occur before the foreign delegations arrive. The fourth-year room anecdote is separate from Dobby’s later identification. Research d9a30b33be4631ef6b37f396e9dc851f7c6394ff. Sources b119002d24ff057f0e89a7662b7aaf73c4a1d7f5.
