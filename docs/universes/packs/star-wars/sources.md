@@ -234,3 +234,26 @@ Official clip descriptions were read as text. The Marvel preview panels were ins
 | S162 | [Release changes, Return of the Jedi ending](https://en.wikipedia.org/wiki/Changes_in_Star_Wars_re-releases) | Secondary edition history for Naboo added in 2004. The independent Lucasfilm history S57 dates Coruscant to the 1997 edit. |
 | S163 | [Marvel, The Rise of Skywalker Adaptation #5, preview at AIPT](https://aiptcomics.com/2025/06/06/marvel-preview-star-wars-the-rise-of-skywalker-adaptation-5/) | Direct inspection of preview images 3–5. The Resistance receives Red Five’s transmitted course, recognizes Rey and briefs the fleet to follow. The panels do not depict removal of a wayfinder from a TIE. |
 | S164 | [Marvel, The Rise of Skywalker Adaptation #4, preview at AIPT](https://aiptcomics.com/2025/05/23/marvel-preview-star-wars-the-rise-of-skywalker-adaptation-4/) | Direct inspection of preview images 3–4. The group identifies the wreck on the Endor moon from the dagger, and the surf obstructs immediate passage. |
+
+## Original trilogy scene checks
+
+The 1980 release comparison is especially useful for separating the fleet’s position from the proposed next rendezvous. The location names are reference labels unless a scene or dialogue source establishes otherwise.
+
+| ID | Source | Evidence used |
+|---|---|---|
+| S165 | [Jundland Wastes](https://www.starwars.com/databank/jundland-wastes) | Tatooine terrain where the wastes meet the Dune Sea. |
+| S166 | [Obi-Wan Kenobi’s House](https://www.starwars.com/databank/obi-wan-kenobis-house) | Jundland location and intended recipient of R2-D2’s message. |
+| S167 | [Jan Dodonna](https://www.starwars.com/databank/jan-dodonna) | Yavin command and briefing plan. |
+| S168 | [40 Memorable Moments in A New Hope](https://www.starwars.com/news/40-memorable-moments-in-star-wars-a-new-hope) | Lucasfilm’s scene account of Leia’s message, the lightsaber and Dodonna’s briefing. |
+| S169 | [Detention-level scene, A New Hope](https://www.starwars.com/video/luke-we-re-going-to-have-company) | Official clip description locates Han, the guards and the detention level. |
+| S170 | [Dianoga](https://www.starwars.com/databank/dianoga) | Compactor scene following the cell rescue. |
+| S171 | [Empire at 40: changes to the original ending](https://www.starwars.com/news/empire-at-40-star-wars-the-empire-strikes-back-ending-changes) | Lucasfilm’s shot comparison documents separate ships, the medical bay, a future meeting on Tatooine and departure of the Falcon. |
+| S172 | [Carbon-freezing](https://www.starwars.com/databank/carbon-freezing) | Cloud City installation, intended captive, test subject, release at Jabba’s palace. |
+| S173 | [Executor](https://www.starwars.com/databank/executor) | Vader’s flagship at Hoth, Bespin and Endor. |
+| S174 | [Bright Tree Village](https://www.starwars.com/databank/bright-tree-village) | Treetop location, prisoners, adoption and later celebration. |
+| S175 | [Teebo](https://www.starwars.com/databank/teebo) | Net capture, membership of the captured party and journey to the village. |
+| S176 | [Chief Chirpa](https://www.starwars.com/databank/chief-chirpa) | Decision to adopt the visitors and help fight the Empire. |
+| S177 | [The Force](https://www.starwars.com/databank/the-force) | Energy field associated with life. Use the concept’s Episode IV introduction at gate 1. |
+| S178 | [Galactic Empire](https://www.starwars.com/databank/galactic-empire) | Imperial authority and coercion. Restrict introductory copy to the Empire the rebels face at gate 1. |
+| S179 | [Darth Vader](https://www.starwars.com/databank/darth-vader) | Imperial agent, confrontation with Obi-Wan and later relationship disclosures. |
+| S180 | [Star Wars in the UK: Star Wars Weekly #3](https://www.starwars.com/news/star-wars-in-the-uk-star-wars-weekly-3) | Lucasfilm’s retrospective on the comic adaptation identifies the Tusken encounter in the Jundland Wastes. S32 separately checks the film narrative. |
