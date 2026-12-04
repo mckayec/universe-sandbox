@@ -1,6 +1,6 @@
 # Harry Potter atlas research
 
-**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, and principal scenes throughout books 3–5. The sixth-book pass covers its first seventeen chapters. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
+**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, and principal scenes throughout books 3–5. Book 6 has an initial scene inventory through the funeral. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
 
 | Gate | Work | Year | Scene coverage |
 |---|---|---|---|
@@ -9,7 +9,7 @@
 | 3 | Harry Potter and the Prisoner of Azkaban | 1999 | 22/22 chapters have partial coverage. Chapters 1–3 checked against Scholastic’s excerpt. |
 | 4 | Harry Potter and the Goblet of Fire | 2000 | 37/37 chapters have partial coverage. Publisher excerpt for chapters 1–6. |
 | 5 | Harry Potter and the Order of the Phoenix | 2003 | 38/38 chapters have partial coverage, with chapters 1–4 checked against the publisher excerpt. |
-| 6 | Harry Potter and the Half-Blood Prince | 2005 | 17/30 chapters have partial coverage. Publisher guides and selected extracts supplement the chapter locators. |
+| 6 | Harry Potter and the Half-Blood Prince | 2005 | 30/30 chapters have partial coverage. Publisher guides and selected extracts supplement the chapter locators. |
 | 7 | Harry Potter and the Deathly Hallows | 2007 | Not started |
 
 Title and year evidence for all seven rows: [B1, B2] (C). Scope for this pass excludes the stage play, companion volumes, screenplays, games and filming locations.
@@ -137,8 +137,10 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `budleigh-babberton` · Budleigh Babberton | Village, precise position unresolved | Ch. 4. Dumbledore brings Harry here on the way to the Weasleys. [H4] (L) | `slughorn-recruitment` |
 | `slughorn-lodging` · Slughorn’s borrowed house | Temporary residence in Budleigh Babberton | Ch. 4. The absent owners are on holiday. Slughorn is using their house while avoiding attention. [H4] (L) | `slughorn-recruitment` |
 | `wizard-wheezes` · Weasleys’ Wizard Wheezes | Shop in Diagon Alley | Ch. 6. The family visits the twins’ busy shop on a shopping trip through an otherwise subdued district. [H5, H6] (C) | `twins-shop-visit` |
-| `gaunt-home` · Gaunt family home | House near Little Hangleton, represented in memory | Ch. 10. Bob Ogden calls on the Gaunts in his official capacity. Harry experiences the visit through the Pensieve at Hogwarts. [H9] (L) | `ogden-visit`, `morfin-recollection` |
+| `gaunt-home` · Gaunt family home | House near Little Hangleton, represented in memory | Ch. 10. Bob Ogden calls on the Gaunts in his official capacity. Harry experiences the visit through the Pensieve at Hogwarts. [H9, H12] (C) | `ogden-visit`, `morfin-recollection` |
 | `riddle-orphanage` · Tom Riddle’s orphanage | Residential institution, seen in memory | Ch. 13. Dumbledore remembers meeting Tom as a child. The atlas has no verified street address. [H9, H10] (L) | `orphanage-invitation` |
+| `sea-cave` · Coastal cave | Unlocated sea cave with an interior lake | Ch. 25–26. Harry and Dumbledore approach from the sea and cross the underground water in a boat. Keep this separate from the lake at Hogwarts. [H14, H15] (C) | `cave-crossing` |
+| `cave-island` · Island with basin | Interior of the sea cave | Ch. 26. Dumbledore drinks the potion so that Harry can reach the locket. Its identity changes when Harry examines it later. [H11, H14, H15] (C) | `cave-basin` |
 
 ## 4. Events
 
@@ -355,6 +357,20 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `minister-at-burrow` | `the-burrow` · Harry and Scrimgeour | Ch. 16. Percy arrives with the Minister. Harry declines to lend the Ministry his public support. [H11] (L) |
 | `morfin-recollection` | `headmaster-office` · Harry and Dumbledore | Ch. 17. Morfin’s memory places young Riddle at the Gaunt home. The Riddle murders and Morfin’s false confession are explained separately. Keep them out of the witnessed portion of the memory. [H9, H10] (C) |
 | `altered-slughorn-memory` | `headmaster-office` · Harry and Dumbledore | Ch. 17. Slughorn’s edited recollection interrupts the account of a conversation with Riddle. Dumbledore asks Harry to secure the unaltered memory. [H9, H10] (C) |
+| `ron-poisoned` | `hogwarts-castle` | Ch. 18. Harry brings Ron to Slughorn after he eats chocolates containing a love potion. The mead Ron drinks afterward is poisoned. Harry uses a bezoar. [H13] (L) |
+| `elf-assignment` | `hospital-wing` | Ch. 19. Recovering after the match, Harry summons Dobby and Kreacher and asks them to follow Draco. [H11] (L) |
+| `hepzibah-visit` | `headmaster-office` | Ch. 20. Riddle views the founder relics in Hepzibah Smith’s possession. Harry observes the visit in memory. A separate recollection shows Riddle applying to teach at Hogwarts. [H10, H12, H13] (C) |
+| `hidden-room-report` | `room-of-requirement` | Ch. 21. The elves’ report leads Harry to the room Draco uses. Harry’s attempts to get inside fail. Record him in the corridor. [H11] (L) |
+| `slughorn-consents` | `hagrids-hut` | Ch. 22. Harry takes Felix Felicis and meets Slughorn en route to Hagrid. After Aragog’s burial, Harry persuades Slughorn to give him the memory. [H10, H13] (C) |
+| `memory-restored` | `headmaster-office` | Ch. 23. Harry and Dumbledore view the unedited conversation. Dumbledore uses it and other evidence to reason about the number and identities of Horcruxes. Keep the objects he proposes marked as his deductions. [H10, H11] (C) |
+| `bathroom-duel` | `hogwarts-castle` | Ch. 24. Harry injures Draco with the Prince’s handwritten spell. Snape intervenes. The book is subsequently hidden in the Room of Requirement. [H11, H13] (L) |
+| `coastal-departure` | `hogsmeade` | Ch. 25. Harry entrusts the map and remaining luck potion to his friends. He and Dumbledore leave for the coast. [H13, H14] (L) |
+| `cave-crossing` | `sea-cave` | Ch. 26. The pair passes the concealed entrance and crosses the underground lake. [H14, H15] (C) |
+| `cave-basin` | `cave-island` | Ch. 26. Harry helps Dumbledore finish the potion. Inferi attack when Harry seeks water. The travelers escape with what they believe to be their target. [H14, H15] (C) |
+| `sixth-year-tower` | `tower-handoff` | Ch. 27. After the flight from Hogsmeade, Draco disarms Dumbledore. Harry witnesses Snape kill Dumbledore on the tower. [H7, H14] (C) |
+| `prince-revealed` | `hogwarts-castle` | Ch. 28. During the pursuit Snape identifies himself as the textbook’s previous owner. Later Harry finds a note signed R.A.B. inside the substitute locket. These disclosures follow the tower confrontation. [H11, H15] (L) |
+| `hospital-debrief` | `hospital-wing` | Ch. 29. Ginny takes Harry to the injured and their visitors. The discussion of the fighting precedes the staff meeting in the headmaster’s office. [H11] (L) |
+| `white-tomb` | `hogwarts-lake` | Ch. 30. The mourners gather by the school lake for Dumbledore’s funeral. Harry subsequently tells his friends he intends to pursue the remaining Horcruxes. [H11, H15] (L) |
 
 ## 5. Journeys
 
@@ -415,6 +431,8 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 - **`slughorn-detour` · chapters 3–4.** `four-privet-drive` → `budleigh-babberton` → `slughorn-lodging` → `the-burrow`. Dumbledore takes Harry by Side-Along Apparition between settlements. The village house is reached locally. Bloomsbury’s chapter locator confirms the transport method. The stops come from the chapter guide. [H4, H5] (L)
 - **`sixth-year-late-arrival` · chapters 7–8.** `kings-cross` → `hogwarts-express` → `hogsmeade-station` → `hogwarts-castle` → `great-hall`. Harry misses the ordinary party leaving the train. Tonks accompanies him on foot, then Snape escorts him inside. [H7] (L)
 
+- **`cave-and-tower` · chapters 25–27.** `hogsmeade` → coast → `sea-cave` → `cave-island`. The party swims to the entrance and uses the boat inside. On the return Harry takes the weakened Dumbledore to `hogsmeade`, then the pair flies by broom to `tower-handoff`. Use schematic legs. [H14, H15] (L)
+
 ## 6. Codex
 
 - **`hagrid` · gate 1, chapter 1.** Dumbledore entrusts Harry’s transport to Hagrid. Sirius Black is identified as the lender of the motorcycle. Pin the journey to Hagrid. [P2] (C)
@@ -468,7 +486,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 ## 7. Open questions and continuation
 
-Chapters 8–17 have partial coverage. The first Potions questions have an official extract. Check the full newspaper scene, tower handoff and transfer from the first-year boats to the train against the novel before adding a detailed route. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Continue book 6 from chapter 18. Check the boundary between what Morfin remembers and what Dumbledore reconstructs before mapping the Riddle murders. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Book 7 has no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Chapters 8–17 have partial coverage. The first Potions questions have an official extract. Check the full newspaper scene, tower handoff and transfer from the first-year boats to the train against the novel before adding a detailed route. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Start Deathly Hallows at chapter 1, with separate routes for the meeting at Malfoy Manor and the evacuation from Privet Drive. Check the boundary between what Morfin remembers and what Dumbledore reconstructs before mapping the Riddle murders. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Book 7 has no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
