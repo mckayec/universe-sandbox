@@ -390,3 +390,11 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S256 | [Rising Malevolence, Lucasfilm rewatch](https://www.starwars.com/news/the-clone-wars-rewatch-rising-malevolence) and [episode gallery](https://www.starwars.com/series/clone-wars/rising-malevolence-episode-gallery) | Abregado encounter, disabled ships and rescue of the escape pod. |
 | S257 | [Shadow of Malevolence, Lucasfilm rewatch](https://www.starwars.com/news/the-clone-wars-rewatch-shadow-of-malevolence) and [episode gallery](https://www.starwars.com/series/clone-wars/shadow-of-malevolence-episode-gallery) | Shadow Squadron’s route and the distinction between the hospital and the attacking ship. |
 | S258 | [Destroy Malevolence, Lucasfilm rewatch](https://www.starwars.com/news/the-clone-wars-rewatch-destroy-malevolence) and [episode gallery](https://www.starwars.com/series/clone-wars/destroy-malevolence-episode-gallery) | Padmé and C-3PO aboard the cruiser, Republic rescue and collision with a moon. |
+
+## Evidence locators for the numbered films and Solo
+
+| ID | Opened source | What was verified |
+|---|---|---|
+| S259 | [DK, Star Wars Timelines](https://dk.com/products/9780241619346-star-wars-timelines) and [third-party searchable text](https://www.scribd.com/document/753471617/Star-Wars-Timelines) | The publisher confirms the edition. The third-party contents text supplies starting pages for nine battle entries. Its OCR corrupts some numbers and the publisher page did not expose those spreads. Use the page list to locate the evidence, not to certify a year. |
+| S260 | [Maul, Lucasfilm Databank](https://www.starwars.com/databank/maul) and [Who is Maul?](https://www.starwars.com/news/who-is-maul) | Lucasfilm places his Crimson Dawn base on Dathomir and identifies the conversation with Qi’ra in Solo. Neither text describes her arriving there. The IGN clip could not be played in this pass. |
+| S261 | [Discussion identifying the Expanded Edition, p. 189](https://scifi.stackexchange.com/questions/245994/how-does-rey-actually-get-to-exegol) | Secondary locator for checking the Ahch-To scene in Rae Carson’s adaptation. Neither the printed page nor the film sequence was independently inspected here. |
