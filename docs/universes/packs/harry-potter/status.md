@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Reconcile the remaining likely and inferred place and journey rows, then expand missing era and codex records.
-updated: 2026-12-04T05:21:51Z
+next-action: Expand omitted major concepts, characters and recurring-place eras. Check the chapter inventories for missing scene sites and named routes before handoff.
+updated: 2026-12-04T05:28:35Z
 idle-runs: 0
-note: Verified all nine remaining likely seventh-year event rows against the novel.
+note: Checked 8/8 remaining likely place rows and 2/2 remaining likely journey records against the novels.
 
 # The Wizarding World (Harry Potter)
 
@@ -99,3 +99,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T05:19:20Z: The prior 6 and current 13 account for 19/19 previously likely sixth-year events. Separated the pub and roadside, the elves’ briefing and report, and the school grounds from the later discovery of the locket note. Research 77309414511b0b14dffd15c195108249a233a2db. Sources c6e677b6fb0ddaf4549e9103b34fcb3597b5c531.
 
 - 2026-12-04T05:21:51Z: Located 9/9 outstanding seventh-year events in chapters 2–22. The existing seven-book inventory still contains 135 places, 255 events and 37 journeys. Research 4e0f7dc2b3736b9848494d1bf4a4bee23a040e08. Sources 9089dad800b14d769e3971bcb97ee440e6ac8787.
+
+- 2026-12-04T05:28:35Z: Eight place records and two journeys now have primary locators. The chapter 14 tower descriptor remains the early display label, and chapter 27 of book six identifies the highest tower. The two sixth-year detours distinguish each walk, swim, boat crossing, Apparition and broom flight. Research 5201acc8cfa63bc4a8ec15b54fc95a95e2f0e3e1. Sources 7165954e3f1db51a598740b470fd16dbf8bdf528.
