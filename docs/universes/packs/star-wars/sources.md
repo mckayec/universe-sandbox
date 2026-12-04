@@ -68,3 +68,30 @@ The official biographies span multiple films. Use the scenes specified below for
 |---|---|---|
 | S46 | [Lucasfilm, The Star Wars Galaxy](https://www.starwars.com/star-wars-galaxy-map) | Current map page identifies the displayed map as a companion to *Star Wars Timelines* and gives its grid scale. The rendered page exposed the map image but no usable appendix link in this read. |
 | S47 | [2015 Essential Atlas systems appendix](https://lumiere-a.akamaihd.net/v1/documents/starwars_7c65cf9e.pdf), linked from the [2012 companion article, updated June 2015](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion) | Historical system-level cells. The table in §2 records one-based PDF pages for all eight systems. This is a separate edition from the current *Timelines* companion. |
+| S48 | [Star Systems of the Galaxy, Disney-hosted 61-page appendix](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf) | System, region and grid rows opened for all ten systems in §2. [Discovery link](https://theorigin.de/star-wars/star-wars-galaxy-map/). The PDF identifies the checked edition by its contents and URL. The map page did not expose a direct appendix link, so its currently selected PDF revision is unconfirmed. |
+
+## Episode I continuation
+
+References below were opened for the named scenes and locations. The full film and individual frames were not examined in this pass.
+
+| ID | Source | Evidence used |
+|---|---|---|
+| S49 | [The Phantom Menace film guide](https://www.starwars.com/films/star-wars-episode-i-the-phantom-menace) | Release date for gate 4. |
+| S50 | [Naboo](https://www.starwars.com/databank/naboo) | Landscape and distinction between surface and underwater settlements. |
+| S51 | [Theed Royal Palace](https://www.starwars.com/databank/theed-royal-palace) | Seat of the elected monarchy and palace recapture. |
+| S52 | [Otoh Gunga](https://www.starwars.com/databank/otoh-gunga) | Lake Paonga, underwater city and breathable enclosures. |
+| S53 | [Naboo Royal Starship](https://www.starwars.com/databank/naboo-royal-starship) | Blockade escape, hyperdrive damage and repair stop. |
+| S54 | [Mos Espa](https://www.starwars.com/databank/mos-espa) | Tatooine port and local slavery. |
+| S55 | [Mos Espa Grand Arena](https://www.starwars.com/databank/mos-espa-grand-arena) | Boonta Eve race venue on the outskirts of the port. |
+| S56 | [Watto](https://www.starwars.com/databank/watto) | Enslavement of Anakin and Shmi, terms of the race wager. |
+| S57 | [Coruscant in Inside Intel](https://www.starwars.com/news/star-wars-inside-intel-coruscant) | 1997 Special Edition appearance, planet-wide city and Galactic Senate Building. |
+| S58 | [Galactic Senate](https://www.starwars.com/databank/galactic-senate) | Rotunda and delegations. |
+| S59 | [Jedi Temple](https://www.starwars.com/databank/jedi-temple) | Location and role on Coruscant. |
+| S60 | [Padmé Amidala](https://www.starwars.com/databank/padme-amidala) | Biography, History section. Blockade through delegation and three concurrent attacks. |
+| S61 | [Qui-Gon Jinn](https://www.starwars.com/databank/qui-gon-jinn) | Biography, History section. Anakin’s Council hearing and the Jedi duel on Naboo. |
+| S62 | [Jar Jar Binks](https://www.starwars.com/databank/jar-jar-binks) | Exile, travel with the Jedi and role in relations with the Gungans. |
+| S63 | [Boss Nass](https://www.starwars.com/databank/boss-nass) | Two distinct audiences, first in the city and later at the Sacred Place. |
+| S64 | [TC-14](https://www.starwars.com/databank/tc-14) | Reception aboard the opening diplomatic mission’s host ship. |
+| S65 | [Anakin Skywalker](https://www.starwars.com/databank/anakin-skywalker) | Shop, race, Council, return to Naboo, orbital battle and apprenticeship. |
+| S66 | [Naboo N-1 starfighter](https://www.starwars.com/databank/naboo-n-1-starfighter) | Single pilot with astromech socket. |
+| S67 | [Gungan Grand Army](https://www.starwars.com/databank/gungan-grand-army) | Ground force and transport of its shield generators. |
