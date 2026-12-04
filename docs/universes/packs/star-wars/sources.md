@@ -217,3 +217,20 @@ S10, S11, S32, S38, S88, S110–S114 and S135 supply earlier-location and travel
 | S152 | [Jannah](https://www.starwars.com/databank/jannah) | Former stormtrooper on Kef Bir and service with the Resistance. |
 | S153 | [Lando Calrissian](https://www.starwars.com/databank/lando-calrissian) | Gathering the citizens’ fleet with Chewbacca. |
 | S154 | [The Rise of Skywalker, plot synopsis](https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker#Plot) | Secondary narrative used for vehicle changes, destruction of the Kef Bir device, transmission to the fleet and the Lars farm epilogue. Compare S32, S110, S112, S114, S135 and S139. Scene-level film verification is outstanding. |
+
+## Scene and edition checks
+
+Official clip descriptions were read as text. The Marvel preview panels were inspected directly. They adapt the film and support only the scenes depicted.
+
+| ID | Source | Evidence used |
+|---|---|---|
+| S155 | [Gungan bongo submarine](https://www.starwars.com/databank/gungan-bongo-submarine) | Underwater craft with air-filled compartments. |
+| S156 | [Always a Bigger Fish](https://www.starwars.com/video/always-a-bigger-fish) | Episode I clip description places a Gungan submarine in the Naboo core. |
+| S157 | [Duel on Tatooine](https://www.starwars.com/video/duel-on-tatooine) | Episode I clip description identifies Qui-Gon’s opponent and the departure context. |
+| S158 | [Reactor Core Duel](https://www.starwars.com/video/reactor-core-duel) | Episode I clip description identifies Maul’s two opponents, the reactor sequence and the melting pit. |
+| S159 | [Sith speeder](https://www.starwars.com/databank/sith-speeder) | Maul approaches the royal ship on Tatooine. |
+| S160 | [From a Certain Point of View: Best Scene in The Rise of Skywalker](https://www.starwars.com/news/from-a-certain-point-of-view-star-wars-the-rise-of-skywalker-best-scene) | Lucasfilm editorial discussion identifies Rey at the Lars homestead and the saber burial. Only scene details used. |
+| S161 | [Episode I plot synopsis](https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace#Plot) | Secondary source for the travellers and endpoints of the underwater leg. S52, S63, S155 and S156 establish the city, audience, vehicle and core environment. |
+| S162 | [Release changes, Return of the Jedi ending](https://en.wikipedia.org/wiki/Changes_in_Star_Wars_re-releases) | Secondary edition history for Naboo added in 2004. The independent Lucasfilm history S57 dates Coruscant to the 1997 edit. |
+| S163 | [Marvel, The Rise of Skywalker Adaptation #5, preview at AIPT](https://aiptcomics.com/2025/06/06/marvel-preview-star-wars-the-rise-of-skywalker-adaptation-5/) | Direct inspection of preview images 3–5. The Resistance receives Red Five’s transmitted course, recognizes Rey and briefs the fleet to follow. The panels do not depict removal of a wayfinder from a TIE. |
+| S164 | [Marvel, The Rise of Skywalker Adaptation #4, preview at AIPT](https://aiptcomics.com/2025/05/23/marvel-preview-star-wars-the-rise-of-skywalker-adaptation-4/) | Direct inspection of preview images 3–4. The group identifies the wreck on the Endor moon from the dagger, and the surf obstructs immediate passage. |
