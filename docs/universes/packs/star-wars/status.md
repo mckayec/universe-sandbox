@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue at story-order entry 31, Senate Spy. Seek the remaining eight battle-date spreads and direct Ahch-To recovery evidence.
-updated: 2026-12-04T04:27:03Z
+next-action: Resume with Boba Fett’s S2E20–22 arc at story-order entry 42. Check objectives on the Endurance and subsequent travel. Eight DK battle-date spreads still need inspection.
+updated: 2026-12-04T04:31:01Z
 idle-runs: 0
-note: 13/13 films and 30/133 Clone Wars episodes have initial coverage. DK battle-date spreads directly checked 1/9.
+note: 13/13 films and 41/133 Clone Wars episodes have initial coverage. DK battle-date spreads directly checked 1/9.
 
 # Star Wars
 
@@ -70,3 +70,5 @@ Track C · view: Galaxy
 - 2026-12-04T04:22:56Z: Added six episodes in story order 25–30. Verified the Devaron system, separated Bane’s hideout from Mustafar and traced the Zillo Beast’s transfer. Research e01c929b7efc5741bccb49a68bb5d71a8d940bdf. Sources 0adb2eaebf0eee751e86eeb1c8b4a8d72eb45c8e.
 
 - 2026-12-04T04:27:03Z: Verified the Battle of Yavin spread on printed pages 194–195. The DK page check concerns chronology. Eight numerical film dates still lack a direct DK spread check. Research 6698c9b9fe9617117650da81e0307aa04acd9a18. Sources 4f234403e44e1e17eae52c41931199b7ccc7014a.
+
+- 2026-12-04T04:31:01Z: Covered the separate Geonosis parties, the Saleucami rescue and surface pursuit, and Satine’s shipboard and Coruscant stories. Research 22cadc2a257e3c9fd49f465abd80471ac92a5385. Sources 288782da8f34de23f03d2f447c57b61c2e50ab3e.
