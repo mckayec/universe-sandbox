@@ -79,7 +79,7 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `forbidden-forest` · Forbidden Forest | Beside Hogwarts grounds | Ch. 7 gives the warning. Ch. 15 supplies the detention journey into the forest. [P8, P18, P25] (C) | `forest-detention` |
 | `stone-chambers` · Chambers beneath the trapdoor | Connected rooms beneath Hogwarts | Ch. 16–17. The defenses lead toward the room containing the mirror. [P19, P20, P23] (C) | `chess-sacrifice`, `potion-choice`, `stone-recovered` |
 | `hospital-wing` · Hospital wing | School infirmary | Ch. 17. Harry recovers here after the confrontation. [P20] (L) | `hospital-explanation` |
-
+| `paddington` · Paddington station | London railway terminus | Ch. 5. Hagrid and Harry come up from the Underground after shopping. Mark the return stop only. [P6, P30] (C) | `paddington-farewell` |
 
 ### Gate 2 · Chamber of Secrets
 
@@ -187,6 +187,7 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `welsh-river-camp` · Welsh riverbank camp | Wales, river unnamed | Ch. 15. The trio overhear other fugitives before Ron leaves. Show the country only. [D7, D20] (C) | `ron-leaves-tent` |
 | `winter-hillside-camp` · Hillside camp | Schematic campsite, exact site unknown | Ch. 18. Harry looks out from the tent over a snowy valley after the escape from Godric’s Hollow. The scene precedes the move to the Forest of Dean. [D8, D20] (L) | `read-skeeter-account` |
 | `potterwatch-camp` · Potterwatch listening site | Schematic campsite, exact site unknown | Ch. 22. Ron tunes in while Harry is keeping watch. The presenters broadcast from a separate undisclosed location. [D9, D20] (L) | `potterwatch-at-camp` |
+| `nurmengard` · Nurmengard | Prison, coordinates unresolved | Ch. 18. Hermione identifies the prison built by Grindelwald and says that he was later held there. Gate the confrontation in its tower to chapters 23–24. [D21] (C) | `prisoner-confrontation` |
 
 ## 4. Events
 
@@ -231,7 +232,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `stone-recovered` | `stone-chambers` | Ch. 17. Harry finds Quirrell waiting. The mirror yields the Stone to Harry. [P20, P23] (C) |
 | `hospital-explanation` | `hospital-wing` | Ch. 17. Harry regains consciousness and talks with Dumbledore. Keep these explanations behind the final chapter’s disclosure. [P20] (L) |
 | `term-end-cup` | `great-hall` | Ch. 17. Gryffindor wins the House Cup at the closing feast. [P20] (L) |
-
+| `paddington-farewell` | `paddington` · Harry and Hagrid | Ch. 5. They eat while waiting for Harry’s train home. His September departure for school occurs at King’s Cross. [P6, P7, P30] (C) |
 
 ### Gate 2 · Chamber of Secrets
 
@@ -463,6 +464,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `station-encounter` | Non-geographic scene | Ch. 35. Harry experiences a place resembling King’s Cross and speaks with Dumbledore. He chooses to return. Keep this off the physical rail map. [D15] (C) |
 | `battle-resumes` | Hogwarts grounds → `great-hall` | Ch. 36. Narcissa conceals Harry’s survival, Hagrid carries him back, and Neville kills Nagini. Harry faces Voldemort in the Great Hall. [D16] (C) |
 | `epilogue-departure` | `platform-nine-three-quarters` | Epilogue only, nineteen years later. Harry and Ginny see Albus off for his first school year. Ron and Hermione accompany their family. [D17] (C) |
+| `prisoner-confrontation` | `nurmengard` · Voldemort and Grindelwald | Ch. 23–24. Harry perceives Voldemort confronting the prisoner while Harry is physically at Malfoy Manor. At Shell Cottage he identifies the cell. Render a viewpoint link. Harry’s interpretation of the prisoner’s denial belongs to ch. 35. [D21] (C) |
 
 ## 5. Journeys
 
@@ -475,7 +477,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 **`letters-follow-harry` · gate 1, chapter 3.** The Dursleys take Harry from `four-privet-drive` to `railview-hotel`, then drive to the coast and cross by boat to `hut-on-rock`. Use ordered stops. The chapter gives neither an identifiable port nor a route suitable for plotting road geometry. [P4] (C)
 
-**`first-shopping-trip` · gate 1, chapter 5.** Harry and Hagrid leave `hut-on-rock` by boat, travel to London and enter `diagon-alley` through `leaky-cauldron`. Their errands include `gringotts` and later `ollivanders`. They return through the pub and take the Underground to Paddington for Harry’s train home. [P6] (C)
+**`first-shopping-trip` · gate 1, chapter 5.** Harry and Hagrid leave `hut-on-rock` by boat, travel to London and enter `diagon-alley` through `leaky-cauldron`. Their errands include `gringotts` and later `ollivanders`. They return through the pub and take the Underground to `paddington` for Harry’s train home. [P6] (C)
 
 **`first-trip-to-hogwarts` · gate 1, chapters 6–7.** From `kings-cross`, Harry reaches `platform-nine-three-quarters` and takes the Hogwarts Express. After leaving the train at a small station, the first years follow Hagrid to `hogwarts-lake`, cross by boat and walk up to `hogwarts-castle`. The scene supplies the order and travel modes. Keep the arrival station unnamed at this point. [P7, P8] (C)
 
@@ -615,6 +617,8 @@ The first column gives a stable ID. The opening description belongs to the earli
 - **`spinners-end-vow` · chapter 2.** Only the participants and the reader witness this exchange. Harry starts his own sixth-year narrative at Privet Drive in the following chapter. [H2, H4] (L)
 
 - **`pensieve-witnesses` · book 6, chapters 10, 13 and 17.** Ogden, Dumbledore, Morfin and Slughorn contribute different perspectives. Show each witness and the location represented. The viewer remains in the headmaster’s office. [H9, H10] (C)
+
+- **`horcrux` · chapters 17 and 23.** The edited memory introduces the term. The recovered conversation establishes Riddle’s interest in dividing his soul. Dumbledore uses other evidence, including the diary, to reconstruct what Riddle attempted. Distinguish seven intended soul pieces from six intended Horcruxes. Keep these explanations out of the book-two diary card. [C17, H9, H18] (C)
 
 ### Gate 7 · Deathly Hallows
 
