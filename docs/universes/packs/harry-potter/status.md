@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Verify chapters 8–17 against a readable edition, especially the newspaper, tower and return train scenes. Continue the scene inventory in book 2.
-updated: 2026-12-04T02:22:31Z
+next-action: Continue book 2 at chapter 6, distinguishing the first voice from the writing and Mrs Norris discovery. Keep book 1 primary-text gaps in research §7 open.
+updated: 2026-12-04T02:27:33Z
 idle-runs: 0
-note: 17/17 first-novel chapters have partial coverage. The packet has 27 places, 37 events, 6 journeys and 7 codex entries. Books 2–7 await scene research.
+note: Book 1 has partial coverage in 17/17 chapters and book 2 in 5/18. Two of seven novels now have scene records. Books 3–7 are pending.
 
 # The Wizarding World (Harry Potter)
 
@@ -19,3 +19,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T02:19:44Z: Added the Potions classroom and Hagrid’s hut, separating the reported bank break-in from where Harry learns of it. Sources 538fca0b2ed2c213af53fcdcebdca2a651327194 and research 8f63c6ba517a59e0a4c0d0f1bcdbf3a780d8ed67.
 
 - 2026-12-04T02:22:31Z: Completed the first pass through the closing feast, retaining secondary evidence ratings and separating book-specific obstacles. Sources 11ce179df4c076756fe2a18330a4ff94757648d7 and research 9eb8fb6aa5b3a984f35073640a5c96d8e2be7c73. The prior full-text source was inaccessible. Research remains with ChatGPT.
+
+- 2026-12-04T02:27:33Z: Started the second reader gate. Recorded the summer rescue, wrong Floo destination and the separate school flight, including which side of the barrier the boys reach. Sources b3e58d1bcedd76bf848472726b64d756e763cf48 and research a6f35f5494855bd7de7537b7d85a5c2172d618a8.
