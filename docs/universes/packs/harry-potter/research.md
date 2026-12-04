@@ -757,8 +757,8 @@ The first column gives a stable ID. The opening description belongs to the earli
 
 - **`seven-potters-plan` · chapter 4.** Moody distinguishes twelve homes suggested as destinations from the seven pairs actually dispatched. Display the real Harry’s route separately from decoy assignments. [D1] (C)
 - **`locket-custody` · chapters 10–19.** Regulus directs the exchange in the cave. Kreacher keeps the original, Mundungus steals it, Umbridge obtains it, and the trio recover it at the Ministry. Only after Ron’s return does he destroy it. Use each chapter’s knowledge state for intermediate labels. [D5, D6, D8] (C)
-- **`hallows-symbol` · chapter 21.** Xenophilius interprets the triangle, circle and line through the Elder Wand, Resurrection Stone and Invisibility Cloak. The crossing in Hermione’s reading belongs to the tale. It supplies no location for the present-day travelers. [D9] (L)
-- **`goblin-ownership` · chapter 25.** Bill explains why a purchaser and a goblin maker can understand the ownership of the same object differently. This matters to the sword bargain before the vault entry. [D11] (L)
+- **`hallows-symbol` · chapter 21.** Xenophilius draws the wand as a line, the stone as a circle and the cloak as a triangle around both. The crossing in Hermione’s reading belongs to the tale. It supplies no location for the present-day travelers. [D9, D36] (C)
+- **`goblin-ownership` · chapter 25.** At Shell Cottage, Bill tells Harry that a purchaser can understand a sale as permanent while a goblin maker can retain a claim extending beyond the buyer’s lifetime. Bill offers this as a warning about bargaining with Griphook. Attribute the explanation to Bill. [D11, D36] (C)
 - **`diadem-witnesses` · chapters 29–31.** Rowena’s statue supplies the appearance of the lost object. Helena’s account links it with Albania. Harry infers Riddle’s movements. Use a reported historical location for the forest in Albania, separate from Harry’s witnessed search at Hogwarts. [D13, D14] (C)
 
 - **`resurrection-stone` · gate 7, chapters 21 and 34.** Introduce the stone as one of the gifts in the tale. Its recovery from the Snitch and use in the forest come later. [D25, D29] (C)
@@ -767,6 +767,16 @@ The first column gives a stable ID. The opening description belongs to the earli
 ## 7. Open questions and continuation
 
 Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Direct text checks cover the clipping, tower handoff, lake crossing, second-year detentions, Slytherin interview, Chamber return and third-year rescue [P29, C22, C23, A11]. The book gives no street route between the lake and train. Book four’s cave approach, maze-edge landing and three interview sites have direct text checks [G13, G14]. Book five’s station, giants’ valley, Christmas bus and Ministry party division are checked [O15, O16]. All 198 numbered chapters and the epilogue now have an initial pass. Twenty-three recurring places have era entries in §2. Twenty-one principal figures have spoiler-gated entries in §6. The 153 place cards link to all 280 events with physical anchors. The remaining event, Harry’s station-like encounter in book seven, has no physical map pin [D33]. The 38 journey IDs and 63 codex IDs are unique within their respective inventories. Continue checking omitted sites and concepts against the chapter inventories. Little Hangleton, the Riddle House and the graveyard already have distinct entries [G1, G6, G11]. The limits of Morfin’s recollection and the opening sixth-year sites are documented [H16, H17]. The actual order of the six arriving pairs is recorded in §5. Leave the intermediate safe houses unnamed except where chapter 5 identifies them [D18]. The zoo’s city, the boat landing used for the island hut and the railway alignment remain unresolved. All eight previously likely site entries and both outstanding sixth-year journeys now have direct chapter locators [P34, G18, H23, H24, D27]. Physical placement remains schematic where the text gives no coordinates.
+
+### Known gaps
+
+| Gap | Atlas impact | Build disposition |
+|---|---|---|
+| Exact castle geometry, the zoo’s city, the island-hut landing and the intervening railway alignment | An exact pin or drawn itinerary would add precision beyond the books. | Blocks exact placement only. Use labelled schematic sites and stop order. |
+| The same room or object can acquire a different identity later | A visible label can disclose the Lestrange courtroom number or the identity of the tiara before Harry learns it. | Blocks a shared all-years label. Use the earliest name and reveal later identities at the chapter recorded in the entry. |
+| Scene and character inventory across seven novels remains selective | Chapter coverage counts chapters containing an entry. It cannot establish that every scene, figure or journey in that chapter was checked. | Blocks a claim of exhaustive canon coverage. The source ledger documents what each selected row supports. |
+
+All 153 place IDs, 281 event IDs, 38 journey IDs and 63 codex IDs are unique within their sections. Each of the 280 events with a physical anchor can be reached from its place card. The remaining event is the station-like experience in chapter 35 of book seven. These checks concern the written packet. Runtime filters and rendered placements require a PR build.
 
 ## 8. Track A additions
 
