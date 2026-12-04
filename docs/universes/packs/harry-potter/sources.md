@@ -74,3 +74,11 @@ The chapter guides are secondary. Contemporary chapter numbering follows the boo
 | C18 | [Harry Potter Lexicon, chapter 18](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs18/) | Dobby released. Secondary book guide. |
 | C19 | [Official bathroom entry](https://www.harrypotter.com/fact-file/locations/moaning-myrtles-bathroom) and [Hidden entrances](https://www.harrypotter.com/features/web-hidden-entrances-wizarding-world) | Myrtle’s room and opening the marked sink. The second source includes a short book excerpt. No floor number adopted. |
 | C20 | [Official diary entry](https://www.harrypotter.com/fact-file/objects/tom-riddles-diary) | Ginny’s connection and the fang that destroys the diary. The reference’s later-series explanation stays outside the second-book layer. |
+
+## Book 3 · departure from Privet Drive
+
+| ID | Opened source | Evidence and limits |
+|---|---|---|
+| A1 | J. K. Rowling, [Scholastic US edition, chapters 1–3](https://www.scholastic.com/hpread/HP_Book3_Chapter_Excerpt.pdf) | Owl post and the report from Egypt, Marge’s visit and the unsigned permission slip, Magnolia Crescent, the named Knight Bus stops and Fudge’s arrangements at the pub. The edition spells the waypoint “Anglesea.” |
+| A2 | [Official feature on Harry’s encounter on Magnolia Crescent](https://www.harrypotter.com/features/the-scariest-harry-potter-moments) | Confirms the pickup street and the animal Harry thinks he sees. Later identification has a different chapter gate. |
+| A3 | [Harry Potter Lexicon, Prisoner of Azkaban chapter index](https://www.hp-lexicon.org/source/the-harry-potter-novels/pa/) | Secondary locators for the pub stay, school term and two versions of the rescue night. The published excerpt above supplies direct evidence for the first three chapters. |
