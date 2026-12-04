@@ -14,4 +14,12 @@
 | P7 | Rowling, book 1, ch. 6, [The Journey from Platform Nine and Three-Quarters](https://turan-edu.uz/media/books/2024/05/27/Book_1_-_Harry_Potter_and_the_Sorcerers_Stone.pdf). [Lexicon chapter guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps6/) | Station barrier, school train, lake crossing and castle door. |
 | P8 | Rowling, book 1, ch. 7, [The Sorting Hat](https://turan-edu.uz/media/books/2024/05/27/Book_1_-_Harry_Potter_and_the_Sorcerers_Stone.pdf). [Lexicon chapter guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps7/) | Waiting chamber, Sorting, start-of-term restrictions and route to the Gryffindor common room. |
 
-P3–P8 cite the US text through a third-party host. Search the linked edition by chapter title. The linked Lexicon entries are secondary guides. Chapter references apply to both titles. Evidence in this checkpoint ends at book 1, chapter 7.
+P3–P8 cite the US text through a third-party host. Search the linked edition by chapter title. The linked Lexicon entries are secondary guides. Chapter references apply to both titles. These six entries end at book 1, chapter 7.
+
+## Book 1, chapter 8 · The Potions Master
+
+| ID | Opened source | What it establishes |
+|---|---|---|
+| P9 | [Official chapter extract feature](https://www.harrypotter.com/features/philosophers-stone-extract-week-three) | Written companion to the audio excerpt identifies the staircases and portraits. Audio and full chapter were not inspected in this pass. |
+| P10 | [Official dungeons entry](https://www.harrypotter.com/fact-file/locations/the-dungeons) and [Hagrid’s hut](https://www.harrypotter.com/fact-file/locations/hagrids-hut) | Classroom parent and hut location. Later events and film images on these pages are outside this gate. |
+| P11 | [Harry Potter Lexicon, PS8](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps8/) and [Harry Potter Stats, chapter 8](https://www.harrypotterstats.com/books/harry-potter-and-the-philosophers-stone/chapters/the-potions-master/) | Secondary scene checks for Snape’s lesson, tea and the bank report. The calendar reconciliation is uncertain. Use relative order. |
