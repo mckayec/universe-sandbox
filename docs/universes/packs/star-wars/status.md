@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Verify the film-layer inventory and check place, event, journey and citation references across the full packet. Compare remaining primary-evidence and gate gaps before a build handoff.
-updated: 2026-12-04T01:54:12Z
+next-action: Research the 2008 Clone Wars film as a separate selection, then Solo and The Mandalorian and Grogu. Preserve §7 evidence holds and confirm interleaved TV stories do not leak into film layers.
+updated: 2026-12-04T01:56:20Z
 idle-runs: 0
-note: 9/9 numbered films and Rogue One have partial coverage. 107 places, 143 events, 45 journeys and 61 codex rows. The register has 207 sources. Six standalone-film grid entries have page locators.
+note: 10/13 released catalogue films have partial narrative coverage. 185/185 event location references, 130/130 journey stops and 145/145 place-to-event references resolve. The packet cites 212/212 registered source IDs.
 
 # Star Wars
 
@@ -36,3 +36,5 @@ Track C · view: Galaxy
 - 2026-12-04T01:49:43Z: Verified 9/9 historical placements independently of the release gates. Recorded the evidence tier for each date and the Yavin epoch convention. Sources 021dd3fd864e56ff67a903da928851d4182e1287 and research 6824b01dca90695c2fd34e4edc024edfe023ea16.
 
 - 2026-12-04T01:54:12Z: Saved the standalone Rogue One unit. Its twelve new places, sixteen events, four routes and nine codex entries distinguish the physical plans cartridge, the uplink and the copy carried to Leia. Six of six new map entries checked. The VI–VII interval discrepancy is recorded in §7. Sources 628887e8871bccc2ec046a17a010544064c9f2be and research a2e1a33ed1e7f0aec0180fdb89a75392d80d38eb.
+
+- 2026-12-04T01:56:20Z: Reconciled the catalogue denominator and established separate locations for the Naboo parley and Kijimi rescue ships. Checked all 358 record rows for source and confidence tags, all declared source IDs and the location and event references. These checks establish structure only. Sources 3baf5ad01b0819b4c0d18fa078894e23b4cafd69 and research f576cd22604ac09d9c39a654969f418f3d20a9a9.
