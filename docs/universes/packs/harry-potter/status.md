@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Check the Ministry and St Mungo’s scenes for physical rooms, observation sites and reported events before handoff.
-updated: 2026-12-04T06:17:50Z
+next-action: Verify remaining template gaps and count place-to-event links, including reports and remembered hearings, before handoff.
+updated: 2026-12-04T06:21:02Z
 idle-runs: 0
-note: Added two childhood sites, three memory events and three Dursley character histories.
+note: Corrected two disclosure gates and distinguished three institutional sites across books four, five and seven.
 
 # The Wizarding World (Harry Potter)
 
@@ -115,3 +115,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T06:02:34Z: Added 148 missing place-to-event links with book gates. All 274 geographically anchored events now resolve from place cards. The remaining 1/275 is the station-like conversation in chapter 35. The packet contains 148 distinct places, 275 events, 38 journeys, 60 distinct codex IDs and 23 place-era records. Research 3b953760fac1000cab4d67121725f472fab4887f. Sources 7070164b68ed3f93b5f6a77ec9b75f1a5be301b8.
 
 - 2026-12-04T06:17:50Z · Added two childhood sites, three memory events and three Dursley character histories. Research a58ecad00b806884e4c0f28d98a240ffd8232a83 and sources f49557235c53a3dc5c98b6ff035a7734cbcb5040. Check the Ministry and St Mungo’s scenes for physical rooms, observation sites and reported events before handoff.
+
+- 2026-12-04T06:21:02Z · Corrected two disclosure gates and distinguished three institutional sites across books four, five and seven. Research cb127817782176f6bd6820d33e50020bb26b3e69 and sources 74ffaff2296fb3f148850c0404c1ef571a367484. Verify remaining template gaps and count place-to-event links, including reports and remembered hearings, before handoff.
