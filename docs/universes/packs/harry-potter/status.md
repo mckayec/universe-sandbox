@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Begin book 5 with the Little Whinging attack, escort to London and Ministry hearing. Keep the primary-text and geography checks in §7 open.
-updated: 2026-12-04T02:42:37Z
+next-action: Continue Order of the Phoenix from chapter 9. Revisit indirect chapter evidence and verify remaining early-book routes before handoff.
+updated: 2026-12-04T02:45:48Z
 idle-runs: 0
-note: Four of seven novels have partial coverage across 17/17, 18/18, 22/22 and 37/37 chapters. Books 5–7 await scene research.
+note: Research checkpoint. Five of seven novels started. First-pass chapter coverage 17/17, 18/18, 22/22, 37/37 and 8/38 respectively. Later books pending.
 
 # The Wizarding World (Harry Potter)
 
@@ -35,3 +35,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T02:41:11Z: Added the visiting schools, selection, golden egg, kitchens, underwater clue and lake rescue. Verified the book attribution of the gillyweed. Sources f28e986dd67a823f93273f25ee1214887eea119f and research 3a47cd1258a6a2f530c555750966bf298a0246a9.
 
 - 2026-12-04T02:42:37Z: Separated the Quidditch pitch from its temporary maze, the two Portkey legs from the opening vision, and the Pensieve hearings from physical travel. Sources 8572bab40dcec109f783fd8341107ad457a901b7 and research 9addd6761c895a3f4193f5bc11e8766a2d095390.
+
+- 2026-12-04T02:45:48Z: Mapped the first eight chapters of Order of the Phoenix, with separate journeys for the Advance Guard and the Ministry hearing. The publisher excerpt covers chapters 1–4. Sources 37a63aea8040016ec19c632cb31c245c5e445c2e and research e1360c6ace3910e96bbbef4b0340c46b077ded02.
