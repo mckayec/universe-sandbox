@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Verify the remaining (L) entries in Chamber of Secrets, then Prisoner of Azkaban. Book one retains the inferred identification of the tallest tower as an explicit model.
-updated: 2026-12-04T04:44:32Z
+next-action: Review the 15 likely event rows in Prisoner of Azkaban against its chapters. Preserve the limits of the first lakeside viewpoint and distinguish the common room from the dormitory.
+updated: 2026-12-04T04:46:08Z
 idle-runs: 0
-note: 124 places and 252 events across 7/7 novels. Ten first-year confidence flags resolved against the novel.
+note: 124 places and 252 events. All 13 previously likely second-year §3–4 entries now have direct chapter checks.
 
 # The Wizarding World (Harry Potter)
 
@@ -85,3 +85,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T04:43:18Z: Added seven shop events; fitted robes, owl and wand purchases now have distinct stops. The bookshop’s first-year purchase and its second-year publicity event are gated separately. Research 47081d57d9337cd190d744e377764673b02d8151. Sources c95e3c2915fca182014e29a658449f1cdabadae9.
 
 - 2026-12-04T04:44:32Z: Verified the two matches, Flamel search, classroom selection, hut visit, infirmary and House Cup. The troll room remains distinguished from Myrtle’s later bathroom. Research 64eacda4f443d7eb27c2c4be9a6e39c24d5d21e6. Sources 8ebcce1e25ca4f7f2738b2b9fa658a1cd35f1eb5.
+
+- 2026-12-04T04:46:08Z: Located the duelling club in the Great Hall and the diary under the sink. Verified the book-specific sock and diary sequence at the top of the stairs. Research a6087996b43320a86310445482139ea8e52f50ae. Sources 9f0fe8fa084b594f1215822b36a3377dc0b2d96b.
