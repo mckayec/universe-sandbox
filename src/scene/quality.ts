@@ -2,7 +2,18 @@
 import * as THREE from 'three';
 import { setNebulaQuality } from '../nebula-hd.ts';
 import { adaptiveQualitySample, savePreferences } from '../exhibit-runtime.ts';
-import { bloom, camera, composer, deviceTier, isCompact, lensingPass, preferences, renderer } from './setup.ts';
+import {
+  bloom,
+  camera,
+  COMPOSER_RATIO_CAP,
+  composer,
+  deviceTier,
+  isCompact,
+  lensingPass,
+  preferences,
+  renderer,
+  RENDERER_RATIO_CAP,
+} from './setup.ts';
 import { app, audio, bodies } from '../state/app-state.ts';
 import type { Body } from '../state/types.ts';
 import { toast } from '../ui/feed.ts';
@@ -10,26 +21,28 @@ import { timelineLive } from '../feedback.ts';
 
 // Lowest scale the adaptive loop and the Low setting may reach, and the absolute pixel-ratio floors. Desktop
 // can now drop below 1× so Low quality really renders fewer pixels on DPR-1 displays.
-export const QUALITY_FLOOR = deviceTier === 'mobile' ? 0.6 : 0.62;
-const RENDERER_RATIO_FLOOR = deviceTier === 'mobile' ? 0.7 : 0.62,
-  COMPOSER_RATIO_FLOOR = deviceTier === 'mobile' ? 0.66 : 0.6;
+export const QUALITY_FLOOR = deviceTier === 'lite' ? 0.55 : deviceTier === 'mobile' ? 0.6 : 0.62;
+const RENDERER_RATIO_FLOOR = deviceTier === 'lite' ? 0.55 : deviceTier === 'mobile' ? 0.7 : 0.62,
+  COMPOSER_RATIO_FLOOR = deviceTier === 'lite' ? 0.5 : deviceTier === 'mobile' ? 0.66 : 0.6,
+  // Lite tablets blur bloom from a quarter-size image (half each way); other tiers keep the full chain.
+  BLOOM_TIER_SCALE = deviceTier === 'lite' ? 0.5 : 1;
+/** Starting render scale: lite and compact devices begin a step down; adaptive quality can raise it later. */
+export const INITIAL_QUALITY_SCALE = deviceTier === 'lite' ? 0.8 : 1;
 // Bloom is blurred anyway, so it runs at a further-reduced resolution as quality drops.
 const bloomResolution = new THREE.Vector2();
 
 export function applyQualityScale(scale: number) {
   app.qualityScale = scale;
   setNebulaQuality(scale);
-  const rendererCap = deviceTier === 'performance' ? 2 : deviceTier === 'balanced' ? 1.75 : 1.35,
-    composerCap = deviceTier === 'performance' ? 1.8 : deviceTier === 'balanced' ? 1.55 : 1.2,
-    rendererRatio = Math.max(RENDERER_RATIO_FLOOR, Math.min(devicePixelRatio, rendererCap) * scale),
-    composerRatio = Math.max(COMPOSER_RATIO_FLOOR, Math.min(devicePixelRatio, composerCap) * scale);
+  const rendererRatio = Math.max(RENDERER_RATIO_FLOOR, Math.min(devicePixelRatio, RENDERER_RATIO_CAP) * scale),
+    composerRatio = Math.max(COMPOSER_RATIO_FLOOR, Math.min(devicePixelRatio, COMPOSER_RATIO_CAP) * scale);
   renderer.setPixelRatio(rendererRatio);
   composer.setPixelRatio(composerRatio);
   renderer.setSize(innerWidth, innerHeight);
   composer.setSize(innerWidth, innerHeight);
   // UnrealBloomPass sizes its mip chain from the composer; shrink it further with quality (its own
   // setSize halves this again for the first mip).
-  const bloomScale = THREE.MathUtils.clamp(scale, 0.5, 1) * (scale < 0.75 ? 0.75 : 1);
+  const bloomScale = THREE.MathUtils.clamp(scale, 0.5, 1) * (scale < 0.75 ? 0.75 : 1) * BLOOM_TIER_SCALE;
   bloomResolution.set(
     Math.max(64, Math.round(innerWidth * composerRatio * bloomScale)),
     Math.max(64, Math.round(innerHeight * composerRatio * bloomScale)),
@@ -41,7 +54,13 @@ export function updateQualityModeButton() {
 }
 export function cycleQualityMode() {
   app.qualityMode = app.qualityMode === 'auto' ? 'high' : app.qualityMode === 'high' ? 'low' : 'auto';
-  applyQualityScale(app.qualityMode === 'high' ? 1 : app.qualityMode === 'low' ? QUALITY_FLOOR : isCompact ? 0.78 : 1);
+  applyQualityScale(
+    app.qualityMode === 'high'
+      ? 1
+      : app.qualityMode === 'low'
+        ? QUALITY_FLOOR
+        : Math.min(INITIAL_QUALITY_SCALE, isCompact ? 0.78 : 1),
+  );
   app.qualityTimer = 0;
   app.qualityFrames = 0;
   updateQualityModeButton();
@@ -109,6 +128,8 @@ export function updateLensing() {
     if (body.kind === 'blackhole' && (!strongest || body.mass > strongest.mass)) strongest = body;
   if (!strongest) {
     lensingPass.uniforms.strength.value = 0;
+    // A zero-strength lens is an identity pass; skip the full-screen draw entirely.
+    lensingPass.enabled = false;
     return;
   }
   const projected = strongest.mesh.position.clone().project(camera),
@@ -119,5 +140,6 @@ export function updateLensing() {
   lensingPass.uniforms.strength.value = visible
     ? THREE.MathUtils.clamp(0.2 + Math.log10(Math.max(10, strongest.mass)) * 0.09, 0.24, 0.58)
     : 0;
+  lensingPass.enabled = lensingPass.uniforms.strength.value > 0;
   lensingPass.uniforms.aspect.value = innerWidth / innerHeight;
 }

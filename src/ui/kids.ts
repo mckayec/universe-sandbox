@@ -11,10 +11,13 @@ import {
   kidsAllowsControl,
   kidsAllowsKey,
   kidsFromQuery,
-  toggleArm,
   cancelArm,
+  kidsAddHint,
+  KIDS_BUILDS,
   KIDS_REGION_IDS,
 } from '../kids-mode.ts';
+import { PALETTE_CHOICES } from '../celestial-catalog.ts';
+import type { PlacementBuilder } from '../state/types.ts';
 import { timelineLive } from '../feedback.ts';
 import { fitAllObjects } from '../scene/camera.ts';
 import { app, undoStack } from '../state/app-state.ts';
@@ -24,8 +27,7 @@ import { hideDialog, showDialog } from './dialogs.ts';
 import { toast } from './feed.ts';
 import { closeObjectMenu } from './inspector.ts';
 
-const ADD_HINT = 'KIDS · TAP SPACE TO ADD ONE OBJECT',
-  EXPLORE_HINT = 'KIDS · TAP AN OBJECT TO SEE IT · DRAG TO LOOK AROUND';
+const EXPLORE_HINT = 'KIDS · TAP AN OBJECT TO SEE IT · DRAG TO LOOK AROUND';
 
 function regionOf(target: EventTarget | null) {
   if (!(target instanceof Element)) return null;
@@ -77,11 +79,56 @@ function syncKidsBar() {
   pause.querySelector('span')!.textContent = app.paused ? 'Play' : 'Pause';
   pause.setAttribute('aria-label', app.paused ? 'Play' : 'Pause');
   document.querySelector<HTMLButtonElement>('#pause')!.textContent = app.paused ? 'Resume' : 'Pause';
-  if (app.kidsMode) document.querySelector('#hint')!.textContent = app.kidsArmed ? ADD_HINT : EXPLORE_HINT;
+  if (app.kidsMode)
+    document.querySelector('#hint')!.textContent = app.kidsArmed ? kidsAddHint(chosenLabel()) : EXPLORE_HINT;
+}
+/** Name of what the next Kids tap will place: the chosen build, or the chosen palette object. */
+function chosenLabel() {
+  if (app.selectedBuilder !== 'body')
+    return KIDS_BUILDS.find(build => build.builder === app.selectedBuilder)?.label ?? null;
+  return PALETTE_CHOICES.find(choice => choice.id === app.selectedChoiceId)?.label ?? null;
+}
+const picker = () => document.querySelector<HTMLElement>('#kids-picker')!;
+function setPickerOpen(open: boolean) {
+  picker().hidden = !open;
+  const add = document.querySelector('#kids-add')!;
+  add.setAttribute('aria-expanded', String(open));
+  add.classList.toggle('active', open || app.kidsArmed);
+  if (!open) return;
+  // Highlight the current choice so "same again" is one obvious tap.
+  for (const button of picker().querySelectorAll<HTMLButtonElement>('button')) {
+    const current =
+      app.selectedBuilder === 'body'
+        ? button.dataset.kidsChoice === app.selectedChoiceId
+        : button.dataset.kidsBuilder === app.selectedBuilder;
+    button.classList.toggle('active', current);
+  }
+}
+/** A pick from the tray: choose it the same way the adult palette does, then arm one placement. */
+function pick(button: HTMLButtonElement) {
+  if (button.dataset.kidsChoice) {
+    app.selectedChoiceId = button.dataset.kidsChoice;
+    chooseBuilder('body');
+    document
+      .querySelectorAll('.body-btn')
+      .forEach(x => x.classList.toggle('active', (x as HTMLElement).dataset.choice === app.selectedChoiceId));
+  } else if (button.dataset.kidsBuilder) chooseBuilder(button.dataset.kidsBuilder as PlacementBuilder);
+  setPickerOpen(false);
+  setArmed(true);
+}
+/** Kids Add: opens the tray; while the tray is open or Add is armed, tapping it again cancels. */
+function pressAdd() {
+  if (app.kidsArmed || !picker().hidden) {
+    setPickerOpen(false);
+    setArmed(cancelArm().armed);
+    return;
+  }
+  setPickerOpen(true);
 }
 /** Arms or disarms Add. Disarmed Kids mode is Explore: tap selects, drag on empty space pans. */
 function setArmed(armed: boolean) {
   app.kidsArmed = armed;
+  if (armed) setPickerOpen(false);
   setInteractionMode(armed);
   // Explore pans on empty-space drags (navigation), so a child cannot fling objects by accident.
   if (!armed) {
@@ -111,6 +158,7 @@ export function setKidsMode(on: boolean) {
     if (app.selectedBuilder !== 'body') chooseBuilder('body');
     setArmed(false);
   } else {
+    setPickerOpen(false);
     app.kidsMode = false;
     app.kidsArmed = false;
     const restore = app.kidsRestore;
@@ -126,7 +174,7 @@ export function setKidsMode(on: boolean) {
     .querySelector('#event-feed')!
     .setAttribute('aria-live', timelineLive(effectiveFeedbackMode(app.feedbackMode, app.kidsMode)));
   syncKidsBar();
-  toast(on ? 'Kids mode: Add, Pause, Undo and Home' : 'Grown-up controls restored');
+  toast(on ? 'Kids mode: tap Add to pick anything, then tap space' : 'Grown-up controls restored');
 }
 
 export function bindKidsMode() {
@@ -140,8 +188,8 @@ export function bindKidsMode() {
   window.addEventListener('keydown', gateKey, { capture: true });
   const dialog = document.querySelector<HTMLElement>('#kids-dialog')!;
   document.querySelector<HTMLButtonElement>('#kids-mode')!.onclick = () => setKidsMode(true);
-  document.querySelector<HTMLButtonElement>('#kids-add')!.onclick = () =>
-    setArmed(toggleArm({ armed: app.kidsArmed }).armed);
+  document.querySelector<HTMLButtonElement>('#kids-add')!.onclick = pressAdd;
+  for (const button of picker().querySelectorAll<HTMLButtonElement>('button')) button.onclick = () => pick(button);
   document.querySelector<HTMLButtonElement>('#kids-pause')!.onclick = () => {
     app.paused = !app.paused;
     if (app.paused) app.simAccumulator = 0;
@@ -153,6 +201,7 @@ export function bindKidsMode() {
   };
   document.querySelector<HTMLButtonElement>('#kids-home')!.onclick = fitAllObjects;
   document.querySelector<HTMLButtonElement>('#kids-grownups')!.onclick = () => {
+    setPickerOpen(false);
     setArmed(cancelArm().armed);
     resetDialogPresses(app.kidsDialogPresses);
     showDialog(dialog);
@@ -169,7 +218,9 @@ export function bindKidsMode() {
   };
   // Escape cancels an armed Add without leaving Kids mode.
   document.addEventListener('keydown', e => {
-    if (app.kidsMode && e.key === 'Escape' && app.kidsArmed && dialog.hidden) setArmed(false);
+    if (!app.kidsMode || e.key !== 'Escape' || !dialog.hidden) return;
+    if (!picker().hidden) setPickerOpen(false);
+    else if (app.kidsArmed) setArmed(false);
   });
 }
 /** Applies `?kids=1`. Called by main.ts after the adult startup defaults so they cannot overwrite Kids state (SC6-K2). */
