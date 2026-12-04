@@ -119,3 +119,11 @@ The chapter guides are secondary. Contemporary chapter numbering follows the boo
 | G7 | [Official guide with novel extracts](https://www.harrypotter.com/features/twelve-of-our-favourite-moments-from-the-triwizard-tournament-tasks) | Harry’s broom and golden egg, Dobby’s gillyweed, and Harry and Cedric reaching the Cup. Use the book account for the source of the gillyweed. |
 | G8 | [Great Lake](https://www.harrypotter.com/fact-file/locations/the-great-lake) and [Hogwarts kitchens](https://www.harrypotter.com/fact-file/locations/hogwarts-kitchens) | Second-task water location and the kitchens beneath the Great Hall, accessed through the fruit painting. |
 | G9 | [Rowling, Durmstrang Institute](https://www.harrypotter.com/writing-by-jk-rowling/durmstrang-institute) and [Beauxbatons Academy](https://www.harrypotter.com/fact-file/locations/beauxbatons-academy) | School affiliations and region-level background. These locations are distinct from where the foreign delegations stay during the tournament. |
+
+## Book 4 · maze, memories and return
+
+| ID | Opened source | Evidence |
+|---|---|---|
+| G10 | [Official third-task article](https://www.harrypotter.com/features/5-standout-moments-of-the-triwizard-tournaments-third-task) | The Quidditch pitch is transformed into the maze. The book includes creatures and puzzles en route to the Cup. |
+| G11 | [Official Frank Bryce feature](https://www.harrypotter.com/features/into-the-pensieve-frank-bryce) and [official Thestral feature](https://www.harrypotter.com/features/stray-thoughts-when-characters-see-thestrals) | Identify Frank’s grounds and the Little Hangleton graveyard. Only fourth-book events are used here. |
+| G12 | [Pensieve](https://www.harrypotter.com/fact-file/objects/pensieve) and [Dumbledore’s office](https://www.harrypotter.com/fact-file/locations/dumbledores-office) | The device in the headmaster’s office stores memories. Do not draw the trial recollections as Harry physically visiting a courtroom. |
