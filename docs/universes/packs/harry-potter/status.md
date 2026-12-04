@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Reconcile §3–§5 source confidence for book-one scenes still marked likely, beginning with first match, troll encounter and library search. Check later revelations only at their own gates.
-updated: 2026-12-04T04:43:18Z
+next-action: Verify the remaining (L) entries in Chamber of Secrets, then Prisoner of Azkaban. Book one retains the inferred identification of the tallest tower as an explicit model.
+updated: 2026-12-04T04:44:32Z
 idle-runs: 0
-note: 124 places and 252 events across 7/7 novels. Six Diagon Alley shops were verified in the first three books.
+note: 124 places and 252 events across 7/7 novels. Ten first-year confidence flags resolved against the novel.
 
 # The Wizarding World (Harry Potter)
 
@@ -83,3 +83,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T04:32:54Z: Added three place IDs and two events. North Tower access and the crystal-ball exam are sourced; the statue-to-cellar route stays distinct from the Willow-to-Shack route. Research 689675948b0c7f41a34f80962f422221a97c1f1e. Sources 96011af3925d79390646f229afa36b1bef7c2b94.
 
 - 2026-12-04T04:43:18Z: Added seven shop events; fitted robes, owl and wand purchases now have distinct stops. The bookshop’s first-year purchase and its second-year publicity event are gated separately. Research 47081d57d9337cd190d744e377764673b02d8151. Sources c95e3c2915fca182014e29a658449f1cdabadae9.
+
+- 2026-12-04T04:44:32Z: Verified the two matches, Flamel search, classroom selection, hut visit, infirmary and House Cup. The troll room remains distinguished from Myrtle’s later bathroom. Research 64eacda4f443d7eb27c2c4be9a6e39c24d5d21e6. Sources 8ebcce1e25ca4f7f2738b2b9fa658a1cd35f1eb5.
