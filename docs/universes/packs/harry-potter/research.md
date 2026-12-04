@@ -63,7 +63,7 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 
 | ID and display name | Type and parent | Spoiler-gated description | Event IDs |
 |---|---|---|---|
-| `the-burrow` · The Burrow | Weasley family home | Ch. 3. Ron, Fred and George bring Harry here from the Dursleys’ house. [C2, C3] (C) | `weasley-rescue` |
+| `the-burrow` · The Burrow | Weasley family home | Ch. 3. George places the house outside Ottery St. Catchpole. Ron, Fred and George bring Harry here from the Dursleys’ house. [C2, C3, C21] (C) | `weasley-rescue` |
 | `knockturn-alley` · Knockturn Alley | London shopping area | Ch. 4. Harry’s trip by Floo brings him here before he rejoins the others. [C4] (L) | `wrong-fireplace` |
 | `borgin-and-burkes` · Borgin and Burkes | Shop on Knockturn Alley | Ch. 4. The shop trades in dark magical objects. Harry overhears the Malfoys during his unintended visit. [C4] (C) | `wrong-fireplace` |
 | `whomping-willow` · Whomping Willow | Tree in the Hogwarts grounds | Ch. 5. The tree strikes the car when it crashes. Its later significance remains hidden. [C5] (C) | `willow-crash` |
@@ -132,9 +132,9 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 | ID | Place and participants | Scene |
 |---|---|---|
-| `birthday-dinner-plans` | `four-privet-drive` · Dursley household | Ch. 1. Vernon prepares for a business dinner while Harry’s birthday goes uncelebrated. [C1] (L) |
-| `dobby-warning` | `four-privet-drive` · Dobby and Harry | Ch. 2. Dobby warns Harry against returning to school. The dinner is disrupted and Vernon confines Harry to his room. [C2] (C) |
-| `weasley-rescue` | `four-privet-drive` → `the-burrow` · Harry and three Weasleys | Ch. 3. Ron, Fred and George collect Harry in the flying car. [C2, C3] (C) |
+| `birthday-dinner-plans` | `four-privet-drive` · Dursley household | Ch. 1. Vernon prepares to entertain the Masons while Harry’s birthday goes uncelebrated. [C1, C21] (C) |
+| `dobby-warning` | `four-privet-drive` · Dobby and Harry | Ch. 2. Dobby warns Harry against returning to school. After Dobby disrupts the dinner, a Ministry notice reports a Hover Charm at Harry’s residence. It identifies where magic occurred. The chapter shows who performed it. Vernon confines Harry to his room. [C2, C21] (C) |
+| `weasley-rescue` | `four-privet-drive` → `the-burrow` · Harry and three Weasleys | Ch. 3. The twins and Ron remove the bars from Harry’s bedroom window using the flying car, then take Harry with them. [C2, C3, C21] (C) |
 | `wrong-fireplace` | `borgin-and-burkes` · Harry | Ch. 4. Harry emerges in the wrong shop during the Floo journey. Hagrid finds him in Knockturn Alley. [C4] (L) |
 | `king-cross-barrier` | `platform-nine-three-quarters` · Harry and Ron | Ch. 5. The boys reach the public side of the barrier but cannot cross it. Keep them outside the magical platform. [C5] (C) |
 | `willow-crash` | `whomping-willow` · Harry and Ron | Ch. 5. They fly to Hogwarts in the Anglia and crash in the tree. [C5] (C) |
