@@ -20,7 +20,7 @@
 | *The Clone Wars* (2008 animated feature) | In progress. Christophsis, the Teth rescue, the Tatooine return and Padmé’s separate investigation are indexed. In Lucasfilm’s story order the film falls after “Cat and Mouse” and “Hidden Enemy” and before “Clone Cadets.” Selecting the film does not reveal its neighboring TV episodes. [S209, S213–S216] (C) |
 | *Solo: A Star Wars Story* (2018) | In progress. Corellia, Mimban, the Vandor rail heist, Kessel, Savareen and the Numidian Prime rematch are indexed. Film-specific disclosures stay inside this selection. [S33, S153, S210, S224–S236] (C) |
 | *The Mandalorian and Grogu* (2026) | Partial. Adelphi briefing, Shakari arena and Nal Hutta rescue. Keep the film’s outcomes behind its own selection. [S208, S211, S242–S246] (C) |
-| *The Clone Wars* television series | 101/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S287] (C) |
+| *The Clone Wars* television series | 117/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S287] (C) |
 | Other media | Other television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -432,6 +432,10 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `crucible` | Mobile Jedi teaching vessel · S5E7 attack | Used for the return voyage and training. `crucible-attack`. [S353] (C) |
 | `abafar` | Outer Rim desert world · S5E11 | The Void is the featureless expanse that Gascon’s group crosses. `abafar-crash`. [S357] (C) |
 | `pons-ora` | Settlement on Abafar · S5E12 | Gregor’s home during his memory loss. `gregor-at-pons-ora`. [S358] (C) |
+| `sundari` | Domed capital of Mandalore | Site of Satine’s death in S5E16. The city existed earlier; reveal this outcome only with `satine-as-bait`. [S363] (C) |
+| `ringo-station` | Orbital station encircling Ringo Vinda · S6E1 | The opening battle takes place inside this structure. `tup-on-station`. [S368] (C) |
+| `scipio` | Banking world · S6E5 | Home to a principal Banking Clan vault. The later battle and transfer of control are S6E7 disclosures. `clovis-bank-evidence`. [S372, S374] (C) |
+| `bardotta` | Queen Julia’s world · S6E8 | Place of the disappearances that prompt her appeal. `bardotta-appeal`. [S375] (C) |
 
 ## 4. Events
 
@@ -792,6 +796,22 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `gregor-at-pons-ora` | pons-ora · S5E12 · Missing in Action | The droids encounter Gregor, a clone commando with impaired memory, in an isolated settlement. [S358] (C) |
 | `d-squad-cruiser` | sabotaged Republic cruiser · S5E13 · Point of No Return | Gascon’s team must prevent the vessel from destroying a Republic conference. The target meeting and the sabotaged ship are distinct. [S359] (C) |
 | `maul-recruits-pirates` | Hondo’s pirates · S5E1 · Revival | Maul and Savage try to gain followers among Hondo’s pirates. Obi-Wan and Adi Gallia pursue the brothers. [S360] (C) |
+| `death-watch-alliance` | Maul, Savage and Death Watch · S5E14 · Eminence | Maul and Savage ally with Death Watch. Reveal the coup and subsequent change of leadership in their own episodes. [S361] (C) |
+| `mandalore-taken` | mandalore · S5E15 · Shades of Reason | The alliance uses criminal backing to seize power. Maul overcomes Pre Vizsla and takes control. [S362] (C) |
+| `satine-as-bait` | sundari · S5E16 · The Lawless | Maul draws Obi-Wan to Mandalore and kills Satine in front of him. Gate her death to this confrontation. [S363] (C) |
+| `temple-bombing` | jedi-temple · S5E17 · Sabotage | Anakin and Ahsoka investigate an explosion at the Temple. The identity of the perpetrator is a later finding. [S364] (C) |
+| `tarkin-takes-case` | coruscant · S5E18 · The Jedi Who Knew Too Much | The military assumes responsibility for the bombing case, bringing Tarkin and Ahsoka into conflict. [S365] (C) |
+| `ahsoka-on-run` | coruscant · S5E19 · To Catch a Jedi | Ahsoka seeks refuge and information in the lower city while authorities pursue her. [S366] (C) |
+| `ahsoka-acquitted` | coruscant · S5E20 · The Wrong Jedi | Ahsoka faces trial. Anakin exposes Barriss, and the charges against Ahsoka collapse. Her departure from the Order belongs at the end of this arc. [S367] (C) |
+| `tup-on-station` | ringo-station · S6E1 · The Unknown | Tup kills Tiplar aboard the orbital station. The first attempt to return him to Kamino is intercepted. [S368] (C) |
+| `fives-investigates` | kamino · S6E2 · Conspiracy | Quarantined with Tup, Fives pursues the cause of his friend’s behavior with the medical droid AZI-3. [S369] (C) |
+| `fives-finds-implant` | kamino · S6E3 · Fugitive | Fives finds evidence that the implant is shared by other clones. Transport of Tup’s remains to Coruscant is proposed. [S370] (C) |
+| `fives-flees` | coruscant · S6E4 · Orders | An audience with Palpatine ends in an accusation against Fives, who flees into the city. [S371] (C) |
+| `clovis-bank-evidence` | scipio · S6E5 · An Old Friend | Padmé and Clovis seek to leave with evidence of Banking Clan corruption. [S372] (C) |
+| `clovis-rises` | coruscant · S6E6 · The Rise of Clovis | Back on Coruscant, Clovis advances to lead the Banking Clan while his relationship with Padmé fuels Anakin’s distrust. [S373] (C) |
+| `scipio-crisis` | scipio · S6E7 · Crisis at the Heart | Fighting reaches the banking world. Clovis dies and Palpatine gains control of the banks. [S374] (C) |
+| `bardotta-appeal` | bardotta · S6E8 · The Disappeared | Julia requests Jar Jar’s help after spiritual leaders disappear. Mace accompanies him despite Bardottan mistrust of the Jedi. [S375] (C) |
+| `julia-abducted` | Bardottan royal rescue party · S6E9 · The Disappeared: Pt. II | The queen herself is now missing. Mace and Jar Jar pursue her captors. The earlier disappearance of the spiritual leaders is a separate event. [S376] (C) |
 
 ## 5. Journeys
 
@@ -1088,7 +1108,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 101 of Lucasfilm’s Clone Wars story order. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 117 of Lucasfilm’s Clone Wars story order. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
