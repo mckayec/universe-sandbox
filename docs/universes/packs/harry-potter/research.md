@@ -1,10 +1,10 @@
 # Harry Potter atlas research
 
-**In progress.** This checkpoint covers the opening seven chapters of book 1. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
+**In progress.** This checkpoint covers the opening eight chapters of book 1. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
 
 | Gate | Work | Year | Scene coverage |
 |---|---|---|---|
-| 1 | Harry Potter and the Philosopher’s Stone | 1997 | Chapters 1–7 of 17 covered. Resume at chapter 8. |
+| 1 | Harry Potter and the Philosopher’s Stone | 1997 | Chapters 1–8 of 17 have entries. Chapter 8 scene order uses secondary guides. |
 | 2 | Harry Potter and the Chamber of Secrets | 1998 | Not started |
 | 3 | Harry Potter and the Prisoner of Azkaban | 1999 | Not started |
 | 4 | Harry Potter and the Goblet of Fire | 2000 | Not started |
@@ -21,6 +21,8 @@ Title and year evidence for all seven rows: [B1, B2] (C). Scope for this pass ex
 ## 2. Structure
 
 Use place cards with ordered journey stops. The opening gives a street address, a reported place of origin and a city seen from above. The route between them has no surveyed course. A narrated scene, a reported scene and an overflight need distinct map treatments. [P1, P2] (C)
+
+Chapter 8 gives the castle 142 staircases. Several routes change, so a fixed floor plan would misrepresent Harry’s first week. Use the classroom and hut as stops. [P9, P10, P11] (C)
 
 ## 3. Places
 
@@ -45,6 +47,8 @@ All entries belong to gate 1. The opening four use chapter 1 evidence. Later row
 | `hogwarts-castle` · Hogwarts castle | School building | Ch. 6–7. Hagrid brings the newcomers to the door. McGonagall receives them. [P7, P8] (C) | `first-year-boats`, `first-year-welcome` |
 | `great-hall` · Great Hall | Hall within Hogwarts castle | Ch. 7. The first years enter for their Sorting and the start-of-term feast. [P8] (C) | `house-sorting`, `term-warnings` |
 | `gryffindor-common-room` · Gryffindor common room | House quarters within Hogwarts castle | Ch. 7. A portrait guards the entry. A staircase beyond the common room leads to the boys’ dormitory. [P8] (C) | `gryffindor-arrival` |
+| `potions-classroom` · Potions classroom | Classroom in the Hogwarts dungeons | Ch. 8. Snape teaches Harry here during the first week. [P10, P11] (C) | `first-potions` |
+| `hagrids-hut` · Hagrid’s hut | Cabin on the school grounds | Ch. 8. Hagrid lives near the forest. Harry visits with Ron. [P10, P11] (C) | `bank-report-at-tea` |
 
 ## 4. Events
 
@@ -72,6 +76,8 @@ All are gate 1. The first five occur in or are reported in chapter 1. The order 
 | `house-sorting` | `great-hall` · Harry and the Sorting Hat | Ch. 7. The Hat places Harry in Gryffindor. [P8] (C) |
 | `term-warnings` | `great-hall` · Dumbledore and the students | Ch. 7. Dumbledore warns students about the forest and the right-hand third-floor corridor. Both are mentioned here before Harry visits either. [P8] (C) |
 | `gryffindor-arrival` | `gryffindor-common-room` · Percy and the new Gryffindors | Ch. 7. Percy gives the portrait the password and shows the first years into their house quarters. [P8] (C) |
+| `first-potions` | `potions-classroom` · Harry and Snape | Ch. 8. Snape questions Harry during their first lesson. [P11] (L) |
+| `bank-report-at-tea` | `hagrids-hut` · Harry, Ron and Hagrid | Ch. 8. At tea Harry reads about the break-in at Gringotts and connects its date to his shopping trip. The discovery occurs at Hogwarts. Leave the culprit undisclosed. [P11] (L) |
 
 ## 5. Journeys
 
@@ -88,6 +94,8 @@ All are gate 1. The first five occur in or are reported in chapter 1. The order 
 
 **`first-trip-to-hogwarts` · gate 1, chapters 6–7.** From `kings-cross`, Harry reaches `platform-nine-three-quarters` and takes the Hogwarts Express. After leaving the train at a small station, the first years follow Hagrid to `hogwarts-lake`, cross by boat and walk up to `hogwarts-castle`. The scene supplies the order and travel modes. Keep the arrival station unnamed at this point. [P7, P8] (C)
 
+**`first-week-tea` · gate 1, chapter 8.** Harry and Ron visit `hagrids-hut` after the lesson in `potions-classroom`. These are ordered scenes. The route between them is unspecified. [P10, P11] (L)
+
 ## 6. Codex
 
 - **`hagrid` · gate 1, chapter 1.** Dumbledore entrusts Harry’s transport to Hagrid. Sirius Black is identified as the lender of the motorcycle. Pin the journey to Hagrid. [P2] (C)
@@ -99,7 +107,7 @@ All are gate 1. The first five occur in or are reported in chapter 1. The order 
 
 ## 7. Open questions and continuation
 
-Resume at chapter 8 with the first lessons and Hagrid’s home. Then distinguish the chapter 7 corridor warning from the chapter 9 visit, and locate the Halloween troll and first Quidditch match in chapters 10–11. Verify each scene before adding it. No scene inventory yet for chapters 8–17 or books 2–7. The zoo’s city, the coastal departure point and the rail line used by the Hogwarts Express remain unresolved.
+Cross-check the chapter 8 lesson and newspaper scene against the novel. Next distinguish the chapter 7 corridor warning from the chapter 9 visit, and locate the Halloween troll and first Quidditch match in chapters 10–11. Verify each scene before adding it. No scene inventory yet for chapters 9–17 or books 2–7. The zoo’s city, the coastal departure point and the rail line used by the Hogwarts Express remain unresolved.
 
 ## 8. Track A additions
 
