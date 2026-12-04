@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue The Clone Wars with Rookies (S1E5) and the Downfall/Duel of the Droids pair. Retain the film evidence gaps in §7.
-updated: 2026-12-04T02:26:03Z
+next-action: Continue Clone Wars S1E5–7, and verify the nine named DK spreads and the reported Expanded Edition p. 189 locator when a readable edition is available.
+updated: 2026-12-04T02:39:14Z
 idle-runs: 0
-note: 13/13 released films have partial coverage. The Clone Wars has 8/133 television episodes indexed in Lucasfilm story order. Episode disclosures and the 2008 feature remain independently gated.
+note: 13/13 released films and 8/133 Clone Wars TV episodes have partial coverage. Nine DK page locators are recorded, with 0/9 relevant spreads directly checked.
 
 # Star Wars
 
@@ -52,3 +52,5 @@ Track C · view: Galaxy
 - 2026-12-04T02:24:56Z: Added the first five episode gates in Lucasfilm story order. Distinguished the Ryloth defenders, the diplomats on Toydaria and the later meeting on Rugosa. Sources a8b318f4bd55a26e34b0d1357e64f5b1ffae2e14 and research 638d9aa20a2f2df98909333e10891e45603eb820.
 
 - 2026-12-04T02:26:03Z: Completed the three-episode Malevolence pass. Kept the rescue system, fixed hospital and moving cruiser distinct. Sources bffd75c83dd05e1f022d0500c2613561245e01f7 and research 9ea3d0e243a6bc8b0460a94ae57dab8f2ba8a482.
+
+- 2026-12-04T02:39:14Z: Added the targeted chronology and wayfinder lookup pages and official evidence for Maul’s base. The summons does not establish arrival. Sources 9c77cda4cbc53127314732fa9c438bd146fa5533 and research f490cfb89fc96396625893724cbb986da35d8af4.
