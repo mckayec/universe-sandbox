@@ -489,3 +489,19 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S325 | [Lucasfilm, Water War](https://www.starwars.com/series/clone-wars/water-war-episode-guide) | [Mon Cala](https://www.starwars.com/databank/mon-cala) identifies both peoples as inhabitants of the same world. |
 | S326 | [Lucasfilm, Gungan Attack](https://www.starwars.com/series/clone-wars/gungan-attack-episode-guide) | Story order 68. The episode guide supports the scene at mon-cala. |
 | S327 | [Lucasfilm, Prisoners](https://www.starwars.com/series/clone-wars/prisoners-episode-guide) | Story order 69. The episode guide supports the scene at mon-cala. |
+| S328 | [Lucasfilm, Shadow Warrior](https://www.starwars.com/series/clone-wars/shadow-warrior-episode-guide) | Story order 70. The episode guide supports the scene at naboo. |
+| S329 | [Lucasfilm, Mercy Mission](https://www.starwars.com/series/clone-wars/mercy-mission-episode-guide) | Story order 71. The episode guide supports the scene at aleen. |
+| S330 | [Lucasfilm, Nomad Droids](https://www.starwars.com/series/clone-wars/nomad-droids-episode-guide) | Story order 72. The episode guide supports the scene at Patitite homeworld → Balnab → pirate ship. |
+| S331 | [Lucasfilm, Darkness on Umbara](https://www.starwars.com/series/clone-wars/darkness-on-umbara-episode-guide) | Story order 73. The episode guide supports the scene at umbara. |
+| S332 | [Lucasfilm, The General](https://www.starwars.com/series/clone-wars/the-general-episode-guide) | Story order 74. The episode guide supports the scene at umbara-airbase. |
+| S333 | [Lucasfilm, Plan of Dissent](https://www.starwars.com/series/clone-wars/plan-of-dissent-episode-guide) | Story order 75. The episode guide supports the scene at umbara-airbase. |
+| S334 | [Lucasfilm, Carnage of Krell](https://www.starwars.com/series/clone-wars/carnage-of-krell-episode-guide) | Story order 76. The episode guide supports the scene at umbara. |
+| S335 | [Lucasfilm, Kidnapped](https://www.starwars.com/series/clone-wars/kidnapped-episode-guide) | Story order 77. The episode guide supports the scene at kiros. |
+| S336 | [Lucasfilm, Slaves of the Republic](https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide) | Story order 78. The episode guide supports the scene at zygerria. |
+| S337 | [Lucasfilm, Escape from Kadavo](https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide) | Story order 79. The episode guide supports the scene at kadavo. |
+| S338 | [Lucasfilm, A Friend In Need](https://www.starwars.com/series/clone-wars/-episode-guidea-friend-in-need) | [Carlac](https://www.starwars.com/databank/carlac) locates the Death Watch camp among the Ming Po. |
+| S339 | [Lucasfilm, Deception](https://www.starwars.com/series/clone-wars/deception-episode-guide) | Story order 81. The episode guide supports the scene at coruscant. |
+| S340 | [Lucasfilm, Friends and Enemies](https://www.starwars.com/series/clone-wars/friends-and-enemies-episode-guide) | Story order 82. The episode guide supports the scene at fugitives’ ship and pursuit. |
+| S341 | [Lucasfilm, The Box](https://www.starwars.com/series/clone-wars/the-box-episode-guide) | Story order 83. The episode guide supports the scene at serenno. |
+| S342 | [Lucasfilm, Crisis on Naboo](https://www.starwars.com/series/clone-wars/crisis-on-naboo-episode-guide) | Story order 84. The episode guide supports the scene at naboo. |
+| S343 | [Lucasfilm, Massacre](https://www.starwars.com/series/clone-wars/massacre-episode-guide) | Story order 85. The episode guide supports the scene at dathomir. |
