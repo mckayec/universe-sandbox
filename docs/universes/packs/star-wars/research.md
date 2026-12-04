@@ -20,7 +20,7 @@
 | *The Clone Wars* (2008 animated feature) | In progress. Christophsis, the Teth rescue, the Tatooine return and Padmé’s separate investigation are indexed. In Lucasfilm’s story order the film falls after “Cat and Mouse” and “Hidden Enemy” and before “Clone Cadets.” Selecting the film does not reveal its neighboring TV episodes. [S209, S213–S216] (C) |
 | *Solo: A Star Wars Story* (2018) | In progress. Corellia, Mimban, the Vandor rail heist, Kessel, Savareen and the Numidian Prime rematch are indexed. Film-specific disclosures stay inside this selection. [S33, S153, S210, S224–S236] (C) |
 | *The Mandalorian and Grogu* (2026) | Partial. Adelphi briefing, Shakari arena and Nal Hutta rescue. Keep the film’s outcomes behind its own selection. [S208, S211, S242–S246] (C) |
-| *The Clone Wars* television series | 14/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S270] (C) |
+| *The Clone Wars* television series | 16/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S273] (C) |
 | Other media | Other television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -386,6 +386,9 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `tranquility` | Tranquility · mobile Republic cruiser · S1E9 | The smaller craft leaving Rodia approaches this cruiser. The prisoner escapes before the escort completes its mission. `gunray-escape`. [S269] (C) |
 | `vassek-third-moon` | Third moon of Vassek · S1E10 | Kit Fisto lands on the moon to pursue the fugitive and meets former apprentice Nahdar Vebb. `vassek-landing`. [S270] (C) |
 | `grievous-lair` | Grievous’s stronghold · third moon of Vassek · S1E10 | The Jedi enter a trap in the course of their pursuit. `lair-trap`. [S270] (C) |
+| `vanqor` | Vanqor · Outer Rim · S1E11 | The biography places Hondo’s meeting with Dooku here before travel to Florrum. The crash location has conflicting official captions. `hondo-meets-dooku`. [S271, S272] (L) |
+| `florrum` | Florrum · Outer Rim world · S1E11 | The pirates hold Dooku on this world. `ransom-inspection`. [S271, S272] (C) |
+| `ohnaka-compound` | Hondo’s base · Florrum · S1E11–12 | The holding cell is inside the compound. The payment party comes down elsewhere. `three-prisoners`. [S271–S273] (C) |
 
 ## 4. Events
 
@@ -653,6 +656,10 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `gunray-escape` | tranquility · S1E9 | Ventress attacks while Argyus betrays the Republic from within. The journey to trial is interrupted. [S269] (C) |
 | `vassek-landing` | vassek-third-moon · S1E10 | Fisto follows the trail, landing his starfighter in the fog. Vebb and clones meet him there. [S270] (C) |
 | `lair-trap` | grievous-lair · S1E10 | The search leads the Jedi into Grievous’s den. They become bait. The search party’s arrival establishes its own position only. [S270] (C) |
+| `hondo-meets-dooku` | vanqor · S1E11 | While Ahsoka helps the Jedi out of the cave, Dooku’s encounter with pirates gives Hondo an opportunity to demand payment. The biography names Vanqor. [S271, S272] (L) |
+| `ransom-inspection` | ohnaka-compound · S1E11 | The Republic sends the two Jedi to establish that Hondo really has Dooku. They are a separate party from the people sent with the ransom. [S271] (C) |
+| `three-prisoners` | ohnaka-compound · S1E12 | The Jedi awaken bound to Dooku. Their temporary cooperation ends once the captives get free. [S273] (C) |
+| `ransom-envoy-crash` | florrum · S1E12 | Falso’s betrayal brings down the Republic shuttle. Jar Jar leads the surviving clones. Dooku escapes the pirates and the Jedi depart without him. [S273] (C) |
 
 ## 5. Journeys
 
@@ -786,6 +793,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 |---|---|---|
 | `artoo-salvage-transfer` | Captive R2-D2 with Gha Nachkt · bothawui-battle → vultures-claw → skytop-station | Reveal the salvage in S1E6. Only S1E7 establishes the freighter’s destination. The map can show an ordered transfer with no surveyed hyperspace path. [S263–S265] (C) |
 | `gunray-escort` | Gunray under guard · rodia → tranquility | S1E8 establishes the arrest. S1E9 shows the escort leaving the planet for the cruiser. Coruscant is the intended trial destination. End the escorted leg at the cruiser, where Gunray escapes. The Vassek landing belongs to Fisto’s separate pursuit. [S268–S270] (C) |
+| `dooku-pirate-transfer` | Dooku with Hondo · vanqor → florrum → ohnaka-compound | Hondo’s biography gives the interplanetary sequence. The episode guide confirms the detention world. Keep the exact crash site provisional given the conflicting clip caption. Dooku’s next destination after escape is open. [S271–S273] (L) |
 
 ## 6. Codex
 
@@ -931,6 +939,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `cw-stealth-ship` | Republic stealth vessel · S2E16 | Anakin and Yularen use its concealment to challenge Trench above Christophsis. [S251] (C) |
 | `domino-squad` | Clone cadets · S3E1 | Hevy, Cutup, Droidbait, Fives and Echo train together. Keep each trooper’s later posting outside this selection. [S253] (C) |
 | `r3-s6` | Replacement astromech · S1E6, with later disclosure in S1E7 | Introduce the replacement while R2-D2 is missing. Reveal its role in betraying the mission only in the second episode. [S263, S264] (C) |
+| `hondo-ransom` | Hondo Ohnaka · S1E11–12 | Introduce Hondo as the pirate leader offering Dooku for ransom. The imprisonment of all three Force users is explicit at the opening of S1E12. [S271, S273] (C) |
 
 ## 7. Open questions
 
@@ -938,7 +947,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Four additional feature films have partial standalone passes. The first fourteen Clone Wars episodes in Lucasfilm story order have a separate pass. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. The first sixteen Clone Wars episodes in Lucasfilm story order have a separate pass. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
