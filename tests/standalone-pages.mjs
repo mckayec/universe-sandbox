@@ -71,6 +71,7 @@ const PACKS = [
   'narnia',
   'lds-standard-works',
   'hierarchy',
+  'wheel-of-time',
 ];
 /* Atlases whose pack opens straight onto a planet surface (PACK_FORMAT 20.4 `start`). Under software WebGL
    (SwiftShader on CI) the first surface frames take tens of seconds of GPU work, and the page's main thread
@@ -221,6 +222,15 @@ async function visit(page, vp) {
       const listed = await tab.$$eval('.ca-node span', a => a.map(x => x.textContent));
       if (listed.includes('Obiteum') || listed.includes('Res')) errs.push('book-2 world listed at book 1');
       if (!listed.includes('Letens Prison')) errs.push('book-1 places missing at book 1');
+    }
+    // chapter-gated packs (gate.js chapter helpers): a fresh visitor, even via a #book= link, picks a chapter first;
+    // tests/atlas-chapter-gates.mjs covers every reveal, link and downgrade
+    if (page.path === 'atlas/?pack=wheel-of-time') {
+      if (!(await tab.$('#gateSel'))) errs.push('chapter chooser not shown to a fresh visitor');
+      if ((await tab.$$('.ca-node')).length) errs.push('places listed before a chapter was chosen');
+      await tab.selectOption('#gateSel', '1ch1');
+      const listed = await tab.$$eval('.ca-node span', a => a.map(x => x.textContent));
+      if (!listed.includes('Winespring Inn')) errs.push('chapter 1 places missing at chapter 1');
     }
     // no notice overlay (three.js missing, WebGL lost) should be up
     if (await tab.$('.gl-notice')) errs.push('an error notice is showing');
