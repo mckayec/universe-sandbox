@@ -24,6 +24,7 @@
 | *Tales of the Jedi* (2022) | All six animated shorts have an initial event entry. Select each by title and anthology episode number. Ahsoka’s and Dooku’s stories cross different periods. [S397, S398] (C) |
 | *Tales of the Empire* (2024) | 6/6 shorts have numbered event entries. Episodes 1–3 follow Morgan Elsbeth across changes of government. Episode 4 returns to the early Empire for Barriss Offee. [S403, S406] (C) |
 | *Tales of the Underworld* (2025) | 6/6 shorts have numbered entries. Episodes 1–3 follow Ventress and a fugitive Padawan. Episode 4 switches to Colby’s childhood and begins the Duro story. [S410, S411, S413] (C) |
+| *Star Wars Rebels · shorts and season 1* (2014–2015) | Four promotional shorts and 15/15 first-season streaming episodes have individual entries. The one-hour TV premiere occupies two of those fifteen slots. Count it once in season coverage. [S416, S417] (C) |
 | Other media | Remaining television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -479,6 +480,21 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `totu-cipher-canyon` | Cipher Canyon · episode 3 | A local guide brings Ventress and Lyco to a cave entrance near the waiting ship. Planet and sector remain unverified. [S410, S412] (L) |
 | `totu-duro-city` | Unnamed settlement on Duro · episode 4 | Colby and Niro grow up here. Reuse the city for the two adult returns. Use Duro from the character Databank, with the spelling discrepancy recorded in S411. [S411, S413, S415] (L) |
 
+### Star Wars Rebels · shorts and season 1 · separate episode selection
+
+| ID | Place and disclosure | Evidence |
+|---|---|---|
+| `rebels-ghost` | Ghost · short 1 · moving ship | Hera’s freighter serves as a home for the crew. Use it as the physical setting of shipboard scenes without pinning the vessel to Lothal at all times. [S416, S426] (C) |
+| `lothal` | Lothal · shorts and season 1 | Farms and an urban center share a planet under Imperial rule. Distinguish street scenes, the displaced farmers’ settlement, the training academy and the remote temple. [S416, S418, S420, S422] (C) |
+| `tarkintown` | Tarkintown · Lothal · premiere | Farmers forced off their land live in this settlement. The crew delivers supplies here. [S418, S425] (C) |
+| `garel` | Garel · S1E3 | Nearby world where Minister Tua expects the disruptor shipment. Keep it separate from the subsequent confrontation on Lothal. [S419, S425] (C) |
+| `stygeon-spire` | The Spire · Stygeon Prime · S1E5 | A prison on a cold, mountainous world. The report about Luminara draws the crew here. Her actual fate belongs to the search inside. [S420, S425] (C) |
+| `lothal-academy` | Imperial Academy · Lothal · S1E6 | The Well is the obstacle course inside this facility. Zare’s investigation continues here after Ezra leaves. [S420] (C) |
+| `fort-anaxes` | Fort Anaxes · planetary remnant · S1E7 | Map this as the surviving Clone Wars site on a remnant in this era. Hera and Sabine visit the depot. Later Kanan and Ezra return on the Phantom. [S421, S425] (C) |
+| `lothal-jedi-temple` | Jedi temple · Lothal · S1E10 | Kanan and Ezra enter a structure concealed in the surface. Yoda communicates from another world. His voice does not add a travel leg to Lothal. [S422] (C) |
+| `lothal-old-senate` | Old Republic Senate building · Lothal · S1E12 | The Ghost crew meets Trayvis at this disused civic building. The encounter later continues in the sewers. [S423, S425] (C) |
+| `lothal-communications-tower` | Imperial communications tower · Lothal · S1E13 | Ezra’s message reaches listeners before the tower is destroyed. The resulting interruption matters to the courier operation one episode later. [S424, S425] (C) |
+
 ## 4. Events
 
 Gate 1, Episode IV. The ordered scene locators below avoid assigning dates or elapsed travel times unsupported by the sources. Tarkin’s interrogation and the port departure follow separate parties.
@@ -906,6 +922,30 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `totu-good-turn` | 5 · A Good Turn · Duro city | Colby returns as Cad Bane. Niro is now a deputy. A confrontation over Lazlo’s death ends with the marshal dead and Bane under arrest. [S410, S413, S415] (L) |
 | `totu-one-good-deed` | 6 · One Good Deed · Duro city | Bane returns after his release. Niro is now marshal and faces his old friend. Keep Niro’s death and the disclosure about Isaac at this last episode. [S410, S413, S415] (L) |
 
+### Star Wars Rebels · shorts and season 1 · separate episode selection
+
+| ID | Episode and location | Evidence |
+|---|---|---|
+| `rebels-short-machine` | Short 1 · The Machine in the Ghost · Ghost | Hera and Kanan give Chopper conflicting orders during a pursuit. The droid deals with the remaining fighter. The short supplies no reliable system coordinates. [S416] (C) |
+| `rebels-short-art` | Short 2 · Art Attack · Imperial landing platform | Sabine draws the troopers’ attention and leaves a painted signature as the rebels get away. Keep the artwork at the platform. [S416] (C) |
+| `rebels-short-entanglement` | Short 3 · Entanglement · Lothal street | Zeb intervenes when troopers harass a vendor. This encounter delays him on his way to meet Kanan. [S416] (C) |
+| `rebels-short-property` | Short 4 · Property of Ezra Bridger · crash site | Ezra investigates a downed TIE and leaves with the pilot’s helmet. The perspective is Ezra’s, before he joins the crew. [S416, S417] (C) |
+| `rebels-spark-i` | S1E1 · Spark of Rebellion, Part 1 · Lothal and Ghost | Ezra gets mixed up in the crew’s theft of an Imperial shipment. His encounter with the rebels connects life on the streets with their work for displaced families. [S417, S418, S425, S426] (C) |
+| `rebels-spark-ii` | S1E2 · Spark of Rebellion, Part 2 · Kessel | The rebels free enslaved Wookiees at the spice mines. Wullffwarro is reunited with his son. Kanan subsequently offers to train Ezra. [S417, S418, S425, S426] (C) |
+| `rebels-droids` | S1E3 · Droids in Distress · Garel → Lothal | The Ghost crew intercepts a shipment on Garel. R2-D2 and C-3PO accompany them, and the pursuit reaches Lothal. [S419, S425] (C) |
+| `rebels-fighter` | S1E4 · Fighter Flight · Lothal | Sent for supplies, Ezra and Zeb acquire an Imperial fighter and rescue Morad Sumar and his family. [S419] (C) |
+| `rebels-spire` | S1E5 · Rise of the Old Masters · Spire | Kanan and Ezra go looking for Luminara. They find that her remains are being used to lure surviving Jedi. A living rescue target was the premise of the mission. [S420, S425] (C) |
+| `rebels-academy` | S1E6 · Breaking Ranks · Lothal academy | Ezra goes undercover and befriends Zare and Jai. Zare helps obtain a decoder and stays behind to search for his sister. [S420, S425] (C) |
+| `rebels-depot` | S1E7 · Out of Darkness · Fort Anaxes | A supply pickup strands Hera and Sabine at the old base. Fyrnocks emerge there after dark. [S421, S425] (C) |
+| `rebels-empire-day` | S1E8 · Empire Day · Lothal | An Imperial celebration brings the crew into a manhunt. They find Tseebo in Ezra’s old home and help him get offworld with the stolen information. [S422, S425] (C) |
+| `rebels-gathering` | S1E9 · Gathering Forces · Ghost and Fort Anaxes | Kanan and Ezra lead their pursuers toward the fort aboard the Phantom. Tseebo stays with the escaping group. Keep the two paths separate. [S421, S422, S425] (C) |
+| `rebels-temple-trial` | S1E10 · Path of the Jedi · Lothal Jedi Temple | Ezra faces a trial and receives a kyber crystal. Yoda’s remote guidance reaches both Ezra and Kanan. [S422] (C) |
+| `rebels-idiots-array` | S1E11 · Idiot’s Array · Ghost, Merchant One and Lothal | A lost wager binds the crew to Lando’s cargo deal. Hera escapes Azmorigan’s ship, and the dispute follows the crew to Lothal. [S423, S425] (C) |
+| `rebels-trayvis` | S1E12 · Vision of Hope · old Senate building | The rebels seek the broadcaster they think is an ally. Hera exposes Trayvis’s allegiance during their attempted escape. [S423, S425] (C) |
+| `rebels-call` | S1E13 · Call to Action · communications tower | Kanan is taken prisoner during the operation. Ezra’s broadcast reaches the public before the Empire destroys the transmitter. [S424, S425] (C) |
+| `rebels-courier` | S1E14 · Rebel Resolve · Imperial courier and destroyer | Chopper takes a courier droid’s place so the crew can trace Kanan. They learn of a planned transfer to Mustafar. Hold the actual rescue for the finale. [S424, S425] (C) |
+| `rebels-fire` | S1E15 · Fire Across the Galaxy · destroyer in the Mustafar system | The crew recovers Kanan aboard Tarkin’s ship. At the subsequent rendezvous, Fulcrum’s identity is revealed as Ahsoka Tano. No surface visit is needed to stage the rescue. [S424, S425, S428] (C) |
+
 ## 5. Journeys
 
 | ID · gate | Travelers and ordered places | What each leg establishes |
@@ -1071,6 +1111,15 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 |---|---|---|
 | `totu-cassaro-departure` | Ventress and Lyco aboard Razzi’s ship · Cassaro worksite → starport | They depart the worksite and obtain the coordinates. Razzi drops them at a starport. Its planetary identity remains unverified. [S412] (L) |
 | `totu-canyon-guide` | Ventress and Lyco with local guide · canyon → cave by the Path’s ship | The route ends on foot or mount at the contact point. Lyco turns back to join Ventress before departure. No journey aboard the waiting ship belongs to either traveler here. [S412] (L) |
+
+### Star Wars Rebels · shorts and season 1 · separate episode selection
+
+| ID | Travelers and stops | Evidence |
+|---|---|---|
+| `rebels-garel-return` | Ghost crew and droids · Garel → Lothal | The shipment and the droids move with the crew. Garel’s relative proximity does not establish a named lane or a measured course. [S419, S425] (C) |
+| `rebels-spire-mission` | Kanan and Ezra · Ghost/Phantom → Spire → Phantom | They reach the prison, discover the trap and rejoin Hera. Neither Luminara nor a second rescued Jedi takes the return flight. [S420, S425] (C) |
+| `rebels-tseebo-split` | Ghost and Phantom · departure from Lothal → separate destinations | Kanan and Ezra draw the pursuit to Fort Anaxes. Tseebo travels with Hera’s party toward a handoff. Keep the handoff site schematic. [S421, S422, S425] (C) |
+| `rebels-kanan-recovery` | Rebel rescue party · Imperial transport → destroyer → allied ships | The team boards the destroyer in the Mustafar system and escapes to a rendezvous. The proposed prison transfer is a plan learned earlier. [S424, S425] (C) |
 
 ## 6. Codex
 
@@ -1243,13 +1292,22 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `totu-lyco` | Lyco Strata · episode 1 | The fugitive Padawan seeks the Path. His role in the negotiation over water and decision to remain with Ventress belong to episode 3. [S410–S412, S414] (C) |
 | `totu-niro` | Niro · episode 4 | Introduce Colby’s childhood companion before his law-enforcement career. He is a deputy in episode 5 and marshal in episode 6. [S410, S411, S415] (L) |
 
+### Star Wars Rebels · shorts and season 1 · separate episode selection
+
+| ID | Person or object | Evidence |
+|---|---|---|
+| `rebels-ezra` | Ezra Bridger · introductory short 4 | Introduce Ezra as a young scavenger on Lothal. His decision to accept Kanan’s teaching belongs to the premiere. [S416–S418, S426] (C) |
+| `rebels-hera` | Hera Syndulla · introductory short 1 | Captain and pilot of the Ghost. At the supply depot she withholds the identity of her contact. The finale supplies the contact’s identity. [S416, S421, S425–S427] (C) |
+| `rebels-kanan` | Kanan Jarrus · introductory short 1 | A leader aboard the Ghost. Gate his public use of the lightsaber at the Kessel rescue. [S416–S418, S425–S427] (C) |
+| `rebels-tseebo` | Tseebo · S1E8 | A Rodian with access to Imperial data, sought by the authorities after taking their plans. His connection to Ezra’s family emerges in this episode. [S422, S425] (C) |
+
 ## 7. Open questions
 
 - **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain direct DK page evidence for the remaining eight dates. The Yavin reference has been checked [S288]. The 2026 film’s first landing party and Rotta’s separate Nevarro departure now have official support. The passengers at Zeb’s later palace pickup have secondary scene support [S394–S396]. Seek direct footage for that pickup and an independent reference for Shakari’s orbital parent. The opening sabacc venue and the final summons in Solo are indexed. Lucasfilm confirms that Maul invites Qi’ra to Dathomir. Retain it as a summons, with no completed travel leg. [S266] (C) For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only. The reported p. 189 locator for Carson’s expanded edition is a starting point for checking the prose adaptation. [S261] (L)
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 133 of Lucasfilm’s Clone Wars story order. All six shorts in the 2022 Tales of the Jedi anthology now have initial episode entries [S397–S401]. All six Tales of the Empire episodes have an initial pass. The field mission and ice cave in episodes 5 and 6 still lack verified world names [S403–S409]. The six Tales of the Underworld shorts also have an initial pass. Cassaro and the canyon name have secondary scene evidence. The canyon’s planetary parent and the exact city on Duro remain open [S410–S415]. Other television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 133 of Lucasfilm’s Clone Wars story order. All six shorts in the 2022 Tales of the Jedi anthology now have initial episode entries [S397–S401]. All six Tales of the Empire episodes have an initial pass. The field mission and ice cave in episodes 5 and 6 still lack verified world names [S403–S409]. The six Tales of the Underworld shorts also have an initial pass. Cassaro and the canyon name have secondary scene evidence. The canyon’s planetary parent and the exact city on Duro remain open [S410–S415]. Rebels has entries for 4/4 introductory shorts and 15/15 streaming slots in season one [S416–S428]. Later seasons remain open. Other television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
