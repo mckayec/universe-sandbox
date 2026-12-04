@@ -1,6 +1,6 @@
 # Star Wars galaxy atlas research
 
-**In progress.** All nine numbered films have partial coverage. The tables index verified principal routes and identify secondary evidence and remaining gaps. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Rogue One and the 2008 Clone Wars film each have a separate partial route. As of 2026-12-04 UTC, 11/13 released films in Lucasfilm’s catalogue have narrative rows here. [S1, S2, S16, S208] (C)
+**In progress.** All nine numbered films have partial coverage. The tables index verified principal routes and identify secondary evidence and remaining gaps. The nine numbered films form the first research pass. Gate numbers below count releases within that pass. Rogue One, Solo and the 2008 Clone Wars film each have separate partial routes. As of 2026-12-04 UTC, 12/13 released films in Lucasfilm’s catalogue have narrative rows here. [S1, S2, S16, S208] (C)
 
 | Gate | Work and release year [S2] (C) | Coverage |
 |---|---|---|
@@ -18,7 +18,7 @@
 |---|---|
 | *Rogue One: A Star Wars Story* (2016) | In progress. Principal locations, intelligence trail and delivery of the plans. Use a separate *Rogue One* selection for all four tables. The release falls between VII and VIII, while its ending leads into IV. Its backstory stays hidden from a reader selecting only IV. [S2, S182, S186, S205] (C) |
 | *The Clone Wars* (2008 animated feature) | In progress. Christophsis, the Teth rescue, the Tatooine return and Padmé’s separate investigation are indexed. In Lucasfilm’s story order the film falls after “Cat and Mouse” and “Hidden Enemy” and before “Clone Cadets.” Selecting the film does not reveal its neighboring TV episodes. [S209, S213–S216] (C) |
-| *Solo: A Star Wars Story* (2018) | Not started. Its early Han, Chewbacca and Lando story belongs to a separate selection. [S210] (C) |
+| *Solo: A Star Wars Story* (2018) | In progress. Corellia, Mimban, the Vandor rail heist, Kessel, Savareen and the Numidian Prime rematch are indexed. Film-specific disclosures stay inside this selection. [S33, S153, S210, S224–S236] (C) |
 | *The Mandalorian and Grogu* (2026) | Not started. The film and its television background require distinct coverage. [S208, S211] (C) |
 | Other media | Television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
@@ -142,6 +142,19 @@ The Scarif plans change medium. Jyn takes the archive cartridge, transmits its d
 ### The Clone Wars film geography
 
 The systems indexes agree on Christophsis (Savareen sector, Q-16, viewer pp. 19 and 10) and Teth (Baxel sector, U-12, viewer pp. 104 and 52), in older/newer PDF order. Both are in the Outer Rim. The Teth entry also describes Hutt influence there. Political control, galactic region and the site’s position on a mesa describe different things. The return to Tatooine and Padmé’s intervention from Coruscant use existing system records. [S47, S48, S215–S218, S221] (C)
+
+### Solo map evidence
+
+| System | S48 grid and viewer page | Check against S47 |
+|---|---|---|
+| Corellia | M-11, p. 11 | M-11, p. 21 |
+| Circarpous | O-12, p. 10 | S237 provides the secondary link to Mimban. The direct name search for Mimban did not identify a row. |
+| Vandor | P-14, p. 56 | No direct name match. |
+| Kessel | T-10, p. 28 | T-10, p. 54 |
+| Savareen | Q-16, p. 47 | Q-16, p. 93 |
+| Numidian Prime | L-7, p. 38 | No direct name match. |
+
+The Kessel Run here links a mine to a refinery. The earlier Episode IV dialogue contains Han’s boast about how short a course he flew. Route length does not give elapsed time or a plotted course through the maelstrom. The two sabacc games frame the ownership change. Lando owns the Falcon throughout the run. [S10, S33, S47, S48, S153, S230, S237] (C)
 
 ## 3. Places
 
@@ -324,6 +337,20 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `teth` | Teth · jungle world · Outer Rim | Mesas rise above the canopy. One supports the monastery that is the objective of the rescue. `teth-ascent`. [S47, S48, S215, S218] (C) |
 | `teth-monastery` | Teth monastery · stronghold · Teth | Separatists occupy a former B’omarr sanctuary high above the jungle. The Jedi find Jabba’s missing child here. `rotta-located`, `teth-escape`. [S215, S218] (C) |
 | `ziro-palace` | Ziro’s palace · Hutt stronghold · Coruscant | Padmé confronts Ziro and becomes his prisoner here. Her investigation proceeds on Coruscant while the rescuers travel to Tatooine. `padme-investigates`. [S216, S221] (C) |
+
+### Solo · standalone film
+
+| ID | Location and parent | Description and events |
+|---|---|---|
+| `corellia` | Corellia · industrial world · Core Worlds | Han and Qi’ra grow up on the shipbuilding world. Their attempt to leave takes them to Coronet Spaceport. `coronet-separation`. [S33, S224, S225, S232] (C) |
+| `coronet-spaceport` | Coronet Spaceport · port · Corellia | Imperial officers watch the gates of this coastal transport hub. Han makes it away but Qi’ra is left behind. `coronet-separation`. [S33, S225, S232] (C) |
+| `mimban` | Mimban · battlefield · Circarpous system (secondary identification) | Han serves in the Imperial army on the mud-covered world. Here he meets Chewbacca. `mimban-escape`. [S33, S135, S226, S237] (C) |
+| `vandor` | Vandor · mountainous world · Mid Rim | Beckett’s crew attempts to take a shipment from an Imperial train. Han also meets Lando here. `vandor-heist`, `vandor-sabacc`. [S33, S48, S153, S227, S228] (C) |
+| `first-light` | First Light · mobile yacht · at Vandor, later Savareen | Dryden receives visitors aboard his yacht. His study is the site of a later confrontation after the refinery run. `vos-proposal`, `vos-falls`. [S231, S232, S236] (C) |
+| `kessel` | Kessel · mining world · Outer Rim | The Pyke Syndicate exploits prisoners in mines that produce spice and coaxium. The crew’s target is the unrefined fuel. `kessel-mine`. [S33, S48, S135, S229, S234] (C) |
+| `savareen` | Savareen · planet · Outer Rim | The Falcon heads here to stabilize the cargo. Dryden comes separately aboard the First Light. `refinery-arrival`, `coaxium-choice`. [S33, S48, S230, S236] (C) |
+| `pnakotic-refinery` | Pnakotic coast refinery · industrial site · Savareen | This coastal refinery takes mineral shipments from Kessel. It is the Falcon’s destination on the run. `refinery-arrival`. [S33, S230, S232] (C) |
+| `numidian-prime` | Numidian Prime · jungle world · Mid Rim | Han catches up with Lando here after the job. `falcon-rematch`. [S33, S153, S235] (C) |
 
 ## 4. Events
 
@@ -542,6 +569,22 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `tatooine-decoy` | tatooine · after the crash | Anakin engages Dooku while Ahsoka carries Rotta toward Jabba. She faces Dooku’s guards on her route. [S216, S219] (C) |
 | `rotta-returned` | jabba-palace · resolution | Rotta is reunited with his father. Padmé’s evidence breaks the accusation against the Jedi, and Jabba agrees to let the Republic use the routes. [S216, S221, S223] (C) |
 
+### Solo · standalone film
+
+| ID | Place and film locator | Action |
+|---|---|---|
+| `coronet-separation` | coronet-spaceport · escape attempt | Han gets away and enrols with the Empire. Qi’ra cannot follow him through the port. [S33, S225, S232] (C) |
+| `mimban-escape` | mimban · Imperial service | Han and Chewbacca escape captivity together and join Beckett’s crew. [S33, S135, S226] (C) |
+| `vandor-heist` | vandor · rail operation | The crew fails to secure the coaxium carried by the conveyex. The loss leaves them owing Dryden Vos. [S33, S135, S228] (C) |
+| `vos-proposal` | first-light, vandor · audience | Han finds Qi’ra working for Dryden. He proposes stealing unrefined fuel from Kessel to settle the debt. [S33, S231, S232, S236] (C) |
+| `vandor-sabacc` | vandor · first card game | Lando wins the game and then agrees to take the team to Kessel in his own ship. Han has yet to acquire the Falcon. [S10, S33, S153] (C) |
+| `kessel-mine` | kessel · mine infiltration | Han and Chewbacca enter the lower workings. L3-37 helps set off a revolt. Prisoners escape and the crew removes raw coaxium. [S33, S135, S153, S229, S232] (C) |
+| `falcon-shortcut` | kessel · departure and passage | Faced with a blockade, Han pilots the Falcon through the maelstrom. The crew uses L3’s navigation data after she is irreparably damaged. [S33, S135, S153, S233] (C) |
+| `refinery-arrival` | pnakotic-refinery · landfall | The Falcon reaches the refinery before the unstable shipment explodes. Dryden has travelled to Savareen in another ship. [S33, S230, S232, S234, S236] (C) |
+| `vos-falls` | first-light, savareen · confrontation | Han’s deception comes to light aboard the yacht. Qi’ra turns on Dryden and kills him. [S232, S236] (C) |
+| `coaxium-choice` | savareen · aftermath | Han sides with Enfys Nest and gives the fuel to the emerging rebellion. He and Qi’ra go separate ways. [S33, S232] (C) |
+| `falcon-rematch` | numidian-prime · closing game | Han wins Lando’s ship in a second sabacc game. This changes ownership after the Kessel Run. [S10, S33, S153, S235] (C) |
+
 ## 5. Journeys
 
 | ID · gate | Travelers and ordered places | What each leg establishes |
@@ -651,6 +694,15 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 |---|---|---|
 | `clone-wars-rescue` | Anakin and Ahsoka · christophsis → teth → teth-monastery → tatooine → jabba-palace | They receive the assignment on Christophsis, climb to the monastery, then escape in the Twilight. After the crash their local paths diverge. Ahsoka escorts Rotta while Anakin encounters Dooku. [S209, S214–S216, S219, S223] (C) |
 | `kenobi-hutt-mission` | Obi-Wan · christophsis → jabba-palace → teth | He leaves the Christophsis story for an audience with Jabba, then helps cover the rescuers’ escape on Teth. The sources establish these stops without identifying the transit lanes. [S214, S215] (C) |
+
+### Solo · standalone film
+
+| ID | Travelers and stops | Leg evidence |
+|---|---|---|
+| `han-meets-chewie` | Han · coronet-spaceport → mimban → vandor → first-light | Imperial training intervenes between Corellia and Mimban. Chewbacca joins Han on Mimban. After the failed rail heist the survivors go to Dryden’s yacht on Vandor. [S33, S135, S226, S228, S231, S232] (C) |
+| `kessel-refinery-run` | Lando, Han, Chewbacca and crew · vandor → kessel → pnakotic-refinery | Lando supplies the Falcon for the voyage to the mine. Han takes the controls for the shortcut, with Chewbacca as co-pilot. The destination is the refinery on Savareen. [S10, S33, S135, S153, S230] (C) |
+| `dryden-yacht` | Dryden Vos · vandor → savareen | The First Light follows its own route to meet the crew. No stop at the Kessel mine is established for Dryden. [S231, S236] (C) |
+| `falcon-changes-hands` | Han and Chewbacca · savareen → numidian-prime | Lando leaves with his ship. Han and Chewbacca later find him on Numidian Prime. The vehicle they use to reach him is unspecified here. [S10, S33, S153, S235] (C) |
 
 ## 6. Codex
 
@@ -773,13 +825,22 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `asajj-ventress` | Asajj Ventress · Separatist agent | Dooku’s assassin pursues the rescuers and fights Obi-Wan. [S209, S215, S222] (C) |
 | `twilight-freighter` | Twilight · spice freighter | Anakin and Ahsoka use the battered ship to get Rotta away from Teth. It crash-lands on Tatooine. [S219] (C) |
 
+### Solo · standalone film
+
+| ID | Entry | Role in this film |
+|---|---|---|
+| `qira` | Qi’ra · Crimson Dawn lieutenant | Han’s childhood companion from Corellia later vouches for him to Dryden and accompanies the Kessel mission. [S232] (C) |
+| `dryden-vos` | Dryden Vos · Crimson Dawn leader | Vos uses the First Light as a residence and meeting place. He expects the stolen cargo to settle a debt. [S33, S231, S236] (C) |
+| `l3-37` | L3-37 · navigator | Lando’s droid co-pilot supports the Kessel uprising. Her navigation data becomes part of the Falcon’s systems. [S153, S233] (C) |
+| `coaxium` | Coaxium · hyperfuel | Raw coaxium is valuable and unstable. Keeping the shipment viable gives the escape from Kessel its urgency. [S33, S230, S234] (C) |
+
 ## 7. Open questions
 
-- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level source evidence for the numerical dates. Continue with Solo and The Mandalorian and Grogu under separate viewing options. For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only.
+- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level source evidence for the numerical dates. Research The Mandalorian and Grogu as the remaining released catalogue film. Check Solo’s smaller named sites and the late Qi’ra communication scene independently. For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only.
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** Twenty system cells agree across the two PDFs in §2. Eleven sequel systems have rows only in the newer index, and Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Rogue One and the 2008 Clone Wars film have partial standalone passes. Solo and The Mandalorian and Grogu, television, current-continuity books and comics remain unassessed as independent works. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Rogue One, Solo and the 2008 Clone Wars film have partial standalone passes. The Mandalorian and Grogu, television, current-continuity books and comics remain unassessed as independent works. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ## 8. Track A additions
 
