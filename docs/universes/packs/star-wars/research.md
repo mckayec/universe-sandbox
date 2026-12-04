@@ -20,7 +20,7 @@
 | *The Clone Wars* (2008 animated feature) | In progress. Christophsis, the Teth rescue, the Tatooine return and Padmé’s separate investigation are indexed. In Lucasfilm’s story order the film falls after “Cat and Mouse” and “Hidden Enemy” and before “Clone Cadets.” Selecting the film does not reveal its neighboring TV episodes. [S209, S213–S216] (C) |
 | *Solo: A Star Wars Story* (2018) | In progress. Corellia, Mimban, the Vandor rail heist, Kessel, Savareen and the Numidian Prime rematch are indexed. Film-specific disclosures stay inside this selection. [S33, S153, S210, S224–S236] (C) |
 | *The Mandalorian and Grogu* (2026) | Partial. Adelphi briefing, Shakari arena and Nal Hutta rescue. Keep the film’s outcomes behind its own selection. [S208, S211, S242–S246] (C) |
-| *The Clone Wars* television series | 11/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265] (C) |
+| *The Clone Wars* television series | 14/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S270] (C) |
 | Other media | Other television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -382,6 +382,10 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `bothawui-battle` | Bothawui system · space and asteroid field · S1E6 | Grievous’s fleet approaches through the asteroids. The encounter takes place in space. `bothawui-salvage`. [S263] (C) |
 | `vultures-claw` | Vulture’s Claw · mobile salvage freighter · S1E6 | Gha Nachkt takes R2-D2 aboard after the battle. Gate the ship’s next destination to S1E7. `bothawui-salvage`. [S263] (C) |
 | `skytop-station` | Skytop Station · Separatist listening post · S1E7 | The production notes place it in the atmosphere of a moon of Ruusan. Label the parent as script geography. No moon name or precise altitude is supplied here. `skytop-rescue`. [S264, S265] (C) |
+| `rodia` | Rodia · diplomatic destination · S1E8 | Padmé, Jar Jar and C-3PO arrive by Naboo yacht. The supply crisis prompts a bargain with Gunray. `farr-bargain`. [S268] (C) |
+| `tranquility` | Tranquility · mobile Republic cruiser · S1E9 | The smaller craft leaving Rodia approaches this cruiser. The prisoner escapes before the escort completes its mission. `gunray-escape`. [S269] (C) |
+| `vassek-third-moon` | Third moon of Vassek · S1E10 | Kit Fisto lands on the moon to pursue the fugitive and meets former apprentice Nahdar Vebb. `vassek-landing`. [S270] (C) |
+| `grievous-lair` | Grievous’s stronghold · third moon of Vassek · S1E10 | The Jedi enter a trap in the course of their pursuit. `lair-trap`. [S270] (C) |
 
 ## 4. Events
 
@@ -645,6 +649,10 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `rishi-outpost-loss` | rishi-station · S1E5 | Rex and Cody arrive to inspect a post infiltrated by commandos. Hevy sacrifices himself to destroy the station and break its all-clear signal. [S262] (C) |
 | `bothawui-salvage` | bothawui-battle → vultures-claw · S1E6 | Anakin survives the loss of his fighter. Gha Nachkt recovers the missing astromech with the wreckage. The Republic has yet to recover him. [S263] (C) |
 | `skytop-rescue` | skytop-station · S1E7 | The search for R2-D2 converges with the mission to sabotage the listening post. Anakin recovers R2-D2 and the post is destroyed. [S264] (C) |
+| `farr-bargain` | rodia · S1E8 | Senator Farr detains Padmé in hopes of securing supplies. Jar Jar intervenes. Gunray ultimately leaves Rodia as the Republic’s prisoner. [S268] (C) |
+| `gunray-escape` | tranquility · S1E9 | Ventress attacks while Argyus betrays the Republic from within. The journey to trial is interrupted. [S269] (C) |
+| `vassek-landing` | vassek-third-moon · S1E10 | Fisto follows the trail, landing his starfighter in the fog. Vebb and clones meet him there. [S270] (C) |
+| `lair-trap` | grievous-lair · S1E10 | The search leads the Jedi into Grievous’s den. They become bait. The search party’s arrival establishes its own position only. [S270] (C) |
 
 ## 5. Journeys
 
@@ -777,6 +785,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | ID | Travelers and stops | Leg evidence |
 |---|---|---|
 | `artoo-salvage-transfer` | Captive R2-D2 with Gha Nachkt · bothawui-battle → vultures-claw → skytop-station | Reveal the salvage in S1E6. Only S1E7 establishes the freighter’s destination. The map can show an ordered transfer with no surveyed hyperspace path. [S263–S265] (C) |
+| `gunray-escort` | Gunray under guard · rodia → tranquility | S1E8 establishes the arrest. S1E9 shows the escort leaving the planet for the cruiser. Coruscant is the intended trial destination. End the escorted leg at the cruiser, where Gunray escapes. The Vassek landing belongs to Fisto’s separate pursuit. [S268–S270] (C) |
 
 ## 6. Codex
 
@@ -929,7 +938,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Four additional feature films have partial standalone passes. The first eleven Clone Wars episodes in Lucasfilm story order have a separate pass. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. The first fourteen Clone Wars episodes in Lucasfilm story order have a separate pass. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
