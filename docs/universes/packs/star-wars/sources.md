@@ -505,3 +505,4 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S341 | [Lucasfilm, The Box](https://www.starwars.com/series/clone-wars/the-box-episode-guide) | Story order 83. The episode guide supports the scene at serenno. |
 | S342 | [Lucasfilm, Crisis on Naboo](https://www.starwars.com/series/clone-wars/crisis-on-naboo-episode-guide) | Story order 84. The episode guide supports the scene at naboo. |
 | S343 | [Lucasfilm, Massacre](https://www.starwars.com/series/clone-wars/massacre-episode-guide) | Story order 85. The episode guide supports the scene at dathomir. |
+| S344 | [Trandoshan Databank clip caption](https://www.starwars.com/databank/trandoshan) and [O-Mer](https://www.starwars.com/databank/o-mer) | Independently identify the hunting moon as Wasskah. Neither entry establishes its orbital parent. |
