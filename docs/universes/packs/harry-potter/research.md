@@ -1,6 +1,6 @@
 # Harry Potter atlas research
 
-**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, and principal scenes throughout books 3–5. Book 6 has an initial scene inventory through the funeral. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
+**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, and principal scenes throughout books 3–5. Book 6 has an initial scene inventory through the funeral. Book 7 covers the opening through the first London refuge. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
 
 | Gate | Work | Year | Scene coverage |
 |---|---|---|---|
@@ -10,7 +10,7 @@
 | 4 | Harry Potter and the Goblet of Fire | 2000 | 37/37 chapters have partial coverage. Publisher excerpt for chapters 1–6. |
 | 5 | Harry Potter and the Order of the Phoenix | 2003 | 38/38 chapters have partial coverage, with chapters 1–4 checked against the publisher excerpt. |
 | 6 | Harry Potter and the Half-Blood Prince | 2005 | 30/30 chapters have partial coverage. Publisher guides and selected extracts supplement the chapter locators. |
-| 7 | Harry Potter and the Deathly Hallows | 2007 | Not started |
+| 7 | Harry Potter and the Deathly Hallows | 2007 | 9/36 numbered chapters have partial coverage. Epilogue pending separately. |
 
 Title and year evidence for all seven rows: [B1, B2] (C). Scope for this pass excludes the stage play, companion volumes, screenplays, games and filming locations.
 
@@ -141,6 +141,14 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `riddle-orphanage` · Tom Riddle’s orphanage | Residential institution, seen in memory | Ch. 13. Dumbledore remembers meeting Tom as a child. The atlas has no verified street address. [H9, H10] (L) | `orphanage-invitation` |
 | `sea-cave` · Coastal cave | Unlocated sea cave with an interior lake | Ch. 25–26. Harry and Dumbledore approach from the sea and cross the underground water in a boat. Keep this separate from the lake at Hogwarts. [H14, H15] (C) | `cave-crossing` |
 | `cave-island` · Island with basin | Interior of the sea cave | Ch. 26. Dumbledore drinks the potion so that Harry can reach the locket. Its identity changes when Harry examines it later. [H11, H14, H15] (C) | `cave-basin` |
+
+### Gate 7 · Deathly Hallows
+
+| ID and display name | Type and parent | Chapter evidence | Event IDs |
+|---|---|---|---|
+| `malfoy-manor` · Malfoy Manor | Family estate in Wiltshire | Ch. 1. Voldemort convenes his followers at the Malfoys’ home. [D2] (C) | `manor-council` |
+| `tonks-safe-house` · Ted and Andromeda’s home | Protected home, precise site unknown | Ch. 4–5. Harry and Hagrid reach the safe house after the aerial pursuit. [D1] (C) | `safe-house-transfer` |
+| `tottenham-court-road` · Tottenham Court Road | London street | Ch. 9. After leaving the wedding, the three friends take shelter in the area. The café has no verified street number. [D4] (C) | `cafe-attack` |
 
 ## 4. Events
 
@@ -372,6 +380,21 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `hospital-debrief` | `hospital-wing` | Ch. 29. Ginny takes Harry to the injured and their visitors. The discussion of the fighting precedes the staff meeting in the headmaster’s office. [H11] (L) |
 | `white-tomb` | `hogwarts-lake` | Ch. 30. The mourners gather by the school lake for Dumbledore’s funeral. Harry subsequently tells his friends he intends to pursue the remaining Horcruxes. [H11, H15] (L) |
 
+### Gate 7 · Deathly Hallows
+
+| ID | Place | Scene |
+|---|---|---|
+| `manor-council` | `malfoy-manor` | Ch. 1. Snape and Yaxley report to Voldemort. The subject of the meeting is Harry’s movement. Harry is elsewhere. [D2] (C) |
+| `obituary-at-home` | `four-privet-drive` | Ch. 2. Harry packs and reads conflicting accounts of Dumbledore. Treat claims from an obituary and an interview as attributed testimony. [D2] (L) |
+| `dursley-departure` | `four-privet-drive` | Ch. 3. The Dursleys leave with Dedalus and Hestia. Their protected destination is unnamed here. [D1, D2] (C) |
+| `seven-departures` | `four-privet-drive` | Ch. 4. Six volunteers take Polyjuice Potion. With the real Harry this makes seven pairs, each accompanied by a protector. [D1] (C) |
+| `safe-house-transfer` | `tonks-safe-house` | Ch. 5. After the crash Harry and Hagrid recover at Ted and Andromeda’s home, then reach the Burrow by Portkey. [D1] (C) |
+| `missing-pair` | `the-burrow` | Ch. 5. The defenders receive news of Moody’s death and Mundungus’s flight from Bill and Fleur. The report reaches the Burrow after Harry. [D1] (C) |
+| `wedding-preparations` | `the-burrow` | Ch. 6. While Molly assigns chores, Ron and Hermione explain the arrangements made to protect their families. [D3] (L) |
+| `minister-delivers-will` | `the-burrow` | Ch. 7. Scrimgeour presents Dumbledore’s bequests. The sword is withheld. [D3] (L) |
+| `orchard-warning` | `the-burrow` | Ch. 8. A message from Kingsley interrupts Bill and Fleur’s wedding in the orchard. The guests receive word of the coup here. [D3] (C) |
+| `cafe-attack` | `tottenham-court-road` | Ch. 9. The three friends are attacked in a café before taking refuge at number twelve. They have yet to establish how they were found. [D4] (C) |
+
 ## 5. Journeys
 
 **`harry-to-privet-drive` · gate 1, chapter 1.** Hagrid and infant Harry, by flying motorcycle. [P2] (C)
@@ -433,6 +456,11 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 - **`cave-and-tower` · chapters 25–27.** `hogsmeade` → coast → `sea-cave` → `cave-island`. The party swims to the entrance and uses the boat inside. On the return Harry takes the weakened Dumbledore to `hogsmeade`, then the pair flies by broom to `tower-handoff`. Use schematic legs. [H14, H15] (L)
 
+### Gate 7 · Deathly Hallows
+
+- **`potter-evacuation` · chapters 4–5.** `four-privet-drive` → `tonks-safe-house` by flying motorbike → `the-burrow` by Portkey. Map Harry with Hagrid. Other pairings were Arthur/Fred, Remus/George, Tonks/Ron, Kingsley/Hermione, Bill/Fleur and Moody/Mundungus. The two thestral teams were Kingsley’s and Bill’s. Moody’s pair never reaches the Burrow together. No common intermediate landing site is evidenced. [D1] (C)
+- **`wedding-escape` · chapters 8–9.** Harry, Ron and Hermione leave `the-burrow` by Apparition for `tottenham-court-road`. They change in a side street before returning to the main road. After the café attack they take refuge at `number-twelve`. [D3, D4] (C)
+
 ## 6. Codex
 
 - **`hagrid` · gate 1, chapter 1.** Dumbledore entrusts Harry’s transport to Hagrid. Sirius Black is identified as the lender of the motorcycle. Pin the journey to Hagrid. [P2] (C)
@@ -484,9 +512,13 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 - **`pensieve-witnesses` · book 6, chapters 10, 13 and 17.** Ogden, Dumbledore, Morfin and Slughorn contribute different perspectives. Show each witness and the location represented. The viewer remains in the headmaster’s office. [H9, H10] (C)
 
+### Gate 7 · Deathly Hallows
+
+- **`seven-potters-plan` · chapter 4.** Moody distinguishes twelve homes suggested as destinations from the seven pairs actually dispatched. Display the real Harry’s route separately from decoy assignments. [D1] (C)
+
 ## 7. Open questions and continuation
 
-Chapters 8–17 have partial coverage. The first Potions questions have an official extract. Check the full newspaper scene, tower handoff and transfer from the first-year boats to the train against the novel before adding a detailed route. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Start Deathly Hallows at chapter 1, with separate routes for the meeting at Malfoy Manor and the evacuation from Privet Drive. Check the boundary between what Morfin remembers and what Dumbledore reconstructs before mapping the Riddle murders. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Book 7 has no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Chapters 8–17 have partial coverage. The first Potions questions have an official extract. Check the full newspaper scene, tower handoff and transfer from the first-year boats to the train against the novel before adding a detailed route. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Continue Deathly Hallows at chapter 10, with the search of number twelve and Kreacher’s account. Check the boundary between what Morfin remembers and what Dumbledore reconstructs before mapping the Riddle murders. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Check the later arrivals after the seven flights before drawing any additional Portkey legs. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
