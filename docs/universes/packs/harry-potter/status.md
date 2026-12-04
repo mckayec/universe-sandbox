@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume book 4 at chapter 27. Trace the meeting with Sirius, the Pensieve memories, the maze and the graveyard return.
-updated: 2026-12-04T02:41:11Z
+next-action: Begin book 5 with the Little Whinging attack, escort to London and Ministry hearing. Keep the primary-text and geography checks in §7 open.
+updated: 2026-12-04T02:42:37Z
 idle-runs: 0
-note: Four of seven novels have chapter records. Book 4 has 26/37 chapters partially covered. Preserve the separate reader gates and open verification notes in §7.
+note: Four of seven novels have partial coverage across 17/17, 18/18, 22/22 and 37/37 chapters. Books 5–7 await scene research.
 
 # The Wizarding World (Harry Potter)
 
@@ -33,3 +33,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T02:37:41Z: Verified the distinct opening viewpoints, hearth collection, nine-person Portkey departure and the author’s later Dartmoor attribution. Sources c2717db799d9525710e8eb5e16c2e0af4d7bacd3 and research c580379d0f81eba87a83cd93ea826ce30cfb0656.
 
 - 2026-12-04T02:41:11Z: Added the visiting schools, selection, golden egg, kitchens, underwater clue and lake rescue. Verified the book attribution of the gillyweed. Sources f28e986dd67a823f93273f25ee1214887eea119f and research 3a47cd1258a6a2f530c555750966bf298a0246a9.
+
+- 2026-12-04T02:42:37Z: Separated the Quidditch pitch from its temporary maze, the two Portkey legs from the opening vision, and the Pensieve hearings from physical travel. Sources 8572bab40dcec109f783fd8341107ad457a901b7 and research 9addd6761c895a3f4193f5bc11e8766a2d095390.
