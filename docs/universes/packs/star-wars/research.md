@@ -4,9 +4,9 @@
 
 | Gate | Work and release year [S2] (C) | Coverage |
 |---|---|---|
-| 1 | IV · A New Hope (1977) | Main route and battle checked against official accounts. System cells verified in §2. Secondary sites and scene-level names remain open. |
-| 2 | V · The Empire Strikes Back (1980) | Principal Hoth, Dagobah and Bespin threads checked. Fleet rendezvous and secondary sites remain open. |
-| 3 | VI · Return of the Jedi (1983) | Tatooine rescue, Dagobah return and Endor ground/space split checked. Local route details remain open. |
+| 1 | IV · A New Hope (1977) | Tatooine local route, detention and compactor, Yavin briefing and battle checked. System cells in §2. Scene-level names remain open. |
+| 2 | V · The Empire Strikes Back (1980) | Hoth, Dagobah, Bespin and the two ships at the closing rendezvous checked. The fleet’s exact coordinates remain open. |
+| 3 | VI · Return of the Jedi (1983) | Tatooine rescue, Dagobah return, Endor village and ground/space split checked. Local distances remain open. |
 | 4 | I · The Phantom Menace (1999) | Blockade, underwater leg, Tatooine stop, Senate and Council audiences and return battles covered. The underwater leg’s endpoints also use a secondary synopsis. [S49, S53, S60, S61, S65] (C) |
 | 5 | II · Attack of the Clones (2002) | Investigation and protection parties traced separately through their reunion on Geonosis. Their return to Naboo is gated here. [S60, S65, S68, S73–S80] (C) |
 | 6 | III · Revenge of the Sith (2005) | Principal missions, four Order 66 cutaways, the Mustafar parties and the twins’ separate destinations checked. [S78, S83–S94, S96] (C) |
@@ -98,19 +98,23 @@ Ilum also appears at G-7 on viewer page 47 of S47. Naboo and D’Qar share O-17 
 
 ## 3. Places
 
-All rows below have `first: 1` within the numbered-film pass. The event IDs refer to §4. Locations of ships and stations apply only to the named scene.
+The first table has `first: 1` within the numbered-film pass. The event IDs refer to §4. Locations of ships and stations apply only to the named scene.
 
 | ID | Name, type and parent | First-gate description and events |
 |---|---|---|
 | `tatooine` | Tatooine · planet · Outer Rim | Desert world with twin suns. The capture takes place above it; the droids land on its surface. `boarding`, `droids-land`. [S3, S4, S13] (C) |
 | `tantive-iv` | Tantive IV · moving starship · above Tatooine at the opening | Leia hides the plans aboard this ship. Vader’s boarding party takes her captive. Use the Databank name as a reference label. `boarding`. [S3, S13, S14] (C) |
 | `lars-farm` | Lars moisture farm · homestead · Tatooine | Luke lives here with Owen and Beru. The Imperial search for the droids reaches the household. `farm-search`. [S11, S13] (C) |
+| `jundland` | Jundland Wastes · region · Tatooine | Rugged mesas border the Dune Sea. While searching for R2-D2, Luke encounters Tusken Raiders and receives help from Ben Kenobi. `jundland-rescue`. [S32, S165, S180] (C) |
+| `ben-home` | Ben Kenobi’s home · dwelling · Jundland Wastes | The hut is R2-D2’s intended destination on Tatooine. Luke hears Leia’s complete appeal and learns about his father’s lightsaber. `leia-hologram`. [S32, S78, S166, S168] (C) |
 | `mos-eisley` | Mos Eisley · spaceport · Tatooine | The port offers passage offworld. The cantina and docking bay are distinct stops. [S4, S5, S6, S18] (C) |
 | `mos-eisley-cantina` | Cantina · meeting place · Mos Eisley | Pilots gather here. Obi-Wan arranges passage with Han and Chewbacca. `alderaan-charter`. [S6, S10] (C) |
 | `docking-bay-94` | Docking Bay 94 · berth · Mos Eisley | Garindan follows Luke and Obi-Wan to the rendezvous and alerts Imperial troops. `port-pursuit`. [S18] (C) |
 | `alderaan` | Alderaan · planet · Core Worlds | Leia’s home and the charter’s intended destination. Its destruction changes what the travelers find there. `alderaan-destroyed`. [S7, S10, S14, S15] (C) |
 | `dantooine` | Dantooine · former Rebel base location · historical map cell in §2 | Leia gives this name under interrogation; the base has already been abandoned. The group’s escape route does not pass through it. `base-interrogation`. [S14, S17] (C) |
 | `death-star-1` | Death Star · Imperial battle station · mobile | The station holds Leia and destroys Alderaan. Later it closes on the Yavin base. `base-interrogation`, `alderaan-destroyed`, `station-rescue`, `battle-of-yavin`. [S8, S14, S15] (C) |
+| `detention-level` | Detention level · prison area · first Death Star | Han, Luke and Chewbacca go to the detention area to get Leia out. `station-rescue`. [S14, S32, S169, S170] (C) |
+| `station-compactor` | Trash compactor · waste facility · first Death Star | The rescue party takes refuge in a compactor occupied by a dianoga. `compactor-escape`. [S14, S170] (C) |
 | `yavin` | Yavin · gas giant · Outer Rim | Parent planet of the moon that houses the Rebel base. Keep the moon as the destination of the escaping ship. [S9, S14] (C) |
 | `yavin-4` | Yavin 4 · moon · Yavin | Forested moon with a Rebel headquarters. The attacking fighters depart from here. `battle-of-yavin`, `medals`. [S9, S14, S19] (C) |
 | `base-one` | Base One · headquarters · Yavin 4 | The Rebels use existing stone temples for hangars, barracks and command. Use Base One as a reference label. `plans-delivered`, `battle-of-yavin`. [S9, S14, S17] (C) |
@@ -127,6 +131,8 @@ All rows below have `first: 1` within the numbered-film pass. The event IDs refe
 | `dagobah-cave` | Dark-side cave · site · Dagobah | Luke confronts a vision here. `cave-test`. [S30] (C) |
 | `bespin` | Bespin · gas giant | The action is in its atmosphere. Cloud City is a floating settlement. [S27, S28] (C) |
 | `cloud-city` | Cloud City · mining colony · Bespin | Lando administers the colony where the Falcon’s passengers seek refuge. `cloud-trap`, `freezing-test`, `bespin-duel`. [S14, S27, S28, S32, S33] (C) |
+| `bespin-carbon-chamber` | Carbon-freezing chamber · industrial installation · Cloud City | Vader adapts the equipment to hold a prisoner. Han is the test subject. `freezing-test`. [S28, S33, S172] (C) |
+| `executor` | Executor · mobile Imperial flagship · at Hoth, later Bespin | Vader’s command ship pursues the Falcon. Its subsequent destruction during the Endor battle belongs to gate 3. `evacuation`, `bespin-escape`, `executor-loss`. [S173] (C) |
 | `medical-frigate` | Rebel medical frigate · mobile ship · fleet position unverified | Luke receives treatment here after Bespin. Nebulon-B is the studio’s class label. `fleet-recovery`. [S31] (C) |
 
 ### Episode VI places · first: 3
@@ -137,6 +143,7 @@ All rows below have `first: 1` within the numbered-film pass. The event IDs refe
 | `carkoon` | Great Pit of Carkoon · site · Tatooine | The sarlacc occupies the pit. Jabba takes prisoners there for execution. `skiff-escape`. [S32, S36, S45] (C) |
 | `khetanna` | Jabba’s sail barge · vehicle · at the pit during the execution | Jabba’s barge and the skiff carrying Luke are separate vehicles. `skiff-escape`. Use the name Khetanna as a reference label. [S14, S43, S45] (C) |
 | `endor-moon` | Endor · forest moon | Home of the Ewoks. The second Death Star orbits nearby. Keep surface activity separate from the fleet action. `shuttle-landing`, `family-disclosure`, `victory-reunion`. [S14, S37, S38, S40, S44] (C) |
+| `bright-tree` | Bright Tree Village · settlement · Endor forest moon | The Ewoks live high among the trees. A hunting party brings its captives here. Afterward, the tribe receives them as allies. `village-alliance`, `victory-reunion`. [S174–S176] (C) |
 | `endor-shield` | Shield generator bunker · installation · Endor’s forest moon | The ground party needs local access to the bunker. The facility protects the station in orbit. `bunker-assault`. [S14, S44] (C) |
 | `death-star-2` | Second Death Star · mobile station · at Endor during this battle | The Emperor uses the construction site to lure the fleet. Luke’s audience and the fighters’ reactor attack occur aboard this station. `throne-room`, `reactor-attack`. [S10, S32, S38] (C) |
 | `home-one` | Home One · fleet command ship · at Endor during the battle | Ackbar commands the fleet from this vessel. Treat the ship as a moving headquarters. `fleet-trap`. [S39, S41] (C) |
@@ -251,13 +258,18 @@ Gate 1, Episode IV. The ordered scene locators below avoid assigning dates or el
 |---|---|---|
 | `boarding` · opening boarding | tantive-iv, tatooine | Leia entrusts the plans to R2-D2. Vader’s forces capture her above the planet. [S3, S13, S14] (C) |
 | `droids-land` · escape and sale | tatooine | R2-D2 and C-3PO escape, land, and fall into Jawa hands before Owen acquires them. [S13] (C) |
+| `jundland-rescue` | jundland · search for the missing droid | Luke goes after R2-D2 and is attacked by Tusken Raiders. Ben Kenobi drives them off, then helps Luke. [S32, S165, S180] (C) |
+| `leia-hologram` | ben-home · appeal to Kenobi | R2-D2 plays Leia’s request for delivery of the plans to her father on Alderaan. Kenobi gives Luke the lightsaber that belonged to his father. [S32, S166, S168] (C) |
 | `farm-search` · Imperial search | lars-farm | Troops searching for the droids kill Owen and Beru. Luke resolves to leave. [S11] (C) |
 | `alderaan-charter` · Mos Eisley meeting | mos-eisley-cantina | Obi-Wan hires Han and Chewbacca for passage to Alderaan. [S6, S10] (C) |
 | `port-pursuit` · rendezvous and departure | docking-bay-94, tatooine | Garindan alerts Imperial troops. The Falcon escapes Tatooine. [S10, S18] (C) |
 | `base-interrogation` · threat to Alderaan | death-star-1, dantooine | Under threat, Leia gives Tarkin the location of an abandoned base. Tag Dantooine as a place mentioned. The interrogation occurs aboard the station. [S14, S17] (C) |
 | `alderaan-destroyed` · station demonstration | death-star-1, alderaan | Tarkin proceeds with the attack despite Leia’s answer. [S7, S14, S15] (C) |
-| `station-rescue` · detention and escape | death-star-1 | Luke reaches Leia’s cell. The party escapes aboard the Falcon after Obi-Wan falls to Vader. The Empire tracks the ship. [S10, S14] (C) |
+| `station-rescue` · detention | detention-level | Han, Chewbacca and Luke reach the prison area. Luke finds Leia and the group leaves her cell. [S14, S32, S169, S170] (C) |
+| `compactor-escape` | station-compactor · flight from detention | The fugitives encounter a dianoga in the refuse. The walls start to close, and the droids help the party survive. [S13, S148, S170] (C) |
+| `falcon-departs-station` | death-star-1 · escape | Obi-Wan confronts Vader. Luke and the others escape with Leia aboard the Falcon. The Empire tracks the ship to the Rebel base. [S10, S14, S32, S168, S179] (C) |
 | `plans-delivered` · return to the Alliance | base-one, yavin-4 | Leia delivers the plans; the Rebels prepare their attack. [S8, S14, S17] (C) |
+| `yavin-briefing` | base-one · pilots’ briefing | General Dodonna presents the Rebel pilots with a weakness found in the Death Star’s design. The briefing occurs on the moon before the fighters depart. [S9, S17, S167, S168] (C) |
 | `battle-of-yavin` · final assault | base-one, yavin-4, death-star-1 | Luke attacks in an X-wing. Han and Chewbacca intervene and Luke destroys the station before it can destroy the moon. [S8, S9, S10, S14] (C) |
 | `medals` · closing ceremony | yavin-4 | Leia presents awards to Luke and Han. [S19] (C) |
 
@@ -274,9 +286,10 @@ The Hoth evacuation separates three parties. Subsequent Dagobah and Falcon scene
 | `training-begins` · swamp encounter | dagobah | Yoda withholds his identity at first, then agrees to train Luke. [S32, S34] (C) |
 | `cave-test` · confrontation in the cave | dagobah-cave | Luke fights a spectral Vader and sees his own face inside the helmet. This is a vision. [S30] (C) |
 | `cloud-trap` · reception at Cloud City | cloud-city | Lando hands his visitors to Vader. Vader uses Han’s suffering to draw Luke away from training. [S14, S32, S33] (C) |
-| `freezing-test` · carbon chamber | cloud-city | Vader tests the process on Han before attempting it on Luke. Han survives freezing. [S14, S33] (C) |
+| `freezing-test` · carbon chamber | bespin-carbon-chamber | Vader tests the process on Han before attempting it on Luke. Han survives freezing. [S14, S33] (C) |
 | `bespin-duel` · Luke confronts Vader | cloud-city | Luke loses a hand. Vader claims to be his father. Keep the disclosure at gate 2 and later confirmation at its own gate. [S32, S34] (C) |
-| `fleet-recovery` · aftermath | medical-frigate | Luke receives medical care aboard a Rebel frigate following the encounter. [S31] (C) |
+| `bespin-escape` | cloud-city · evacuation | After the duel, the Falcon returns for Luke and escapes pursuit by Vader’s flagship. Han is already in Boba Fett’s custody. [S10, S14, S32, S33, S173] (C) |
+| `fleet-recovery` · aftermath | medical-frigate | Aboard the medical frigate, Luke recovers with Leia and the droids. Lando and Chewbacca leave aboard the docked Falcon to find Han. Luke refers to Tatooine as a future rendezvous. The fleet seen here has no verified system cell. [S31, S171] (C) |
 
 ### Episode VI events · gate 3
 
@@ -286,12 +299,14 @@ The Hoth evacuation separates three parties. Subsequent Dagobah and Falcon scene
 | `skiff-escape` · execution at the pit | carkoon, khetanna | Luke turns the attempted execution into an escape. Leia kills Jabba aboard his barge. [S14, S32, S43, S45] (C) |
 | `dagobah-return` · Yoda’s final conversation | dagobah | Yoda confirms Vader’s paternity. Obi-Wan subsequently identifies Leia as Luke’s sister. Keep the knowledge of the two siblings distinct here. [S32, S34] (C) |
 | `shuttle-landing` · insertion | endor-moon | The Rebels use a captured Imperial shuttle to land on the moon. Wicket meets Leia and helps bring his people into the fight. [S14, S40] (C) |
+| `village-alliance` | bright-tree · Ewok settlement | Teebo’s party brings the captives to the village. Chief Chirpa adopts the visitors into the tribe and organizes support against the Empire. Leia met Wicket separately. [S40, S174–S176] (C) |
 | `family-disclosure` · ground-party separation | endor-moon | Luke tells Leia they are siblings, then leaves the group to face Vader. [S14, S32] (C) |
 | `fleet-trap` · Alliance arrival | home-one, death-star-2 | Ackbar recognizes the trap and keeps the fleet engaged while the shield remains a problem. [S38, S39, S41] (C) |
 | `bunker-assault` · ground battle | endor-shield | Paploo draws guards away. Han and Leia’s team and the Ewoks overcome the Imperial defense and bring down the shield. [S14, S44] (C) |
 | `throne-room` · confrontation aboard the station | death-star-2 | Vader takes Luke before the Emperor. Luke refuses to turn. Vader intervenes against the Emperor. [S32, S38] (C) |
+| `executor-loss` | executor, death-star-2 · fleet engagement | Vader’s flagship loses control and crashes into the second Death Star. Its destruction is distinct from the subsequent attack on the station’s reactor. [S38, S173] (C) |
 | `reactor-attack` · space battle | death-star-2 | With the shield down, Lando flies the Falcon into the station and attacks the main reactor. The station is destroyed. [S10, S14, S38] (C) |
-| `victory-reunion` · aftermath | endor-moon | Luke rejoins Leia, Han and their friends on the forest moon. [S14] (C) |
+| `victory-reunion` · aftermath | bright-tree | Luke rejoins his friends at the forest moon’s celebration. The village account identifies the local site. [S14, S174] (C) |
 
 ### Episode I events · gate 4
 
@@ -422,6 +437,7 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | ID · gate | Travelers and ordered places | What each leg establishes |
 |---|---|---|
 | `droids-to-farm` · 1 | R2-D2 and C-3PO · tantive-iv → tatooine → lars-farm | Escape and landing are stated. The second leg compresses capture and sale by Jawas; the exact surface track is unknown. [S11, S13] (C) |
+| `luke-meets-kenobi` | Luke · lars-farm → jundland → ben-home | R2-D2 leaves the farm first. Luke searches for him and meets Kenobi after the ambush. The next scene places Luke at the hut with the droids. [S32, S166, S168, S180] (C) |
 | `falcon-charter` · 1 | Obi-Wan and Luke · mos-eisley-cantina → docking-bay-94 → death-star-1 | They arrange the charter and go to meet the crew. They reach the station aboard the Falcon. Alderaan is the contracted destination; there is no landing on the planet. The interstellar leg is schematic. [S7, S10, S14, S18] (C) |
 | `escape-to-yavin` · 1 | Leia and the surviving rescuers · death-star-1 → yavin-4 | They leave aboard the Falcon and join the Alliance. Tracking the Falcon reveals the destination to the Empire. The sources give endpoints, not a plotted hyperspace lane. [S14] (C) |
 
@@ -434,12 +450,14 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 
 The escorted transports have a confirmed departure from Echo Base. Their precise destination remains open. Do not attach either character route to the convoy. [S22, S23] (C for departure)
 
+**Bespin to the fleet.** Luke and Leia reach the Rebel frigate after the Falcon escapes Bespin. At the closing rendezvous Lando and Chewbacca are aboard the Falcon, initially docked to the frigate. Luke proposes a future meeting on Tatooine. Treat that as a plan at gate 2. Exact coordinates for the fleet’s present position remain unverified. [S10, S31, S171] (C)
+
 ### Episode VI journeys · gate 3
 
 | ID | Party and ordered places | Leg evidence |
 |---|---|---|
 | `prisoners-to-pit` | Luke and Jabba’s other condemned prisoners · jabba-palace → carkoon | Jabba orders the execution. Luke approaches the pit on a skiff. The barge is a separate vehicle at the scene. [S32, S36, S43, S45] (C) |
-| `ground-team-to-shield` | Han and Leia’s commandos · endor-moon → endor-shield | After landing by shuttle, the commandos reach the bunker with Ewok help. Luke has split off before the assault. [S14, S32, S44] (C) |
+| `ground-team-to-shield` | Han and the commandos · endor-moon → bright-tree → endor-shield | After landing by shuttle, Han’s party is brought to the village. Leia reaches the Ewoks separately. The allied ground force proceeds to the bunker after Luke leaves. [S14, S32, S40, S44, S174–S176] (C) |
 | `luke-before-emperor` | Luke and Vader · endor-moon → death-star-2 | Luke leaves his friends to confront his father; Vader takes him to the Emperor. No landing-pad or hangar waypoint is specified here. [S14, S32] (C) |
 
 **Fleet route.** Home One is Ackbar’s headquarters. Lando commands the Falcon on the reactor run. Keep the two craft distinct; the sources do not put Home One inside the station. [S10, S39, S41] (C)
@@ -516,6 +534,14 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `leia-organa` · 1 | Rebel leader and custodian of the plans. Keep later family disclosures out of her introduction. [S1, S14] (C) |
 | `r2-d2` · 1 | Astromech carrying Leia’s message and the stolen data. C-3PO escapes alongside him. [S13] (C) |
 | `millennium-falcon` · 1 | Han and Chewbacca’s freighter, chartered by Obi-Wan. It serves as both an escape ship and support for Luke at Yavin. [S10, S14] (C) |
+| `luke-skywalker` · 1 | **Luke.** Lives with Owen and Beru, leaves Tatooine and flies for the Alliance. Reserve his family disclosures for the later gates. [S11, S32] (C) |
+| `obi-wan` · 1 | **Obi-Wan Kenobi, also Ben.** The hermit who helps Luke is the Jedi to whom Leia’s message is addressed. [S32, S78, S166] (C) |
+| `han-solo` · 1 | **Han Solo.** Falcon pilot hired for passage to Alderaan. He helps the rescue and returns during the battle at Yavin. [S10, S33] (C) |
+| `chewbacca` · 1 | **Chewbacca.** Wookiee co-pilot of the Falcon and Han’s partner. He accompanies the party leaving Tatooine. [S10, S33, S135] (C) |
+| `c3po` · 1 | **C-3PO.** Protocol droid travelling with R2-D2. His communication with the rescue party matters during the Death Star escape. [S13, S148, S170] (C) |
+| `vader` · 1 | **Darth Vader.** Imperial enforcer pursuing the plans. His claim to be Luke’s father is gated to Episode V. [S3, S14, S32, S179] (C) |
+| `the-force` · 1 | **The Force.** Kenobi introduces Luke to an energy field associated with living beings. The cave vision, projection and dyad are later disclosures. [S32, S168, S177] (C) |
+| `galactic-empire` · 1 | **Galactic Empire.** The state opposed by the Rebel Alliance. Its rule and military power frame the opening conflict. [S1, S12, S178] (C) |
 | `tarkin` · 1 | Imperial commander who orders the attack on Alderaan. [S14, S15] (C) |
 
 ### Episode V codex · first: 2
@@ -599,8 +625,8 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 
 ## 7. Open questions
 
-- **Resume at Episode IV local sites.** Check the Jundland encounter, Obi-Wan’s home and the Yavin briefing. Then check the Episode V fleet rendezvous and the Episode VI Ewok village.
-- **Remaining detail from gates 1–4.** Check Episode IV secondary sites, Episode V’s fleet rendezvous, smaller Endor stops, the exact interior route of the Episode I duel, and the transfer of the working wayfinder from Ben’s ship in Episode IX. Verify what the film names on screen. The studio accounts supply scene anchors but the films were not screened for dialogue or frame order.
+- **Next evidence unit.** Verify the dated chronology and order of the nine releases against a named reference. Check whether the film or an accessible licensed adaptation confirms removal of the surviving wayfinder on Ahch-To. Record standalone-film coverage separately.
+- **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Map precision.** Twenty system cells agree across the two PDFs in §2. Eleven sequel systems have rows only in the newer index, and Kamino has a historical row only. The current page’s appendix revision, within-cell positions and named routes remain open.
 - **Coverage boundary.** Standalone films, television, current-continuity books and comics remain unassessed. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
