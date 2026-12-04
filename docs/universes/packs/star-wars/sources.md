@@ -620,3 +620,10 @@ Lucasfilm establishes the site and Crimson Dawn leadership. The separately attri
 | S426 | [Ezra Bridger](https://www.starwars.com/databank/ezra-bridger) · [Kanan Jarrus](https://www.starwars.com/databank/kanan-jarrus) · [Hera Syndulla](https://www.starwars.com/databank/hera-syndulla) | The three character records span several shows. Restrict early text to the street orphan, his mentor and the captain of the Ghost. |
 | S427 | [Lucasfilm series retrospective](https://www.starwars.com/news/10-things-you-did-not-know-about-star-wars-rebels) | Names and Spectre callsigns of the six founding on-screen principals. Later career details stay behind their own episode gates. |
 | S428 | [Finale trivia gallery](https://www.starwars.com/series/star-wars-rebels/fire-across-the-galaxy-trivia-gallery) · [Season-one finale synopsis](https://en.wikipedia.org/wiki/List_of_Star_Wars_Rebels_episodes) | The trivia page opened as a gallery with limited accessible text. It supplies no independent verification of the transfer onto Mustafar’s surface. The narrative rescue is aboard the destroyer in the system. |
+
+## Episode IX · Ahch-To
+
+| ID | Source | Scope |
+|---|---|---|
+| S429 | Rae Carson, *The Rise of Skywalker: Expanded Edition*, chapter 14, closing Ahch-To passage. [Publisher and edition](https://www.penguinrandomhouse.com/books/609082/the-rise-of-skywalker-expanded-edition-star-wars-by-rae-carson/) · [passage cross-check](https://scifi.stackexchange.com/questions/245994/how-does-rey-actually-get-to-exegol) | Read chapter 14 in a third-party text transcription, checked the chapter 15 boundary and compared the passage quoted at S261. Rey clears debris from the burned TIE and finds Vader’s wayfinder intact. Luke then raises his X-wing. The publisher confirms the licensed novelization. Printed pagination and film frames were not verified. |
+| S430 | [Marvel, *The Rise of Skywalker Adaptation* #4, licensed preview, story recap on p. 2](https://www.previewsworld.com/Catalog/Prevue/MAR250593#page=2) | The recap explicitly identifies the device Kylo destroyed as the one found on Kef Bir. This is a different object from the one in Carson’s Ahch-To scene. |
