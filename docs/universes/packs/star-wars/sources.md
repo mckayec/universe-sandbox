@@ -347,3 +347,14 @@ S10, S33, S135 and S153 were also reopened for the Falcon, Han, Chewbacca and La
 | S235 | [Numidian Prime](https://www.starwars.com/databank/numidian-prime) | Jungle world at the Mid Rim’s edge. The rematch itself is established by S33 and S153. |
 | S236 | [Dryden Vos](https://www.starwars.com/databank/dryden-vos) | Voyage of his yacht to Savareen and the confrontation in his study. |
 | S237 | [Circarpous system, starwars.run](https://starwars.run/galaxy/circarpous-system/) | Secondary Wookieepedia-derived entry links Mimban to the Circarpous system. S48 supplies the grid under the system name. |
+
+## Solo · the Lodge and the final message
+
+Lucasfilm establishes the site and Crimson Dawn leadership. The separately attributed scene account identifies the destination named during the call.
+
+| ID | Source | Evidence used |
+|---|---|---|
+| S238 | [Fort Ypso](https://www.starwars.com/databank/fort-ypso) | Trading settlement in Vandor’s Iridium Mountains. |
+| S239 | [The Lodge](https://www.starwars.com/databank/the-lodge) | Gambling hall serving Fort Ypso. Read alongside S153 and S233 for the first game. |
+| S240 | [How Son of Dathomir connects to Solo](https://www.starwars.com/news/how-darth-maul-son-of-dathomir-connects-to-solo-a-star-wars-story) | The film reveals that Dryden answers to Maul. Later works and earlier television history have different spoiler scopes. |
+| S241 | [Nerdist, Watch Darth Maul’s cameo in Solo](https://archive.nerdist.com/solo-star-wars-how-is-darth-maul-alive/) | Secondary account accompanying the released clip. Identifies Qi’ra’s report and the summons to Dathomir. Embedded video playback was not independently verified. |
