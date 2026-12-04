@@ -366,7 +366,7 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 |---|---|---|
 | `barro-base` | Mountain base · unnamed snowy world | Din pursues Barro here. The mountain used for filming supplies no galactic coordinates. `barro-pursuit`. [S247, S249, S250] (C) |
 | `adelphi-base` | Adelphi Base · New Republic outpost | Din and Grogu meet Ward in the officers’ lounge. `ward-briefing`. [S242] (C) |
-| `shakari` | Shakari · moon · orbital parent unverified | Two Lucasfilm features identify a moon. The Rotta profile calls it a planet and the Databank uses the broader term world. The Pits are on Shakari. [S243, S244, S247, S248] (C) |
+| `shakari` | Shakari · moon · orbital parent unverified | Lucasfilm describes a moon. The city-covered satellite seen at Nal Hutta is a separate sighting and supplies no parent for Shakari. The Rotta profile calls it a planet and the Databank uses the broader term world. The Pits are on Shakari. [S243, S244, S247, S248, S395] (C) |
 | `shakari-pits` | The Pits · arena · Shakari | Rotta fights under contract with Janu. `rotta-champion`. [S243, S244] (C) |
 | `nevarro-homestead` | Din and Grogu’s homestead · Nevarro | Embo takes Din prisoner here. `embo-capture`. [S246] (L) |
 | `nal-hutta` | Nal Hutta · world | Ringed world with extensive swamps under Hutt control. [S245] (C) |
@@ -691,7 +691,7 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `rotta-champion` | shakari-pits · search for Rotta | The supposed captive has chosen a career as an arena fighter under Lord Janu. [S243, S244] (C) |
 | `pits-escape` | shakari-pits · staged match | Din and Rotta cooperate during the fight and escape with Grogu. [S246] (L) |
 | `embo-capture` | nevarro-homestead · after the mission | Embo captures Din. Grogu follows separately with the Anzellans. [S246] (L) |
-| `palace-rescue` | nal-hutta-palace · return to the Twins | Grogu saves Rotta from the drop into the enclosure. Zeb evacuates the group. [S246] (L) |
+| `palace-rescue` | nal-hutta-palace · return to the Twins | Grogu catches Rotta. When the palace wall breaks, Zeb picks up Din, Grogu and Rotta. Ward’s fighters provide cover. The passenger list comes from the scene recap. [S246, S396] (L) |
 
 ### The Clone Wars · episode-specific television gates
 
@@ -962,8 +962,11 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 
 | ID | Travelers and stops | Leg evidence |
 |---|---|---|
-| `din-rotta-search` | Din and Grogu · adelphi-base → nal-hutta → shakari-pits | Ward briefs the travelers. The Twins commission the search, which leads to Rotta in the arena. Zeb is named in the landing party on Nal Hutta. [S242, S243, S246–S248] (C) |
+| `din-rotta-search` | Din, Grogu and Zeb to Nal Hutta, then Din and Grogu to the arena · adelphi-base → nal-hutta → shakari-pits | The three board Ward’s replacement Razor Crest and receive clearance at Nal Hutta. The Twins commission the search. Trace Din and Grogu into the Pits on Shakari. [S242–S244, S246–S248, S394] (C) |
 | `din-embo-transfer` | Embo with captive Din · nevarro-homestead → nal-hutta-palace | The captor delivers Din to the Twins. Grogu departs in a different craft. The intervening flight path is unknown. [S245, S246] (L) |
+| `rotta-tanker-departure` | Rotta · Nevarro → onward destination unverified | The official production notes identify the departing ship as a Turtle Tanker. Seeing Rotta later in the Twins’ custody cannot supply the missing intervening leg. [S247, S395] (C) |
+| `grogu-anzellan-rescue-flight` | Grogu and the Anzellans · Nevarro → Nal Hutta | The small craft follows the captor. Din is too large to leave aboard it. The recap says Grogu stays with him. Keep the Anzellans’ arrival separate from Zeb’s later pickup. [S246, S395] (L) |
+| `zeb-palace-pickup` | Zeb picks up Din, Grogu and Rotta · nal-hutta-palace → aboard Zeb’s craft | End the line at pickup. The later jump with Din and Grogu aboard the new Razor Crest does not establish a destination or carry Rotta on that next leg. [S243, S246, S394, S396] (L) |
 
 ### The Clone Wars · episode-specific television gates
 
@@ -1132,7 +1135,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 
 ## 7. Open questions
 
-- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain direct DK page evidence for the remaining eight dates. The Yavin reference has been checked [S288]. Check the return flight in the 2026 film and seek evidence for Shakari’s orbital parent. The opening sabacc venue and the final summons in Solo are indexed. Lucasfilm confirms that Maul invites Qi’ra to Dathomir. Retain it as a summons, with no completed travel leg. [S266] (C) For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only. The reported p. 189 locator for Carson’s expanded edition is a starting point for checking the prose adaptation. [S261] (L)
+- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain direct DK page evidence for the remaining eight dates. The Yavin reference has been checked [S288]. The 2026 film’s first landing party and Rotta’s separate Nevarro departure now have official support. The passengers at Zeb’s later palace pickup have secondary scene support [S394–S396]. Seek direct footage for that pickup and an independent reference for Shakari’s orbital parent. The opening sabacc venue and the final summons in Solo are indexed. Lucasfilm confirms that Maul invites Qi’ra to Dathomir. Retain it as a summons, with no completed travel leg. [S266] (C) For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only. The reported p. 189 locator for Carson’s expanded edition is a starting point for checking the prose adaptation. [S261] (L)
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
