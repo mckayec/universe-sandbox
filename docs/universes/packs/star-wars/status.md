@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Continue Rebels season 2. For the remaining film evidence, inspect available DK battle spreads, check Shakari’s orbital parent and the 2026 palace pickup against direct evidence.
-updated: 2026-12-04T05:42:49Z
+next-action: Resume Rebels season 3 at Steps Into Shadow. The eight DK spreads, Shakari’s orbital parent and independent footage of the palace pickup remain open.
+updated: 2026-12-04T05:46:05Z
 idle-runs: 0
-note: Resolved the Ahch-To wayfinder recovery from chapter 14 of Carson’s licensed adaptation.
+note: Added 22/22 Rebels season-two streaming episodes.
 
 # Star Wars
 
@@ -100,3 +100,5 @@ Track C · view: Galaxy
 - 2026-12-04T05:32:41Z: Added 19/19 numbered short or episode entries, ten locations, four journeys and four codex records. The broadcast movie is one premiere split across two streaming slots. Fort Anaxes survives on a remnant. The finale’s rescue occurs aboard the destroyer in the Mustafar system. Research 09b9313abc22c99add63458dcf23c33420247a42. Sources 5bf11b3651432b15a8b3258ad80c6b91d6343d7b.
 
 - 2026-12-04T05:42:49Z: The two Episode IX wayfinders now have distinct outcomes traced to licensed works. The novelization confirms the discovery in the TIE debris. Neither film timing nor the previously suggested print page was verified. Research ff2416d41d77a842868f3e1426e8be85fc0d51d7. Sources b7993583093bf430610241922ecf5e40f4103b95.
+
+- 2026-12-04T05:46:05Z: Season two adds 22 events, twelve places, four journeys and four codex entries. The first two seasons now have 37/37 streaming episodes indexed, alongside four separately counted introductory shorts. Research 27e6c2c7fb64b8b988df5ba473953564aab82bce. Sources 521da0c90e6ca185a02f273e4d19f267a43ab02d.
