@@ -28,6 +28,23 @@ Tatooine and the Yavin system both belong to the Outer Rim. Yavin 4 orbits the g
 
 **Episode VI.** The shield protecting the second Death Star is projected from the forest moon. The ground team attacks the installation while Ackbar commands the fleet and Lando pilots the Falcon inside the station. A single map marker for the battle would give the ground team the wrong destination. [S10, S14, S37–S39, S41, S44] (C)
 
+### Cartographic evidence for the original trilogy
+
+The current official map page gives a scale of 5,000 light-years per square. The older official systems appendix provides the grid cells below. Cells identify areas on that edition’s flat map. They do not specify a system’s position within its cell, line-of-sight depth, travel duration or navigable course. Bespin and Hoth sharing a cell illustrates why placing both at its centre would misrepresent the evidence. [S46, S47] (C)
+
+| System | 2015 atlas region | 2015 cell | Appendix viewer page [S47] (C) |
+|---|---|---|---:|
+| Alderaan | Core Worlds | M-10 | 2 |
+| Bespin | Outer Rim Territories | K-18 | 11 |
+| Dagobah | Outer Rim Territories | M-19 | 23 |
+| Dantooine | Outer Rim Territories | L-4 | 24 |
+| Endor | Outer Rim Territories | H-16 | 32 |
+| Hoth | Outer Rim Territories | K-18 | 46 |
+| Tatooine | Outer Rim Territories | R-16 | 103 |
+| Yavin | Outer Rim Territories | P-6 | 119 |
+
+**Builder disposition.** Hold numerical placements pending a cross-check against the *Timelines* map or its matching index. Assign the Endor and Yavin cells to their systems. The forest moon and Yavin 4 are local destinations. Neither Death Star has a permanent system cell. [S8, S9, S37, S38, S44, S47] (C)
+
 ## 3. Places
 
 All rows below have `first: 1` within the numbered-film pass. The event IDs refer to §4. Locations of ships and stations apply only to the named scene.
@@ -41,7 +58,7 @@ All rows below have `first: 1` within the numbered-film pass. The event IDs refe
 | `mos-eisley-cantina` | Cantina · meeting place · Mos Eisley | Pilots gather here. Obi-Wan arranges passage with Han and Chewbacca. `alderaan-charter`. [S6, S10] (C) |
 | `docking-bay-94` | Docking Bay 94 · berth · Mos Eisley | Garindan follows Luke and Obi-Wan to the rendezvous and alerts Imperial troops. `port-pursuit`. [S18] (C) |
 | `alderaan` | Alderaan · planet · Core Worlds | Leia’s home and the charter’s intended destination. Its destruction changes what the travelers find there. `alderaan-destroyed`. [S7, S10, S14, S15] (C) |
-| `dantooine` | Dantooine · former Rebel base location · galactic position unverified here | Leia gives this name under interrogation; the base has already been abandoned. The group’s escape route does not pass through it. `base-interrogation`. [S14, S17] (C) |
+| `dantooine` | Dantooine · former Rebel base location · historical map cell in §2 | Leia gives this name under interrogation; the base has already been abandoned. The group’s escape route does not pass through it. `base-interrogation`. [S14, S17] (C) |
 | `death-star-1` | Death Star · Imperial battle station · mobile | The station holds Leia and destroys Alderaan. Later it closes on the Yavin base. `base-interrogation`, `alderaan-destroyed`, `station-rescue`, `battle-of-yavin`. [S8, S14, S15] (C) |
 | `yavin` | Yavin · gas giant · Outer Rim | Parent planet of the moon that houses the Rebel base. Keep the moon as the destination of the escaping ship. [S9, S14] (C) |
 | `yavin-4` | Yavin 4 · moon · Yavin | Forested moon with a Rebel headquarters. The attacking fighters depart from here. `battle-of-yavin`, `medals`. [S9, S14, S19] (C) |
@@ -183,7 +200,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 ## 7. Open questions
 
 - **Resume at Episode I (gate 4).** Verify the Naboo blockade and escape, the Tatooine stop, the Coruscant delegation and the return to Naboo. Separate the ground, palace and orbital battle parties. Earlier open checks include Episode IV’s secondary sites, Episode V’s fleet rendezvous, local Endor stops and licensed map placements.
-- **Positions and names.** Obtain a licensed map or official gazetteer before assigning coordinates or named hyperspace lanes. Verify the earliest spoken or visible names before treating retrospective Databank terminology as dialogue.
+- **Positions and names.** Cross-check the eight historical atlas cells in §2 against the current official map before assigning positions. Named lanes still need independent evidence. Verify the earliest spoken or visible names before treating retrospective Databank terminology as dialogue.
 - **Coverage boundary.** Standalone films, television, current-continuity books and comics remain unassessed. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ## 8. Track A additions
