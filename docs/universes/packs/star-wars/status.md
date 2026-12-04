@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume at story-order entry 118 with The Lost One and the three Yoda episodes. Then follow the official order for season seven.
-updated: 2026-12-04T04:38:52Z
+next-action: Reconcile all 133 story-order episode gates against §3–§6 and cross-check locations, travel parties and publication gates. This is initial series coverage only. Eight direct DK dates, the Ahch-To recovery and additional canon works remain open.
+updated: 2026-12-04T04:40:29Z
 idle-runs: 0
-note: 13/13 films and 117/133 Clone Wars episodes have initial coverage. DK battle-date spreads directly checked 1/9.
+note: 13/13 films and 133/133 Clone Wars episodes have initial narrative coverage. DK battle-date spreads directly checked 1/9.
 
 # Star Wars
 
@@ -82,3 +82,5 @@ Track C · view: Galaxy
 - 2026-12-04T04:37:23Z: Covered 16 episodes with explicit story order, including late-broadcast-order Revival. Added direct references for Ilum, the Crucible, Abafar and Pons Ora. Research 2a9d43f464a225ff19610ba01059a5c6c07b5ebd. Sources cee826027384446e64445092a41a60020bd80f0b.
 
 - 2026-12-04T04:38:52Z: Added Mandalore’s coup, Ahsoka’s trial, the orbital Ringo Vinda incident, the Scipio bank crisis and the Bardotta rescue. Research 95781894c6083caaeea0dac59150942fc02a6952. Sources f26cea99a8a7034059c90424c9750fbd648337b4.
+
+- 2026-12-04T04:40:29Z: Completed the initial episode inventory, including story order of the two opening season-seven arcs and the siege finale. Research remains open for coverage of other works and deeper verification. Research 5087af102f5a41aadc4680cb05ba3086c8b2ab85. Sources 2bd31f0c4f95af28087661781637c26bd0304cb5.
