@@ -28,7 +28,7 @@
 | *Star Wars Rebels · season 2* (2015–2016) | 22/22 streaming episodes have separate entries, including both parts of the season premiere and both parts of the finale. [S431, S441, S442] (C) |
 | *Star Wars Rebels · season three* (2016–2017) | 22/22 numbered slots across 19 guides. Scene boundaries in the combined guides remain provisional. [S443–S452] (C) |
 | *Star Wars Rebels · season four* (2017–2018) | 15/15 viewing slots in 13 official guides, including the extended finale (two production installments). [S453–S461] (C) |
-| *Ahsoka · season one* (2023) | 2/8 episodes have initial entries. Reader gates distinguish the named pathway from arrival in another galaxy. [S462–S465] (C) |
+| *Ahsoka · season one* (2023) | 8/8 episodes have initial entries. Reader gates distinguish the named pathway from arrival in another galaxy. [S462–S470] (C) |
 | Other media | Remaining television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -544,6 +544,8 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `arcana-temple-vault` | Part 1 · Arcana · ruined temple | Ahsoka recovers a spherical star map in the chambers below the ruins. The separate prison break occurs aboard the Vesper. [S462, S463] (C) |
 | `santhe-corellia` | Part 2 · Corellia · Santhe Shipyards | The New Republic recovers hyperdrive components from Imperial ships here. Ahsoka and Hera investigate the facility after Sabine examines a droid on Lothal. [S464, S465] (C) |
 | `seatos-reflex-henge` | Part 2 · Seatos · coastal henge | Morgan places the map at the reflex point to reveal a path to another galaxy. Place the projection on this cliff. Seeing it supplies no evidence of a local landing on Peridea. [S464, S465] (C) |
+| `peridea-fortress` | Part 6 · Great Mothers’ fortress on Peridea | The Eye of Sion reaches the far galaxy and its passengers meet Thrawn’s allies. Use a separate galaxy view. The named route was projected in part 2. [S464, S467–S470] (C) |
+| `peridea-noti-camp` | Part 6 · moving Noti community | The Noti lead Sabine to Ezra. The settlement moves with its inhabitants, so a fixed city or coordinate would misrepresent their later journey. [S467, S468, S470] (C) |
 
 ## 4. Events
 
@@ -1076,6 +1078,12 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 |---|---|---|
 | `ahsoka-s1-01` | Part 1 · Master and Apprentice | Baylan and Shin free Morgan from the Vesper. On Arcana Ahsoka retrieves the map that may lead to Ezra and Thrawn. Her search brings her back into contact with Sabine on Lothal, where Shin takes the map. [S462, S463, S465] (C) |
 | `ahsoka-s1-02` | Part 2 · Toil and Trouble | Sabine recovers in Lothal’s Capital City. The shipyard investigation on Corellia runs alongside Morgan’s activation of the map on Seatos. Baylan recognises Peridea as a name from a tale. The route’s projection precedes physical arrival. [S462, S464, S465] (C) |
+| `ahsoka-s1-03` | Part 3 · Time to Fly | Hera’s request for support fails. Ahsoka, Sabine and Huyang investigate the ring above Seatos and shelter in the forest after the aerial fight. [S466, S469, S470] (C) |
+| `ahsoka-s1-04` | Part 4 · Fallen Jedi | At the coastal henge Ahsoka falls into the sea. Sabine hands the map to Baylan. The ring departs with Sabine, before Ahsoka and Huyang make their own crossing. [S464, S466, S470] (C) |
+| `ahsoka-s1-05` | Part 5 · Shadow Warrior | Ahsoka confronts Anakin and her wartime past in the World Between Worlds. Hera’s search locates her in the sea. Later the T-6 enters a purrgil’s mouth. Keep the remembered battlefields out of the physical rescue route. [S462, S466, S469, S470] (C) |
+| `ahsoka-s1-06` | Part 6 · Far, Far Away | On Peridea the Great Mothers and Thrawn receive Morgan’s party. Allowed to search for Ezra, Sabine finds him among the Noti. The Jedi arriving by purrgil are still in transit. [S467–S470] (C) |
+| `ahsoka-s1-07` | Part 7 · Dreams and Madness | Hera answers for her actions on Coruscant. At Peridea the T-6 leaves the purrgil amid a minefield. Ahsoka reaches Sabine and Ezra during the attack on the Noti. [S467–S470] (C) |
+| `ahsoka-s1-08` | Part 8 · The Jedi, the Witch, and the Warlord | Ezra boards the departing Chimaera. Sabine turns back to help Ahsoka. Morgan dies in the fortress fight. Thrawn reaches Dathomir and Ezra later finds Hera, while Ahsoka, Sabine and Huyang remain on Peridea. [S467–S470] (C) |
 
 ## 5. Journeys
 
@@ -1283,6 +1291,9 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | ID | Travelers and stops | Evidence |
 |---|---|---|
 | `ahsoka-map-custody-premiere` | Map · Arcana vault → Sabine on Lothal → Morgan’s group on Seatos | Record the stops as custody transfers. Ahsoka does not accompany the map throughout. Corellia supplies a separate droid trail. [S463–S465] (C) |
+| `eye-of-sion-crossing` | Sabine, Morgan, Baylan and Shin · Seatos → Peridea | The ring departs in part 4 and arrives in part 6. Sabine’s surface journey from the fortress leads to the Noti. [S466–S470] (C) |
+| `t6-purrgil-crossing` | Ahsoka and Huyang · Seatos → purrgil → Peridea | They leave inside a purrgil in part 5 and emerge in part 7. Hera and Jacen stay behind. [S466–S470] (C) |
+| `chimaera-return-voyage` | Thrawn and Great Mothers · Peridea → Dathomir | The ring transports the flagship. Ezra gets aboard and later appears with Hera. The finale supplies no shared homeward leg for Sabine and Ahsoka. [S467, S469, S470] (C) |
 
 ## 6. Codex
 
@@ -1495,6 +1506,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | ID | Person or object | Evidence |
 |---|---|---|
 | `arcana-map-disclosure` | Arcana star map | Part 1 establishes the device and the search. Part 2 attaches a name and projected pathway. Withhold on-site confirmation of the distant world and its inhabitants for the later episodes. [S462–S465] (C) |
+| `peridea-great-mothers` | Great Mothers · part 6 | The three witches at the fortress aid Thrawn during exile. They travel with him only at the season finale. [S467, S468, S470] (C) |
 
 ## 7. Open questions
 
@@ -1502,7 +1514,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and the film blocking of Episode IX’s wayfinder transfer (the chapter 14 prose account is verified). The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 133 of Lucasfilm’s Clone Wars story order. All six shorts in the 2022 Tales of the Jedi anthology now have initial episode entries [S397–S401]. All six Tales of the Empire episodes have an initial pass. The field mission and ice cave in episodes 5 and 6 still lack verified world names [S403–S409]. The six Tales of the Underworld shorts also have an initial pass. Cassaro and the canyon name have secondary scene evidence. The canyon’s planetary parent and the exact city on Duro remain open [S410–S415]. Rebels has entries for 4/4 introductory shorts and 15/15 streaming slots in season one [S416–S428]. Rebels season two has 22/22 numbered events [S431–S442]. Season three adds 22/22 numbered slots across 19 episode guides [S443–S452]. Season four has 15/15 viewing slots across 13 guides, including the 42-minute finale. All four seasons and four shorts have an initial pass. Keep the identity of the distant destination behind the Ahsoka series gate [S453–S461]. Ahsoka season one has an initial pass for parts 1–2 of 8. Continue at Part Three: Time to Fly [S462]. Other television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 133 of Lucasfilm’s Clone Wars story order. All six shorts in the 2022 Tales of the Jedi anthology now have initial episode entries [S397–S401]. All six Tales of the Empire episodes have an initial pass. The field mission and ice cave in episodes 5 and 6 still lack verified world names [S403–S409]. The six Tales of the Underworld shorts also have an initial pass. Cassaro and the canyon name have secondary scene evidence. The canyon’s planetary parent and the exact city on Duro remain open [S410–S415]. Rebels has entries for 4/4 introductory shorts and 15/15 streaming slots in season one [S416–S428]. Rebels season two has 22/22 numbered events [S431–S442]. Season three adds 22/22 numbered slots across 19 episode guides [S443–S452]. Season four has 15/15 viewing slots across 13 guides, including the 42-minute finale. All four seasons and four shorts have an initial pass. Keep the identity of the distant destination behind the Ahsoka series gate [S453–S461]. All 8/8 Ahsoka season-one episodes have initial entries. The name Peridea is disclosed in part 2, the ring arrives in part 6 and the T-6 in part 7. The return parties separate again in part 8 [S462–S470]. Other television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
