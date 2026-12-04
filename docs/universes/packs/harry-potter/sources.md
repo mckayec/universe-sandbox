@@ -88,3 +88,14 @@ The chapter guides are secondary. Contemporary chapter numbering follows the boo
 | ID | Opened source | Evidence |
 |---|---|---|
 | C21 | J. K. Rowling, [Scholastic US edition, chapters 1–3](https://www.scholastic.com/hpread/HP_Book2_Chapter_Excerpt.pdf#page=18) | The Masons’ visit, Dobby’s intervention, the Ministry warning, the window escape and the Burrow’s location outside Ottery St. Catchpole. The official source supplies story geography without implying a real-world street coordinate. |
+
+## Book 3 · school and village routes
+
+| ID | Opened source | What it supports |
+|---|---|---|
+| A4 | [Book 3, chapter 5 guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/pa/pa5/) and [official Hogsmeade station entry](https://www.harrypotter.com/fact-file/locations/hogsmeade-station) | The train encounter and line endpoints. The station fact file establishes the geographic name without establishing when Harry first hears it. The guide’s absolute year conflicts with A3, so use the relative term start. |
+| A5 | [Official Hogsmeade entry](https://www.harrypotter.com/fact-file/locations/hogsmeade) and [Honeydukes](https://www.harrypotter.com/fact-file/locations/honeydukes) | Village near Hogwarts in the Scottish Highlands. Basement and statue are the two ends of the Honeydukes passage. |
+| A6 | [Official Marauders feature](https://www.harrypotter.com/features/everything-we-learned-from-the-marauders-in-prisoner-of-azkaban) and [chapter 10 guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/pa/pa10/) | The twins provide the map and Harry uses a tunnel during the unauthorized visit. |
+| A7 | [Official Shrieking Shack entry](https://www.harrypotter.com/fact-file/locations/the-shrieking-shack) and [chapter 14 guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/pa/pa14/) | Distinguish the village landmark from the later revelation of the tunnel beneath the Willow. |
+| A8 | [Chapter 20 guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/pa/pa20/) and [chapter 21 guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/pa/pa21/) | First and second experiences of the same rescue night. Distinguish apparent rescue from knowledge of who cast the charm. |
+| A9 | [Official Time-Turner entry](https://www.harrypotter.com/fact-file/objects/time-turner) | Hermione’s time travel. Later stories and general limits on the device supply no additional third-year journey stops. |
