@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Check the 14 likely fourth-year event rows, beginning with the Great Hall entrance and wand inspection. Locate each scene separately from adjacent grounds and later testimony.
-updated: 2026-12-04T04:50:00Z
+next-action: Check the 13 likely fifth-year event rows against Order of the Phoenix, beginning with the headquarters briefing, Black tapestry and Great Hall speech. Preserve where Harry sees an event versus where it occurs.
+updated: 2026-12-04T04:55:15Z
 idle-runs: 0
-note: 127 places and 253 events. All 15 previously likely Prisoner of Azkaban event rows have direct chapter checks.
+note: 131 places, 254 events and 37 journeys. Direct chapter checks cover all 14 targeted Goblet of Fire event rows.
 
 # The Wizarding World (Harry Potter)
 
@@ -89,3 +89,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T04:46:08Z: Located the duelling club in the Great Hall and the diary under the sink. Verified the book-specific sock and diary sequence at the top of the stairs. Research a6087996b43320a86310445482139ea8e52f50ae. Sources 9f0fe8fa084b594f1215822b36a3377dc0b2d96b.
 
 - 2026-12-04T04:50:00Z: Verified 15/15 targeted third-year events. Added three school locations and the second-year history lesson. Ron’s view of the dormitory, Harry’s first view of the lake, and the later explanation now have separate evidence. Research 49a3b17cd7fb25a9e5c7ea958f897359f532bc6f. Sources a07b06eba71bb193b3bb85c697e196da35a4b653.
+
+- 2026-12-04T04:55:15Z: Separated the entrance hall, inspection classroom, interview cupboard and dragon holding pen. Corrected the World Cup return to a Portkey ending on Stoatshead Hill followed by a walk. Added 4 places, 1 event and 1 journey. Research 68b5b880be4ff91422f49c355f864247199f9edc. Sources 703852609dfdb61c8d4978bbc40f5f91a4494b23.
