@@ -1,6 +1,6 @@
 # Harry Potter atlas research
 
-**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, and principal scenes throughout books 3–5. The sixth-book pass covers its first four chapters. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
+**In progress.** This checkpoint covers the principal scenes from all 17 chapters of book 1 and all 18 chapters of book 2, and principal scenes throughout books 3–5. The sixth-book pass covers its first eight chapters. The seven novels supply the reader gates. This packet uses original UK publication years and the UK title; *Sorcerer’s Stone* is the US title of the same book. [B1, B2] (C)
 
 | Gate | Work | Year | Scene coverage |
 |---|---|---|---|
@@ -9,7 +9,7 @@
 | 3 | Harry Potter and the Prisoner of Azkaban | 1999 | 22/22 chapters have partial coverage. Chapters 1–3 checked against Scholastic’s excerpt. |
 | 4 | Harry Potter and the Goblet of Fire | 2000 | 37/37 chapters have partial coverage. Publisher excerpt for chapters 1–6. |
 | 5 | Harry Potter and the Order of the Phoenix | 2003 | 38/38 chapters have partial coverage, with chapters 1–4 checked against the publisher excerpt. |
-| 6 | Harry Potter and the Half-Blood Prince | 2005 | 4/30 chapters have partial coverage. The chapter guides supply most scene details. |
+| 6 | Harry Potter and the Half-Blood Prince | 2005 | 8/30 chapters have partial coverage. Publisher guides and selected extracts supplement the chapter locators. |
 | 7 | Harry Potter and the Deathly Hallows | 2007 | Not started |
 
 Title and year evidence for all seven rows: [B1, B2] (C). Scope for this pass excludes the stage play, companion volumes, screenplays, games and filming locations.
@@ -136,6 +136,7 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `spinners-end` · Spinner’s End | Street and Snape family home, Cokeworth | Ch. 2. The two sisters visit Snape. Rowling identifies the town in a later account. Keep the connection to the Railview Hotel behind this disclosure. [H2] (C) | `sisters-visit`, `snape-vow` |
 | `budleigh-babberton` · Budleigh Babberton | Village, precise position unresolved | Ch. 4. Dumbledore brings Harry here on the way to the Weasleys. [H4] (L) | `slughorn-recruitment` |
 | `slughorn-lodging` · Slughorn’s borrowed house | Temporary residence in Budleigh Babberton | Ch. 4. The absent owners are on holiday. Slughorn is using their house while avoiding attention. [H4] (L) | `slughorn-recruitment` |
+| `wizard-wheezes` · Weasleys’ Wizard Wheezes | Shop in Diagon Alley | Ch. 6. The family visits the twins’ busy shop on a shopping trip through an otherwise subdued district. [H5, H6] (C) | `twins-shop-visit` |
 
 ## 4. Events
 
@@ -336,6 +337,12 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `dumbledore-pickup` | `four-privet-drive` · Dumbledore, Harry and the Dursleys | Ch. 3. Dumbledore comes to collect Harry and discusses Sirius’s estate before they leave. The ownership question concerns another house. [H4] (L) |
 | `slughorn-recruitment` | `budleigh-babberton`, `slughorn-lodging` · Dumbledore, Harry and Slughorn | Ch. 4. The apparent wreckage in the house is a ruse. Dumbledore seeks Slughorn’s return to teaching. [H4] (L) |
 | `burrow-arrival-six` | `the-burrow` · Dumbledore and Harry | Ch. 4. They reach the Weasleys’ property after leaving the village. Dumbledore tells Harry he will receive private lessons. [H4] (L) |
+| `exam-results` | `the-burrow` · Harry, Ron and Hermione | Ch. 5. The O.W.L. results arrive while the friends are staying at the Burrow. [H6] (L) |
+| `twins-shop-visit` | `diagon-alley`, `wizard-wheezes` · Harry, Ron and the Weasleys | Ch. 6. The robe-shop encounter with Draco and Narcissa precedes the visit to the twins. Draco’s later disappearance from sight prompts the trio to follow him. [H5, H6] (C) |
+| `borgin-overheard` | `borgin-and-burkes` · Draco, Borgin and the three observers | Ch. 6. Hidden under the cloak, the trio catches parts of Draco’s conversation. An obstruction temporarily hides him from view. Leave the object and intended use unresolved at this point. [H6, H7] (C) |
+| `sixth-year-compartment` | `hogwarts-express` · Harry and Draco | Ch. 7. Harry later conceals himself alone in a compartment. Draco immobilises him and leaves him behind when the train stops. [H7] (C) |
+| `tonks-recovery` | `hogwarts-express`, `hogsmeade-station` · Tonks and Harry | Ch. 8. Tonks finds Harry and accompanies him toward the castle. Snape takes over for the final approach to the feast. [H7] (L) |
+| `sixth-year-feast` | `great-hall` · Dumbledore and the students | Ch. 8. The announcements place Slughorn in Potions and Snape in Defence. These assignments become known to the school at the feast. [H7] (L) |
 
 ## 5. Journeys
 
@@ -393,7 +400,8 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 ### Gate 6 · Half-Blood Prince
 
-- **`slughorn-detour` · chapters 3–4.** `four-privet-drive` → `budleigh-babberton` → `slughorn-lodging` → `the-burrow`. Dumbledore takes Harry by Side-Along Apparition between settlements. The village house is reached locally. The map can show stops without an overland track. [H4] (L)
+- **`slughorn-detour` · chapters 3–4.** `four-privet-drive` → `budleigh-babberton` → `slughorn-lodging` → `the-burrow`. Dumbledore takes Harry by Side-Along Apparition between settlements. The village house is reached locally. Bloomsbury’s chapter locator confirms the transport method. The stops come from the chapter guide. [H4, H5] (L)
+- **`sixth-year-late-arrival` · chapters 7–8.** `kings-cross` → `hogwarts-express` → `hogsmeade-station` → `hogwarts-castle` → `great-hall`. Harry misses the ordinary party leaving the train. Tonks accompanies him on foot, then Snape escorts him inside. [H7] (L)
 
 ## 6. Codex
 
@@ -444,9 +452,10 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 - **`spinners-end-vow` · chapter 2.** Only the participants and the reader witness this exchange. Harry starts his own sixth-year narrative at Privet Drive in the following chapter. [H2, H4] (L)
 
+
 ## 7. Open questions and continuation
 
-Chapters 8–17 have partial coverage. The first Potions questions have an official extract. Check the full newspaper scene, tower handoff and transfer from the first-year boats to the train against the novel before adding a detailed route. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Continue book 6 from chapter 5. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Book 7 has no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Chapters 8–17 have partial coverage. The first Potions questions have an official extract. Check the full newspaper scene, tower handoff and transfer from the first-year boats to the train against the novel before adding a detailed route. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Continue book 6 from chapter 9. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Book 7 has no scene inventory. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
