@@ -100,3 +100,13 @@ The chapter guides are secondary. Contemporary chapter numbering follows the boo
 | A8 | [Chapter 20 guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/pa/pa20/) and [chapter 21 guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/pa/pa21/) | First and second experiences of the same rescue night. Distinguish apparent rescue from knowledge of who cast the charm. |
 | A9 | [Official Time-Turner entry](https://www.harrypotter.com/fact-file/objects/time-turner) | Hermione’s time travel. Later stories and general limits on the device supply no additional third-year journey stops. |
 | A10 | [Harry Potter Lexicon, Flitwick’s office](https://www.hp-lexicon.org/place/hogwarts-school-of-witchcraft-and-wizardry/hogwarts-seventh-floor/flitwicks-office/) | Chapter 21 room and window locator from a secondary source. A measured tower elevation cannot be derived from this description. |
+
+## Book 4 · Little Hangleton to the World Cup
+
+| ID | Opened source | Evidence and limits |
+|---|---|---|
+| G1 | J. K. Rowling, [Scholastic US edition, chapters 1–6](https://www.scholastic.com/hpread/HP_Book4_Chapter_Excerpt.pdf#page=17) | The two viewpoints in the opening, the letter, hearth collection, garden meal, departure from Stoatshead Hill and Portkey arrival. The excerpt ends before the campsite chapter. |
+| G2 | [Rowling, Portkeys](https://www.harrypotter.com/writing-by-jk-rowling/portkeys) and [official Ottery St Catchpole entry](https://www.harrypotter.com/fact-file/locations/ottery-st-catchpole) | Transport function and Devon region. Regional reference does not identify a real hilltop coordinate. |
+| G3 | [Rowling, History of the Quidditch World Cup](https://www.harrypotter.com/writing-by-jk-rowling/history-of-the-quidditch-world-cup) | The author identifies Dartmoor as the region for the 1994 Ireland–Bulgaria final in later supplementary writing. Keep that attribution visible in the book layer. |
+| G4 | [Lexicon, Goblet of Fire chapter guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/gf/) and [chapter 7](https://www.hp-lexicon.org/source/the-harry-potter-novels/gf/gf7/) | Camp arrival, match, return to the Burrow and start of term. Secondary scene sequence. |
+| G5 | [Lexicon, chapter 9](https://www.hp-lexicon.org/source/the-harry-potter-novels/gf/gf9/) | Flight to the woods, appearance of the Mark and discovery of Winky. What onlookers infer is separate from what the chapter establishes. |
