@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume at Ahsoka part 3, Time to Fly. Track the separate outbound parties and verify the part-six Peridea arrival against its story sources. Keep earlier film and publication evidence gaps open.
-updated: 2026-12-04T06:05:07Z
+next-action: Before building the Ahsoka branch, check the remaining secondary-only scene and finale destination details against a licensed episode source. Other television, publishing and chronology gaps remain in section 7.
+updated: 2026-12-04T06:18:59Z
 idle-runs: 0
-note: Ahsoka season one now has initial research for parts 1–2 of 8.
+note: Ahsoka season one has initial coverage for 8/8 episodes.
 
 # Star Wars
 
@@ -108,3 +108,5 @@ Track C · view: Galaxy
 - 2026-12-04T05:58:09Z: Added 5 places, 15 season-four events, 3 journeys and 3 codex entries. Rebels now covers 74/74 viewing slots (15 + 22 + 22 + 15), plus 4/4 introductory shorts. The 42-minute finale counts once and spans production slots 415 and 416. Secondary scene evidence is labeled. Research 120ada579753b8f7ed539e4de4f222fd61f447eb. Sources 5b0082f45e0f9ac3a0c5112c07057c34e3950ea1.
 
 - 2026-12-04T06:05:07Z: Added 3 sites, 2 episode events, 1 custody route and 1 codex entry with official episode and Databank sources plus labeled secondary scene detail. The pathway name in part two and later physical arrival have separate gates. Research c2f7bfb015fc677cdd4ca082428d56193ce7381c. Sources 5af4984e0b025be7fd7c13d6a45baf652ba8b65d.
+
+- 2026-12-04T06:18:59Z · Ahsoka season one has initial coverage for 8/8 episodes. Research 4576f63412a8f597dfdf4b4c54e3e76a30c67b54 and sources a9d9a2a550173820c3ef60204b186f85f2fde2c5. Before building the Ahsoka branch, check the remaining secondary-only scene and finale destination details against a licensed episode source. Other television, publishing and chronology gaps remain in section 7.
