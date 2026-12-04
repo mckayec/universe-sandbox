@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume Half-Blood Prince at chapter 9, the first Potions lesson and the annotated textbook. Check incomplete primary-text locators and travel details in research §7 before any handoff.
-updated: 2026-12-04T03:01:47Z
+next-action: Resume Half-Blood Prince at chapter 18. Cross-check the poisoning, remaining Pensieve lessons and last journey. Earlier evidence gaps are tracked in research §7.
+updated: 2026-12-04T03:21:08Z
 idle-runs: 0
-note: Six of seven novels started. Partial chapter counts in order: 17/17, 18/18, 22/22, 37/37, 38/38 and 8/30. Deathly Hallows pending.
+note: Six of seven books started. Partial coverage by book: 17/17, 18/18, 22/22, 37/37, 38/38, 17/30.
 
 # The Wizarding World (Harry Potter)
 
@@ -47,3 +47,5 @@ Track B · view: World-only on Earth
 - 2026-12-04T02:57:19Z: Added an official first-lesson extract and a cross-reference for the tallest tower. Located both the lake departure and King’s Cross terminus on the first-year return, retaining uncertainty about the intermediate transfer. Sources cdd588d59273c0e614d1fc33151d045a9509d515 and research 236de17f5cf236655192ff4b4b508a2c98daade8.
 
 - 2026-12-04T03:01:47Z: Added the Burrow exam results, the twins’ shop and the separate eavesdropping scenes in Knockturn Alley and on the train. Located the change of escort between the station and the feast. Sources de8cf5e31de7c1a442f966863aef24b6d2a376af and research cccc32a86bf08d30e56fec65d387e557f1d68c0d.
+
+- 2026-12-04T03:21:08Z: Mapped the opening three lessons and distinguished four memory witnesses from Harry’s physical location. Sources 6d8102b5034dc297645f12b620d306baa989a40f. Research 3138a69b239e0139cefcb763c65efcdae1dd3456.
