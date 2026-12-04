@@ -187,13 +187,14 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `prime-minister-office` · Prime Minister’s office | Government office in London | Ch. 1. The Prime Minister receives magical visitors here and recalls earlier encounters. His perspective opens the book. [H1] (C) | `two-ministers` |
 | `brockdale-bridge` · Brockdale Bridge | Bridge, exact site unresolved | Ch. 1. Its collapse is reported in the opening. The official discussion guide locates the meeting in London. It supplies no matching location for the bridge. [H1, H3] (L) | `bridge-report` |
 | `spinners-end` · Spinner’s End | Street and Snape family home, Cokeworth | Ch. 2. The two sisters visit Snape. Rowling identifies the town in a later account. Keep the connection to the Railview Hotel behind this disclosure. [H2] (C) | `sisters-visit`, `snape-vow` |
-| `budleigh-babberton` · Budleigh Babberton | Village, precise position unresolved | Ch. 4. Dumbledore brings Harry here on the way to the Weasleys. [H4] (L) | `slughorn-recruitment` |
+| `budleigh-babberton` · Budleigh Babberton | Village, precise position unresolved | Ch. 4. Dumbledore brings Harry here on the way to the Weasleys. [H4, H19] (C) | `slughorn-recruitment` |
 | `slughorn-lodging` · Slughorn’s borrowed house | Temporary residence in Budleigh Babberton | Ch. 4. The absent owners are on holiday. Slughorn says the owners are in the Canary Islands. The interview with him takes place at the borrowed house in England. [H4, H16] (C) | `slughorn-recruitment` |
 | `wizard-wheezes` · Weasleys’ Wizard Wheezes | Shop in Diagon Alley | Ch. 6. The family visits the twins’ busy shop on a shopping trip through an otherwise subdued district. [H5, H6] (C) | `twins-shop-visit` |
 | `gaunt-home` · Gaunt family home | House near Little Hangleton, represented in memory | Ch. 10. Bob Ogden calls on the Gaunts in his official capacity. Harry experiences the visit through the Pensieve at Hogwarts. [H9, H12] (C) | `ogden-visit`, `morfin-recollection` |
 | `riddle-orphanage` · Tom Riddle’s orphanage | Residential institution, seen in memory | Ch. 13. Dumbledore remembers meeting Tom as a child. The atlas has no verified street address. [H9, H10] (L) | `orphanage-invitation` |
 | `sea-cave` · Coastal cave | Unlocated sea cave with an interior lake | Ch. 25–26. Harry and Dumbledore approach from the sea and cross the underground water in a boat. Keep this separate from the lake at Hogwarts. [H14, H15] (C) | `cave-crossing` |
 | `cave-island` · Island with basin | Interior of the sea cave | Ch. 26. Dumbledore drinks the potion so that Harry can reach the locket. Its identity changes when Harry examines it later. [H11, H14, H15] (C) | `cave-basin` |
+| `burrow-broom-shed` · Weasleys’ broom shed | On the Burrow grounds | Ch. 4. Harry follows Dumbledore into the small outbuilding after their return from Budleigh Babberton. Dumbledore plans private lessons here before Harry enters the house. [H19] (C) | `burrow-arrival-six` |
 
 ### Gate 7 · Deathly Hallows
 
@@ -429,16 +430,16 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `two-ministers` | `prime-minister-office` · Prime Minister, Fudge and Scrimgeour | Ch. 1. Memories of previous encounters give way to Fudge introducing his successor. Harry is absent from the scene. [H1] (C) |
 | `bridge-report` | `prime-minister-office` · Prime Minister and Fudge | Ch. 1. The explanation for the collapse links it to Voldemort’s campaign. Place the discussion at the office. Fudge attributes the earlier destruction to Voldemort. The scene gives no coordinates. [H1, H3, H16] (C) |
 | `sisters-visit` | `spinners-end` · Narcissa and Bellatrix | Ch. 2. The sisters reach the riverside neighbourhood and call at Snape’s home. The change in viewpoint gives no travel leg from the Prime Minister’s office. [H2] (C) |
-| `snape-vow` | `spinners-end` · Snape, Narcissa and Bellatrix | Ch. 2. Narcissa secures a binding promise about Draco, with Bellatrix as witness and Bonder. Leave the precise task undisclosed here. [H2] (L) |
-| `dumbledore-pickup` | `four-privet-drive` · Dumbledore, Harry and the Dursleys | Ch. 3. Dumbledore comes to collect Harry and discusses Sirius’s estate before they leave. The ownership question concerns another house. [H4] (L) |
+| `snape-vow` | `spinners-end` · Snape, Narcissa and Bellatrix | Ch. 2. Narcissa secures a binding promise about Draco, with Bellatrix as witness and Bonder. Leave the precise task undisclosed here. [H2, H19] (C) |
+| `dumbledore-pickup` | `four-privet-drive` · Dumbledore, Harry and the Dursleys | Ch. 3. Dumbledore comes to collect Harry and discusses Sirius’s estate before they leave. The ownership question concerns another house. [H4, H19] (C) |
 | `slughorn-recruitment` | `budleigh-babberton`, `slughorn-lodging` · Dumbledore, Harry and Slughorn | Ch. 4. The apparent wreckage in the house is a ruse. Dumbledore seeks Slughorn’s return to teaching. [H4, H16] (C) |
-| `burrow-arrival-six` | `the-burrow` · Dumbledore and Harry | Ch. 4. They reach the Weasleys’ property after leaving the village. Dumbledore tells Harry he will receive private lessons. [H4] (L) |
-| `exam-results` | `the-burrow` · Harry, Ron and Hermione | Ch. 5. The O.W.L. results arrive while the friends are staying at the Burrow. [H6] (L) |
+| `burrow-arrival-six` | `burrow-broom-shed` · Dumbledore and Harry | Ch. 4. They arrive at the Burrow after leaving the village and talk in the shed before entering the house. Dumbledore tells Harry he will receive private lessons. [H4, H19] (C) |
+| `exam-results` | `the-burrow` · Harry, Ron and Hermione | Ch. 5. The friends see three owls from the kitchen window. Each receives a set of O.W.L. results. [H6, H19] (C) |
 | `twins-shop-visit` | `diagon-alley`, `wizard-wheezes` · Harry, Ron and the Weasleys | Ch. 6. The robe-shop encounter with Draco and Narcissa precedes the visit to the twins. Draco’s later disappearance from sight prompts the trio to follow him. [H5, H6] (C) |
 | `borgin-overheard` | `borgin-and-burkes` · Draco, Borgin and the three observers | Ch. 6. Hidden under the cloak, the trio catches parts of Draco’s conversation. An obstruction temporarily hides him from view. Leave the object and intended use unresolved at this point. [H6, H7] (C) |
 | `sixth-year-compartment` | `hogwarts-express` · Harry and Draco | Ch. 7. Harry later conceals himself alone in a compartment. Draco immobilises him and leaves him behind when the train stops. [H7] (C) |
-| `tonks-recovery` | `hogwarts-express`, `hogsmeade-station` · Tonks and Harry | Ch. 8. Tonks finds Harry and accompanies him toward the castle. Snape takes over for the final approach to the feast. [H7] (L) |
-| `sixth-year-feast` | `great-hall` · Dumbledore and the students | Ch. 8. The announcements place Slughorn in Potions and Snape in Defence. These assignments become known to the school at the feast. [H7] (L) |
+| `tonks-recovery` | `hogwarts-express`, `hogsmeade-station` · Tonks and Harry | Ch. 8. Tonks finds Harry and accompanies him toward the castle. Snape takes over for the final approach to the feast. [H7, H19] (C) |
+| `sixth-year-feast` | `great-hall` · Dumbledore and the students | Ch. 8. The announcements place Slughorn in Potions and Snape in Defence. These assignments become known to the school at the feast. [H7, H19] (C) |
 | `prince-textbook` | `potions-classroom` · Harry and Slughorn | Ch. 9. Harry follows marginal instructions in a borrowed textbook and wins the vial of Felix Felicis. Its previous owner’s identity remains open. [H8, H10] (C) |
 | `ogden-visit` | `headmaster-office` · Harry and Dumbledore | Ch. 10. Ogden’s memory shows him meeting Morfin, Marvolo and Merope at their home. Dumbledore’s account of how Merope later won Tom’s father is a reconstruction beyond Ogden’s visit. [H9] (L) |
 | `captains-tryouts` | `quidditch-pitch` · Harry and team hopefuls | Ch. 11. Harry holds trials for the Gryffindor side. Hermione’s interference emerges later in conversation. [H8] (L) |
@@ -571,7 +572,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 ### Gate 6 · Half-Blood Prince
 
 - **`slughorn-detour` · chapters 3–4.** `four-privet-drive` → `budleigh-babberton` → `slughorn-lodging` → `the-burrow`. Dumbledore takes Harry by Side-Along Apparition between settlements. The village house is reached locally. Bloomsbury’s chapter locator confirms the transport method. The stops come from the chapter guide. [H4, H5] (L)
-- **`sixth-year-late-arrival` · chapters 7–8.** `kings-cross` → `hogwarts-express` → `hogsmeade-station` → `hogwarts-castle` → `great-hall`. Harry misses the ordinary party leaving the train. Tonks accompanies him on foot, then Snape escorts him inside. [H7] (L)
+- **`sixth-year-late-arrival` · chapters 7–8.** `kings-cross` → `hogwarts-express` → `hogsmeade-station` → `hogwarts-castle` → `great-hall`. Harry misses the ordinary party leaving the train. Tonks accompanies him on foot, then Snape escorts him inside. [H7, H19] (C)
 
 - **`cave-and-tower` · chapters 25–27.** `hogsmeade` → coast → `sea-cave` → `cave-island`. The party swims to the entrance and uses the boat inside. On the return Harry takes the weakened Dumbledore to `hogsmeade`, then the pair flies by broom to `tower-handoff`. Use schematic legs. [H14, H15] (L)
 
@@ -663,7 +664,7 @@ The first column gives a stable ID. The opening description belongs to the earli
 ### Gate 6 · Half-Blood Prince
 
 - **`side-along-apparition` · chapters 4 and 18.** On the visit to Slughorn, Dumbledore transports Harry as a passenger. Months later Harry practises Apparition himself in a supervised school lesson. Assign the journey’s caster and passenger separately. [H4, B11] (C)
-- **`spinners-end-vow` · chapter 2.** Only the participants and the reader witness this exchange. Harry starts his own sixth-year narrative at Privet Drive in the following chapter. [H2, H4] (L)
+- **`spinners-end-vow` · chapter 2.** Narcissa requests the vow, Snape makes it, and Bellatrix binds their joined hands with her wand. This scene is available to the reader before Harry’s sixth-year plot begins. Harry does not witness it. [H2, H19] (C)
 
 - **`pensieve-witnesses` · book 6, chapters 10, 13 and 17.** Ogden, Dumbledore, Morfin and Slughorn contribute different perspectives. Show each witness and the location represented. The viewer remains in the headmaster’s office. [H9, H10] (C)
 
