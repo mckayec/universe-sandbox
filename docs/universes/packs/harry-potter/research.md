@@ -149,6 +149,9 @@ The first table belongs to gate 1. The opening four use chapter 1 evidence. Late
 | `malfoy-manor` · Malfoy Manor | Family estate in Wiltshire | Ch. 1. Voldemort convenes his followers at the Malfoys’ home. [D2] (C) | `manor-council` |
 | `tonks-safe-house` · Ted and Andromeda’s home | Protected home, precise site unknown | Ch. 4–5. Harry and Hagrid reach the safe house after the aerial pursuit. [D1] (C) | `safe-house-transfer` |
 | `tottenham-court-road` · Tottenham Court Road | London street | Ch. 9. After leaving the wedding, the three friends take shelter in the area. The café has no verified street number. [D4] (C) | `cafe-attack` |
+| `hollow-churchyard` · Village churchyard | Within `godrics-hollow` | Ch. 16. Harry finds his parents’ graves on Christmas Eve. [D7] (C) | `christmas-graves` |
+| `bathilda-home` · Bathilda Bagshot’s house | Within `godrics-hollow` | Ch. 17. A separate house from the ruined Potter cottage. [D7] (C) | `bathilda-trap` |
+| `forest-of-dean` · Forest of Dean | Named forest, individual campsite unlocated | Ch. 19. Hermione identifies the forest on arrival. It contains the pool where Harry finds the sword. [D8] (C) | `sword-in-pool` |
 
 ## 4. Events
 
@@ -394,6 +397,16 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `minister-delivers-will` | `the-burrow` | Ch. 7. Scrimgeour presents Dumbledore’s bequests. The sword is withheld. [D3] (L) |
 | `orchard-warning` | `the-burrow` | Ch. 8. A message from Kingsley interrupts Bill and Fleur’s wedding in the orchard. The guests receive word of the coup here. [D3] (C) |
 | `cafe-attack` | `tottenham-court-road` | Ch. 9. The three friends are attacked in a café before taking refuge at number twelve. They have yet to establish how they were found. [D4] (C) |
+| `kreacher-remembers` | `number-twelve` | Ch. 10. Harry learns what happened on two journeys to the cave. Plot Kreacher’s testimony in the past. [D5] (C) |
+| `mundungus-identifies-locket` | `number-twelve` | Ch. 11. Lupin leaves after an argument with Harry. Kreacher brings Mundungus back, and Mundungus identifies the official who took the locket from him. [D5] (C) |
+| `ministry-in-disguise` | `ministry-atrium` | Ch. 12. The three enter as employees. The new monument expresses the regime change at the same Atrium visited in book five. [D6] (L) |
+| `registration-hearing` | Ministry courtroom | Ch. 13. Harry searches Umbridge’s office first. The locket is on her person at Mary Cattermole’s hearing. The escape includes detainees. [D6] (C) |
+| `first-forest-camp` | `cup-woods` | Ch. 14. Hermione treats Ron’s Splinching after abandoning the attempted return to headquarters. [D6] (C) |
+| `ron-leaves-tent` | Riverside campsite, unlocated | Ch. 15. The trio overhear other fugitives. Ron leaves after an argument. [D7] (L) |
+| `christmas-graves` | `hollow-churchyard` | Ch. 16. Harry and Hermione visit in disguise. They find James and Lily’s grave. [D7] (C) |
+| `bathilda-trap` | `bathilda-home` | Ch. 17. The pair escape Nagini. Harry also sees his parents’ last night from Voldemort’s perspective. Use separate times and viewpoints. [D7] (C) |
+| `read-skeeter-account` | Tent after escaping the village | Ch. 18. Harry reads about Dumbledore and Grindelwald. Keep Skeeter’s reconstruction attributed to her. [D8] (L) |
+| `sword-in-pool` | `forest-of-dean` | Ch. 19. Harry follows a doe to the pool, Ron rescues him and uses the sword on the locket. The doe’s caster is disclosed later. [D8] (C) |
 
 ## 5. Journeys
 
@@ -460,6 +473,9 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 - **`potter-evacuation` · chapters 4–5.** `four-privet-drive` → `tonks-safe-house` by flying motorbike → `the-burrow` by Portkey. Map Harry with Hagrid. Other pairings were Arthur/Fred, Remus/George, Tonks/Ron, Kingsley/Hermione, Bill/Fleur and Moody/Mundungus. The two thestral teams were Kingsley’s and Bill’s. Moody’s pair never reaches the Burrow together. No common intermediate landing site is evidenced. [D1] (C)
 - **`wedding-escape` · chapters 8–9.** Harry, Ron and Hermione leave `the-burrow` by Apparition for `tottenham-court-road`. They change in a side street before returning to the main road. After the café attack they take refuge at `number-twelve`. [D3, D4] (C)
+- **`kreacher-cave-visits` · chapter 10.** First visit to `sea-cave` with Voldemort, then a separate visit with Regulus. Kreacher returns home both times. Regulus stays behind on the second visit and Kreacher carries away the original locket. [D5] (C)
+- **`failed-headquarters-return` · chapters 12–14.** Staff toilets → Ministry → attempted return to `number-twelve` → `cup-woods`. Yaxley holds Hermione when she reaches the protected doorstep. The novel establishes why she abandons the house. It does not show him entering its rooms. [D6] (C)
+- **`christmas-village-walk` · chapters 16–17.** Harry and Hermione visit the churchyard, reach the ruined Potter cottage, then follow the apparent Bathilda to `bathilda-home`. Ron is absent. Keep the pool in `forest-of-dean` as a later stop after the village escape. [D7, D8] (C)
 
 ## 6. Codex
 
@@ -515,10 +531,11 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 ### Gate 7 · Deathly Hallows
 
 - **`seven-potters-plan` · chapter 4.** Moody distinguishes twelve homes suggested as destinations from the seven pairs actually dispatched. Display the real Harry’s route separately from decoy assignments. [D1] (C)
+- **`locket-custody` · chapters 10–19.** Regulus directs the exchange in the cave. Kreacher keeps the original, Mundungus steals it, Umbridge obtains it, and the trio recover it at the Ministry. Only after Ron’s return does he destroy it. Use each chapter’s knowledge state for intermediate labels. [D5, D6, D8] (C)
 
 ## 7. Open questions and continuation
 
-Chapters 8–17 have partial coverage. The first Potions questions have an official extract. Check the full newspaper scene, tower handoff and transfer from the first-year boats to the train against the novel before adding a detailed route. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Continue Deathly Hallows at chapter 10, with the search of number twelve and Kreacher’s account. Check the boundary between what Morfin remembers and what Dumbledore reconstructs before mapping the Riddle murders. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Check the later arrivals after the seven flights before drawing any additional Portkey legs. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Check the full newspaper scene, tower handoff and transfer from the first-year boats to the train against the novel before adding a detailed route. For book 2, check the detention rooms, Polyjuice interview route and post-rescue return against the novel. Check the rescue window and both lake viewpoints against the novel before plotting them. For book 4 check the cave approach, the final Portkey landing point and the precise sites of the post-return interviews against the novel. Check the fifth-year train arrival, Hagrid’s account, the Christmas return and the party divisions inside the Ministry against the novel. Continue Deathly Hallows at chapter 20 with the visit to Xenophilius. Keep the embedded tale and the later capture at Malfoy Manor distinct. Check the boundary between what Morfin remembers and what Dumbledore reconstructs before mapping the Riddle murders. Verify the opening four chapters with a readable edition, including the reported bridge incident and Slughorn’s temporary lodging. Check the later arrivals after the seven flights before drawing any additional Portkey legs. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
