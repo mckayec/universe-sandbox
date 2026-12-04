@@ -61,3 +61,10 @@ The official biographies span multiple films. Use the scenes specified below for
 | S43 | [The Khetanna](https://www.starwars.com/databank/the-khetanna-jabba-s-sail-barge) | Jabba’s sail barge, distinct from the prisoner skiff. |
 | S44 | [Paploo](https://www.starwars.com/databank/paploo) | Ewok assistance to the ground party. S14 independently describes the shield mission and its outcome. |
 | S45 | [Desert skiff](https://www.starwars.com/databank/desert-skiff) | Tatooine prisoner transport. |
+
+## Map editions
+
+| ID | Source | How to use it |
+|---|---|---|
+| S46 | [Lucasfilm, The Star Wars Galaxy](https://www.starwars.com/star-wars-galaxy-map) | Current map page identifies the displayed map as a companion to *Star Wars Timelines* and gives its grid scale. The rendered page exposed the map image but no usable appendix link in this read. |
+| S47 | [2015 Essential Atlas systems appendix](https://lumiere-a.akamaihd.net/v1/documents/starwars_7c65cf9e.pdf), linked from the [2012 companion article, updated June 2015](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion) | Historical system-level cells. The table in §2 records one-based PDF pages for all eight systems. This is a separate edition from the current *Timelines* companion. |
