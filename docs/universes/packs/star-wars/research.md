@@ -357,8 +357,9 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 
 | ID | Location and parent | Description and events |
 |---|---|---|
+| `barro-base` | Mountain base · unnamed snowy world | Din pursues Barro here. The mountain used for filming supplies no galactic coordinates. `barro-pursuit`. [S247, S249, S250] (C) |
 | `adelphi-base` | Adelphi Base · New Republic outpost | Din and Grogu meet Ward in the officers’ lounge. `ward-briefing`. [S242] (C) |
-| `shakari` | Shakari · world | The city contains the Pits. Official and secondary sources differ on orbital classification. [S243, S244, S246] (C) |
+| `shakari` | Shakari · moon · orbital parent unverified | Two Lucasfilm features identify a moon. The Rotta profile calls it a planet and the Databank uses the broader term world. The Pits are on Shakari. [S243, S244, S247, S248] (C) |
 | `shakari-pits` | The Pits · arena · Shakari | Rotta fights under contract with Janu. `rotta-champion`. [S243, S244] (C) |
 | `nevarro-homestead` | Din and Grogu’s homestead · Nevarro | Embo takes Din prisoner here. `embo-capture`. [S246] (L) |
 | `nal-hutta` | Nal Hutta · world | Ringed world with extensive swamps under Hutt control. [S245] (C) |
@@ -602,7 +603,9 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 
 | ID | Place and film locator | Action |
 |---|---|---|
+| `barro-pursuit` | barro-base · opening mission | Din tracks Barro to a mountain base. The pursuit moves outside among Imperial walkers. [S247, S249, S250] (C) |
 | `ward-briefing` | adelphi-base · lounge | Ward meets Din and Grogu. The proposed exchange concerns Rotta and intelligence about Commander Coin. [S242, S246] (L) |
+| `twins-landing` | nal-hutta · first audience | Din, Grogu and Zeb receive clearance to land for the meeting with the Twins. [S247] (C) |
 | `rotta-champion` | shakari-pits · search for Rotta | The supposed captive has chosen a career as an arena fighter under Lord Janu. [S243, S244] (C) |
 | `pits-escape` | shakari-pits · staged match | Din and Rotta cooperate during the fight and escape with Grogu. [S246] (L) |
 | `embo-capture` | nevarro-homestead · after the mission | Embo captures Din. Grogu follows separately with the Anzellans. [S246] (L) |
@@ -731,6 +734,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 
 | ID | Travelers and stops | Leg evidence |
 |---|---|---|
+| `din-rotta-search` | Din and Grogu · adelphi-base → nal-hutta → shakari-pits | Ward briefs the travelers. The Twins commission the search, which leads to Rotta in the arena. Zeb is named in the landing party on Nal Hutta. [S242, S243, S246–S248] (C) |
 | `din-embo-transfer` | Embo with captive Din · nevarro-homestead → nal-hutta-palace | The captor delivers Din to the Twins. Grogu departs in a different craft. The intervening flight path is unknown. [S245, S246] (L) |
 
 ## 6. Codex
@@ -872,7 +876,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 
 ## 7. Open questions
 
-- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level source evidence for the numerical dates. Verify the opening Imperial engagement and the return flight in the 2026 film. The opening sabacc venue and the final summons in Solo are indexed. The destination named in Qi’ra’s call still rests on a secondary account. For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only.
+- **Next evidence unit.** The licensed timeline confirms 9/9 relative placements. Obtain page-level source evidence for the numerical dates. Check the return flight in the 2026 film and seek evidence for Shakari’s orbital parent. The opening sabacc venue and the final summons in Solo are indexed. The destination named in Qi’ra’s call still rests on a secondary account. For the 2008 Clone Wars feature, confirm scene-specific transport details and retain the boundary with neighboring TV episodes. The Ahch-To wayfinder recovery has secondary evidence only.
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
@@ -882,7 +886,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 
 | Evidence gap | Effect on the atlas | Next check or disposition |
 |---|---|---|
-| The 2026 film’s opening and several travel transitions still need scene evidence. | Neither Shakari’s parent nor the return flight’s endpoint is secure. | Keep Shakari at world level. Check the opening location and the separate departure parties against a licensed scene source. |
+| The opening mountain base has no verified world name. Several travel transitions still need scene evidence. | Neither Shakari’s parent nor the return flight’s endpoint is secure. | Use a moon marker without an orbital parent. Keep the opening base schematic and check the separate departure parties against a licensed scene source. |
 | The date list has secondary corroboration at year resolution. | Individual events cannot inherit a precise date from a film year. | Check the corresponding pages of S185 for each date, or retain an attributed approximate chronology. |
 | The Ahch-To recovery, the Dathomir summons and several local transitions have only secondary scene evidence. | The packet supports some endpoints more strongly than the mechanics or timing of travel. | Check a licensed scene or excerpt for each disputed action. Withhold unverified arrival and hardware details. |
 | Within-cell positions and several local routes have no measured coordinates. | Exact pins or distances would suggest precision the maps lack. | Use named sites and schematic connections. Preserve the system, moon, surface and ship distinctions in §2. |
