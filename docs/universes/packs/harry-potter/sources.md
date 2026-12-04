@@ -44,3 +44,13 @@ The chapter guides are secondary. Contemporary chapter numbering follows the boo
 | P23 | [Official chapter 16 extract feature](https://www.harrypotter.com/features/philosophers-stone-extract-week-five) and [obstacles guide](https://www.harrypotter.com/features/ranked-the-obstacles-the-golden-trio-faced-through-the-trapdoor) | Enchanted keys, Ron’s chess role, the already unconscious troll and the potions puzzle. |
 | P24 | [Book-to-film comparison](https://www.harrypotter.com/features/things-not-in-the-harry-potter-films-part-two) | The first film omits the second troll and the logic puzzle. |
 | P25 | [Firenze](https://www.harrypotter.com/fact-file/characters-and-pets/firenze) | The centaur helps Harry in the forest. Omit later-book details from this gate. |
+
+## Book 2 · summer and the return to Hogwarts
+
+| ID | Opened sources | Evidence and limits |
+|---|---|---|
+| C1 | [Official book introduction](https://www.harrypotter.com/discover/books/harry-potter-and-the-chamber-of-secrets) and [Lexicon, CS1](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs1/) | Harry’s birthday at the Dursleys’ home and Vernon’s dinner arrangements. The library-hosted full chapter preview was inaccessible. |
+| C2 | [Lexicon, CS2](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs2/) and [official Weasley twins feature](https://www.harrypotter.com/features/all-the-times-fred-and-georges-mischief-making-had-a-serious-point) | Dobby’s warning and Harry’s confinement. |
+| C3 | [Lexicon, CS3](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs3/) and the twins feature in C2 | The rescuers and their destination. |
+| C4 | [Lexicon, CS4](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs4/) and [official Borgin and Burkes entry](https://www.harrypotter.com/fact-file/locations/borgin-and-burkes) | The unintended Floo stop, its shop and the separate shopping district. |
+| C5 | [Lexicon, CS5](https://www.hp-lexicon.org/source/the-harry-potter-novels/cs/cs5/) and [official Willow entry](https://www.harrypotter.com/fact-file/plants-and-potions/the-whomping-willow) | Closed platform barrier and the two boys’ arrival by car. Later disclosures about the tree are excluded. |
