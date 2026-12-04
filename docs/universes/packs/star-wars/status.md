@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume Clone Wars S1E11–12 at the Dooku capture and ransom. Check party-specific arrivals and escapes. DK spreads and Ahch-To recovery remain open.
-updated: 2026-12-04T03:25:13Z
+next-action: Resume with S1E13–14, Jedi Crash and Defenders of Peace. Check the ship transfers and distinguish the Lurmen settlement from the crash site.
+updated: 2026-12-04T03:41:37Z
 idle-runs: 0
-note: 13/13 released films and 14/133 Clone Wars episodes have partial coverage. Nine DK locators recorded, 0/9 spreads directly checked.
+note: 13/13 films and 16/133 Clone Wars episodes have partial coverage. Direct DK spread checks remain 0/9.
 
 # Star Wars
 
@@ -60,3 +60,5 @@ Track C · view: Galaxy
 - 2026-12-04T02:59:28Z: Found an official source explicitly naming Dathomir as the destination of Maul’s invitation. Marvel’s issue 4 recap confirms destruction of the Kef Bir device. Recovery of the other wayfinder from the burnt TIE remains open. Sources 6961ac13a48653f39e901e08482cdcc64c252409 and research bf01374518ff1d5d33cfd0cc205a9c7d55e8c74f.
 
 - 2026-12-04T03:25:13Z: Separated the interrupted prisoner transfer from the pursuit to the third moon of Vassek. Sources 2f700b5df740fe02e52e82371cf09c93755f4414. Research 86f8eb62ace2d93a9453c0ab27f9fb9949be1cf6.
+
+- 2026-12-04T03:41:37Z: Recorded the two Florrum ransom episodes and the conflicting official crash captions. Sources 41932c5ed876cc163c4d0743df329cb52f72bcc9. Research 9a5fb0efa16e6ea6b4b5aca20a13773a434da252.
