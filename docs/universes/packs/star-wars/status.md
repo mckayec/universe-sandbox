@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Check the palace pickup and the Ahch-To wayfinder recovery against licensed scene evidence. Look for the remaining eight DK date spreads. Continue the screen catalogue with episode-level sources for an uncovered series.
-updated: 2026-12-04T04:52:39Z
+next-action: Continue the next uncovered screen series with episode-specific evidence. Check the three unnamed Tales of the Jedi map sites against licensed sources. Retain the secondary palace pickup and Ahch-To recovery flags pending direct evidence. Eight DK date spreads remain.
+updated: 2026-12-04T04:57:17Z
 idle-runs: 0
-note: 133/133 Clone Wars episodes and 13/13 films have initial event coverage. The 2026 film has separate first landing, tanker departure, Anzellan flight and palace pickup entries.
+note: Initial event coverage is 13/13 films, 133/133 Clone Wars episodes and 6/6 Tales of the Jedi shorts.
 
 # Star Wars
 
@@ -88,3 +88,5 @@ Track C · view: Galaxy
 - 2026-12-04T04:42:05Z: Confirmed 22/22, 22/22, 22/22, 22/22, 20/20, 13/13 and 12/12 episode identifiers. Separated Republic supply frigate from Rebel medical frigate and verified the finale’s Y-wing escape. Research 25b0555c553c4a901abfee0d985be22696c1ffb1. Sources 13f2997205535437de2d5661b23ae7c1637e4d01.
 
 - 2026-12-04T04:52:39Z: Separated the named travelers at four points in the 2026 film. Official evidence supports the first landing and Rotta’s departure craft. The final three-passenger pickup is explicitly secondary. DK date evidence remains 1/9 directly inspected. Research 218c5a6580c4d0f6710efd35a32901f0c55d72e1. Sources 4dfafbd7cf59e4c41b4378509ef4a5959b9accd1.
+
+- 2026-12-04T04:57:17Z: Added the complete six-short anthology to its own selection with 6 location rows, 8 events, 2 journeys and 3 codex entries. Retained the limits on three planetary identifications and kept the later cruiser scene separate from the training site. Research 0eedde67781bf8dc0d18fa4d00bfcdff8ec32c7f. Sources 8329dbd31b106274c0c1e75b038ad2e99d9bfbcb.
