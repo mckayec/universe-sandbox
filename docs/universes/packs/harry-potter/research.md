@@ -23,6 +23,27 @@ Title and year evidence for all seven rows: [B1, B2] (C). Scope for this pass ex
 Use place cards with ordered journey stops. The opening gives a street address, a reported place of origin and a city seen from above. The route between them has no surveyed course. A narrated scene, a reported scene and an overflight need distinct map treatments. [P1, P2] (C)
 
 Chapter 8 gives the castle 142 staircases. Several routes change, so a fixed floor plan would misrepresent Harry’s first week. Use the classroom and hut as stops. [P9, P10, P11] (C)
+### Britain and the school grounds
+
+| Area | What to place together | Precision and reader layer |
+|---|---|---|
+| London | King’s Cross and its concealed platform form one station. The Leaky Cauldron links a London street to Diagon Alley, where Gringotts sits. Number twelve is a separate London address, disclosed in book five. | Separate the rail journey from the shopping walk. Charing Cross Road and the pub’s wizarding address refer to two sides of the same gateway. [P6, P7, B5, O2] (C) |
+| Scottish Highlands | Hogwarts and Hogsmeade occupy the same broad region. The station serves the school, the lake lies on its grounds, and the forest borders the grounds. | First-year arrivals cross the lake. Older pupils use carriages. Harry first sees the animals pulling them in book five. No precise rail alignment, mountain summit or fixed castle floor plan is available. [B4, P7, A1, O15] (C) |
+| West Country and Cornish coast | Godric’s Hollow is named in book one. The later visit gives the village a churchyard, ruined cottage and Bathilda’s house. Shell Cottage sits outside Tinworth on the Cornish coast. | Keep the village and coast as separate places. The text supplies regional or local relationships for both, without fixing either house to a real street address. [P2, D7, D10, D11, B5] (C) |
+| Other narrated settings | A mountain lake in Hagrid’s account, an unlocated coastal cave visited with Dumbledore, and the unnamed lake reached by dragon are distinct sites. | The first is testimony, the second a witnessed crossing, the third the end of a flight. None supplies a reliable real-world coordinate. [O15, H14, D12] (C) |
+
+### Returning places and reader eras
+
+Use the earliest supported layer for the base card. Reveal each later row only when its book or the epilogue is selected. The room’s **identified** role and the date of the events later recounted there can differ.
+
+| Place | Earliest atlas layer | Changes to reveal |
+|---|---|---|
+| `platform-nine-three-quarters` | Book 1 · Harry boards the Hogwarts Express. [P7] (C) | Book 2 · the barrier refuses entry to Harry and Ron [C5] (C). Book 7 epilogue · the next generation boards [D17] (C). Chapter 35 is a separate, non-geographic encounter [D15] (C). |
+| `hogwarts-lake` | Book 1 · boat crossing. [P7] (C) | Book 3 · the same lakeside rescue seen at two points in Harry’s own experience [A11] (C). Book 4 · second Tournament task [G4] (C). Book 6 · Dumbledore’s funeral beside the lake [H15] (C). |
+| `chamber-of-secrets` | Book 2 · Harry reaches Ginny. [C17, C23] (C) | Book 7 · Ron and Hermione report returning for basilisk fangs and destroying the cup [D14] (C). |
+| `hogs-head` | Book 5 atlas visit · students meet to discuss defence. [O6] (C) | Book 7 · Aberforth shelters Harry’s party and Neville guides them through a passage to the school [D13] (C). |
+| `number-twelve` | Book 5 · Order headquarters. [O2] (C) | Book 7 · refuge after the café, Kreacher’s account of the locket and abandonment of the address after the Ministry escape [D4–D6] (C). |
+| `great-hall` | Book 1 · Sorting and feast. [P8] (C) | Book 4 · selection of the champions and Yule Ball [G4] (C). Book 6 · staff changes announced [H7] (C). Book 7 · final confrontation in the novel [D16] (C). |
 
 ## 3. Places
 
@@ -324,7 +345,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 | `ministry-arrival` | `ministry-phone-box` · Arthur and Harry | Ch. 7. Their visit begins through the visitor entrance. The changed time and venue prompt a hurried trip downstairs. [O3] (C) |
 | `underage-hearing` | `courtroom-ten` · Harry, Dumbledore and Mrs Figg | Ch. 8. Dumbledore assists the defense. Figg testifies about the dementors. Harry is cleared. [O3] (C) |
 | `order-photo` | `number-twelve` · Moody and Harry | Ch. 9. Moody shows Harry an old group photograph. Its subjects belong to the earlier Order. [O4] (C) |
-| `fifth-year-train` | `hogwarts-express` → Hogsmeade station | Ch. 10. Harry meets Luna on the train. Outside Hogsmeade station he sees the animals in the carriage shafts. Keep the later classroom identification separate. [O2, O15] (C) |
+| `fifth-year-train` | `hogwarts-express` → `hogsmeade-station` | Ch. 10. Harry meets Luna on the train. Outside Hogsmeade station he sees the animals in the carriage shafts. Keep the later classroom identification separate. [O2, O15] (C) |
 | `umbridge-at-feast` | `great-hall` · Umbridge and the students | Ch. 11. The new Defence teacher speaks at the opening feast. [O2] (L) |
 | `quill-detention` | `hogwarts-castle` · Harry and Umbridge | Ch. 12–13. A disagreement in class leads to detention. Writing with Umbridge’s quill cuts Harry’s hand. [O2, O5] (C) |
 | `fireplace-contact` | `gryffindor-common-room` · Harry and Sirius | Ch. 14 and 17. Sirius uses the fire to speak from elsewhere. On the later occasion someone almost catches him. These are remote conversations. [O2] (L) |
@@ -506,6 +527,9 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 ### Gate 7 · Deathly Hallows
 
 - **`potter-evacuation` · chapters 4–5.** `four-privet-drive` → `tonks-safe-house` by flying motorbike → `the-burrow` by Portkey. Map Harry with Hagrid. Other pairings were Arthur/Fred, Remus/George, Tonks/Ron, Kingsley/Hermione, Bill/Fleur and Moody/Mundungus. The two thestral teams were Kingsley’s and Bill’s. Moody’s pair never reaches the Burrow together. No common intermediate landing site is evidenced. [D1] (C)
+
+**Burrow arrivals · chapter 5.** Harry and Hagrid arrive first. Lupin and George arrive next, then Hermione and Kingsley holding a coat hanger. Arthur and Fred arrive fourth, after their scheduled Portkey returns empty. Tonks and Ron reach the Burrow by broom after missing their Portkey at Aunt Muriel’s. Bill and Fleur land last on a thestral and report what they saw happen to Moody. This accounts for 6/7 dispatched pairs reaching the Burrow together. The seventh pair separates in flight. [D1, D18] (C)
+
 - **`wedding-escape` · chapters 8–9.** Harry, Ron and Hermione leave `the-burrow` by Apparition for `tottenham-court-road`. They change in a side street before returning to the main road. After the café attack they take refuge at `number-twelve`. [D3, D4] (C)
 - **`kreacher-cave-visits` · chapter 10.** First visit to `sea-cave` with Voldemort, then a separate visit with Regulus. Kreacher returns home both times. Regulus stays behind on the second visit and Kreacher carries away the original locket. [D5] (C)
 - **`failed-headquarters-return` · chapters 12–14.** Staff toilets → Ministry → attempted return to `number-twelve` → `cup-woods`. Yaxley holds Hermione when she reaches the protected doorstep. The novel establishes why she abandons the house. It does not show him entering its rooms. [D6] (C)
@@ -577,7 +601,7 @@ The first table belongs to gate 1. The first five occur in or are reported in ch
 
 ## 7. Open questions and continuation
 
-Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Direct text checks cover the clipping, tower handoff, lake crossing, second-year detentions, Slytherin interview, Chamber return and third-year rescue [P29, C22, C23, A11]. The book gives no street route between the lake and train. Book four’s cave approach, maze-edge landing and three interview sites have direct text checks [G13, G14]. Book five’s station, giants’ valley, Christmas bus and Ministry party division are checked [O15, O16]. All 198 numbered chapters and the epilogue now have an initial pass. The next pass must check scene and character coverage against the agreed scope and give returning locations explicit book-by-book eras. The limits of Morfin’s recollection and the opening sixth-year sites are documented [H16, H17]. Check the later arrivals after the seven flights before drawing any additional Portkey legs. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
+Book one chapters 8–17 have partial coverage. The first Potions questions have an official extract. Direct text checks cover the clipping, tower handoff, lake crossing, second-year detentions, Slytherin interview, Chamber return and third-year rescue [P29, C22, C23, A11]. The book gives no street route between the lake and train. Book four’s cave approach, maze-edge landing and three interview sites have direct text checks [G13, G14]. Book five’s station, giants’ valley, Christmas bus and Ministry party division are checked [O15, O16]. All 198 numbered chapters and the epilogue now have an initial pass. The next pass must check scene and character coverage against the agreed scope and give returning locations explicit book-by-book eras. The limits of Morfin’s recollection and the opening sixth-year sites are documented [H16, H17]. The actual order of the six arriving pairs is recorded in §5. Leave the intermediate safe houses unnamed except where chapter 5 identifies them [D18]. The zoo’s city, the coastal departure point and the railway alignment remain unresolved.
 
 ## 8. Track A additions
 
