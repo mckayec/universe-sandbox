@@ -20,7 +20,7 @@
 | *The Clone Wars* (2008 animated feature) | In progress. Christophsis, the Teth rescue, the Tatooine return and Padmé’s separate investigation are indexed. In Lucasfilm’s story order the film falls after “Cat and Mouse” and “Hidden Enemy” and before “Clone Cadets.” Selecting the film does not reveal its neighboring TV episodes. [S209, S213–S216] (C) |
 | *Solo: A Star Wars Story* (2018) | In progress. Corellia, Mimban, the Vandor rail heist, Kessel, Savareen and the Numidian Prime rematch are indexed. Film-specific disclosures stay inside this selection. [S33, S153, S210, S224–S236] (C) |
 | *The Mandalorian and Grogu* (2026) | Partial. Adelphi briefing, Shakari arena and Nal Hutta rescue. Keep the film’s outcomes behind its own selection. [S208, S211, S242–S246] (C) |
-| *The Clone Wars* television series | 117/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S287] (C) |
+| *The Clone Wars* television series | 133/133 episodes have initial narrative coverage. Each episode below is separately selectable. The 2008 feature sits between the second and third entries in story order and counts only in the film denominator. [S213, S251–S258, S262–S265, S268–S287] (C) |
 | Other media | Other television, publishing and games have no independently covered narrative layer here. Licensed excerpts may still corroborate individual film scenes. |
 
 The 13-film denominator covers the released works listed under Films by Lucasfilm at this checkpoint. The same catalogue lists *Starfighter* for 2027. Re-releases of an existing work do not add another film to this count. [S208] (C)
@@ -436,6 +436,12 @@ Gate 4 uses the original releases to date the first sustained story roles of Cor
 | `ringo-station` | Orbital station encircling Ringo Vinda · S6E1 | The opening battle takes place inside this structure. `tup-on-station`. [S368] (C) |
 | `scipio` | Banking world · S6E5 | Home to a principal Banking Clan vault. The later battle and transfer of control are S6E7 disclosures. `clovis-bank-evidence`. [S372, S374] (C) |
 | `bardotta` | Queen Julia’s world · S6E8 | Place of the disappearances that prompt her appeal. `bardotta-appeal`. [S375] (C) |
+| `oba-diah` | Pyke headquarters world · S6E10 | Anakin and Obi-Wan investigate here. The later imprisonment of Ahsoka and the Martez sisters belongs to season seven. `sifo-dyas-trail`. [S377, S383] (C) |
+| `force-wellspring` | Ancient world toward the galactic heart · S6E12 | The Priestesses test Yoda. Use a schematic location. `yoda-priestesses`. [S379] (C) |
+| `moraband` | Ancient Sith homeworld · S6E13 | Yoda travels here after his trials. `yoda-moraband`. [S380] (C) |
+| `level-1313` | Level of Coruscant · S7E5 | Ahsoka meets Trace in the lower city. `ahsoka-meets-trace`. [S381] (C) |
+| `skako-minor` | Techno Union detention site on Skako Minor · S7E2 | The Republic party finds Echo physically held here. `echo-located`. [S386] (C) |
+| `anaxes` | Campaign world · S7E1–4 | Enemy anticipation of clone tactics leads Rex to investigate. `anaxes-counterplan`. [S385–S388] (C) |
 
 ## 4. Events
 
@@ -812,6 +818,22 @@ The Order 66 entries identify concurrent deployments. The list does not assert a
 | `scipio-crisis` | scipio · S6E7 · Crisis at the Heart | Fighting reaches the banking world. Clovis dies and Palpatine gains control of the banks. [S374] (C) |
 | `bardotta-appeal` | bardotta · S6E8 · The Disappeared | Julia requests Jar Jar’s help after spiritual leaders disappear. Mace accompanies him despite Bardottan mistrust of the Jedi. [S375] (C) |
 | `julia-abducted` | Bardottan royal rescue party · S6E9 · The Disappeared: Pt. II | The queen herself is now missing. Mace and Jar Jar pursue her captors. The earlier disappearance of the spiritual leaders is a separate event. [S376] (C) |
+| `sifo-dyas-trail` | oba-diah · S6E10 · The Lost One | Discovery of Sifo-Dyas’s saber prompts the Jedi to investigate the old disappearance. Anakin and Obi-Wan follow the trail to the Pyke world. [S377] (C) |
+| `yoda-hears-qui-gon` | jedi-temple · S6E11 · Voices | Qui-Gon’s voice prompts Yoda to leave the Temple seeking answers. The voice is a communication, not a second traveler. [S378] (C) |
+| `yoda-priestesses` | force-wellspring · S6E12 · Destiny | Yoda visits a world connected with the living Force. The Five Priestesses test him there. [S379] (C) |
+| `yoda-moraband` | moraband · S6E13 · Sacrifice | The next trial takes Yoda to the ancient Sith homeworld. Do not show this destination at the beginning of his search. [S380] (C) |
+| `ahsoka-meets-trace` | level-1313 · S7E5 · Gone with a Trace | After leaving the Order, Ahsoka meets mechanic Trace Martez in Coruscant’s underworld. [S381] (C) |
+| `martez-spice-job` | kessel · S7E6 · Deal No Deal | Ahsoka and Trace join Rafa’s spice job. Their stop on Kessel occurs before their Pyke imprisonment. [S382] (C) |
+| `pyke-escape-attempt` | oba-diah · S7E7 · Dangerous Debt | Ahsoka and the Martez sisters attempt to escape. Their experiences give Ahsoka a different perspective on the Jedi’s standing among civilians. [S383] (C) |
+| `martez-recapture` | oba-diah · S7E8 · Together Again | The Pykes hold the three again. Ahsoka risks disclosure of her past to protect her friends. [S384] (C) |
+| `clone-strategy-signal` | anaxes · S7E1 · The Bad Batch | Rex and the Bad Batch investigate why Separatists anticipate Republic tactics. A familiar identifier is evidence for a lead, before the physical discovery. [S385] (C) |
+| `echo-located` | skako-minor · S7E2 · A Distant Echo | Anakin, Rex and the Bad Batch find Echo at a Techno Union facility. This resolves the uncertainty left by the Citadel explosion. [S386] (C) |
+| `echo-extraction` | skako-minor · S7E3 · On the Wings of Keeradaks | Rex has reached Echo. The group must still get him away from his captors. [S387] (C) |
+| `anaxes-counterplan` | anaxes · S7E4 · Unfinished Business | Echo contributes a plan against the Separatist offensive after his rescue. [S388] (C) |
+| `mandalore-reunion` | Republic rendezvous and Mandalore · S7E9 · Old Friends Not Forgotten | Ahsoka asks Anakin and Obi-Wan for help. The ensuing siege takes her to Mandalore. [S389] (C) |
+| `maul-offer` | mandalore · S7E10 · The Phantom Apprentice | Maul offers Ahsoka an alliance against Sidious. Keep their encounter separate from the duel between Maul and Obi-Wan in the earlier siege of power. [S390] (C) |
+| `order-aboard-ship` | Republic cruiser · S7E11 · Shattered | Order 66 reaches Rex aboard ship. The order threatens Ahsoka despite her departure from the Jedi Order. [S391] (C) |
+| `ahsoka-rex-survive` | Republic cruiser and crash aftermath · S7E12 · Victory and Death | Ahsoka and Rex try to survive the mutiny against them. The finale’s later Vader scene requires its own time layer. [S392] (C) |
 
 ## 5. Journeys
 
@@ -952,6 +974,8 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 | `satine-to-coruscant` | Satine and escort · mandalore → coronet → coruscant | Distinguish the shipboard attempts on her life from her later troubles in the capital. [S298, S299] (C) |
 | `vanqor-relief` | R2-D2 goes vanqor → coruscant. Ahsoka and Plo Koon go coruscant → vanqor. | Two parties travel opposite legs. Anakin and Mace stay at the wreck until rescued. [S301] (C) |
 | `citadel-extraction` | freed prisoners and rescue party · lola-citadel → lola-sayu → coruscant | The first shuttle fails. Plo Koon’s subsequent rescue brings survivors home. Piell dies before the return. [S320–S322] (C) |
+| `martez-spice-journey` | Ahsoka, Rafa and Trace · coruscant → kessel → oba-diah | The job draws the travelers to Kessel. The imprisonment belongs to the Pyke world. Show the itinerary separately from the Clone Force 99 episodes that aired earlier. [S381–S384] (C) |
+| `echo-rescue` | Republic search party · anaxes → skako-minor → anaxes | Separate the intercepted signal, physical discovery, escape and Echo’s subsequent plan. The rescuers’ confirmation of survival belongs to S7E2. [S385–S388] (C) |
 
 ## 6. Codex
 
@@ -1108,7 +1132,7 @@ The escorted transports have a confirmed departure from Echo Base. Their precise
 - **Local evidence limits.** The Episode V fleet is verified as a ship-to-ship rendezvous in space. Its coordinates and the Hoth transports’ precise destination remain unverified. Other open checks include scene-spoken names, the internal geometry of the Episode I reactor duel and Episode IX’s wayfinder transfer. The official clip descriptions and adaptation panels do not constitute a full screening.
 - **Source discrepancy.** The Rogue One geography article gives 32 years from VI to VII in its introduction. The official Episode VII synopsis gives 30 years after the destruction of the second Death Star, consistent with the secondary 4 ABY and 34 ABY entries. Use the synopsis for this interval. The geography article supplies the map evidence in §2. [S99, S183, S184, S187] (C)
 - **Map precision.** For the numbered films, 20 system cells agree across both PDFs, 11 sequel systems have rows only in the newer index and Kamino has a historical row only. Among the standalone sites checked, Rogue One adds six cells from S48. Both Clone Wars cells and four Solo system cells match across the two indexes. The other two Solo cells have direct name matches only in S48. Mimban’s identification with Circarpous comes from a secondary source. [S47, S48, S187, S237] (C) The current page’s appendix revision, within-cell positions and named routes remain open.
-- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 117 of Lucasfilm’s Clone Wars story order. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
+- **Coverage boundary.** Four additional feature films have partial standalone passes. Initial narrative coverage extends through entry 133 of Lucasfilm’s Clone Wars story order. Remaining television, current-continuity books and comics await coverage. Numbered-film release order is a provisional gate scheme. Keep Legends and later backstory out of the verified Episode IV layer. [S2, S16] (C)
 
 ### Known gaps before handoff
 
