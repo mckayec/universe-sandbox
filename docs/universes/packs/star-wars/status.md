@@ -1,10 +1,10 @@
 stage: research
 owner: chatgpt
 blocked-on: none
-next-action: Resume with S1E13–14, Jedi Crash and Defenders of Peace. Check the ship transfers and distinguish the Lurmen settlement from the crash site.
-updated: 2026-12-04T03:41:37Z
+next-action: Resume at story-order entries 20–21, S1E17–18. Trace the separate Naboo and Iego parties. Direct DK map page and Ahch-To recovery evidence remain open.
+updated: 2026-12-04T03:54:58Z
 idle-runs: 0
-note: 13/13 films and 16/133 Clone Wars episodes have partial coverage. Direct DK spread checks remain 0/9.
+note: 13/13 films and 19/133 Clone Wars episodes have initial coverage. Direct DK spread checks remain 0/9.
 
 # Star Wars
 
@@ -62,3 +62,5 @@ Track C · view: Galaxy
 - 2026-12-04T03:25:13Z: Separated the interrupted prisoner transfer from the pursuit to the third moon of Vassek. Sources 2f700b5df740fe02e52e82371cf09c93755f4414. Research 86f8eb62ace2d93a9453c0ab27f9fb9949be1cf6.
 
 - 2026-12-04T03:41:37Z: Recorded the two Florrum ransom episodes and the conflicting official crash captions. Sources 41932c5ed876cc163c4d0743df329cb52f72bcc9. Research 9a5fb0efa16e6ea6b4b5aca20a13773a434da252.
+
+- 2026-12-04T03:54:58Z: Recorded story-order entries 17–19, distinguishing the Maridun crash party from the search party and Pantora from the surface outpost. Sources 6388e502e76879a8df98af6cd076d50a8f56ede8. Research 384248c52e66e28a09c08efd3a84b540eeb81f11.
