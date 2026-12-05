@@ -869,16 +869,19 @@ function earthMat(){
       void main(){${LOGDEPTH_FM}
         vec3 N=normalize(vN),L=normalize(-vW),V=normalize(cameraPosition-vW);
         float d=dot(N,L);
-        vec3 dc=texture2D(day,vUv).rgb;
-        vec3 nc=texture2D(night,vUv).rgb;
-        float water=smoothstep(.02,.1,dc.b-dc.r)*smoothstep(.45,.2,dc.g);
+        vec3 encodedDay=texture2D(day,vUv).rgb;
+        vec3 dc=sRGBToLinear(vec4(encodedDay,1.)).rgb;
+        vec3 nc=sRGBToLinear(texture2D(night,vUv)).rgb;
+        float water=smoothstep(.02,.1,encodedDay.b-encodedDay.r)*(1.-smoothstep(.2,.45,encodedDay.g));
         vec3 col=dc*(max(d,0.)*1.08+.015);
         float spec=pow(max(dot(reflect(-L,N),V),0.),38.)*water*.55*step(0.,d);
         col+=vec3(1.,.95,.85)*spec;
-        col+=nc*vec3(1.,.82,.55)*smoothstep(.12,-.18,d)*1.5;
+        col+=nc*vec3(1.,.82,.55)*(1.-smoothstep(-.18,.12,d))*1.5;
         float rim=pow(1.-max(dot(N,V),0.),3.)*smoothstep(-.2,.4,d);
         col+=vec3(.35,.6,1.)*rim*.45;
-        gl_FragColor=vec4(col,1.);}`
+        gl_FragColor=vec4(col,1.);
+        #include <encodings_fragment>
+      }`
   });
 }
 function ringMat(map, inner, outer, tint, opacity){
@@ -1080,15 +1083,22 @@ function buildBody(b){
 
   // textures
   if (b.kind === "star"){ tex("sun").then(t => { sunUniforms.map.value = t; }); }
-  else if (b.earth){ tex("earth").then(t => mat.uniforms.day.value = t); tex("earth_night").then(t => mat.uniforms.night.value = t); }
+  else if (b.earth){ /* The atomic reference set is loaded after its cloud mesh exists below. */ }
   else if (b.tex && !b.minor && b.kind !== "craft"){ tex(b.tex).then(t => { if (t){ mat.map = t; mat.needsUpdate = true; } }); }
 
   // clouds / veils
   if (b.earth){
-    const cm = new THREE.MeshStandardMaterial({ color:0xffffff, transparent:true, depthWrite:false, roughness:1, opacity:.95 });
-    tex("earth_clouds", false, true).then(t => { cm.alphaMap = t; cm.needsUpdate = true; });
-    b.clouds = new THREE.Mesh(new THREE.SphereGeometry(1.008, 96, 48), cm); b.clouds.scale.setScalar(b.r);
+    const cm = new THREE.MeshStandardMaterial({ color:0xffffff, transparent:true, depthWrite:false, roughness:1, opacity:0 });
+    b.clouds = new THREE.Mesh(new THREE.SphereGeometry(SolarEarth.CLOUD_RADIUS, 96, 48), cm); b.clouds.scale.setScalar(b.r);
     b.spin.add(b.clouds);
+    SolarEarth.install(b, THREE, loader, {
+      coarse:COARSE, deviceMemory:navigator.deviceMemory || 8,
+      maxTextureSize:renderer.capabilities.maxTextureSize, anisotropy:MAX_ANISO
+    }, () => {
+      tex("earth").then(t => { mat.uniforms.day.value = t; });
+      tex("earth_night").then(t => { mat.uniforms.night.value = t; });
+      tex("earth_clouds", false, true).then(t => { cm.alphaMap = t; cm.opacity = .95; cm.needsUpdate = true; });
+    });
   }
   if (b.veil){
     const vm = new THREE.MeshStandardMaterial({ color:new THREE.Color(b.veil.color||"#ffffff"), roughness:1, transparent:true, opacity:b.id==="titan"?.93:.99 });
@@ -1495,8 +1505,7 @@ function loadHi(b){
   if (b.hiLoaded) return; b.hiLoaded = true;
   if (b.minor) return;
   if (b.kind === "star"){ if (HI_SET.has("sun")) tex("sun", true).then(t => { if (t) sunUniforms.map.value = t; }); return; }
-  if (b.earth){ tex("earth", true).then(t => { if (t) b.mat.uniforms.day.value = t; }); tex("earth_night", true).then(t => { if (t) b.mat.uniforms.night.value = t; });
-    tex("earth_clouds", true, true).then(t => { if (t){ b.clouds.material.alphaMap = t; b.clouds.material.needsUpdate = true; } }); return; }
+  if (b.earth) return; // One admitted reference tier; fallback stays at 512px, with no low/high overlap.
   const big = b.id === "jupiter" && !COARSE && renderer.capabilities.maxTextureSize >= 8192 && Math.min(screen.width, screen.height) >= 700;
   if (b.tex && HI_SET.has(b.tex)) tex(big ? "jupiter8k" : b.tex, true).then(t => { if (t){ b.mat.map = t; b.mat.needsUpdate = true; } else if (big) tex(b.tex, true).then(t2 => { if (t2){ b.mat.map = t2; b.mat.needsUpdate = true; } }); });
   if (b.normal && HI_SET.has(b.normal+"_normal")) tex(b.normal+"_normal", true, true).then(t => { if (t){ b.mat.normalMap = t; b.mat.normalScale = new THREE.Vector2(.9,.9); b.mat.needsUpdate = true; } });
