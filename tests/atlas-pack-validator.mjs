@@ -534,6 +534,30 @@ export function validatePacks(dir = PACK_DIR) {
         else if (lids.has(String(l.id))) issues.push(`duplicate layer id "${l.id}"`);
         else lids.add(String(l.id));
       });
+      // card packs: opt-in switches (extras, PACK_FORMAT 22 EC-5) are the layer ids their items name
+      if (P.layout === 'cards')
+        (P.extras || []).forEach((x, i) => {
+          if (!x || x.id == null || !/^[a-z0-9_-]+$/.test(String(x.id)))
+            issues.push(`extras[${i}] needs an id of [a-z0-9_-]`);
+          else if (lids.has(String(x.id))) issues.push(`duplicate layer/extra id "${x.id}"`);
+          else {
+            lids.add(String(x.id));
+            if (x.from != null && !okBook(x.from)) issues.push(`extras[${i}]: unknown book ${x.from}`);
+          }
+        });
+      // a `more` line's optional third element names a switch
+      if (P.layout === 'cards') {
+        const moreOf = x =>
+          (Array.isArray(x && x.more) ? x.more : []).forEach(m => {
+            if (Array.isArray(m) && m[2] != null && !lids.has(String(m[2])))
+              issues.push(`more line "${String(m[1]).slice(0, 40)}": unknown extra "${m[2]}"`);
+          });
+        worlds.forEach(w => {
+          moreOf(w);
+          (w.sites || []).forEach(moreOf);
+        });
+        (P.codex || []).forEach(t => (t.list || []).forEach(moreOf));
+      }
       const items = [];
       worlds.forEach(w => {
         items.push([`world ${w.id}`, w]);

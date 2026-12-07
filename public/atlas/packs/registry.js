@@ -11,5 +11,6 @@ window.ATLAS_REGISTRY = [
   {id: "christian-apocrypha", title: "Biblical Apocrypha and Related Traditions", blurb: "Deuterocanonical books, expanded Old Testament collections and early Christian gospels, acts and apocalypses", accent: "#d9b45a"},
   {id: "abrahamic-world-religions", title: "Religious Traditions: Origins and Connections", blurb: "Judaism, Christianity and Islam: how communities developed, divided and met others", accent: "#dcc58e", parts: ["judaism", "christianity", "islam", "encounters", "relationship-sources"]},
   {id: "narnia", title: "The Narnia Atlas", blurb: "C. S. Lewis · seven connected stories as linked place cards, gated by the books you have read", accent: "#9fcf8f"},
+  {id: "lord-of-the-rings", title: "The Middle-earth Atlas", blurb: "J.R.R. Tolkien · The Hobbit, The Lord of the Rings and The Silmarillion, gated by the books you have read", accent: "#8fae7c"},
   {id: "hierarchy", title: "The Hierarchy Atlas", blurb: "James Islington · a spoiler-gated reference prototype of places, episodes and ideas", accent: "#c9a46a"}
 ];

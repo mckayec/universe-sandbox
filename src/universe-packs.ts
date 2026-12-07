@@ -17,6 +17,7 @@ export type UniversePackId =
   | 'christian-apocrypha'
   | 'narnia'
   | 'hierarchy'
+  | 'lord-of-the-rings'
   | 'star-wars';
 export type UniversePackStatus = 'ready' | 'atlas' | 'source-required';
 export type LocationScale = 'universe' | 'galaxy' | 'cluster' | 'system' | 'world' | 'surface';
@@ -271,6 +272,15 @@ export const UNIVERSE_PACKS: readonly UniversePackDefinition[] = [
     '#9fcf8f',
     'atlas/?pack=narnia',
     'A bounded seed from selected chapters of all seven books; places are listed without positions.',
+  ),
+  atlasPack(
+    'lord-of-the-rings',
+    'The Middle-earth Atlas',
+    'Middle-earth',
+    "J.R.R. Tolkien's Hobbit, Lord of the Rings and Silmarillion as linked place cards, events and journeys, gated by the last book you finished.",
+    '#8fae7c',
+    'atlas/?pack=lord-of-the-rings',
+    'Selected scenes from every chapter of the five volumes; places are listed without positions. Unofficial fan work.',
   ),
   plannedPack(
     'star-wars',

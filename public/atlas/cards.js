@@ -101,7 +101,8 @@
       .filter(t => t && t.id)
       .map(t => ({ id: String(t.id), title: t.title || t.id, list: ARR(t.list).filter(x => x && x.name) }));
     const groups = ARR(P.groups).filter(g => g && g.id);
-    return { P, meta, books, bookIds, N, ui, worlds, idx, events, journeys, codex, groups, intro: P.intro || {} };
+    const extras = Gt.normExtras ? Gt.normExtras(P.extras, bookIds) : [];
+    return { P, meta, books, bookIds, N, ui, worlds, idx, events, journeys, codex, groups, extras, intro: P.intro || {} };
   }
 
   function start(P) {
@@ -112,8 +113,9 @@
     const ID = String(P.id || M.title);
     const BOOK_KEY = 'atlas-book:' + ID;
     const ORDER_KEY = 'atlas-order:' + ID;
+    const EXTRA_KEY = 'atlas-extras:' + ID;
     const CHRON = Gt.hasChron(BOOKS, BOOK_IDS);
-    const S = { book: null, tab: 'places', place: null, ev: null, j: null, cx: null, order: 'publication' };
+    const S = { book: null, tab: 'places', place: null, ev: null, j: null, cx: null, order: 'publication', extras: new Set() };
     const $ = q => document.querySelector(q);
     const store = (k, v) => {
       try {
@@ -133,10 +135,15 @@
     /* ---------- gating ---------- */
     const k = () => (S.book == null ? -1 : S.book);
     const openGate = g => S.book != null && Gt.open(g, k());
-    const placeSeen = key => !!IDX.by[key] && openGate(IDX.by[key].gate);
-    const evSeen = e => openGate(e.book) && Gt.eventPlaces(e).every(placeSeen);
-    const jrSeen = j => S.book != null && Gt.journeyOpen(IDX, j, k());
-    const cxSeen = x => openGate(Gt.firstOf(x));
+    /* EC-5: switched-on extras whose starting book is reached */
+    const xOn = () => new Set(K.extras.filter(x => S.extras.has(x.id) && openGate(x.from)).map(x => x.id));
+    const xOk = x => Gt.extraOk(x, xOn(), openGate);
+    const nm = x => Gt.nameAt(x, openGate);
+    const ty = x => Gt.typeAt(x, openGate);
+    const placeSeen = key => !!IDX.by[key] && openGate(IDX.by[key].gate) && xOk(IDX.by[key].item);
+    const evSeen = e => openGate(e.book) && xOk(e) && Gt.eventPlaces(e).every(placeSeen);
+    const jrSeen = j => S.book != null && xOk(j) && Gt.journeyOpen(IDX, j, k()) && ARR(j.path).every(p => placeSeen(Gt.placeKey(p)));
+    const cxSeen = x => openGate(Gt.firstOf(x)) && xOk(x);
     const orderIds = () => Gt.bookOrder(BOOKS, BOOK_IDS, S.order);
 
     /* ---------- shell ---------- */
@@ -175,6 +182,7 @@
       ESC(UI.booksAria) +
       '"></div>' +
       (CHRON ? '<div class="ca-seg ca-order" id="order" role="group" aria-label="Book order"></div>' : '') +
+      (K.extras.length ? '<div class="ca-seg ca-extras" id="extras" role="group" aria-label="Optional sections"></div>' : '') +
       '</div></header>' +
       '<nav class="ca-tabs" id="tabs" aria-label="Sections"></nav>' +
       '<main class="ca-main" id="view" tabindex="-1"></main>' +
@@ -202,18 +210,22 @@
         '</span>'
       );
     };
-    const more = x =>
-      ARR(x.more)
-        .filter(m => m && openGate(m[0]))
-        .map(m => '<p>' + badge(m[0]) + ' ' + ESC(m[1]) + '</p>')
+    /* a line shown only through its free book (switch off) carries that book's badge */
+    const moreBook = (m, on) => (m[2] != null && m[3] != null && !on.has(String(m[2])) ? m[3] : m[0]);
+    const more = x => {
+      const on = xOn();
+      return ARR(x.more)
+        .filter(m => Gt.moreOk(m, on, openGate))
+        .map(m => '<p>' + badge(moreBook(m, on)) + ' ' + ESC(m[1]) + '</p>')
         .join('');
+    };
     const editorial = x =>
       x.editorial
         ? ' <span class="ca-ed" title="' + ESC(editorialNote(x, UI)) + '">' + ESC(UI.editorialLabel) + '</span>'
         : '';
     const placeName = key => {
       const e = IDX.by[key];
-      return e ? e.item.name : key;
+      return e ? nm(e.item) : key;
     };
     const placeBtn = key =>
       '<button class="ca-link" data-place="' + ESC(key) + '">' + ESC(placeName(key)) + '</button>';
@@ -248,6 +260,24 @@
         )
         .join('');
       $('#books').innerHTML = h;
+      if (K.extras.length) {
+        const xs = K.extras.filter(x => openGate(x.from));
+        $('#extras').hidden = !xs.length;
+        $('#extras').innerHTML = xs
+          .map(
+            x =>
+              '<button data-extra="' +
+              ESC(x.id) +
+              '" aria-pressed="' +
+              S.extras.has(x.id) +
+              '" title="' +
+              ESC(x.tip || x.name) +
+              '">' +
+              ESC(x.name) +
+              '</button>',
+          )
+          .join('');
+      }
       if (CHRON)
         $('#order').innerHTML = ['publication', 'chronological']
           .map(
@@ -318,8 +348,16 @@
     }
 
     /* ---------- places (EC-2) ---------- */
+    /* children as displayed at the current gate: a `lift` site whose parent is still closed hangs under its nearest
+       open ancestor (gate.js shownParent) */
+    const shownKids = key =>
+      key == null
+        ? Gt.children(IDX, null).filter(e => placeSeen(e.key))
+        : IDX.list.filter(
+            e => e.kind === 'site' && placeSeen(e.key) && Gt.shownParent(IDX, e.key, p => placeSeen(p.key)) === key,
+          );
     function treeHtml(key, depth) {
-      const kids = Gt.children(IDX, key).filter(e => placeSeen(e.key));
+      const kids = shownKids(key);
       if (!kids.length) return '';
       return (
         '<ul class="ca-tree' +
@@ -335,11 +373,9 @@
               '" aria-current="' +
               (S.place === e.key) +
               '"><span>' +
-              ESC(e.item.name) +
+              ESC(nm(e.item)) +
               '</span>' +
-              (e.item.type || e.item.status
-                ? '<em>' + ESC(e.item.type || e.item.status) + '</em>'
-                : '') +
+              (ty(e.item) ? '<em>' + ESC(ty(e.item)) + '</em>' : '') +
               '</button>' +
               treeHtml(e.key, depth + 1) +
               '</li>',
@@ -374,9 +410,9 @@
               '" aria-current="' +
               (S.place === e.key) +
               '"><span>' +
-              ESC(e.item.name) +
+              ESC(nm(e.item)) +
               '</span>' +
-              (e.item.type || e.item.status ? '<em>' + ESC(e.item.type || e.item.status) + '</em>' : '') +
+              (ty(e.item) ? '<em>' + ESC(ty(e.item)) + '</em>' : '') +
               '</button>' +
               treeHtml(e.key, 1) +
               '</li>',
@@ -388,7 +424,7 @@
     function placeDetail(key) {
       const e = IDX.by[key];
       const x = e.item;
-      const crumbs = Gt.chain(IDX, key);
+      const crumbs = Gt.chain(IDX, key).filter(c => placeSeen(c.key));
       let h =
         '<nav class="ca-crumbs" aria-label="Where this is"><button class="ca-link ca-back" data-place="">' +
         ESC(UI.placesTitle) +
@@ -400,19 +436,19 @@
         '</nav>';
       h +=
         '<p class="ca-eyebrow">' +
-        ESC(x.type || x.status || (e.kind === 'world' ? 'World' : 'Place')) +
+        ESC(ty(x) || (e.kind === 'world' ? 'World' : 'Place')) +
         editorial(x) +
         '</p><h2 class="ca-h" tabindex="-1" id="caDetailT">' +
-        ESC(x.name) +
+        ESC(nm(x)) +
         '</h2>' +
         badges(x);
       h += '<p class="ca-desc">' + ESC(x.desc || x.blurb || '') + '</p>' + more(x) + facts(x) + src(x);
       if (x.note) h += '<p class="ca-note">' + ESC(x.note) + '</p>';
-      const kids = Gt.children(IDX, key).filter(c => placeSeen(c.key));
+      const kids = shownKids(key);
       if (kids.length)
         h +=
           '<h3 class="ca-sub">Within ' +
-          ESC(x.name) +
+          ESC(nm(x)) +
           '</h3><ul class="ca-chips">' +
           kids.map(c => '<li>' + placeBtn(c.key) + '</li>').join('') +
           '</ul>';
@@ -500,10 +536,36 @@
           (BOOKS[b].y ? ' <em>' + ESC(BOOKS[b].y) + '</em>' : '') +
           '</h3>';
         if (!openGate(b)) h += '<p class="ca-locked">Hidden until you have finished ' + ESC(BOOKS[b].title) + '.</p>';
-        else h += evs.filter(evSeen).map(e => eventCard(e, false)).join('');
+        else {
+          h += evs.filter(evSeen).map(e => eventCard(e, false)).join('');
+          h += extraHidden(evs.filter(e => e.layer != null && !xOk(e)));
+        }
         h += '</section>';
       });
       return h + '</div>';
+    }
+
+    /* a note naming the switched-off extras that hide some of these items */
+    function extraHidden(items) {
+      if (!items.length) return '';
+      const ids = new Set(items.map(x => String(x.layer)));
+      return K.extras
+        .filter(x => ids.has(x.id) && openGate(x.from))
+        .map(
+          x =>
+            '<p class="ca-more">' +
+            ESC(
+              x.hidden ||
+                items.filter(i => String(i.layer) === x.id).length +
+                  ' more ' +
+                  (items.length === 1 ? 'entry belongs' : 'entries belong') +
+                  ' to ' +
+                  x.name +
+                  ', which is switched off.',
+            ) +
+            '</p>',
+        )
+        .join('');
     }
 
     /* ---------- journeys (EC-3) ---------- */
@@ -575,7 +637,7 @@
               badges(x) +
               (x.role ? '<span class="ca-loc">' + ESC(x.role) + '</span>' : '') +
               '</header><h3>' +
-              ESC(x.name) +
+              ESC(nm(x)) +
               editorial(x) +
               '</h3><p>' +
               ESC(x.desc) +
@@ -602,6 +664,13 @@
           ? '<dl class="ca-facts">' +
             ARR(IN.legend)
               .map(l => '<dt>' + ESC(l[0]) + '</dt><dd>' + ESC(l[1]) + '</dd>')
+              .join('') +
+            '</dl>'
+          : '') +
+        (K.extras.length
+          ? '<h3 class="ca-sub">Optional sections</h3><dl class="ca-facts">' +
+            K.extras
+              .map(x => '<dt>' + ESC(x.name) + '</dt><dd>' + ESC(x.tip || '') + '</dd>')
               .join('') +
             '</dl>'
           : '') +
@@ -696,6 +765,13 @@
       if (t.dataset.b != null) {
         setBook(+t.dataset.b);
         if (t.classList.contains('ca-gate-b')) $('#view').focus({ preventScroll: true });
+      } else if (t.dataset.extra) {
+        const id = t.dataset.extra;
+        if (S.extras.has(id)) S.extras.delete(id);
+        else S.extras.add(id);
+        store(EXTRA_KEY, [...S.extras].join(','));
+        if (S.place && !placeSeen(S.place)) S.place = null;
+        render();
       } else if (t.dataset.order) {
         S.order = t.dataset.order;
         store(ORDER_KEY, S.order);
@@ -722,6 +798,8 @@
     const so = load(ORDER_KEY);
     if (CHRON && (so === 'chronological' || so === 'publication')) S.order = so;
     else if (CHRON && UI.order === 'chronological') S.order = 'chronological';
+    const rx = load(EXTRA_KEY);
+    if (rx) rx.split(',').forEach(id => K.extras.some(x => x.id === id) && S.extras.add(id));
     const raw = load(BOOK_KEY);
     const stored = raw == null || raw === '' ? null : parseInt(raw, 10);
     const st = parseHash();
