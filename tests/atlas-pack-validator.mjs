@@ -337,6 +337,30 @@ export function validatePacks(dir = PACK_DIR) {
             issues.push(`event ${e.id}: place ${k} gate ${pe.gate} > event book ${e.book} (spoiler line)`);
         }),
       );
+      // chapter-level gates (books[b].chapters, records' `ch`): a chapter gate must name a real chapter, and no
+      // event or journey may open before a place it names
+      const CIDX = GATE.placeIndex(worlds, books);
+      const chOk = (b, ch, tag) => {
+        if (ch == null) return;
+        const n = GATE.chapters(books, b);
+        if (!n) issues.push(`${tag}: ch ${ch} but book ${b} declares no chapters`);
+        else if (!Number.isInteger(ch) || ch < 1 || ch > n) issues.push(`${tag}: ch ${ch} outside 1..${n}`);
+      };
+      worlds.forEach(w => {
+        chOk(GATE.firstOf(w), w.ch, `world ${w.id}`);
+        (w.sites || []).forEach(s => chOk(GATE.firstOf(s, GATE.firstOf(w)), s.ch, `site ${w.id}/${s.id}`));
+      });
+      (P.codex || []).forEach(t => (t.list || []).forEach(x => chOk(GATE.firstOf(x), x.ch, `codex ${t.id}/${x.id}`)));
+      const later = (rec, tag, keys) => {
+        chOk(rec.book, rec.ch, tag);
+        const g = GATE.gatePos(books, rec.book, rec.ch);
+        keys.forEach(k => {
+          const pe = CIDX.by[k];
+          if (pe && pe.gate > g) issues.push(`${tag}: place ${k} opens after the record (chapter spoiler line)`);
+        });
+      };
+      (P.events || []).forEach(e => later(e, `event ${e.id}`, GATE.eventPlaces(e)));
+      (P.journeys || []).forEach(j => later(j, `journey ${j.id}`, (j.path || []).map(GATE.placeKey)));
     } else if (P.journeys) warn.push('journeys are drawn only in a cards layout');
     const jid = new Set();
     (P.journeys || []).forEach((j, i) => {
