@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "retrieved": "2026-11-20",
+  "projection": "Equirectangular; north up; longitude -180 at left, +180 at right; u=0.5+longitude/360",
+  "sources": [
+    {
+      "file": "day.jpg",
+      "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/land_ocean_ice_2048.jpg",
+      "page": "https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/",
+      "credit": "NASA Earth Observatory; Reto Stockli and Robert Simmon",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "d4dc80a6ef571939d0abe04a9bed3d3d1e6cd63e59514be1c5e43a6b069e6f1e"
+    },
+    {
+      "file": "clouds.jpg",
+      "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/cloud_combined_2048.jpg",
+      "page": "https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/",
+      "credit": "NASA Earth Observatory; Reto Stockli and Robert Simmon",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "daddaad84d7a33bbbc86cdda3f591099f57cee8607b7bcf3b67eb7e4f7a1c793"
+    },
+    {
+      "file": "land.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_land.geojson",
+      "page": "https://github.com/nvkelso/natural-earth-vector/tree/ca96624a56bd078437bca8184e78163e5039ad19",
+      "credit": "Natural Earth, supported by NACIS",
+      "terms": "Public domain",
+      "revision": "ca96624a56bd078437bca8184e78163e5039ad19",
+      "sha256": "1ac90796408bc6ad6911d69448485d3c4dbf2190370080368a09976e1c9f7416"
+    }
+  ],
+  "assets": [
+    {
+      "file": "day-1024.png",
+      "width": 1024,
+      "height": 512,
+      "sha256": "fb7f5dbf98553ae68e85b06b1ae8eafd34388807d4e3fc3c1ca642ec29867361",
+      "bytes": 528476,
+      "encoding": "sRGB"
+    },
+    {
+      "file": "clouds-1024.png",
+      "width": 1024,
+      "height": 512,
+      "sha256": "31348071087876d7add0cd397a3513ff246ccc4a242a7b1fa5c62daa3085a4e6",
+      "bytes": 368462,
+      "encoding": "linear-data"
+    },
+    {
+      "file": "water-1024.png",
+      "width": 1024,
+      "height": 512,
+      "sha256": "58ce390817c77c6bef74bd2f5ca68d214451bf79a1d893248ea8d39569b722dc",
+      "bytes": 37784,
+      "encoding": "linear-data"
+    },
+    {
+      "file": "day-2048.png",
+      "width": 2048,
+      "height": 1024,
+      "sha256": "0784f190d5a3265926688c29c75364f8641360d7f852cf2379b93a33fd016b26",
+      "bytes": 1618565,
+      "encoding": "sRGB"
+    },
+    {
+      "file": "clouds-2048.png",
+      "width": 2048,
+      "height": 1024,
+      "sha256": "9463a59636bcfd4dd24a51717d6a72dedfa3833aa7e0dc1c5758218a0c2c1104",
+      "bytes": 1377853,
+      "encoding": "linear-data"
+    },
+    {
+      "file": "water-2048.png",
+      "width": 2048,
+      "height": 1024,
+      "sha256": "795f6c04c28d02f0d5d7927083f9ded9edce1d3f571a7736ee9f99d474846cee",
+      "bytes": 73191,
+      "encoding": "linear-data"
+    }
+  ],
+  "transformations": {
+    "day": "RGB PNG; 1024 tier resized with Lanczos; display color, not calibrated reflectance",
+    "clouds": "Grayscale PNG used directly as illustrative opacity, BOX resampling; not physical optical depth",
+    "water": "Rasterized Natural Earth land polygons at 8192x4096, holes cleared, inverted then BOX downsampled; geographic water coverage, not a sea-ice mask"
+  },
+  "limitations": [
+    "2001 seasonal composite, not current imagery",
+    "No night-light or normal map",
+    "Water mask does not classify seasonal sea ice; all mapped water uses ocean roughness",
+    "No cloud shadows or atmospheric scattering model"
+  ]
+}
