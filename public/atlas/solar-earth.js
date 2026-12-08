@@ -117,8 +117,10 @@
     const reference = create(THREE, loader, options);
     body.earthReference = reference;
     function label(text) {
-      const element = root.document?.getElementById('earth-source');
-      if (element) element.textContent = text;
+      for (const id of ['earth-source', 'dossier-earth-source']) {
+        const element = root.document?.getElementById(id);
+        if (element) element.textContent = text;
+      }
     }
     reference.ready.then(
       ({ surface, ocean, cloud }) => {

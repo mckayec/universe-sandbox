@@ -1670,6 +1670,10 @@ function renderDossier(it){
     if (it.veil && !it.cut) h += `<div class="seg" role="group" aria-label="Atmosphere"><button data-veil="on" aria-pressed="${!it.veilOff}">${esc(it.veil.label)}</button><button data-veil="off" aria-pressed="${!!it.veilOff}">${esc(it.veil.alt)}</button></div>`;
   }
   h += `<p class="blurb">${esc(it.blurb)}</p>`;
+  if (it.earth) {
+    const source = $("#earth-source").textContent;
+    h += `<p class="note earth-imagery"><span id="dossier-earth-source">${esc(source)}</span> <a href="earth-reference/credits.html">Earth imagery credits &amp; limitations</a></p>`;
+  }
   if (it.id === "halley") h += `<button class="btn" data-jump="1986.11">Jump to Feb 1986 perihelion</button><button class="btn" data-jump="2061.57">Jump to Jul 2061 return</button><button class="btn" data-jump="now">Back to today</button>`;
   if (it.cut){
     const L = it.cut.layers;
