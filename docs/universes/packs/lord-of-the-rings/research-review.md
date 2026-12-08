@@ -42,6 +42,9 @@ Reviewed: research.md at `219fdfb3d39b028822cb00a48ab49e695a0f46f4`, sources.md 
 | ME-SA-21 | Partly built | The eyrie stays one record. The Great Shelf transfer is left out because it has no record. |
 | ME-SA-22 | Build | The Dale `more` at vol 4 cites Appendices A and B. The `northern-dale` locator is "Appendices A and B". |
 | ME-SA-23 | Leave out | Narrative-page dates: no dates are displayed apart from the Appendix B foundation date, by design. |
+| ME-SA-46 | Build (ME-F12, `ad2f6eb`) | Annúminas: "Lake Evendim" in the volume-2 text; "The lake is also called Nenuial." at volume 4 behind the Appendices switch, shown without it from volume 5; "Elendil's chief city." stays a separate volume-5 line. |
+| ME-SA-47 | Build (ME-F13, `ad2f6eb`) | Grey Havens keeps its label; a volume-3 line "Gandalf names it Mithlond, in the Gulf of Lune."; the sailing stays at volume 4. |
+| ME-SA-48 | No change | Narrow Ice: the volume-5 Helcaraxë crossing is kept as is. The pack records no earlier Narrow Ice reference, so there is nothing to attribute or qualify; the edition index identification is not used. |
 | Edition note (1937 ch. 5) | Gate / note | The revised text is the default. The 1937 variant is excluded, and the ring codex note and `meta.srcnote` say so. |
 
 ## Disposition of every Known gap

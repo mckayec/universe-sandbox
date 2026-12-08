@@ -1,10 +1,10 @@
-stage: ready-for-owner
+stage: live
 owner: mckay
-blocked-on: mckay
-next-action: Mckay answers D20 (release PR #54 at 96b07a205e3004dce9f6d531afb9782082f9f380?); on yes Claude merges pinned to that SHA and confirms the Pages deploy.
-updated: 2026-12-03T02:54Z
+blocked-on: none
+next-action: none (live). Mckay may spot-check the Wheel of Time book 1 preview on the public site; any follow-up becomes a new review item.
+updated: 2026-12-07T22:46Z
 idle-runs: 0
-note: Canon: approved and Technical: approved at 96b07a205e3004dce9f6d531afb9782082f9f380 (audit-final.md). Selective book 1 preview; main drift is docs-only, so no integration is needed.
+note: PR #54 merged by Mckay on 2026-12-07 (D20) as squash commit de3aaaa3c1efe305f1bd05dc269037592c62e9a4; its non-docs tree is identical to approved head 96b07a205e3004dce9f6d531afb9782082f9f380. Deploy GitHub Pages run 47931063602 success. Known gaps per audit-final.md (selective preview; software GL only).
 
 # The Wheel of Time
 
@@ -32,3 +32,4 @@ The initial review is selective, not a full-book or exhaustive-connection audit.
 - 2026-12-03T01:57Z: Claude resolved WCB-1..WCB-5 on PR #54, new head 96b07a205e3004dce9f6d531afb9782082f9f380: locked category/journey cleared from address on downgrade, Lan’s Myrddraal identification at 1/8, sourced Horn/seal/Ba’alzamon explanations, channel and gentling glossary entries, Two Rivers wording. pnpm check, test:chapters, test:pages, test:browser pass. Stage final-audit, owner chatgpt.
 - 2026-12-03T02:04Z: ChatGPT verified 5/5 content fixes and sampled 20/35 records at 96b07a205e3004dce9f6d531afb9782082f9f380. Canon approved for the selective preview in audit-final.md (c877118c3537d426ba10d296f23465b31ed9c9e9). Stage final-audit, owner claude for technical and visual checks.
 - 2026-12-03T02:54Z: Claude ran the §4 technical and visual audit at 96b07a205e3004dce9f6d531afb9782082f9f380: validator 0/0, pnpm check, test:chapters, test:pages, test:browser pass; 4-viewport screenshots with 0 console errors, 0 third-party requests, no horizontal scroll; heap stable across navigation. Technical: approved in audit-final.md. Stage ready-for-owner, owner mckay; D20 opened.
+- 2026-12-07T22:46Z: Mckay merged PR #54 (D20 yes) as de3aaaa3c1efe305f1bd05dc269037592c62e9a4, non-docs tree identical to approved 96b07a2. Claude confirmed Deploy GitHub Pages run 47931063602 success. Stage live, owner mckay.

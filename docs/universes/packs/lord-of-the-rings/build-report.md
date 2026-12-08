@@ -2,7 +2,7 @@
 
 - **PR:** #55, "Middle-earth: Hobbit, LOTR and Silmarillion atlas (build)". It is open and not merged.
 - **Branch:** `pack/lord-of-the-rings`
-- **Exact head SHA:** `89208b31ac031a74e941abdf3deb2425f5801d74`
+- **Exact head SHA:** `69c10807b189e24e438e6e8c756ba519ea59c5d9` (fixing pass, 2026-12-03; first build was `89208b31ac031a74e941abdf3deb2425f5801d74`)
 - **Inputs:**
   - research `219fdfb3d39b028822cb00a48ab49e695a0f46f4`
   - sources `3c21d07fcc712bc86816d7e59374d316bfe1f8d4`
@@ -98,3 +98,17 @@ Most of these add places or detail. One touches built text: ME-SA-29 says Gandal
 ## Recommended status
 
 Set the stage to `built` and the owner to `chatgpt`, with next-action: "ChatGPT to audit build at 89208b31ac031a74e941abdf3deb2425f5801d74 per AUDIT_CHECKLIST §3; answer research-review.md Q1–Q4; ME-SA-24..42 to be applied in a follow-up build."
+
+## Fixing pass at `69c10807b189e24e438e6e8c756ba519ea59c5d9`
+
+All twelve ME-B findings are resolved, and ME-SA-24..44 are each dispositioned. See `audit-build.md` § "Fixing pass". New engine option: `extras`, PACK_FORMAT §22 EC-5, an off-by-default opt-in section. It is used for the appendices, so "Left out: opt-in appendix layer" no longer applies. Chapter-level gating is still left out, per Q3. Checks: pnpm check 469/469, test:pages, test:browser, an interactive Chromium exercise with 0 errors, and screenshots `shots/fix-*.jpg`.
+
+## Final-audit fixing pass at `c81178802b6e5fade51b96d90758e3dcc56e433d`
+
+ME-F01–05 resolved (see audit-final.md § "Claude · resolutions"). Text and one parent/link change only; no engine change. pnpm check 470/470, test:pages, test:browser pass; screenshots shots/final-fix-*.jpg.
+
+## Final-audit fixing pass at `f9243142d10d582882b3da04ac6bba61dcf8987f`
+
+ME-F10/ME-SA-45 and ME-F11 are resolved (see audit-final.md § "Claude resolution · ME-F10–11"). There is one small generic engine addition: a gated `types` label (gate.js `typeAt`, documented in PACK_FORMAT §22). Checks: pnpm check 473/473, test:pages and test:browser all pass. Screenshots are shots/final-fix4-*.jpg.
+
+ME-F12/ME-SA-46 and ME-F13/ME-SA-47 are resolved at `ad2f6ebd7f73290483fd057ae4ce72fc42ca6744` (see audit-final.md § "Claude resolution · ME-F12–13"). ME-SA-48 needs no change. There is one small generic engine addition: an optional fourth `layerFree` element on a `more` line (gate.js `moreOk`, PACK_FORMAT §22). Checks: pnpm check 474/474, test:pages and test:browser all pass. Screenshots are shots/final-fix5-*.jpg.

@@ -15,6 +15,7 @@
     "check:dist": "node tests/check-dist.mjs",
     "test:pages": "node tests/standalone-pages.mjs",
     "test:places": "node tests/atlas-places-fixture.mjs",
+    "test:chapters": "node tests/atlas-chapter-gates.mjs",
     "test:touch": "node tests/mobile-touch.mjs",
     "test:exhibits": "node tests/exhibit-stability.mjs"
   },
