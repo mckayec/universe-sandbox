@@ -17,6 +17,7 @@ export type UniversePackId =
   | 'christian-apocrypha'
   | 'narnia'
   | 'hierarchy'
+  | 'wheel-of-time'
   | 'star-wars';
 export type UniversePackStatus = 'ready' | 'atlas' | 'source-required';
 export type LocationScale = 'universe' | 'galaxy' | 'cluster' | 'system' | 'world' | 'surface';
@@ -271,6 +272,15 @@ export const UNIVERSE_PACKS: readonly UniversePackDefinition[] = [
     '#9fcf8f',
     'atlas/?pack=narnia',
     'A bounded seed from selected chapters of all seven books; places are listed without positions.',
+  ),
+  atlasPack(
+    'wheel-of-time',
+    'The Wheel of Time Atlas',
+    'Wheel of Time',
+    "A selective, chapter-gated preview of the opening of Robert Jordan's The Eye of the World: Two Rivers places as linked cards, a few gated reference records, and no invented map positions.",
+    '#7fa37c',
+    'atlas/?pack=wheel-of-time',
+    'Book 1 preview only: the opening chapter plus selected passages; geography schematic, no dates or distances.',
   ),
   plannedPack(
     'star-wars',
