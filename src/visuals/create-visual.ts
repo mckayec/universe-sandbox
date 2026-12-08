@@ -479,6 +479,7 @@ export function createVisual(kind: Kind, stage: Stage = 'red dwarf', seed = 1) {
       );
       ring.rotation.x = Math.PI / 2.4;
       ring.rotation.z = 0.22;
+      ring.userData.planetRing = true;
       group.add(ring);
     }
     if (kind === 'moon' && variant === 2) addGlow(group, '#ff7a3c', t.radius * 2.3, 0.08);
@@ -512,6 +513,7 @@ export function createVisual(kind: Kind, stage: Stage = 'red dwarf', seed = 1) {
         );
       ring.rotation.x = Math.PI / (2.25 + seeded(seed, 3) * 0.7);
       ring.rotation.z = (seeded(seed, 5) - 0.5) * 0.45;
+      ring.userData.planetRing = true;
       group.add(ring);
     }
   } else if (kind === 'rocky') {
@@ -527,5 +529,30 @@ export function createVisual(kind: Kind, stage: Stage = 'red dwarf', seed = 1) {
     }
     if (variant === 5) addGlow(group, '#ff4b1e', t.radius * 3.2, 0.13);
   }
+  setSpinTilt(group, kind, seed);
   return group;
+}
+/**
+ * Axial tilt for the spinning surface, stored as small Euler angles about x and z. A ringed world spins about
+ * its ring's axis; others get a seeded lean (small for stars, larger for worlds, a tumble for asteroids).
+ */
+function setSpinTilt(group: THREE.Group, kind: Kind, seed: number) {
+  // A protostar's core spins about the axis of its own disk and jets.
+  if (group.userData.diskTilt !== undefined) {
+    group.userData.spinTilt = [Number(group.userData.diskTilt) - Math.PI / 2, 0];
+    return;
+  }
+  const ring = group.children.find(child => child.userData.planetRing);
+  if (ring) {
+    group.userData.spinTilt = [ring.rotation.x - Math.PI / 2, 0];
+    return;
+  }
+  const lean =
+      kind === 'asteroid' || kind === 'comet'
+        ? 0.5 + seeded(seed, 41) * 0.7
+        : kind === 'star' || kind === 'brown' || kind === 'protostar' || kind === 'pulsar'
+          ? 0.04 + seeded(seed, 41) * 0.1
+          : 0.08 + seeded(seed, 41) * 0.38,
+    azimuth = seeded(seed, 43) * Math.PI * 2;
+  group.userData.spinTilt = [Math.cos(azimuth) * lean, Math.sin(azimuth) * lean];
 }

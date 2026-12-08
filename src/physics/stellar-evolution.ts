@@ -19,7 +19,7 @@ import {
 } from '../celestial-catalog.ts';
 import { removeBody, replaceVisual, transform, updateScale } from '../bodies/lifecycle.ts';
 import { addBody } from '../bodies/registry.ts';
-import { brownIgnitionMass, ignitionStage, protoIgnitionMass, stellarEvolutionRate } from './body-math.ts';
+import { brownIgnitionMass, ignitionStage, protoIgnitionMass, spinRate, stellarEvolutionRate } from './body-math.ts';
 import { ensureMatterStream } from './matter-streams.ts';
 import { isCompact } from '../scene/setup.ts';
 import { app, bodies, bodyGroupIds, cosmicGroups } from '../state/app-state.ts';
@@ -27,6 +27,7 @@ import type { Body, Stage } from '../state/types.ts';
 import { museumEvent } from '../ui/feed.ts';
 import {
   compactBirthJetEffect,
+  dissipatingDiskEffect,
   impactEffect,
   nebulaAccretionEffect,
   particleBurst,
@@ -40,6 +41,9 @@ function igniteBody(b: Body, source: 'brown dwarf' | 'protostar') {
     stage = ignitionStage(mass),
     data = STAGES.find(s => s.stage === stage)!;
   stellarIgnitionEffect(b.mesh.position.clone(), data.color, mass);
+  // The protostar's disk outlives the switch to a star and clears gradually (it would vanish with the rebuild).
+  const disk = source === 'protostar' ? b.mesh.getObjectByName('protoDisk') : undefined;
+  if (disk instanceof THREE.Mesh) dissipatingDiskEffect(disk, b);
   // transform() already sets the birth stage for this mass and rebuilds the visual and scale.
   transform(b, 'star', mass);
   museumEvent(
@@ -190,7 +194,7 @@ export function updateProto(b: Body, dt: number) {
   if (!h) {
     b.hostId = undefined;
     if (!b.locked && b !== app.dragBody) b.mesh.position.addScaledVector(b.velocity, dt);
-    b.mesh.rotation.z += dt * 1.4;
+    b.spinAngle = ((b.spinAngle ?? 0) + dt * spinRate(b)) % (Math.PI * 2);
     return;
   }
   const cloudScale = Math.cbrt(Math.max(0.05, h.mass / h.birthMass)),
@@ -203,7 +207,8 @@ export function updateProto(b: Body, dt: number) {
   const r = new THREE.Vector3(Math.cos(b.protoAngle), 0, Math.sin(b.protoAngle));
   b.mesh.position.copy(h.mesh.position).addScaledVector(r, b.protoOrbit);
   b.velocity.copy(h.velocity).add(new THREE.Vector3(-r.z, 0, r.x).multiplyScalar(0.8 + 1.4 / (1 + b.protoOrbit * 0.2)));
-  b.mesh.rotation.z += dt * 2.5;
+  // The core spins about its disk's axis; the disk and jets keep a fixed orientation instead of tumbling.
+  b.spinAngle = ((b.spinAngle ?? 0) + dt * spinRate(b)) % (Math.PI * 2);
   const feed = Math.min(Math.max(0, h.mass - 4), dt * (1.2 + density * 6.4) * transferFactor(app.realismMode));
   if (feed > 0) {
     b.mass += feed;

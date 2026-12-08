@@ -80,20 +80,21 @@ function applyTide(layers: readonly THREE.Mesh[], next: DiskEncounterState, oute
  * The state lives on the outer layer's userData; `dt` is the capped disk step, or frame time while paused (as for
  * black holes: nothing moves while paused, so the tide settles on a fixed target).
  */
-export function updateTransferDiskTide(stream: MatterStream, receiver: Body, donor: Body, dt: number) {
+export function updateTransferDiskTide(stream: MatterStream, receiver: Body, donor: Body | undefined, dt: number) {
   const layers = [stream.disk, stream.outerDisk],
     reference = stream.outerDisk,
     outer = Number((reference.material as THREE.ShaderMaterial).uniforms.outer?.value ?? 0);
   if (!(outer > 0)) return;
   reference.updateWorldMatrix(true, false);
-  reference.worldToLocal(tmpLocal.copy(donor.mesh.position));
+  if (donor) reference.worldToLocal(tmpLocal.copy(donor.mesh.position));
   // A nebula is an extended, low-density medium, not a point companion: it feeds the disk without truncating it.
+  // A swallowed donor no longer truncates anything, so the leftover disk relaxes back to its full size.
   const target =
-      donor.kind === 'nebula' || donor.debris
+      !donor || donor.kind === 'nebula' || donor.debris
         ? { ...QUIET_ENCOUNTER }
         : { ...diskEncounter(tmpLocal, outer, receiver.mass, donor.mass), companionId: donor.id },
     current = (reference.userData.diskEncounter as DiskEncounterState | undefined) ?? { ...QUIET_ENCOUNTER },
-    next: DiskEncounterState = { ...relaxEncounter(current, target, dt), companionId: donor.id };
+    next: DiskEncounterState = { ...relaxEncounter(current, target, dt), companionId: donor?.id };
   if (next.strength === 0) next.companionId = undefined;
   reference.userData.diskEncounter = next;
   applyTide(layers, next, outer);
