@@ -21,7 +21,23 @@ for (const file of walk(dist).sort()) {
   hash.update(readFileSync(file));
 }
 const id = hash.digest('hex').slice(0, 12);
-const sw = readFileSync(swPath, 'utf8');
-if (!sw.includes('__BUILD_ID__')) throw new Error('dist/sw.js has no __BUILD_ID__ placeholder');
-writeFileSync(swPath, sw.replaceAll('__BUILD_ID__', id));
-console.log(`sw.js stamped with build ${id}`);
+// Offline precache lists, as paths relative to the service worker. CORE is the simulator page and its bundles;
+// EXTRA is every other built file (atlases, packs, fonts, data). Source maps and the worker itself are skipped.
+const files = walk(dist)
+  .filter(file => file !== swPath && !file.endsWith('.map'))
+  .map(file => relative(dist, file).split('\\').join('/'))
+  .sort();
+const isCore = path =>
+  path === 'index.html' || path.startsWith('assets/') || /^(icon[^/]*|manifest\.webmanifest)$/.test(path);
+const core = files.filter(isCore).map(path => `./${path}`),
+  extra = files.filter(path => !isCore(path)).map(path => `./${path}`);
+
+let sw = readFileSync(swPath, 'utf8');
+for (const marker of ['__BUILD_ID__', '/*__PRECACHE_CORE__*/ []', '/*__PRECACHE_EXTRA__*/ []'])
+  if (!sw.includes(marker)) throw new Error(`dist/sw.js has no ${marker} placeholder`);
+sw = sw
+  .replaceAll('__BUILD_ID__', id)
+  .replace('/*__PRECACHE_CORE__*/ []', JSON.stringify(core))
+  .replace('/*__PRECACHE_EXTRA__*/ []', JSON.stringify(extra));
+writeFileSync(swPath, sw);
+console.log(`sw.js stamped with build ${id}; precaching ${core.length} core and ${extra.length} extra files`);

@@ -35,12 +35,6 @@ function body(source: string, marker: string) {
   }
   return source.slice(open + 1, end - 1);
 }
-function expression(source: string, marker: string) {
-  const start = source.indexOf(marker);
-  assert.ok(start >= 0, marker);
-  return source.slice(start + marker.length, source.indexOf(';\n', start));
-}
-
 const handlers = [
   `function placementGate() {${body(pointer, 'function placementGate()')}}`,
   `function beginTouchGesture() {${body(pointer, 'function beginTouchGesture()')}}`,
@@ -53,14 +47,16 @@ const handlers = [
   `function setArmed(armed) {${body(kids, 'function setArmed(armed: boolean)')}}`,
   `function kidsPlacementDone() {${body(kids, 'export function kidsPlacementDone()')}}`,
   `function onEscape(e) {${body(kids, "document.addEventListener('keydown', e =>")}}`,
-  `function onAdd() {${expression(kids, "'#kids-add')!.onclick = () =>")}}`,
+  `function setPickerOpen(open) {${body(kids, 'function setPickerOpen(open: boolean)')}}`,
+  `function pick(button) {${body(kids, 'function pick(button: HTMLButtonElement)')}}`,
+  `function onAdd() {${body(kids, 'function pressAdd()')}}`,
   `function onGrownups() {${body(kids, "'#kids-grownups')!.onclick = () =>")}}`,
 ].join('\n');
 const code = stripTypeScriptTypes(handlers);
 
 type Step = 'escape' | 'add' | 'grownups' | 'rearm' | 'cancel' | 'second-finger' | 'inspect' | 'navigate' | 'drag';
 
-function run(steps: Step[], options: { kids?: boolean; release?: boolean } = {}) {
+function run(steps: Step[], options: { kids?: boolean; release?: boolean; armed?: boolean } = {}) {
   const kidsOn = options.kids ?? true;
   let placed = 0;
   const element = () => ({
@@ -71,10 +67,12 @@ function run(steps: Step[], options: { kids?: boolean; release?: boolean } = {})
     querySelector: () => ({ textContent: '' }),
   });
   const dialog = { hidden: true };
+  // The Kids Add tray: Add opens it, a pick arms one placement.
+  const tray = { hidden: true, querySelectorAll: () => [] };
   const vec = () => ({ x: 0, y: 0, copy: () => vec(), clone: () => vec(), set: () => vec() });
   const app = {
     kidsMode: kidsOn,
-    kidsArmed: kidsOn,
+    kidsArmed: options.armed ?? kidsOn,
     placementMode: true,
     navigationMode: false,
     selectedBuilder: 'body',
@@ -98,7 +96,7 @@ function run(steps: Step[], options: { kids?: boolean; release?: boolean } = {})
     activePointers,
     dialog,
     container: element(),
-    document: { querySelector: element },
+    document: { querySelector: element, querySelectorAll: () => [] },
     renderer: { domElement: { hasPointerCapture: () => false, releasePointerCapture() {} } },
     world: vec(),
     dragStart: vec(),
@@ -118,6 +116,10 @@ function run(steps: Step[], options: { kids?: boolean; release?: boolean } = {})
     showMode() {},
     setTouchHint() {},
     builderTouchHint: () => '',
+    picker: () => tray,
+    chooseBuilder(builder: string) {
+      app.selectedBuilder = builder;
+    },
     showDialog(d: { hidden: boolean }) {
       d.hidden = false;
     },
@@ -138,7 +140,7 @@ function run(steps: Step[], options: { kids?: boolean; release?: boolean } = {})
     if (step === 'grownups') vm.runInContext('onGrownups()', ctx);
     if (step === 'rearm') {
       dialog.hidden = true;
-      vm.runInContext('onAdd()', ctx);
+      vm.runInContext("onAdd(); pick({ dataset: { kidsChoice: 'rocky' } })", ctx);
     }
     if (step === 'cancel') vm.runInContext('onCancel({ pointerId: 7 })', ctx);
     if (step === 'second-finger') {
@@ -153,7 +155,7 @@ function run(steps: Step[], options: { kids?: boolean; release?: boolean } = {})
       vm.runInContext("onMove({ pointerType: 'touch', pointerId: 7, clientX: 130, clientY: 100 })", ctx);
   }
   if (options.release ?? true) vm.runInContext("onUp({ pointerType: 'touch', pointerId: 7 })", ctx);
-  return { placed, app };
+  return { placed, app, tray, ctx };
 }
 
 test('SC6-K1: a normal Kids tap places exactly one object and consumes the arm', () => {
@@ -341,4 +343,26 @@ test('SC6-O2: presses are recorded only while Kids mode shows the grown-up dialo
   assert.equal(run(true, false), 1, 'open dialog in Kids mode records');
   assert.equal(run(true, true), 0, 'closed dialog records nothing');
   assert.equal(run(false, false), 0, 'adult mode records nothing');
+});
+
+test('Kids Add opens the object tray; a pick arms exactly one placement; Add again cancels', () => {
+  const { app, tray, ctx } = run([], { armed: false, release: false });
+  vm.runInContext('onAdd()', ctx);
+  assert.equal(tray.hidden, false, 'Add opens the tray');
+  assert.equal(app.kidsArmed, false, 'opening the tray places nothing yet');
+  vm.runInContext('onAdd()', ctx);
+  assert.equal(tray.hidden, true, 'Add again closes the tray');
+  assert.equal(app.kidsArmed, false);
+  vm.runInContext("onAdd(); pick({ dataset: { kidsBuilder: 'galaxy-spiral' } })", ctx);
+  assert.equal(tray.hidden, true, 'a pick closes the tray');
+  assert.equal(app.kidsArmed, true, 'a pick arms Add');
+  assert.equal(app.selectedBuilder, 'galaxy-spiral');
+  vm.runInContext("onAdd(); onAdd(); pick({ dataset: { kidsChoice: 'blackhole' } })", ctx);
+  assert.equal(app.selectedBuilder, 'body');
+  assert.equal((app as { selectedChoiceId?: string }).selectedChoiceId, 'blackhole');
+  vm.runInContext("onEscape({ key: 'Escape' })", ctx);
+  assert.equal(app.kidsArmed, false, 'Escape cancels the armed pick');
+  vm.runInContext('onAdd()', ctx);
+  vm.runInContext("onEscape({ key: 'Escape' })", ctx);
+  assert.equal(tray.hidden, true, 'Escape closes an open tray');
 });
