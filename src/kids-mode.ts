@@ -14,7 +14,24 @@ export const KIDS_CONTROL_IDS = [
 ] as const;
 
 /** Containers whose controls stay operable in Kids mode. Everything else is gated at the event, not only hidden. */
-export const KIDS_REGION_IDS = ['kids-bar', 'kids-dialog'] as const;
+export const KIDS_REGION_IDS = ['kids-bar', 'kids-picker', 'kids-dialog'] as const;
+
+/** Big builds a child can pick from the Kids Add tray, after every single object in the palette. */
+export const KIDS_BUILDS = [
+  { builder: 'system', label: 'Solar System', icon: 'system-icon' },
+  { builder: 'binary', label: 'Two stars', icon: 'binary-icon' },
+  { builder: 'triple', label: 'Three stars', icon: 'triple-icon' },
+  { builder: 'galaxy-spiral', label: 'Spiral galaxy', icon: 'galaxy-icon spiral' },
+  { builder: 'galaxy-lenticular', label: 'Lens galaxy', icon: 'galaxy-icon lenticular' },
+  { builder: 'galaxy-elliptical', label: 'Oval galaxy', icon: 'galaxy-icon elliptical' },
+  { builder: 'galaxy-irregular', label: 'Messy galaxy', icon: 'galaxy-icon irregular' },
+  { builder: 'galaxy-globular', label: 'Star cluster', icon: 'galaxy-icon globular' },
+] as const;
+
+/** The Kids hint while Add is armed names what the next tap will place. */
+export function kidsAddHint(label: string | null) {
+  return label ? `KIDS · TAP SPACE TO ADD: ${label.toUpperCase()}` : 'KIDS · TAP SPACE TO ADD ONE OBJECT';
+}
 
 /**
  * Whether an interaction on a control is allowed. `regionId` is the id of the nearest allowed container the target

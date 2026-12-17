@@ -76,3 +76,23 @@ test('kids wiring: handlers gate at the event, placements consume the arm, Home 
   const inspector = readFileSync('src/ui/inspector.ts', 'utf8');
   assert.ok(inspector.includes('if (!objectMenuAllowed(app.kidsMode)) return;'));
 });
+
+test('the Kids tray offers every palette object and the big builds, and the hint names the pick', async () => {
+  const { KIDS_BUILDS, KIDS_REGION_IDS, kidsAddHint } = await import('../src/kids-mode.ts');
+  assert.ok((KIDS_REGION_IDS as readonly string[]).includes('kids-picker'), 'tray controls are not gated');
+  assert.deepEqual(
+    KIDS_BUILDS.map(b => b.builder),
+    [
+      'system',
+      'binary',
+      'triple',
+      'galaxy-spiral',
+      'galaxy-lenticular',
+      'galaxy-elliptical',
+      'galaxy-irregular',
+      'galaxy-globular',
+    ],
+  );
+  assert.equal(kidsAddHint('Black hole'), 'KIDS · TAP SPACE TO ADD: BLACK HOLE');
+  assert.equal(kidsAddHint(null), 'KIDS · TAP SPACE TO ADD ONE OBJECT');
+});
