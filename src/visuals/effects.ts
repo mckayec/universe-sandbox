@@ -6,8 +6,8 @@ import { isCompact, scene } from '../scene/setup.ts';
 import { app, transients } from '../state/app-state.ts';
 import type { Body } from '../state/types.ts';
 import { addRelativisticJets } from './jets.ts';
-import { NOISE_GLSL } from './materials.ts';
-import { SUPERNOVA_CLOUD_SEEDS, cloudTexture, coronaTexture, glowTexture } from './textures.ts';
+import { supernovaBlast } from './supernova.ts';
+import { coronaTexture, glowTexture } from './textures.ts';
 
 function transient(object: THREE.Object3D, duration: number, update: (life: number, dt: number) => void) {
   scene.add(object);
@@ -32,7 +32,9 @@ export function particleBurst(position: THREE.Vector3, color: number, count: num
     geo,
     new THREE.PointsMaterial({
       color,
-      size: 0.16,
+      // Soft round sparks rather than square pixels.
+      map: glowTexture('#ffffff'),
+      size: 0.3,
       transparent: true,
       opacity: 1,
       depthWrite: false,
@@ -72,195 +74,8 @@ export function impactEffect(position: THREE.Vector3, color: number, intensity =
   });
   particleBurst(position, color, isCompact ? 28 : 58, 2.8 * intensity, 1.65);
 }
-function supernovaBlastMaterial(seed: number, shell = false) {
-  return new THREE.ShaderMaterial({
-    uniforms: {
-      time: { value: 0 },
-      life: { value: 0 },
-      seed: { value: seed },
-      shell: { value: shell ? 1 : 0 },
-      hot: { value: new THREE.Color(shell ? 0x8cbcff : 0xffffff) },
-      warm: { value: new THREE.Color(shell ? 0xff5e38 : 0xff8b2f) },
-    },
-    transparent: true,
-    side: THREE.FrontSide,
-    depthWrite: false,
-    blending: THREE.AdditiveBlending,
-    toneMapped: false,
-    vertexShader: `varying vec3 vP;varying vec3 vN;varying float vNoise;uniform float time;uniform float life;uniform float seed;uniform float shell;${NOISE_GLSL}void main(){vec3 p=position;float broad=noise(normal*2.3+vec3(time*.7,seed,0.));float detail=noise(normal*7.1-vec3(0.,time*1.15,seed));vNoise=broad*.72+detail*.28;p+=normal*((broad-.5)*.92+(detail-.5)*.28)*(1.-life*.5)*(1.+shell*.75);vP=normal;vN=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`,
-    fragmentShader: `varying vec3 vP;varying vec3 vN;varying float vNoise;uniform float time;uniform float life;uniform float seed;uniform float shell;uniform vec3 hot;uniform vec3 warm;${NOISE_GLSL}void main(){float facing=abs(vN.z);float rim=pow(1.-facing,2.4);float knots=noise(vP*10.+vec3(seed,time*.45,0.));float filaments=smoothstep(.42,.78,vNoise+knots*.3);float inner=1.-smoothstep(.18,.98,life);vec3 color=mix(warm,hot,filaments*.62+inner*.35);float coreAlpha=(.36+filaments*.64)*pow(1.-life,2.25);float shellFade=1.-smoothstep(.14,.28,life);float shellAlpha=(rim*.13+filaments*.035)*pow(1.-life,1.18)*smoothstep(.01,.16,life)*shellFade;float alpha=mix(coreAlpha,shellAlpha,shell);if(alpha<.006)discard;float energy=mix(1.2+filaments*1.25+inner*1.5,.62+filaments*.56,shell);gl_FragColor=vec4(color*energy,alpha);}`,
-  });
-}
 export function supernovaEffect(position: THREE.Vector3) {
-  triggerFlash(isCompact ? 1.65 : 2.05);
-  const root = new THREE.Group();
-  root.position.copy(position);
-  const seed = Math.random() * 20,
-    cloudSeed = SUPERNOVA_CLOUD_SEEDS[Math.floor(seed) % SUPERNOVA_CLOUD_SEEDS.length],
-    coreMat = supernovaBlastMaterial(seed),
-    shellMat = supernovaBlastMaterial(seed + 8, true);
-  const core = new THREE.Mesh(new THREE.SphereGeometry(1, isCompact ? 28 : 48, isCompact ? 20 : 32), coreMat);
-  root.add(core);
-  const shell = new THREE.Mesh(new THREE.SphereGeometry(1, isCompact ? 32 : 56, isCompact ? 22 : 36), shellMat);
-  root.add(shell);
-  const flash = new THREE.Sprite(
-    new THREE.SpriteMaterial({
-      map: coronaTexture('#f4f8ff', 91),
-      transparent: true,
-      opacity: 1,
-      depthWrite: false,
-      blending: THREE.AdditiveBlending,
-      toneMapped: false,
-    }),
-  );
-  flash.scale.setScalar(18);
-  root.add(flash);
-  const fireball = new THREE.Sprite(
-    new THREE.SpriteMaterial({
-      map: glowTexture('#ff6f32'),
-      transparent: true,
-      opacity: 1,
-      depthWrite: false,
-      blending: THREE.AdditiveBlending,
-      toneMapped: false,
-    }),
-  );
-  fireball.scale.setScalar(8);
-  root.add(fireball);
-  const remnant = new THREE.Sprite(
-    new THREE.SpriteMaterial({
-      map: cloudTexture('#ff673d', cloudSeed),
-      transparent: true,
-      opacity: 0,
-      depthWrite: false,
-      blending: THREE.AdditiveBlending,
-      toneMapped: false,
-      rotation: seed,
-    }),
-  );
-  remnant.scale.set(10, 8, 1);
-  root.add(remnant);
-  const hotRemnant = new THREE.Sprite(
-    new THREE.SpriteMaterial({
-      map: cloudTexture('#8eb8ff', cloudSeed + 7),
-      transparent: true,
-      opacity: 0,
-      depthWrite: false,
-      blending: THREE.AdditiveBlending,
-      toneMapped: false,
-      rotation: -seed * 0.7,
-    }),
-  );
-  hotRemnant.scale.set(8, 11, 1);
-  root.add(hotRemnant);
-  const lobeData: Array<{ mesh: THREE.Mesh; direction: THREE.Vector3; speed: number; twist: number }> = [];
-  const lobeCount = Math.max(4, Math.floor((isCompact ? 6 : 10) * (app.effectsMode === 'gentle' ? 0.58 : 1)));
-  for (let i = 0; i < lobeCount; i++) {
-    const angle = (i / lobeCount) * Math.PI * 2 + (Math.random() - 0.5) * 0.58,
-      direction = new THREE.Vector3(
-        Math.cos(angle),
-        (0.15 + Math.random() * 0.58) * (i % 2 ? 1 : -1),
-        Math.sin(angle),
-      ).normalize();
-    const material = new THREE.MeshBasicMaterial({
-      color: i % 3 === 0 ? 0xc7ddff : i % 3 === 1 ? 0xffd08a : 0xff6b37,
-      transparent: true,
-      opacity: 0.8,
-      depthWrite: false,
-      blending: THREE.AdditiveBlending,
-      toneMapped: false,
-    });
-    const mesh = new THREE.Mesh(new THREE.IcosahedronGeometry(0.55, isCompact ? 1 : 2), material);
-    mesh.scale.set(1.2, 0.5, 0.5);
-    root.add(mesh);
-    lobeData.push({ mesh, direction, speed: 9 + Math.random() * 15, twist: (Math.random() - 0.5) * 3 });
-  }
-  const count = Math.floor((isCompact ? 460 : 1150) * (app.effectsMode === 'gentle' ? 0.45 : 1)),
-    positions = new Float32Array(count * 3),
-    colors = new Float32Array(count * 3),
-    velocities: Array<THREE.Vector3> = [],
-    delays = new Float32Array(count);
-  const axes = Array.from({ length: 4 }, (_, i) =>
-    new THREE.Vector3(
-      Math.cos(seed + i * Math.PI * 0.73),
-      (i - 1.5) * 0.13,
-      Math.sin(seed + i * Math.PI * 0.73),
-    ).normalize(),
-  );
-  for (let i = 0; i < count; i++) {
-    const axis = axes[i % axes.length],
-      direction = axis
-        .clone()
-        .multiplyScalar(0.62 + Math.random() * 0.82)
-        .add(new THREE.Vector3(Math.random() - 0.5, (Math.random() - 0.5) * 0.75, Math.random() - 0.5))
-        .normalize(),
-      speed = (5 + Math.random() * 22) * (i % 13 === 0 ? 1.75 : 1);
-    velocities.push(direction.multiplyScalar(speed));
-    delays[i] = Math.random() * 0.18;
-    const color = new THREE.Color(i % 7 === 0 ? 0xdbeaff : i % 3 === 0 ? 0xffd17f : 0xff6438);
-    colors.set([color.r, color.g, color.b], i * 3);
-  }
-  const ejectaGeo = new THREE.BufferGeometry();
-  ejectaGeo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
-  ejectaGeo.setAttribute('color', new THREE.BufferAttribute(colors, 3));
-  const ejecta = new THREE.Points(
-    ejectaGeo,
-    new THREE.PointsMaterial({
-      size: isCompact ? 0.26 : 0.34,
-      vertexColors: true,
-      transparent: true,
-      opacity: 1,
-      depthWrite: false,
-      blending: THREE.AdditiveBlending,
-      sizeAttenuation: true,
-      toneMapped: false,
-    }),
-  );
-  root.add(ejecta);
-  transient(root, 8.5, (life, dt) => {
-    coreMat.uniforms.time.value += dt;
-    coreMat.uniforms.life.value = Math.min(1, life * 2.75);
-    shellMat.uniforms.time.value += dt;
-    shellMat.uniforms.life.value = life;
-    const burst = 1 - Math.pow(1 - Math.min(1, life * 3.2), 2.4);
-    core.scale.set(2.2 + burst * 13, 2 + burst * 10.5, 2.2 + burst * 12);
-    core.rotation.x += dt * 0.38;
-    core.rotation.y += dt * 0.63;
-    shell.scale.set(3 + life * 39, 2.6 + life * 31, 3 + life * 37);
-    shell.rotation.x += dt * 0.055;
-    shell.rotation.y -= dt * 0.07;
-    flash.scale.setScalar(18 + Math.pow(life, 0.45) * 86);
-    (flash.material as THREE.SpriteMaterial).opacity = Math.pow(Math.max(0, 1 - life * 2.8), 2.1);
-    fireball.scale.setScalar(8 + Math.pow(life, 0.55) * 42);
-    (fireball.material as THREE.SpriteMaterial).opacity = Math.pow(Math.max(0, 1 - life * 2.4), 1.35) * 0.88;
-    const remnantRise = THREE.MathUtils.smoothstep(life, 0, 0.12);
-    remnant.scale.set(10 + life * 50, 8 + life * 39, 1);
-    hotRemnant.scale.set(8 + life * 37, 11 + life * 52, 1);
-    (remnant.material as THREE.SpriteMaterial).rotation += dt * 0.055;
-    (hotRemnant.material as THREE.SpriteMaterial).rotation -= dt * 0.038;
-    (remnant.material as THREE.SpriteMaterial).opacity = remnantRise * Math.pow(1 - life, 1.28) * 0.24;
-    (hotRemnant.material as THREE.SpriteMaterial).opacity = remnantRise * Math.pow(1 - life, 1.45) * 0.14;
-    for (const lobe of lobeData) {
-      const travel = Math.pow(life, 0.72) * lobe.speed;
-      lobe.mesh.position.copy(lobe.direction).multiplyScalar(travel);
-      lobe.mesh.rotation.y += dt * lobe.twist;
-      lobe.mesh.scale.set(1.7 + life * 3.3, 0.55 + life * 0.8, 0.55 + life * 0.8);
-      (lobe.mesh.material as THREE.MeshBasicMaterial).opacity = Math.pow(1 - life, 1.55) * 0.46;
-    }
-    const attr = ejectaGeo.getAttribute('position') as THREE.BufferAttribute;
-    for (let i = 0; i < count; i++) {
-      if (life < delays[i]) continue;
-      attr.setXYZ(
-        i,
-        attr.getX(i) + velocities[i].x * dt,
-        attr.getY(i) + velocities[i].y * dt,
-        attr.getZ(i) + velocities[i].z * dt,
-      );
-      velocities[i].multiplyScalar(0.996);
-    }
-    attr.needsUpdate = true;
-    (ejecta.material as THREE.PointsMaterial).opacity = Math.pow(1 - life, 0.72);
-  });
+  supernovaBlast(position, triggerFlash);
 }
 export function compactBirthJetEffect(position: THREE.Vector3, outcome: 'pulsar' | 'blackhole') {
   const root = new THREE.Group();
@@ -413,6 +228,30 @@ export function stellarIgnitionEffect(position: THREE.Vector3, color: number, ma
     (core.material as THREE.SpriteMaterial).opacity = pulse * 0.95;
   });
   particleBurst(position, color, isCompact ? 36 : 80, 1.6 * strength, 2.4);
+}
+/**
+ * A newborn star's leftover disk: lifted out of the protostar visual before it is rebuilt, it keeps orbiting the
+ * star and thins out over several seconds as the star's light clears the gas, instead of vanishing at ignition.
+ */
+export function dissipatingDiskEffect(disk: THREE.Mesh, star: Body, duration = 9) {
+  const material = disk.material as THREE.ShaderMaterial,
+    start = Number(material.uniforms.formation?.value ?? 1),
+    baseScale = disk.scale.clone();
+  scene.attach(disk);
+  disk.name = 'dissipatingDisk';
+  transients.push({
+    object: disk,
+    age: 0,
+    duration,
+    update: (life, dt) => {
+      if (!star.removed) disk.position.copy(star.mesh.position);
+      // Disk gas orbits on simulated time, like the disks on bodies.
+      material.uniforms.time.value += app.paused ? 0 : dt * Math.min(app.speed, 4);
+      if (material.uniforms.formation) material.uniforms.formation.value = start * Math.pow(1 - life, 1.6);
+      // The inner disk clears first, so the remaining ring drifts slightly outward as it fades.
+      disk.scale.copy(baseScale).multiplyScalar(1 + life * 0.35);
+    },
+  });
 }
 export function nebulaAccretionEffect(cloud: Body, target: Body, density: number) {
   const start = cloud.mesh.position.clone(),

@@ -86,9 +86,9 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `sea-dragon-inn` · 3, Pirate Lord | Tavern, Skull’s Bay | Rolfe uses the upper floor. His ship also bears the name Sea Dragon. Keep the building and vessel distinct. `rolfe-commission`. [A1] (C) | `rolfe-commission`, `return-to-sea-dragon`, `terrasen-party-sails` |
 | `innish` · 1, front map | Port town, Melisande | The White Pig is the inn where Yrene works. The prequel shows two travellers with different destinations. `white-pig-meeting`, `healer-gift`. [T7, A2] (C) | — |
 | `antica` · 3, Healer destination | City, southern continent | Yrene hopes to study at the Torre Cesme. Her route pauses in Innish. `healer-gift` takes place there. [A2] (C) | `antica-audience`, `faliq-family-news`, `first-kadara-flight`, `duva-freed`, `antica-departure` |
-| `silent-fortress` · 1, map label for Silent Assassins, 1/12 training recalled, 3, Desert ch. 1 site described | Stronghold at a Red Desert oasis | The map labels the Silent Assassins in the Red Desert, and Celaena recalls training with them. [T6, T7, M4] (C) **Book 3, Desert.** She reaches the oasis fortress. Her trip with Ansel to another oasis is a separate outing. [A3] (C) | `desert-admission`, `fortress-defense` |
+| `silent-fortress` · 1, map label for Silent Assassins, 1/12 training recalled, 3, Desert ch. 1 site described | Red Desert map location at gate 1. Oasis fortress at gate 3. | The map labels the Silent Assassins in the Red Desert, and Celaena recalls training with them. [T6, T7, M4] (C) **Book 3, Desert.** She reaches the oasis fortress. Her trip with Ansel to another oasis is a separate outing. [A3] (C) | `desert-admission`, `fortress-defense` |
 | `xandria` · 1, front map, 3, Desert visit | City under Lord Berick | Ansel visits Berick while Celaena explores the market. Berick’s territorial claim over the assassins’ desert is disputed in dialogue. `xandria-market`. [T7, A3] (C) | `xandria-market` |
-| `desert-cleaver` · 3, Desert ch. 6 route | Rock formation, Deserted Land | A fissure divides the rock wall which the riders reach after leaving Xandria. `cleaver-crossing`. [A3] (C) | `cleaver-crossing` |
+| `desert-cleaver` · 1, map label, 3, Desert ch. 6 route | Mapped landmark, Deserted Land | The first-volume map names The Cleaver near Xandria. [T7, M4] (C) **Book 3, Desert ch. 6.** Celaena recognizes the Desert Cleaver after leaving Xandria. The rock wall, passage and riders’ leap belong to the later scene. `cleaver-crossing`. [A3] (C) | `cleaver-crossing` |
 | `assassins-keep` · 1, recalled during the contest | Guild headquarters, Rifthold | Arobynn trains his assassins here. Gate 3 adds the council, Celaena’s break with him and the return after Sam’s disappearance. `rolfe-commission`, `guild-debts`, `sam-at-keep`. [T8, A1, A4, A5] (C) | `rolfe-commission`, `guild-debts`, `sam-at-keep`, `guild-summons`, `guild-inheritance` |
 | `bardingale-house` · 3, Underworld ch. 5 | Riverfront house, Rifthold | Leighfer hosts the Harvest Moon party. `harvest-moon-party`. [A4] (C) | `harvest-moon-party` |
 | `doneval-house` · 3, Underworld ch. 4 | Rented residence, Rifthold | Doneval stays here during the delegation’s visit. The sewer and cellar provide access to the house. `doneval-papers`. [A4] (C) | `doneval-papers` |
@@ -154,7 +154,7 @@ The scene links match the location IDs in §4. Apply each linked event’s gate 
 | `orynth-river-tunnels` · 8/81–84 | Passages beneath Orynth | Lysandra uses the connection to the Florine River. Store the Orynth route under Terrasen. Rifthold’s river and sewer routes belong to a different city. [K4] (C) | `florine-tunnel-sortie` |
 | `orynth-west-gate` · 8/108 decisive scene | Western gate, Orynth | Gavriel and Aedion meet here during the defense. [K5] (C) | `gavriel-west-gate` |
 | `orynth-south-gate` · 8/109–115 confrontation | Southern gate, Orynth | Aelin faces Maeve and Erawan outside this gate. The confrontation separates when Erawan leaves for the castle. [K5] (C) | `erawan-at-tower`, `maeve-at-gate` |
-| `orynth-high-tower` · 8/112–114 confrontation | Highest tower, Orynth castle | Yrene draws Erawan to its balcony. The fight against Maeve continues at the gate. [K5] (C) | `erawan-at-tower` |
+| `orynth-high-tower` · 8/112–114 confrontation | Highest tower, Orynth castle | Erawan approaches Dorian on the balcony believing him to be Yrene. Once the Wyrdmark holds him, Lysandra brings Yrene to the balcony and Yrene confronts him. The fight against Maeve continues at the gate. [K5] (C) | `erawan-at-tower` |
 
 ## 4. Events
 
@@ -168,7 +168,7 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `healer-gift` · 3, Healer ch. 6 | `white-pig` | Yrene finds the funds and unsigned note that make onward travel possible and leaves the inn. [A2] (C) |
 | `desert-admission` · 3, Desert chs. 1–3 | `silent-fortress` | Silent Assassins’ fortress. Celaena seeks training and the Master’s written approval. The first book already remembers this period of training. [T6, A3] (C) |
 | `xandria-market` · 3, Desert chs. 4–5 | `xandria` | Ansel carries a message to Xandria. At the market a spidersilk merchant entrusts Celaena with a sample. [A3] (C) |
-| `cleaver-crossing` · 3, Desert ch. 6 | `desert-cleaver` | Ansel and Celaena ride Hisli and Kasida, respectively, out of Xandria and cross the fissure on their return. [A3] (C) |
+| `cleaver-crossing` · 3, Desert ch. 6 | `desert-cleaver` | Ansel and Celaena ride Hisli and Kasida, respectively, out of Xandria. They ride through the passage in the Cleaver and jump the ravine on their return. [A3] (C) |
 | `fortress-defense` · 3, Desert chs. 10–12 | `silent-fortress` | Near Xandria, Celaena discovers the letter sending her away is blank. She turns back, intervenes in Ansel’s betrayal and lets her leave. The Master gives Celaena a genuine letter and gold. [A3] (C) |
 | `harvest-moon-party` · 3, Underworld chs. 4–5 | `bardingale-house` | Bardingale’s riverfront house. Using the name Dianna Brackyn, Celaena talks to Doneval at the party to learn about his arrangements. [A4] (C) |
 | `doneval-papers` · 3, Underworld chs. 6–7, 10–12 | `doneval-house` | Doneval’s residence and the sewers. Sam helps Celaena after a first attempt goes wrong. On a later visit she obtains documents that reveal a network helping enslaved people escape. Arobynn had misrepresented Doneval’s role. [A4] (C) |
@@ -199,7 +199,7 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `wall-test` · 1/21–22 | `rifthold-castle` | Outside on the castle wall. During the second Test Celaena gives up her lead to save Nox. Cain wins. A later report of another death is distinct from the climbing accident. [T10] (C) |
 | `name-wyrdmark` · 1/23 | `clock-garden` | Clock garden on Samhuinn. Cain has cleared dirt from an existing inscription. Nehemia names it a Wyrdmark. The earlier unexplained paving mark remains a chapter 8 disclosure. [T5, T10] (C) |
 | `samhuinn-exploration` · 1/24 | `castle-passage`, `stone-suite` | Stone rooms and hidden passages. Celaena looks down at the feast in the Great Hall, then returns. She does not attend the feast by this route. [T10] (C) |
-| `elena-warning` · 1/25–26 | `royal-tomb` | Royal tomb. Elena charges Celaena with opposing an evil in the castle. Celaena wakes wearing an amulet and returns to inspect the tomb. Keep the nocturnal encounter and the subsequent inspection distinct. [T11] (C) |
+| `elena-warning` · 1/25–26 | `royal-tomb` | Royal tomb. Elena charges Celaena with opposing an evil in the castle. Back in her room, Celaena wakes with the amulet in her hand and later fastens it around her neck. She returns to inspect the tomb. Keep the nocturnal encounter and the subsequent inspection distinct. [T11] (C) |
 | `xavier-report` · 1/26 | `rifthold-castle` | Castle. Xavier’s death cancels a scheduled Test. Later Celaena sees the body and markings on the way to the library. [T11] (C) |
 | `gate-theories` · 1/27 | `castle-library` | Library. Celaena discusses competing theories about the Wyrd. The creation account she has read is an in-world theory. [T11] (C) |
 | `verin-test` · 1/29 | `training-hall` | Celaena defeats Verin in a match. [T12] (C) |
@@ -296,7 +296,7 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `ballroom-rescue` · 5/15–18 | `rifthold-dungeon`, `rifthold-castle` | Aedion is brought upstairs from the dungeon to a platform in the ballroom. Aelin reaches him there. They clear the manacles in the garden hedges. [Q3] (C) |
 | `escape-to-flat` · 5/19 | `rifthold-castle`, `rifthold-flat` | Nesryn intervenes when Aelin confronts Dorian in the garden. Aedion reaches the guest room of Aelin’s warehouse home. Lysandra helps care for him. [Q3] (C) |
 | `yellowlegs-at-morath` · 5/20, 25 | `morath` | A Yellowlegs coven volunteers. The later account locates the chamber below the keep. Manon subsequently offers Elide her protection. [Q4] (C) |
-| `pits-encounter` · 5/23–24 | `rifthold-pits` | The commander speaks about prisoners taken to Morath. The conversation takes place in Rifthold. [Q4] (C) |
+| `pits-encounter` · 5/23–24 | `rifthold-pits` | At the Pits the commander threatens to take Aelin to Morath. Hearing him, Chaol realizes where the missing prisoners have gone. [Q4] (C) |
 | `market-fire-report` · 5/26 | `shadow-market`, `rifthold-flat` | Chaol brings news of the market fire at the warehouse. The market is the reported site. [Q4] (C) |
 | `wyrdhound-sighting` · 5/26–27 | `rifthold-city-sewers` | Aelin follows a commander below the city and observes a creature emerge from the water. [Q4] (C) |
 | `rowan-arrives` · 5/27–28 | `rifthold`, `rifthold-flat` | Aelin recognizes Rowan in the city. At the apartment he identifies Gavriel as Aedion’s father. [Q4] (C) |
@@ -319,10 +319,10 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `new-reign` · 5/84, 86 | `rifthold-castle` | Dorian names Chaol his Hand and identifies Nesryn as acting Captain. His decree releases conquered kingdoms. [Q8] (C) |
 | `terrasen-homecoming` · 5/88–89 | `rifthold`, `terrasen-border-stone` | Aelin’s party takes leave of its friends. After three weeks riding north she crosses the marked border on foot. No arrival in Orynth is shown here. [Q8] (C) |
 | `nightfall-council` · 6/Nightfall | `black-mountains` | Historical scene. Elena and Gavin discuss delaying Erawan as his forces gather. The passage gives their decision before the reader learns its cost. [E1] (C) |
-| `elide-in-oakwald` · 6/1, 9–10 | `oakwald` | Elide seeks both her queen and the recipient named by Kaltain. Lorcan encounters her along this route. She gives him her mother’s name. [E1, E2] (C) |
+| `elide-in-oakwald` · 6/1, 9–10 | `oakwald` | Elide seeks both her queen and the recipient named by Kaltain. She first sees Lorcan across a stream in Oakwald. She gives him her mother’s name. [E1, E2] (C) |
 | `morath-council-orders` · 6/3 | `morath` | Erawan appears to Manon at the keep and gives orders concerning Rifthold. The city is the target of the order. [E1] (C) |
 | `darrow-refuses` · 6/4–5 | `oakwald-crossroads` | Darrow invokes the opposition of four lords. Aelin’s border crossing did not settle who governs Terrasen. Rowan leaves to aid Dorian. [E1, E2] (C) |
-| `rifthold-attacked` · 6/6–8 | `rifthold-castle`, `rifthold` | The attack reaches Dorian’s tower. Manon intervenes there in chapter 7. Rowan and Dorian reach the castle sewers in chapter 8 and escape by boat. [E9] (C) |
+| `rifthold-attacked` · 6/6–8 | `rifthold-castle`, `rifthold` | The attack reaches Dorian’s tower. Manon intervenes there in chapter 7. At the sewer exit Dorian hides aboard a boat. Rowan takes hawk form and flies above it, shielding Dorian. [E9] (C) |
 | `asterin-sentenced` · 6/11, 17–18 | `morath` | The Matron sentences Asterin in chapter 11. Manon turns her sword against her grandmother in chapter 17. In chapter 18 the Matron identifies Manon’s father as a Crochan prince. [E9] (C) |
 | `ilium-vision` · 6/14–16 | `ilium`, `ilium-temple` | Aelin steps onto the sacred Rock at the end of chapter 14. Brannon directs her to the Stone Marshes in chapter 15. The former overseer appears at Ilium, where Erawan speaks through him. [E9] (C) |
 | `return-to-sea-dragon` · 6/20–23 | `skulls-bay`, `sea-dragon-inn` | Rowan and Dorian enter the dockside Sea Dragon in chapter 20 and speak with Rolfe. Their encounters with Fenrys and Gavriel follow. The tavern and Rolfe’s ship bear the same name. [E9] (C) |
@@ -344,13 +344,13 @@ The prequels come first in story time and retain reader gate 3. Within each nove
 | `nehemia-sandrian-memory` · 6/65, earlier meeting shown in the mirror | `sandrian-temple` | In a separate memory, Nehemia reaches the temple after searching the marshes. Elena meets her at the stone chest. Nehemia’s journey belongs to her own lifetime. [E8, V6] (C) |
 | `maeve-at-shore` · 6/66–74 | `eyllwe-coast` | The Whitethorn ships change allegiance offshore. Maeve takes Aelin on the shore. Afterward Manon hands the two keys to Dorian. [E7, E8] (C) |
 | `parties-divide` · 6/75 | `eyllwe-coast` | Galan and Ilias arrive. Aedion and Lysandra turn toward Terrasen, Dorian joins the witches, and Rowan sets out with Gavriel, Lorcan and Elide to find Aelin. Their goals are known before their destinations are reached. [E7, E8] (C) |
-| `antica-audience` · 7/1–2 | `antica`, `antica-palace` | Khagan Urus receives Chaol and Nesryn during the mourning for Tumelun. The audience establishes access to the healers. Military aid is undecided. [D1] (C) |
+| `antica-audience` · 7/1–2 | `antica`, `antica-palace` | Khagan Urus receives Chaol and Nesryn during the mourning for Tumelun. Urus asks the Torre to send a healer. Yrene later agrees to assess Chaol before deciding whether to treat him. Military aid is undecided. [D1] (C) |
 | `rifthold-news-in-antica` · 7/2 | `antica-palace` | The court hears that Rifthold has fallen. Synchronize this report with the earlier reader gate for the attack in Empire of Storms. News arriving in the south is a separate event. [D1, E2] (C) |
 | `hafiza-assigns-yrene` · 7/4–5 | `torre-cesme`, `antica-palace` | Hafiza asks Yrene to treat the visitor. Yrene’s first assessment takes place in Chaol’s guest suite. [D1, D2] (C) |
 | `faliq-family-news` · 7/6–7, 17 | `antica` | Nesryn seeks her aunt and uncle and news of her family from Rifthold. Their safety in the north and their later arrival in the south require separate gates. [D2] (C) |
 | `torre-library-attack` · 7/10–11 | `torre-library` | Yrene’s search in the stacks ends with a healer dead. At this stage she can describe the attack without identifying its perpetrator. [D2] (C) |
 | `first-kadara-flight` · 7/12 | `antica-aerie`, `antica` | Sartaq takes Nesryn aloft on Kadara. This local flight precedes the expedition to his mountain hearth. [D2] (C) |
-| `torre-lesson` · 7/14–15 | `torre-cesme`, `antica-palace` | Chaol rides to the Torre for the healers’ lesson. On their return he explains how it felt to be discussed in front of the class. [D2] (C) |
+| `torre-lesson` · 7/14–15 | `torre-cesme`, `antica-palace` | Chaol rides to the Torre for the healers’ lesson. They ride back in silence. In his palace bedroom, Chaol tells Yrene how the public handling and examination affected him. [D2] (C) |
 | `tahome-feast` · 7/21 | `antica-palace` | Yrene asks Chaol for a location to report to Hasar. He gives her Skull’s Bay precisely because he thinks Aelin would avoid Rolfe. The exchange takes place in Antica. [D7] (C) |
 | `sartaq-leaves-capital` · 7/24 | `antica-aerie` | Nesryn writes two letters before she and Sartaq fly from the minaret on Kadara. Their first stop shown in chapter 25 is a rocky outcrop. [D7] (C) |
 | `torre-stacks-search` · 7/25 | `torre-library` | While the riders are away, Yrene and Chaol consult the Torre’s librarian. The stacks contain texts in Eyllwe. [D7] (C) |
@@ -456,7 +456,7 @@ Waypoints · `fenharrow` → `melisande` → `oakwald` → `innish` → `white-p
 
 Waypoints · `innish` → `yurpa` → `singing-sands` → `silent-fortress`.
 
-**`xandria-excursion` · 3, Desert chs. 4–7.** Ansel and Celaena leave the fortress, reach Xandria, ride out on Berick’s mares and cross the Desert Cleaver on their return. [A3] (C)
+**`xandria-excursion` · 3, Desert chs. 4–7.** Ansel and Celaena go around the Cleaver on the outward journey to Xandria. Returning on Berick’s mares, they ride through the rock wall and jump the ravine. [A3] (C)
 
 Waypoints · `silent-fortress` → `xandria` → `desert-cleaver` → `silent-fortress`.
 
@@ -539,7 +539,7 @@ Waypoints · Aelin — `anielle` → `endovier` → `theralis-plain` → `orynth
 - **`wyrdmarks` · 1/8 observed, 1/23 named in the garden.** The paving marks and what the characters can read from them are separate disclosures. [T5, T10] (C)
 - **`nox` · 1/12–14, competitors and training.** A fellow competitor who practises with Celaena. She saves him during the wall Test. [T6, T8, T10] (C)
 
-- **`elena`, `gavin` · 1/25, tomb disclosure.** Elena is Brannon’s daughter, a Terrasen princess who became Gavin’s queen in Adarlan. Gavin is identified as Adarlan’s first king. Her royal title in Adarlan is explicit in chapter 51. [T11, T14] (C)
+- **`elena`, `gavin` · 1/25, tomb disclosure.** Elena is Brannon’s daughter, a Terrasen princess who became Gavin’s queen in Adarlan. Gavin is identified as Adarlan’s first king. Chapter 25 identifies her as Gavin’s wife and queen. Chapter 26 explicitly calls her Adarlan’s first queen. [T11, T14] (C)
 - **`damaris` · 1/25.** Gavin’s sword in the tomb. Its later use against the ridderak is a separate chapter 42 fact. [T11, T13] (C)
 - **`eye-of-elena` · 1/25 object, 1/35 name.** The amulet Celaena has after the encounter receives its historical name from Dorian. [T11, T12] (C)
 - **`wyrdgate` · 1/27 discussion, 1/41–42 and 51 evidence.** A theory about travel between worlds, an observed summoning, and Nehemia’s later account describe different degrees of knowledge. No named ACOTAR or Crescent City destination is established by these chapters. [T11, T13, T14] (C)
@@ -548,7 +548,7 @@ Waypoints · Aelin — `anielle` → `endovier` → `theralis-plain` → `orynth
 - **`mort` · 1/25 physical detail, 2/6 speaking identity.** First-volume readers may see the bronze skull on the door. Its name, voice and account of older magic unlock in the sequel. [T11, C2] (C)
 - **`archer-finn` · 2/2 assignment, 2/7 meeting.** The king names the Rifthold courtesan as a target. His accusation is an allegation at that point. [C1, C2] (C)
 
-- **`wyrdkeys` · 2/37 riddle, 2/40 named explanation, 2/46 specific evidence.** Mort’s three hidden objects, Yellowlegs’s naming of the keys and the empty hiding place are successive disclosures. [C6, C7] (C)
+- **`wyrdkeys` · 2/37 riddle, 2/40 named explanation, 2/46 specific evidence.** The tomb inscription about three hidden objects, Yellowlegs’s naming of the keys and the empty hiding place are successive disclosures. [C6, C7] (C)
 - **`celaena` · 2/49 form, 2/56 identity.** The crossing reveals her Fae form. Only later does Chaol establish that Celaena is Aelin Ashryver Galathynius. Evalin’s grandmother is Mab, the youngest of the three sisters named in the genealogy. Keep aliases on one character record and gate searchable names and family links alike. [C8, C9] (C)
 
 - **`rolfe` · 3, Pirate Lord ch. 2.** Pirate lord at Skull’s Bay. Treat his obligations under the later signed agreement as a distinct update. [A1] (C)
@@ -566,23 +566,23 @@ Waypoints · Aelin — `anielle` → `endovier` → `theralis-plain` → `orynth
 
 - **`nesryn-faliq` · 5/2 sighting, 5/6 identification.** City guard and rebel. Aelin initially sees Chaol with a companion at the Vaults and identifies her later during the city pursuit. [Q1, Q2] (C)
 
-- **`elide-lochan` · 5/12 meeting, 5/20 viewpoint.** Introduce Elide’s connection to Vernon before revealing her understanding of her inheritance. Keep her recollections of Perranth apart from her movements inside Morath. [Q3, Q4] (C)
+- **`elide-lochan` · 4/24 named, 5/12 meeting, 5/20 viewpoint.** Murtaugh names Cal and Marion’s missing daughter. Her fate is unknown to him. [H4] (C) Introduce Elide’s connection to Vernon before revealing her understanding of her inheritance. Keep her recollections of Perranth apart from her movements inside Morath. [Q3, Q4] (C)
 
-- **`erawan` · 5/50 historical inscription, 5/78 identity.** The group’s deduction in the Sin-Eater’s temple concerns an ancient burial. The king’s later testimony identifies the present host. Gate those claims separately. [Q6, Q7] (C)
+- **`erawan` · 1/25 legend, 5/50 historical inscription, 5/78 identity.** In the royal tomb, Celaena recalls the legend that Gavin killed Erawan. [T11] (C) The group’s deduction in the Sin-Eater’s temple concerns an ancient burial. The king’s later testimony identifies the present host. Gate those claims separately. [Q6, Q7] (C)
 
 - **`lord-darrow` · 6/2, 4.** Aedion recalls Darrow’s relationship with King Orlon. Darrow speaks for the surviving majority when he refuses recognition. The Allsbrooks’ presence at the meeting does not make them signatories to his position. [E1] (C)
 
-- **`traveling-mirror` · 6/58 object, 6/62 use, 6/64–68 visions.** Track the mirror recovered at Sandrian separately from the ancient Lock in Elena’s account and from the Wyrdkeys Manon later gives Dorian. [E6–E8] (C)
+- **`traveling-mirror` · 6/58 object, 6/62 use, 6/64–68 visions.** Manon identifies the object as a witch mirror and doubts that it is the Lock they sought. Aelin still questions its identity. The mirror later transmits memories. Elena’s history distinguishes the spent power of the old Lock from the cost of forging a new one. Keep these disclosures in order. [E6–E8] (C)
 
 - **`rukhin` · 7/2, 12.** Sartaq commands the ruk riders. Kadara is his individual mount. Keep the palace roost, the people who ride and the distant mountain hearth as distinct records. [D1, D2] (C)
 
-- **`maeve` · 4, Wendlyn ruler, 7/49 origin disclosure.** The kharankui’s account revises the apparent relationship between Maeve, Mab and Mora. Earlier books can present what the characters believe without exposing this explanation in search or family links. [H1, H6, D5] (C)
+- **`maeve` · 2/40 legend, 4 ruler of Doranelle, 7/49 origin disclosure.** Yellowlegs names Maeve in her account of the Valg. The Cambrian Mountains divide Maeve’s lands from mortal-ruled Wendlyn. [C7, H1, H2] (C) The kharankui’s account revises the apparent relationship between Maeve, Mab and Mora. Earlier books can present what the characters believe without exposing this explanation in search or family links. [H1, H6, D5] (C)
 
-- **`crochans` · 4/4 early encounter, 6/18 Manon’s parentage, 8/13–15 family meeting.** Gate the Crochan identity and Glennis’s kinship separately from Manon’s original introduction as a Blackbeak. [H1, E3, K1] (C)
+- **`crochans` · 2/19 legend, 4/4 disguise, 6/18 Manon’s parentage, 8/13–15 family meeting.** Dorian recalls the Crochan dynasty. Later Manon uses a red cloak to make her attackers think she is a Crochan. [C4, H1] (C) Gate the Crochan identity and Glennis’s kinship separately from Manon’s original introduction as a Blackbeak. [H1, E3, K1] (C)
 
-- **`the-yielding` · 6/44 explanation, 8/89–90 use and aftermath.** Manon and Dorian discuss the witches’ last expenditure of power well before the siege. Gate the identities of those who use it and the surviving witness at the later book. [E5, K4] (C)
+- **`the-yielding` · 6/7 name, 6/44 explanation, 8/89–90 use and aftermath.** Manon and Dorian discuss the witches’ last expenditure of power well before the siege. Gate the identities of those who use it and the surviving witness at the later book. [E5, K4] (C)
 
-- **`brannon-galathynius` · 1/25 family connection, 4/57 royal tradition.** The first book identifies Elena’s father. Aelin later recalls the royal amulet and the stags Brannon brought from Wendlyn to Oakwald. The amulet’s contents belong to the later gate. [T11, H6] (C)
+- **`brannon-galathynius` · 1/5 Oakwald, 1/25 family connection, 4/57 royal tradition.** Celaena calls Brannon a Fae king when the party travels through Oakwald. [T4] (C) The tomb connects him to Elena as her father. Aelin later recalls the royal amulet and the stags Brannon brought from Wendlyn to Oakwald. The amulet’s contents belong to the later gate. [T11, H6] (C)
 
 - **`lysandra` · 2/12 name, 3/Underworld prequel, 5/38 disclosure.** At Davis’s masquerade, Celaena recalls her history with Lysandra and learns she will be absent. The prequel shows their earlier rivalry. Wait until Rowan recognizes Lysandra to reveal her shapeshifting in search, portrait captions and affiliations. [V4, A4, Q5] (C)
 

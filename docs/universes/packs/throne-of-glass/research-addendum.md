@@ -32,7 +32,13 @@ On the 2023 eastern map leaf, the Avery approaches Rifthold, the Lanis runs besi
 | A07 | `western-wastes`, western region, 1/4 former Witch Kingdom in legend, 1/45 Western Wastes | The first volume locates the ruins in the west and refers to the country in legend. At 2/19 Dorian recalls the Crochan dynasty and curse. In *Desert* Ansel puts the Flatlands along the coast of the Western Wastes and identifies the former kingdom. Keep her personal story attributed to her. [T4, T13, C4, A3] (C) [Early legend](https://notability.com/g/download/pdf/1H7HTBKtK7w9sVwtw7Jd_X/Throne_of_Glass_-_Sarah_J_Maas.pdf#page=26) · [Wastes named](https://notability.com/g/download/pdf/1H7HTBKtK7w9sVwtw7Jd_X/Throne_of_Glass_-_Sarah_J_Maas.pdf#page=261) · [Ansel’s account](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=99) |
 | A09 | `perranth-mountains`, mountain range in Terrasen, name verified by 8/87 | The army considers the mountain route and the lowlands as alternatives. The later account confirms the passage through the mountains. Distinguish the range from Perranth city on the Lanis. Link to `army-reaches-orynth` at its later disclosure. Use region or itinerary text if exact geometry is unavailable. [K4, K5] (C) [Decision](https://pdfs.api-turbo.ai/a48fe74e-ac3a-4ea9-a661-073c6a85bd79/books/045dd090-405e-4e38-965d-b69db45b4432/full-book/20250912_222045.pdf#page=649) · [Actual approach](https://pdfs.api-turbo.ai/a48fe74e-ac3a-4ea9-a661-073c6a85bd79/books/045dd090-405e-4e38-965d-b69db45b4432/full-book/20250912_222045.pdf#page=759) |
 
+**C14 · `archer-townhouse`.** By 2/5 Celaena reports following Archer’s itinerary back to his own townhouse. Earlier in that chapter she watches another townhouse during a client appointment. Keep them separate. Use 2/5 for the reported home and retain the 2/10 encounter at his address. [C1, C2] (C) [Client visit](https://notability.com/g/download/pdf/1ycoX68bW74s6C_Jv0yN7V/_Crown_of_Midnight_-_Sarah_J_Maas.pdf#page=32) · [Return to his house](https://notability.com/g/download/pdf/1ycoX68bW74s6C_Jv0yN7V/_Crown_of_Midnight_-_Sarah_J_Maas.pdf#page=34)
+
+**C15 · `eridun-aerie`.** The eastern leaf of the 2023 southern map labels the site *The Aerie* and places it in the mountains west of the Watchtower of Eidolon. The narrative supplies *Eridun* as the clan name and calls its home the Eridun aerie. Use the short map label before the clan introduction if showing chapter-level progress. Keep the roost in Antica separate. [D1, D4] (C) [Printed southern map](https://api.pageplace.de/preview/DT0400.9781526634436_A40508175/preview-9781526634436_A40508175.pdf#page=14) · [Ch. 29](https://bookrenzo.com/chapter/tower-of-dawn-chapter-no-29)
+
 ## 4. Events
+
+**F06 · `pits-encounter`, gate 5.** At the Rifthold Pits the commander threatens Aelin with removal to Morath. The connection to prisoners who have disappeared is Chaol’s realization as he listens. Keep both disclosures at the Pits. [Maas, *Queen of Shadows*, ch. 24, viewer pp. 175–176](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=175)
 
 | Audit ID | Event, gate and place | Evidence for implementation |
 |---|---|---|
@@ -43,11 +49,15 @@ On the 2023 eastern map leaf, the Avery approaches Rifthold, the Lanis runs besi
 
 **A08 · `wastes-flower`, 8/118, `orynth` → `theralis-plain`.** At a tower overlooking the field, Bronwen shows Manon a flower from the Wastes. Glennis explains that the curse has lifted. Manon then flies on Abraxos to lay the flower where the Thirteen fell. Link both the city and the plain in both directions. The Wastes may show this in their gate 8 history as the flower’s origin. The chapter records the intention to return, so give Manon no completed return route here. [K5] (C) [Tower conversation](https://pdfs.api-turbo.ai/a48fe74e-ac3a-4ea9-a661-073c6a85bd79/books/045dd090-405e-4e38-965d-b69db45b4432/full-book/20250912_222045.pdf#page=849) · [Flight to the field](https://pdfs.api-turbo.ai/a48fe74e-ac3a-4ea9-a661-073c6a85bd79/books/045dd090-405e-4e38-965d-b69db45b4432/full-book/20250912_222045.pdf#page=850)
 
+**C16 · `eyllwe-news`, 1/33, `stone-suite`.** Nehemia enters Celaena’s rooms already holding her father’s letter. It is Celaena who learns the news here. Record the scene as Nehemia telling Celaena about the killings. The letter locates the capture on the Oakwald–Stone Marshes border and describes the later killings during transport. The site where Nehemia first received the letter and the precise killing site are unspecified. [T12] (C) [Chapter 33, PDF pp. 195–197](https://notability.com/g/download/pdf/1H7HTBKtK7w9sVwtw7Jd_X/Throne_of_Glass_-_Sarah_J_Maas.pdf#page=195)
+
 ## 5. Journeys
 
 **C03 · `grave-in-rifthold`, 2/35.** Start the indexed route with `stone-suite` → `castle-passage` → `royal-tomb`, then retain the sewer, city, Vaults and return to the streets. Celaena leaves her watched rooms through the secret door and speaks to Mort before going into the city. Grave is the person she seeks. Give the journey a clear title such as *Celaena searches for Grave*. [C6] (C) [Ch. 35](https://bookrenzo.com/chapter/crown-of-midnight-chapter-35)
 
 **C10 · `last-march`, 8/87 plan, 8/105–106 approach.** After the Endovier sequence use `endovier` → `oakwald` → `perranth-mountains` → `theralis-plain` → `orynth`. The Little Folk and the Lord of the North guide the army on old forest paths and through the mountains. Render the intermediate stops with region-level precision. Do not route this army through Perranth city. The last leg into the city unlocks after the fighting, when the party actually enters. [K4, K5] (C) [Final approach](https://pdfs.api-turbo.ai/a48fe74e-ac3a-4ea9-a661-073c6a85bd79/books/045dd090-405e-4e38-965d-b69db45b4432/full-book/20250912_222045.pdf#page=759)
+
+**C13 · `aedion-rescue`, 5/15–19.** Label the dungeon-to-ballroom leg for the prisoner Aedion. Aelin enters the ballroom wing with the performers using Dianna as her cover. Their shared escape leaves the palace, continues by carriage with Lysandra’s help, then takes them on foot to the warehouse flat. Show the separate approaches or start a shared line at the ballroom. [Q3] (C) [Aedion on the platform](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=120) · [Aelin entering the servants’ hall](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=126) · [Carriages and walk](https://englishbook.tauhiderdak.com/wp-content/uploads/2026/01/queen-of-shadows.pdf#page=142)
 
 ## 6. Codex
 
@@ -70,3 +80,36 @@ The unnamed city in *Kingdom of Ash* 99 stays off the atlas. The same passage su
 ## 8. Track A additions
 
 This pack is Track B.
+
+## Builder questions on PR #58
+
+1. Keep Endovier grouped with Oakwald as a geographic landmark. Chapter 4 describes the forest surrounding the mines and the party entering the forest as it rides away. The breadcrumb should describe the region. A kingdom parent would add a territorial assertion this passage does not establish. [Throne of Glass, ch. 4](https://notability.com/g/download/pdf/1H7HTBKtK7w9sVwtw7Jd_X/Throne_of_Glass_-_Sarah_J_Maas.pdf#page=25)
+2. Keep the five novellas within the single completed-book gate for *The Assassin’s Blade*, in reader position 3. Identify the novella and chapter in event locators. The chronological display can place the collection first while retaining that reader gate. [Pack research, coverage and §1](research.md)
+
+### Empire of Storms · PR #58 return
+
+| ID | Affected record | Source-supported correction |
+|---|---|---|
+| F07 | `elide-in-oakwald` | Place the encounter beside a stream in Oakwald. Lorcan is on the opposite bank when Elide first sees him. The road belongs to a later part of their travels. [viewer p. 101](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=101) |
+| F08 | `rifthold-attacked` | Dorian escapes aboard the boat. Rowan flies above it as a hawk and shields it. [viewer p. 98](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=98) |
+| F09 | `mirror-uncovered`, `traveling-mirror` | Name the witch mirror at discovery. Attribute the early judgment to Manon and leave room for Aelin’s doubt. Later the travelers use the mirror to witness memories. Remove the categorical identification “Not the Lock” from the codex. [viewer p. 518](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=518), [viewer p. 519](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=519), [viewer p. 554](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=554), [viewer p. 582](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=582) |
+
+**Research locator.** Manon thinks of the Yielding in chapter 7. Her explanation to Dorian follows in chapter 44. The built codex already places that conversation in reader gate 6. [viewer p. 94](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=94), [viewer p. 401](https://gyannidhi.com/wp-content/uploads/2024/01/Empire-of-Storms-5-gyannidhi.com_.pdf#page=401)
+
+### Tower of Dawn · PR #58, head `7a88c14245c110a04df452ea84e37c99f011e45c`
+
+| ID | Card | Correction and evidence |
+|---|---|---|
+| F10 | `antica-audience` | Urus asks the Torre to send a healer. During the later conversation with Hafiza, Yrene agrees to assess Chaol and reserves her decision about treatment. Describe the request at the audience and keep military aid undecided. [Chapter 2, preview p. 40](https://api.pageplace.de/preview/DT0400.9781526634436_A40508175/preview-9781526634436_A40508175.pdf#page=40) · [Chapter 4, preview p. 66](https://api.pageplace.de/preview/DT0400.9781526634436_A40508175/preview-9781526634436_A40508175.pdf#page=66) |
+| F11 | `torre-lesson` | Chaol teaches self-defense at the Torre. He and Yrene ride back in silence. She asks him about the lesson in the palace, and he explains his objection in his bedroom. Retain both place links. [Chapter 15, return ride and palace sequence](https://yourbookshelf.net/wp-content/uploads/2025/04/Yourbookshelf-1397-Tower-of-Dawn.pdf#page=229) |
+
+## Red Desert map disclosures · PR #58
+
+### 3. Places
+
+| ID | First safe display | Later disclosure and evidence |
+|---|---|---|
+| F12 · [`silent-fortress`, lines 306–309](https://github.com/mckayec/universe-sandbox/blob/56c48df9422dbbdd9bc6f27b367e14adadf2f1a0/public/atlas/packs/throne-of-glass.js#L306) | Use “Silent Assassins” as the gate-1 place label and a type such as “Map location.” The dot identifies their location. Celaena remembers her training with them. | Gate 3 can call it an oasis fortress. The current base title and type disclose the fortification at gate 1. Keep the existing ID and later links. [First-volume map](https://www.lovereading.co.uk/extract/7796/Throne-of-Glass-by-Sarah-J-Maas.html#page=5) · [Revised map](https://api.pageplace.de/preview/DT0400.9781526634450_A40508176/preview-9781526634450_A40508176.pdf#page=9) · [Training recollection](https://notability.com/g/download/pdf/1H7HTBKtK7w9sVwtw7Jd_X/Throne_of_Glass_-_Sarah_J_Maas.pdf#page=82) · [Fortress described](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=92) |
+| F13 · [`desert-cleaver`, line 313](https://github.com/mckayec/universe-sandbox/blob/56c48df9422dbbdd9bc6f27b367e14adadf2f1a0/public/atlas/packs/throne-of-glass.js#L313) | Make the place discoverable at gate 1 as “The Cleaver,” the label on both maps. An initial description can place it near Xandria. | Gate 3 supplies the full “Desert Cleaver” name, rock formation, passage and crossing. Keep `cleaver-crossing` and `xandria-excursion` at gate 3. [First-volume map](https://www.lovereading.co.uk/extract/7796/Throne-of-Glass-by-Sarah-J-Maas.html#page=5) · [Revised map](https://api.pageplace.de/preview/DT0400.9781526634450_A40508176/preview-9781526634450_A40508176.pdf#page=9) · [Recognition and crossing](https://yeauganda.wordpress.com/wp-content/uploads/2018/08/sarah-j-maas-assassins-blade.pdf#page=131) |
+
+Check the place title, type and search results with books 1 and 3 selected. Preserve the two places’ links from their gate-3 events and journeys.

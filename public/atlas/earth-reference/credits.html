@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reference Earth — imagery credits</title>
+    <link rel="stylesheet" href="../../vendor/standalone.css" />
+  </head>
+  <body>
+    <main style="max-width: 48rem; margin: 2rem auto; padding: 1rem; line-height: 1.6">
+      <a href="../solar.html">Back to Solar System Atlas</a>
+      <h1>Reference Earth</h1>
+      <p>
+        The surface and cloud images come from
+        <a
+          href="https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/"
+          >NASA Earth Observatory’s Blue Marble (2002)</a
+        >. Image work by Reto Stöckli, with ocean color and compositing enhancements by Robert Simmon. The surface
+        combines observations from June–September 2001; it is not a live image.
+      </p>
+      <p>
+        These images are used for this educational exhibit under
+        <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/">NASA’s imagery-use guidelines</a>. NASA has
+        not reviewed or endorsed this exhibit.
+      </p>
+      <p>
+        The independent water mask is rasterized from
+        <a href="https://github.com/nvkelso/natural-earth-vector/tree/ca96624a56bd078437bca8184e78163e5039ad19"
+          >Natural Earth’s public-domain 1:10m land polygons</a
+        >, supported by NACIS. It does not identify seasonal sea ice.
+      </p>
+      <p>
+        Images are converted to PNG at 2048×1024 and 1024×512. Surface color is interpreted as sRGB. Cloud brightness is
+        used as illustrative opacity, separate from the geographic water mask. The
+        <a href="manifest.json">asset manifest</a> records exact source URLs, hashes, dimensions and transformations.
+      </p>
+      <p>
+        Lighting, ocean roughness and cloud motion are illustrative. Clouds sit on a nominal 10 km shell, without cloud
+        shadows. Atmosphere and auroras retain the atlas’s artistic treatment. This version has no terrain normal map or
+        measured night lights. Cutaway surfaces omit the ocean overlay. If the images cannot load, Earth uses the
+        labeled procedural fallback.
+      </p>
+    </main>
+  </body>
+</html>

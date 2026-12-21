@@ -484,7 +484,14 @@ body.cards-body {
 }
 .ca-cxtabs {
   display: inline-flex;
+  flex-wrap: wrap;
+  max-width: 100%;
   margin: 0 0 1rem;
+}
+/* many codex tabs: wrap them instead of pushing the column sideways on narrow screens */
+.ca-cxtabs button {
+  flex: 1 1 auto;
+  border-bottom: 1px solid var(--ca-line);
 }
 
 /* reading gate */
@@ -534,6 +541,46 @@ body.cards-body {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ca-faint);
+}
+
+/* chapter-level progress picker (books with `chapters`) */
+.ca-progress,
+.ca-gate-ch select {
+  min-height: 2.3rem;
+  max-width: 100%;
+  padding: 0.3rem 0.6rem;
+  border: 0;
+  background: rgba(0, 0, 0, 0.25);
+  color: var(--ca-chrome);
+  font: 600 0.95rem var(--ca-f-title);
+}
+.ca-progress option,
+.ca-progress optgroup,
+.ca-gate-ch option,
+.ca-gate-ch optgroup {
+  background: var(--ca-deep);
+  color: var(--ca-text);
+}
+.ca-gate-ch {
+  display: grid;
+  gap: 0.4rem;
+}
+.ca-gate-ch span {
+  font: 400 0.7rem var(--ca-f-hud);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ca-faint);
+}
+.ca-gate-ch select {
+  min-height: 2.8rem;
+  border: 1px solid var(--ca-line-strong);
+}
+.ca-optin {
+  margin: 0 0 1rem;
+}
+.ca-optin .ca-link {
+  min-height: 2.75rem;
+  font: 600 1rem var(--ca-f-title);
 }
 
 /* footer and toast */

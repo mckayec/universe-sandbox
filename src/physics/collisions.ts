@@ -15,6 +15,7 @@ import type { Body } from '../state/types.ts';
 import { mergeReferences } from '../black-hole-reference.ts';
 import { museumEvent, simulationToast } from '../ui/feed.ts';
 import { impactEffect, particleBurst } from '../visuals/effects.ts';
+import { impactFireball } from '../visuals/supernova.ts';
 
 function separateCollision(a: Body, b: Body, normal: THREE.Vector3, strength: number) {
   const total = Math.max(1, a.mass + b.mass);
@@ -95,6 +96,7 @@ function fragmentCollision(a: Body, b: Body, relativeSpeed: number) {
   }
   particleBurst(point, 0xff925c, isCompact ? 55 : 120, 4.2, 2.8);
   impactEffect(point, 0xffc17c, 1.45);
+  impactFireball(point, 2.2 + remnant.radius * 2.4);
   museumEvent(
     'Planetary fragmentation',
     `${a.name} and ${b.name} struck fast enough to create persistent rocky debris.`,

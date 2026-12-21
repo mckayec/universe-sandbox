@@ -87,26 +87,22 @@ export function planetSubtype(b: Body) {
               ? NEBULA_VARIANTS[b.variant % NEBULA_VARIANTS.length]
               : TYPES[b.kind].label;
 }
+/** Base spin in radians per simulated second at 1×, by kind. Exhibit pacing: fast enough to read on screen. */
+const SPIN_RATES: Partial<Record<Body['kind'], number>> = {
+  pulsar: 3.8,
+  gas: 1.25,
+  rocky: 0.8,
+  dwarf: 0.6,
+  moon: 0.35,
+  asteroid: 1.4,
+  comet: 0.9,
+  brown: 0.9,
+  star: 0.3,
+  protostar: 1,
+  blackhole: 0,
+};
+/** Each body turns at its own rate (±25% around its kind's base) so a field of worlds never spins in lockstep. */
 export function spinRate(b: Body) {
-  return b.kind === 'pulsar'
-    ? 3.8
-    : b.kind === 'gas'
-      ? 0.55
-      : b.kind === 'rocky'
-        ? 0.42
-        : b.kind === 'dwarf'
-          ? 0.3
-          : b.kind === 'moon'
-            ? 0.14
-            : b.kind === 'asteroid'
-              ? 0.6
-              : b.kind === 'comet'
-                ? 0.3
-                : b.kind === 'brown'
-                  ? 0.35
-                  : b.kind === 'star'
-                    ? 0.12
-                    : b.kind === 'blackhole'
-                      ? 0
-                      : 0.25;
+  const base = SPIN_RATES[b.kind] ?? 0.25;
+  return b.kind === 'pulsar' || b.kind === 'blackhole' ? base : base * (0.75 + seeded(b.id, 17) * 0.5);
 }

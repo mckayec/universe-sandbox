@@ -114,6 +114,11 @@ export type MatterStream = {
   flowSign?: number;
   spinApplied?: boolean;
   diskScale?: number;
+  /**
+   * Brightness of the receiver's disk. It follows the stream up at once but drains slowly afterwards, so the
+   * disk outlives the stream that built it instead of vanishing when the transfer stops or the donor is gone.
+   */
+  diskLevel?: number;
 };
 export type ExhibitEvent = { title: string; detail: string; color: string };
 export type PointerSample = { x: number; y: number; type: string };
