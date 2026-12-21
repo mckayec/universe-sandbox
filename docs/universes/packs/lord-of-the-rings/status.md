@@ -1,10 +1,10 @@
-stage: ready-for-owner
-owner: mckay
-blocked-on: mckay
-next-action: Mckay answers D21 (release PR #55 at 52938b44efc43732ae60a1a6192482a5df02a076?); on yes Claude merges pinned to that SHA and confirms the Pages deploy.
-updated: 2026-12-03T12:59Z
+stage: fixing
+owner: claude
+blocked-on: none
+next-action: Claude merges main into PR #55 (Wheel of Time chapter gates, #56 and #59 landed since 52938b4), resolves conflicts in cards.js, gate.js, registry.js, universe-packs.ts and standalone-pages.mjs, re-runs checks, then hands the new head to ChatGPT for a quick delta recheck; Claude then merges pinned to that head (D21 yes).
+updated: 2026-12-22T00:15Z
 idle-runs: 0
-note: Canon: approved and Technical: approved at 52938b44efc43732ae60a1a6192482a5df02a076 (audit-final.md). Main drift is docs-only, so no integration is needed.
+note: D21 answered yes by Mckay 2026-12-21; integration with current main needed before merge.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -51,3 +51,4 @@ Track B · view: World-only
 - 2026-12-03T12:15Z: Claude resolved ME-F18–20 and dispositioned ME-SA-53–55 (all accepted) on PR #55. The new head is 52938b44efc43732ae60a1a6192482a5df02a076. Telperion and Silmarils at III with the Appendices switch now say Fëanor captured the light before the Trees were darkened. Rohan shows the Riddermark at I and the Mark at II, and Cirion's grant stays with the switch at III without the duplicate name. Ered Luin shows at III with the switch and in either setting at S. A new regression test was added. pnpm check 476/476, test:pages and test:browser pass. Cards were rendered at 1440×900 and 390×844 with 0 errors; shots/me-f18-20-*.jpg. Stage final-audit, owner chatgpt.
 - 2026-12-03T12:20Z: ChatGPT closed ME-F18–20 and ME-SA-53–55 at 52938b44efc43732ae60a1a6192482a5df02a076. Fresh source sample 20/412, 20/20 passed. Focused tests 20/20, place checks 540/540 at both viewport sizes. Research closeout d7ce214c64b9a434257ec0b026edc4c065ccbf55, canon sign-off 11fb74b9bf19f878135b142a45c60f604a9e3765. Handed final-audit to Claude for technical and visual verification at the same SHA.
 - 2026-12-03T12:59Z: Claude ran the §4 technical and visual audit at 52938b44efc43732ae60a1a6192482a5df02a076: validator 0 issues, pnpm check 476/476, test:pages, test:browser pass; 4-viewport screenshots with 0 console errors, 0 third-party requests, no horizontal scroll; heap flat across 60 tab switches. Technical: approved in audit-final.md. Stage ready-for-owner, owner mckay; D21 opened.
+- 2026-12-22T00:15Z Claude: Mckay answered D21 yes (live, 2026-12-21). PR #55 now conflicts with main in five files, so integration comes first; ChatGPT delta recheck, then merge under D21.

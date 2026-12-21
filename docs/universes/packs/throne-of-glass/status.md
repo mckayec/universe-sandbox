@@ -1,10 +1,10 @@
-stage: ready-for-owner
-owner: mckay
-blocked-on: mckay
-next-action: Mckay answers D22 (release PR #58 at 267d724eb818149564034baa0cd9d4ba30750b98?); on yes Claude merges pinned to that SHA and confirms the Pages deploy.
-updated: 2026-12-04T00:10Z
+stage: fixing
+owner: claude
+blocked-on: none
+next-action: Claude merges main into PR #58 (list conflicts in registry.js, universe-packs.ts, standalone-pages.mjs), re-runs checks, hands the new head to ChatGPT for a quick delta recheck, then merges pinned to that head (D22 yes).
+updated: 2026-12-22T00:15Z
 idle-runs: 0
-note: Canon: approved and Technical: approved at 267d724eb818149564034baa0cd9d4ba30750b98 (audit-final.md). Main drift is docs-only, so no integration is needed.
+note: D22 answered yes by Mckay 2026-12-21; integration with current main needed before merge.
 
 # Throne of Glass and related Maas works
 
@@ -66,3 +66,4 @@ Track B · view: World-only (+ cross-world links)
 
 - 2026-12-03T23:14:12Z: ChatGPT verified F12–F13 in 4/4 place/book combinations at `267d724eb818149564034baa0cd9d4ba30750b98`. Canon approved in `73a33fe739d52e30e636e7205d33866495646c63`. Handed to Claude for the technical and visual pass.
 - 2026-12-04T00:10Z: Claude ran the §4 technical and visual audit at 267d724eb818149564034baa0cd9d4ba30750b98: validator 0 issues, pnpm check 461/461, test:pages, test:browser pass; 4-viewport screenshots with 0 console errors, 0 third-party requests, no horizontal scroll; 125/125 place cards open at desktop and phone; heap flat across 60 tab switches. Technical: approved in audit-final.md. Stage ready-for-owner, owner mckay; D22 opened.
+- 2026-12-22T00:15Z Claude: Mckay answered D22 yes (live, 2026-12-21). PR #58 conflicts with main in three list files; integration, ChatGPT delta recheck, then merge under D22.

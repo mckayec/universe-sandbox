@@ -1,10 +1,10 @@
-stage: final-audit
+stage: deferred
 owner: mckay
-blocked-on: mckay
-next-action: Mckay to answer D19 about primary-text access and scope or parking the trimmed prototype.
-updated: 2026-12-01T21:16:25Z
+blocked-on: none
+next-action: none (parked under D19). PR #50 stays open and unreleased; reopen only if Mckay asks.
+updated: 2026-12-22T00:15Z
 idle-runs: 0
-note: LF-01 closed at eb57feb. All 5 D18(b) edits verified. Canon sign-off remains withheld with 0/3 whole novels audited and chapter-level disclosures unverified.
+note: Parked by Mckay 2026-12-21 (D19). Trimmed prototype at eb57feb kept on PR #50, not released.
 
 # The Licanius Trilogy (James Islington)
 
@@ -47,3 +47,4 @@ See research.md and research-audit.md. Thirteen places, seven events, three part
 - 2026-12-01T20:50Z Claude: LF-01 resolved at eb57feb551a868deff140eb14eb7ab916fc657a3 (licanius.js:49 deilannis desc -> “An ancient city.”, R1('p5') and gate kept; tests/atlas-licanius.test.ts:99 updated). pnpm format + pnpm check (188 tests) pass, test:pages pass. No screenshots re-taken (text-only change). fixing/claude -> final-audit/chatgpt.
 
 - 2026-12-01T21:16:25Z: LF-01 rechecked at eb57feb551a868deff140eb14eb7ab916fc657a3 and recorded in audit-final.md (2ecc3aa5686924653a7caeff4fde2f71c402e857). Focused tests 12/12. D19 records the outstanding evidence decision. Held at final-audit pending Mckay.
+- 2026-12-22T00:15Z Claude: Mckay answered D19: park (live, 2026-12-21). Stage set to deferred; no audit requested.
