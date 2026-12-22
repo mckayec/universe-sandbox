@@ -63,3 +63,17 @@ Replacing only those 12 new suffixes with their prior values made the serialized
 SW-B05-R1 is closed. This approval covers the 13-film pack at the named revision. Television remains outside its scope.
 
 **Canon: approved** at `dd79704263cc0ec0364c9d5522be0e25ce2d564b`.
+
+## Technical final check (Claude, 2026-12-22T07:05Z)
+
+Audited exactly `dd79704263cc0ec0364c9d5522be0e25ce2d564b` (PR #60, `pack/star-wars`, head unchanged since the canon sign-off). No code or content changed in this pass.
+
+- `pnpm format`: 0 changes. `pnpm check`: pass (format, tsc + build, 507/507 unit tests, check:dist 149 files OK, no third-party loads).
+- Atlas validator (`tests/atlas-packs.test.ts`) and `tests/atlas-star-wars.test.ts`: 30/30 pass.
+- `pnpm test:pages` pass (20 pages x 2 viewports), `pnpm test:browser` pass, `test:chapters` pass, `tests/atlas-star-wars-browser.mjs` pass (default IV view, IV + Rogue One, standalone toggles, link restore). Full `test:places` was 248/0 at this same SHA in the SW-B05-R1 resolution.
+- Playwright on the built dist served under /universe-sandbox/ (swiftshader WebGL): 0 console/page errors and 0 third-party requests at 3840x2160, 1440x900, 1280x800 and 390x844; no horizontal overflow. A cold link to `#book=9` opens at IV (first-visit spoiler guard holds). Swept IX with all four standalone films on: 53 worlds; navigating every world three times left the JS heap flat (1440: 14.9 → 14.9 MB; 390: 10.8 → 10.9 MB).
+- "← Gravity Lab" back link (`../`) and the fan-work notice (Lucasfilm ownership, schematic positions) present at every size; on phones the notice sits in the About sheet. Credits match the build report.
+- Screenshots viewed ([4K, stored downscaled](./shots/final-dd79704-3840x2160.jpg), [1440x900](./shots/final-dd79704-1440x900.jpg), [1280x800](./shots/final-dd79704-1280x800.jpg), [390x844](./shots/final-dd79704-390x844.jpg), [IX all films 390x844](./shots/final-dd79704-ix-all-390x844.jpg), [IX 1440x900](./shots/final-dd79704-world-1440x900.jpg)): crisp galaxy and labels at 4K, nothing clipped that blocks use. Non-blocking engine notes: at 1280–1440 wide the "Watched through" / "Also watched" captions sit partly behind the film picker; on phones the About sheet hides the fan notice until opened (same pattern as Harry Potter).
+- Integration: merging current main is not clean only in the registration files (registry.js, src/universe-packs.ts, tests/standalone-pages.mjs) — keep both entries; earlier local trial passed 513/513. If Harry Potter (D24) merges first, the same three files gain one more entry. Registration-only, needs a technical re-check, not a canon recheck.
+
+**Technical: approved** at `dd79704263cc0ec0364c9d5522be0e25ce2d564b`.

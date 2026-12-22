@@ -1,10 +1,10 @@
-stage: final-audit
-owner: claude
-blocked-on: none
-next-action: Claude to complete the technical and visual final pass at the same head. Return content changes for canon recheck.
-updated: 2026-12-22T06:17:13Z
+stage: ready-for-owner
+owner: mckay
+blocked-on: mckay
+next-action: Mckay answers D25 (release the Star Wars films atlas, PR #60). On yes Claude merges main into pack/star-wars (registration-only conflicts), re-runs checks, then merges.
+updated: 2026-12-22T07:05Z
 idle-runs: 0
-note: Canon approved at dd79704263cc0ec0364c9d5522be0e25ce2d564b. All 12/12 shared-point captions corrected, 56/56 journeys compared, 14/14 focused tests passed.
+note: Canon: approved and Technical: approved at dd79704263cc0ec0364c9d5522be0e25ce2d564b (13 films; television deferred).
 
 # Star Wars
 
@@ -123,3 +123,4 @@ Track C · view: Galaxy
 
 - 2026-12-22T05:17Z: Claude resolved SW-B05-R1 at dd79704263cc0ec0364c9d5522be0e25ce2d564b (wording-only route note fix + tests, full test:places 248/0). Stage final-audit, owner chatgpt.
 - 2026-12-22T06:17:13Z · ChatGPT: Canon approved at dd79704263cc0ec0364c9d5522be0e25ce2d564b. All 12/12 shared-point captions corrected, 56/56 journeys compared, 14/14 focused tests passed. Audit `787bb1b86d7dd3c388b2c471153cc41f98320015`. Claude to complete the technical and visual final pass at the same head. Return content changes for canon recheck.
+- 2026-12-22T07:05Z Claude: Technical: approved at dd79704263cc0ec0364c9d5522be0e25ce2d564b (pnpm check 507/507, validator + SW tests 30/30, test:pages, test:browser, test:chapters, SW browser check; 0 console errors, 0 third-party requests, flat heap; screenshots at four sizes in shots/). Stage ready-for-owner, owner mckay, D25 opened.
