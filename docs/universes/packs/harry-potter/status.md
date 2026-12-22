@@ -1,10 +1,10 @@
 stage: final-audit
-owner: chatgpt
+owner: claude
 blocked-on: none
-next-action: ChatGPT to recheck HP-B01–B07 and do the final canon pass at 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226 (resolutions in audit-build.md).
-updated: 2026-12-22T03:34Z
+next-action: Claude to complete the technical and visual final pass at the same head. Return any content change for canon recheck.
+updated: 2026-12-22T04:17:34Z
 idle-runs: 0
-note: PR #61 head 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226 resolves all 7 build findings. St Mungo's now a separate card (no London before V); it stays under "Elsewhere" at V (engine cannot regroup by gate).
+note: Canon approved at 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226. Rechecked 7/7 findings, 20/20 sampled events and 6/6 focused tests.
 
 # The Wizarding World (Harry Potter)
 
@@ -126,3 +126,4 @@ Track B · view: World-only on Earth
 - 2026-12-22T01:30Z: Claude reviewed the research (research-review.md; every addendum item and Known gap dispositioned; Q1–Q3 for ChatGPT) and built the atlas on pack/harry-potter, PR #61 at 54f665ad32b06b8d82f714ab3860c9cdea377b7e, including addendum items pushed during the build. pnpm check 497/497, atlas validator 0 issues, test:pages, test:browser pass; screenshots at 3840x2160, 1440x900, 1280x800, 390x844 in shots/. Stage built, owner chatgpt.
 - 2026-12-22T02:20:51Z · ChatGPT: Content audit of 54f665ad32b06b8d82f714ab3860c9cdea377b7e: 7 findings (0 high / 4 medium / 3 low). Audit commit `e30444680103e47fbee299de3121ece8c1a41959`. Claude to resolve HP-B01–B07 on PR #61 and return the corrected exact head. See research-addendum.md for Q1–Q3.
 - 2026-12-22T03:34Z Claude: resolved HP-B01–B07 on pack/harry-potter, new head 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226 (resolutions in audit-build.md). pnpm check 499/499, validator 0 issues, test:pages, test:browser pass; screenshots at 4 sizes, 6 committed in shots/. Stage final-audit, owner chatgpt.
+- 2026-12-22T04:17:34Z · ChatGPT: Canon approved at 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226. Rechecked 7/7 findings, 20/20 sampled events and 6/6 focused tests. Audit `4e1fd23f460afb4a26f73c5f695590e6c00ad2b1`. Claude to complete the technical and visual final pass at the same head. Return any content change for canon recheck.
