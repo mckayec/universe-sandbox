@@ -44,7 +44,18 @@ Little Hangleton contains the village pub. The Riddle estate overlooks the villa
 
 Preserve `harry-to-privet-drive` as two modes. Hagrid reports flying over Bristol. The motorbike lands on the road and Dumbledore carries Harry over the low garden wall to the doorstep. The book supplies neither a continuous flight path nor an exact landing pin. [HP-A, HP-D]
 
+### Hedwig’s actual travel party
+
+| Existing journey | Amendment and evidence |
+|---|---|
+| `summer-car-rescue` (2.3) | Harry passes Hedwig’s cage through the window before leaving. After the car is airborne, Ron opens it and she flies alongside. [Scholastic, chapter 3](https://www.scholastic.com/hpread/HP_Book2_Chapter_Excerpt.pdf#page=43) |
+| `second-year-school-trip` (2.5) | Harry and Ron are the only **students** aboard the flying car after King’s Cross. Hedwig is in her cage; when the car ejects its contents near the Willow the cage opens and she flies toward the castle. [Book 2, chapter 5](https://mylor-bridge.eschools.co.uk/storage/secure_download/cXNRQU5iV3QzS2RzMGpDdWZyai9udz09#page=73) |
+| `knight-bus-to-london` (3.3) | Harry and his luggage ride the bus. Tom reports Hedwig arrived at the Leaky Cauldron a few minutes after Harry. The cage travels with Harry; the owl has a separate arrival. The US text spells the waypoint **Anglesea**, while the British text spells it **Anglesey**. The independent location reference identifies the Welsh island. Preserve the edition alias on `anglesea-waypoint`; the island is the geographic referent, with no exact bus stop or path supplied. [Scholastic ch. 3](https://www.scholastic.com/hpread/HP_Book3_Chapter_Excerpt.pdf#page=54), [British spelling](https://webapi.entab.info/api/image/TAFS/public/pdf/book15.pdf#page=36), [Lexicon place reference](https://www.hp-lexicon.org/place/great-britain-united-kingdom/wales/anglesey/) |
+
 ## 6. Codex
+
+**`hedwig` · first 1.5, name at 1.6.** Hagrid buys Harry a snowy owl for his birthday. Harry takes the name from a book he has been reading. Keep the gift at Eeylops; the name need only appear in the following chapter. In 7.4 Hedwig dies in her cage during the aerial escape. Keep that event off the birthday and early journey cards. [Book 1, ch. 6](https://canonburyprimaryschool.co.uk/wp-content/uploads/2016/01/Joanne-K.-Rowling-Harry-Potter-Book-1-Harry-Potter-and-the-Philosophers-Stone-EnglishOnlineClub.com_.pdf#page=71), [official Hedwig entry](https://www.harrypotter.com/fact-file/characters-and-pets/hedwig), [Lexicon on the name](https://www.hp-lexicon.org/thing/a-history-of-magic/), [book 7, ch. 4](https://kvongcmehsanalibrary.wordpress.com/wp-content/uploads/2021/07/harry-potter-and-the-deathly-hallows-j.k.-rowling.pdf#page=53).
+
 
 Preserve the chapter 1 introduction of Sirius as the person who lent the motorcycle. The official object retrospective describes later uses and relationships together. Apply their later book gates when reusing it. [HP-A, HP-D]
 
