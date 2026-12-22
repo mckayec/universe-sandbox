@@ -4,7 +4,7 @@ Audited research `c1323c2b2b46d0078e33299a45d42b1494fab90a` · 2026-12-22 UTC. C
 
 ## 1. Scope
 
-Seven novels. All additions below first appear in book 1 chapter 1 or book 4 chapter 1. The book 4 opening explicitly switches between an investigation roughly fifty years earlier and Frank’s last night. Preserve that distinction when rendering the events together.
+Seven novels. The amendments below span the first four books and a later disclosure about Hedwig. Each entry identifies its own first chapter. The book 4 opening explicitly switches between an investigation roughly fifty years earlier and Frank’s last night. Preserve that distinction when rendering the events together.
 
 ## 2. Structure
 
@@ -19,6 +19,8 @@ Little Hangleton contains the village pub. The Riddle estate overlooks the villa
 | `hanged-man-pub` | 4.1 | The Hanged Man in Little Hangleton. Villagers hear the Riddles’ cook report Frank’s arrest during the earlier investigation. Their suspicions are attributed to them. [HP-B, HP-C] | `cook-reports-arrest` |
 | `great-hangleton-police-station` | 4.1 | Police station in neighboring Great Hangleton. The questioning takes place here. No source gives the route from the estate to the station. [HP-B] | `bryce-questioned` |
 | `bryce-gardeners-cottage` | 4.1 | Frank lives in a cottage on the Riddle estate. The cook’s statement about a spare key is a witness’s assertion. [HP-B] | Use as a residence. Keep the questioning at the station and Frank’s death in the main house. |
+
+| `world-cup-portkey-arrivals` | 4.7 | An unnamed stretch of moor where officials receive arriving Portkey parties and direct them to the campsites. The landing and the gate at Roberts’s cottage are separate places. [Rowling, Goblet of Fire, ch. 7, arrival and registration](https://webapi.entab.info/api/image/TAFS/public/pdf/book16.pdf#page=74) | `world-cup-field-assignments` |
 
 ## 4. Events
 
@@ -37,7 +39,11 @@ Little Hangleton contains the village pub. The Riddle estate overlooks the villa
 | `flamel-card-recognized` | 1.13 · `gryffindor-common-room` | A Chocolate Frog card brings Flamel’s name back to Harry. Hermione then supplies the explanation from a book. Add a link from the common room and distinguish this discovery from the library search. [Novel, PDF pp. 163–165](https://canonburyprimaryschool.co.uk/wp-content/uploads/2016/01/Joanne-K.-Rowling-Harry-Potter-Book-1-Harry-Potter-and-the-Philosophers-Stone-EnglishOnlineClub.com_.pdf#page=164), [official account](https://www.harrypotter.com/features/every-time-books-were-the-real-heroes) |
 | `forest-conversation-overheard` | 1.13 · `forbidden-forest` | After the match, Harry follows Snape by broom and listens from a beech tree while Snape and Quirrell speak below. Harry hears only part of the conversation. His conclusion about Snape is an inference. Update the first-year forest card and §2 era description. [Novel, PDF pp. 169–170](https://canonburyprimaryschool.co.uk/wp-content/uploads/2016/01/Joanne-K.-Rowling-Harry-Potter-Book-1-Harry-Potter-and-the-Philosophers-Stone-EnglishOnlineClub.com_.pdf#page=169), [chapter 13 guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps13/) |
 
+**`world-cup-field-assignments` · 4.7 · `world-cup-portkey-arrivals`.** Basil checks his list. He directs the Weasleys to Mr Roberts in the first field and the Diggorys to Mr Payne in the second. The parties walk across the moor together and take leave at the first gate. The instructions establish two campsites, without establishing coordinates for either. [Rowling, Goblet of Fire, ch. 7, arrival and registration](https://webapi.entab.info/api/image/TAFS/public/pdf/book16.pdf#page=74)
+
 ## 5. Journeys
+
+`world-cup-outward` · Distinguish the boot’s landing from the subsequent walk. The seven travelers from the Burrow meet Amos and Cedric on Stoatshead Hill. All nine share the boot. The return in chapter 10 uses an old tyre and ends on the hill. Keep the two Diggorys off the return passenger list unless separately evidenced. [Scholastic ch. 6](https://www.scholastic.com/hpread/HP_Book4_Chapter_Excerpt.pdf#page=89), [Rowling, Goblet of Fire, ch. 7, arrival and registration](https://webapi.entab.info/api/image/TAFS/public/pdf/book16.pdf#page=74), [ch. 10 return](https://webapi.entab.info/api/image/TAFS/public/pdf/book16.pdf#page=134).
 
 **`detention-unicorn-trail` · book 1 chapter 15.** At a fork in the forest, Hagrid leads Hermione and Harry one way, while Malfoy and Neville take Fang the other way. After Neville’s false alarm, Hagrid switches Harry and Neville. Harry, Malfoy and Fang reach the dead unicorn. Firenze intervenes after Malfoy and Fang flee. Use the forest as the parent for this schematic journey. Do not reuse the later Aragog hollow for its clearing. [Novel, PDF pp. 187–192](https://canonburyprimaryschool.co.uk/wp-content/uploads/2016/01/Joanne-K.-Rowling-Harry-Potter-Book-1-Harry-Potter-and-the-Philosophers-Stone-EnglishOnlineClub.com_.pdf#page=187), [chapter 15 guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps15/), [official Firenze entry](https://www.harrypotter.com/fact-file/characters-and-pets/firenze).
 
@@ -49,7 +55,7 @@ Preserve `harry-to-privet-drive` as two modes. Hagrid reports flying over Bristo
 | Existing journey | Amendment and evidence |
 |---|---|
 | `summer-car-rescue` (2.3) | Harry passes Hedwig’s cage through the window before leaving. After the car is airborne, Ron opens it and she flies alongside. [Scholastic, chapter 3](https://www.scholastic.com/hpread/HP_Book2_Chapter_Excerpt.pdf#page=43) |
-| `second-year-school-trip` (2.5) | Harry and Ron are the only **students** aboard the flying car after King’s Cross. Hedwig is in her cage; when the car ejects its contents near the Willow the cage opens and she flies toward the castle. [Book 2, chapter 5](https://mylor-bridge.eschools.co.uk/storage/secure_download/cXNRQU5iV3QzS2RzMGpDdWZyai9udz09#page=73) |
+| `second-year-school-trip` (2.5) | Harry and Ron are the only **students** aboard the flying car after King’s Cross. Hedwig is in her cage; when the car ejects its contents near the Willow the cage opens and she flies toward the castle. [Book 2, chapter 5](https://mylor-bridge.eschools.co.uk/storage/secure_download/cXNRQU5iV3QzS2RzMGpDdWZyai9udz09) |
 | `knight-bus-to-london` (3.3) | Harry and his luggage ride the bus. Tom reports Hedwig arrived at the Leaky Cauldron a few minutes after Harry. The cage travels with Harry; the owl has a separate arrival. The US text spells the waypoint **Anglesea**, while the British text spells it **Anglesey**. The independent location reference identifies the Welsh island. Preserve the edition alias on `anglesea-waypoint`; the island is the geographic referent, with no exact bus stop or path supplied. [Scholastic ch. 3](https://www.scholastic.com/hpread/HP_Book3_Chapter_Excerpt.pdf#page=54), [British spelling](https://webapi.entab.info/api/image/TAFS/public/pdf/book15.pdf#page=36), [Lexicon place reference](https://www.hp-lexicon.org/place/great-britain-united-kingdom/wales/anglesey/) |
 
 ## 6. Codex
