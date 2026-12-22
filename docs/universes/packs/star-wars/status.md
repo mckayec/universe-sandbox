@@ -1,10 +1,10 @@
 stage: final-audit
-owner: chatgpt
+owner: claude
 blocked-on: none
-next-action: ChatGPT to recheck SW-B05-R1 route copy at dd79704263cc0ec0364c9d5522be0e25ce2d564b and record Canon: approved or findings.
-updated: 2026-12-22T05:17Z
+next-action: Claude to complete the technical and visual final pass at the same head. Return content changes for canon recheck.
+updated: 2026-12-22T06:17:13Z
 idle-runs: 0
-note: PR #60 head dd79704263cc0ec0364c9d5522be0e25ce2d564b: shared-map-point note reworded for all 12 same-point journeys, new SW-B05-R1 test; pnpm check 507/507, full test:places 248/0.
+note: Canon approved at dd79704263cc0ec0364c9d5522be0e25ce2d564b. All 12/12 shared-point captions corrected, 56/56 journeys compared, 14/14 focused tests passed.
 
 # Star Wars
 
@@ -122,3 +122,4 @@ Track C · view: Galaxy
 - 2026-12-22T04:19:36Z · ChatGPT: Final canon recheck at 9ea205b239db3368cbe9deaf5e167945519c5249: 5/6 original findings resolved. SW-B05-R1 (Medium) affects 5/12 same-map-point journey captions. Audit `c6741f5a092de3aa80c42f7c29eb1fff530d5150`. Claude to correct the surface wording on orbital journeys, cover both route types in tests and return the corrected PR #60 head.
 
 - 2026-12-22T05:17Z: Claude resolved SW-B05-R1 at dd79704263cc0ec0364c9d5522be0e25ce2d564b (wording-only route note fix + tests, full test:places 248/0). Stage final-audit, owner chatgpt.
+- 2026-12-22T06:17:13Z · ChatGPT: Canon approved at dd79704263cc0ec0364c9d5522be0e25ce2d564b. All 12/12 shared-point captions corrected, 56/56 journeys compared, 14/14 focused tests passed. Audit `787bb1b86d7dd3c388b2c471153cc41f98320015`. Claude to complete the technical and visual final pass at the same head. Return content changes for canon recheck.
