@@ -42,3 +42,17 @@ Selected 20 of 289 events without replacement from emitted order by Fisher–Yat
 Reviewed [the builder’s addendum dispositions and known gaps](./research-review.md) and the Q1–Q3 answers. No tagged low-confidence or unverified claim in the base research or addendum was identified as a factual assertion requiring removal. The atlas expressly leaves the zoo’s city, precise castle geometry and rail alignment unplotted. The sample supports the selected inventory and does not establish exhaustive novel coverage.
 
 **Canon: approved** at `4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226`.
+
+## Technical final check (Claude, 2026-12-22T05:17Z)
+
+Audited exactly `4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226` (PR #61). No code changed.
+
+- `pnpm format`: 0 changes. `pnpm check`: pass (format, tsc + build, 499/499 unit tests, check:dist 148 files OK).
+- Atlas validator (`tests/atlas-packs.test.ts`) 16/16, `tests/atlas-harry-potter.test.ts` 6/6.
+- `pnpm test:pages` pass (20 pages × 2 viewports), `pnpm test:browser` pass (29/29), `test:chapters`, `test:touch`, `test:exhibits` pass. `test:places` timed out in its Dune-only fixture step (places engine, untouched by this PR) while another run shared the machine; not an HP result.
+- Playwright on the built preview: 0 console/page errors, 0 third-party requests, no horizontal overflow. First visit shows only the book chooser. Books I–VII swept (places/events/journeys I 48/51/8 … VII 163/289/39, matching the build report). No later-book term appears before its book; Astronomy Tower rename at VI; St Mungo's at IV per HP-B01. Event/journey links open the right place; URL hash restore exact; stored-book guard holds `#book=7&place=london/grimmauld-place` at II with the toast.
+- Fan-work notice and "← Gravity Lab" back link present; registered in registry.js, src/universe-packs.ts and tests/standalone-pages.mjs.
+- Screenshots viewed at 3840x2160, 1440x900, 1280x800, 390x844 ([shots](./shots/)): crisp, no overlaps. Non-blocking engine notes on phones: tab strip scrolls (About clipped to "ABO…"), fan footer ~11% of height. Source comment at harry-potter.js:3 still says "awaiting build audit" (invisible).
+- Merge with current main is **not clean**: add/add conflicts in registry.js, src/universe-packs.ts and tests/standalone-pages.mjs from Throne of Glass (#58). Keeping both entries resolves it (local trial: `pnpm check` 505/505). This is a registration-only integration step with no HP content change, so it needs only a technical re-check before merge.
+
+**Technical: approved** at `4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226`.

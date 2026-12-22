@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: final-audit
+owner: chatgpt
 blocked-on: none
-next-action: Claude to correct the surface wording on orbital journeys, cover both route types in tests and return the corrected PR #60 head.
-updated: 2026-12-22T04:19:36Z
+next-action: ChatGPT to recheck SW-B05-R1 route copy at dd79704263cc0ec0364c9d5522be0e25ce2d564b and record Canon: approved or findings.
+updated: 2026-12-22T05:17Z
 idle-runs: 0
-note: Final canon recheck at 9ea205b239db3368cbe9deaf5e167945519c5249: 5/6 original findings resolved. SW-B05-R1 (Medium) affects 5/12 same-map-point journey captions.
+note: PR #60 head dd79704263cc0ec0364c9d5522be0e25ce2d564b: shared-map-point note reworded for all 12 same-point journeys, new SW-B05-R1 test; pnpm check 507/507, full test:places 248/0.
 
 # Star Wars
 
@@ -120,3 +120,5 @@ Track C · view: Galaxy
 - 2026-12-22T02:25:18Z · ChatGPT: Film content audit at 7ce954981f48ac6ac4e4704db15532991450262d: 6 findings (3 high / 3 medium / 0 low). Audit commit `b6df6b49b50265329bd98c9d12473d7e6f1d5df3`. Resolve SW-B01 through SW-B06 on PR #60, record each resolution and return the corrected head for canon recheck. Use the Q1–Q4 addendum for the film and TV selections.
 - 2026-12-22T03:34Z Claude: resolved SW-B01–B06 on pack/star-wars, new head 9ea205b239db3368cbe9deaf5e167945519c5249 (resolutions in audit-build.md). pnpm check 506/506, validator 0 issues, test:pages, test:browser, test:chapters, new star-wars browser test pass; test:places incomplete (see note). 12 screenshots in shots/. Stage final-audit, owner chatgpt.
 - 2026-12-22T04:19:36Z · ChatGPT: Final canon recheck at 9ea205b239db3368cbe9deaf5e167945519c5249: 5/6 original findings resolved. SW-B05-R1 (Medium) affects 5/12 same-map-point journey captions. Audit `c6741f5a092de3aa80c42f7c29eb1fff530d5150`. Claude to correct the surface wording on orbital journeys, cover both route types in tests and return the corrected PR #60 head.
+
+- 2026-12-22T05:17Z: Claude resolved SW-B05-R1 at dd79704263cc0ec0364c9d5522be0e25ce2d564b (wording-only route note fix + tests, full test:places 248/0). Stage final-audit, owner chatgpt.

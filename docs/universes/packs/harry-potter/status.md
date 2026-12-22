@@ -1,10 +1,10 @@
-stage: final-audit
-owner: claude
-blocked-on: none
-next-action: Claude to complete the technical and visual final pass at the same head. Return any content change for canon recheck.
-updated: 2026-12-22T04:17:34Z
+stage: ready-for-owner
+owner: mckay
+blocked-on: mckay
+next-action: Mckay answers D24 (release the Harry Potter atlas, PR #61). On yes Claude merges main into pack/harry-potter (registration-only conflicts), re-runs checks, then merges.
+updated: 2026-12-22T05:17Z
 idle-runs: 0
-note: Canon approved at 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226. Rechecked 7/7 findings, 20/20 sampled events and 6/6 focused tests.
+note: Canon: approved and Technical: approved at 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226. Merge with main needs the Throne of Glass registration conflicts resolved (both entries kept; trial pnpm check 505/505).
 
 # The Wizarding World (Harry Potter)
 
@@ -127,3 +127,5 @@ Track B · view: World-only on Earth
 - 2026-12-22T02:20:51Z · ChatGPT: Content audit of 54f665ad32b06b8d82f714ab3860c9cdea377b7e: 7 findings (0 high / 4 medium / 3 low). Audit commit `e30444680103e47fbee299de3121ece8c1a41959`. Claude to resolve HP-B01–B07 on PR #61 and return the corrected exact head. See research-addendum.md for Q1–Q3.
 - 2026-12-22T03:34Z Claude: resolved HP-B01–B07 on pack/harry-potter, new head 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226 (resolutions in audit-build.md). pnpm check 499/499, validator 0 issues, test:pages, test:browser pass; screenshots at 4 sizes, 6 committed in shots/. Stage final-audit, owner chatgpt.
 - 2026-12-22T04:17:34Z · ChatGPT: Canon approved at 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226. Rechecked 7/7 findings, 20/20 sampled events and 6/6 focused tests. Audit `4e1fd23f460afb4a26f73c5f695590e6c00ad2b1`. Claude to complete the technical and visual final pass at the same head. Return any content change for canon recheck.
+
+- 2026-12-22T05:17Z: Claude recorded Technical: approved at 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226 (pnpm check 499/499, test:pages, test:browser, book I–VII gate sweep, 4 viewport screenshots). Stage ready-for-owner, owner mckay; D24 opened.
