@@ -487,7 +487,7 @@
     'rotta-tanker-departure': ' The destination stays unknown.',
   };
   /* map lines (audit SW-B05): stops keep their order; a stop without a map point breaks the line instead of being
-     skipped, and the card names it. Consecutive stops on one world merge into one point. */
+     skipped, and the card names it. Consecutive stops at one map point (a world, its orbit or a ship there) merge into one point. */
   const located = (s) => {
     const a = s && anchorOf(s);
     return a && a !== 'transit' && a !== 'unplotted' ? a : null;
@@ -519,7 +519,9 @@
     if (lines.length && gaps.length)
       note = ' Map line: drawn only between stops with a map point; ' + joinNames(gaps) + (gaps.length > 1 ? ' have' : ' has') + ' none.';
     else if (lines.length) note = '';
-    else if (!gaps.length) note = ' No map line: every stop is on ' + PLACE[[...worldsOn][0]].name + '.';
+    else if (!gaps.length)
+      /* one map point covers the whole system: surface, orbit and ships alike (audit SW-B05-R1) */
+      note = ' No intersystem line. These stops share the ' + PLACE[[...worldsOn][0]].name + ' map point.';
     else note = ' No map line: ' + joinNames(gaps) + (gaps.length > 1 ? ' have' : ' has') + ' no map point.';
     return { raw, lines, gaps, note, local: !gaps.length && worldsOn.size === 1 };
   }

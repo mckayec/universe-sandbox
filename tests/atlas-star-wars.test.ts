@@ -231,18 +231,69 @@ test('SW-B05: map lines never run across a stop without a map point; local journ
     assert.match(J.get(k).desc, /No map line: .* no map point\.$/, k);
   }
   assert.match(J.get('rey-to-snoke').desc, /Supremacy has no map point/);
-  assert.match(J.get('luke-meets-kenobi').desc, /No map line: every stop is on Tatooine\.$/);
-  assert.match(J.get('anakin-search-for-shmi').desc, /every stop is on Tatooine/);
+  assert.match(J.get('luke-meets-kenobi').desc, /No intersystem line\. These stops share the Tatooine map point\.$/);
+  assert.match(J.get('anakin-search-for-shmi').desc, /These stops share the Tatooine map point\.$/);
   assert.deepEqual(linkOf('din-rotta-search')[0].path, ['adelphi', 'nal-hutta']);
   assert.match(J.get('din-rotta-search').desc, /drawn only between stops with a map point; The Pits has none\.$/);
   assert.deepEqual(linkOf('grogu-anzellan-rescue-flight')[0].path, ['nevarro', 'nal-hutta']);
   // every journey either has a line, or says why not
   for (const j of tabs.get('journeys').list) {
     const ls = linkOf(j.key);
-    if (!ls.length) assert.match(j.desc, /No map line: /, j.key);
+    if (!ls.length) assert.match(j.desc, /No map line: |No intersystem line\. /, j.key);
     for (const l of ls) for (let i = 1; i < l.path.length; i++) assert.notEqual(l.path[i], l.path[i - 1]);
   }
   assert.equal(pack.galaxy.links.length, 36);
+});
+
+test('SW-B05-R1: same-map-point journeys describe the map scale, not a surface claim', () => {
+  const J = new Map<string, any>(tabs.get('journeys').list.map((j: any) => [j.key, j]));
+  const SHARED = / No intersystem line\. These stops share the ([^.]+) map point\.$/;
+  const shared = [...J.values()].filter((j: any) => SHARED.test(j.desc));
+  assert.deepEqual(shared.map((j: any) => j.key).sort(), [
+    'anakin-search-for-shmi',
+    'crait-survivors',
+    'droids-to-farm',
+    'ground-team-to-shield',
+    'invisible-hand-rescue',
+    'jar-jar-to-nass',
+    'luke-before-emperor',
+    'luke-meets-kenobi',
+    'naboo-fighter-sortie',
+    'nass-to-theed',
+    'poe-and-finn-escape',
+    'prisoners-to-pit',
+  ]);
+  for (const j of J.values()) {
+    assert.doesNotMatch(j.desc, /every stop is on/, j.key);
+    assert.equal(
+      pack.galaxy.links.filter((l: any) => l.id === 'j-' + j.key || l.id.startsWith('j-' + j.key + '-')).length > 0 &&
+        SHARED.test(j.desc),
+      false,
+      j.key,
+    );
+  }
+  // ground-only example: all stops are on Tatooine's surface
+  const ground = J.get('luke-meets-kenobi').desc;
+  assert.ok(ground.startsWith('Lars moisture farm → Jundland Wastes → Ben Kenobi’s home. '));
+  assert.equal(ground.match(SHARED)[1], 'Tatooine');
+  // orbital/ship examples: the note covers orbit and ships too, and the stops keep their own ship and space qualifiers
+  const droids = J.get('droids-to-farm').desc;
+  assert.ok(droids.startsWith('Tantive IV → Tatooine → Lars moisture farm. '));
+  assert.equal(droids.match(SHARED)[1], 'Tatooine');
+  const poe = J.get('poe-and-finn-escape').desc;
+  assert.ok(poe.startsWith('Tuanul → Finalizer → Jakku. '));
+  assert.equal(poe.match(SHARED)[1], 'Jakku');
+  const rescue = J.get('invisible-hand-rescue').desc;
+  assert.ok(rescue.startsWith('Coruscant (space) → Invisible Hand → Coruscant (surface). '));
+  assert.equal(rescue.match(SHARED)[1], 'Coruscant');
+  assert.match(
+    J.get('luke-before-emperor').desc,
+    /^Endor → Second Death Star\. .* These stops share the Endor map point\.$/,
+  );
+  assert.match(
+    J.get('naboo-fighter-sortie').desc,
+    /^Naboo → Droid Control Ship\. .* These stops share the Naboo map point\.$/,
+  );
 });
 
 test('SW-B06: reader-facing text has no extraction remnants or builder instructions', () => {
