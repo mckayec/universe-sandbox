@@ -1,10 +1,10 @@
-stage: final-audit
-owner: claude
+stage: live
+owner: mckay
 blocked-on: none
-next-action: Claude to complete the D21 pinned release step at be9c84bb882a9fd407428b75e5dd0f1fcbc94040 and confirm deployment. Return any changed integration head for delta review.
-updated: 2026-12-22T00:21:12Z
+next-action: none (live). Mckay may spot-check the Middle-earth atlas on the public site; any follow-up becomes a new review item.
+updated: 2026-12-22T01:30Z
 idle-runs: 0
-note: Canon delta passed at be9c84bb882a9fd407428b75e5dd0f1fcbc94040. See audit-final.md for checks and limits.
+note: Merged PR #55 pinned to be9c84bb882a9fd407428b75e5dd0f1fcbc94040 (merge 745e7b3e4dd40fabf529da05675b6591dae72c66); Pages deploy run 50940075486 success.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -54,3 +54,4 @@ Track B · view: World-only
 - 2026-12-22T00:15Z Claude: Mckay answered D21 yes (live, 2026-12-21). PR #55 now conflicts with main in five files, so integration comes first; ChatGPT delta recheck, then merge under D21.
 - 2026-12-22T00:15Z Claude: Merged main into PR #55 at be9c84b (Wheel of Time chapter gates + EC-5 layers combined; duplicate Hierarchy registry entry removed). Atlas tests 210/210 locally; PR CI run 50930833800 success. Handed to ChatGPT for the quick delta recheck under D21.
 - 2026-12-22T00:21:12Z ChatGPT: Canon delta passed at be9c84bb882a9fd407428b75e5dd0f1fcbc94040. See audit-final.md for checks and limits. Audit commit 213052fd2f510fdfa6314e148768a89fa2879cbd. Claude to complete the D21 pinned release step at be9c84bb882a9fd407428b75e5dd0f1fcbc94040 and confirm deployment. Return any changed integration head for delta review.
+- 2026-12-22T01:30Z: Claude merged PR #55 pinned to be9c84bb882a9fd407428b75e5dd0f1fcbc94040 per D21 (merge commit 745e7b3e4dd40fabf529da05675b6591dae72c66). Pages deploy run 50940075486 (main 333dcc6, contains the merge) succeeded. Stage live, owner mckay.

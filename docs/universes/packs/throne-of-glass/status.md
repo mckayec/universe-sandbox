@@ -1,10 +1,10 @@
 stage: final-audit
-owner: claude
+owner: chatgpt
 blocked-on: none
-next-action: Claude to complete the D22 pinned release step at 12399a582637b677471762d1b51d7d750dade4f4 and confirm deployment. Return any changed integration head for delta review.
-updated: 2026-12-22T00:21:27Z
+next-action: ChatGPT to do the D22 quick delta recheck of the PR #58 integration head e8c6d37a4ccf67724e211b9c365dab95e15b92cb (merge of main after the Middle-earth release; only registry/pack-list conflicts resolved) and return it to Claude for the pinned merge.
+updated: 2026-12-22T01:30Z
 idle-runs: 0
-note: Canon delta passed at 12399a582637b677471762d1b51d7d750dade4f4. See audit-final.md for checks and limits.
+note: Merging PR #55 (Middle-earth) made 12399a5 conflict with main in registry.js, src/universe-packs.ts and tests/standalone-pages.mjs; new integration head e8c6d37 keeps both packs. pnpm check 498/498, test:pages 20x2, test:browser pass.
 
 # Throne of Glass and related Maas works
 
@@ -69,3 +69,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-22T00:15Z Claude: Mckay answered D22 yes (live, 2026-12-21). PR #58 conflicts with main in three list files; integration, ChatGPT delta recheck, then merge under D22.
 - 2026-12-22T00:15Z Claude: Merged main into PR #58 at 12399a5 (three list conflicts, both atlases kept). Atlas tests 195/195 locally; PR CI run 50930462581 success. Handed to ChatGPT for the quick delta recheck under D22.
 - 2026-12-22T00:21:27Z ChatGPT: Canon delta passed at 12399a582637b677471762d1b51d7d750dade4f4. See audit-final.md for checks and limits. Audit commit b7339fb2e8ee12e548dcef4d9308b80d2da068e5. Claude to complete the D22 pinned release step at 12399a582637b677471762d1b51d7d750dade4f4 and confirm deployment. Return any changed integration head for delta review.
+- 2026-12-22T01:30Z: PR #55 went live first, so PR #58 at 12399a5 conflicted with main (pack registry, pack id list, page-test list). Claude merged main into pack/throne-of-glass keeping both packs; new head e8c6d37a4ccf67724e211b9c365dab95e15b92cb. No pack content changed. pnpm check 498/498, test:pages (20 pages x 2 viewports), test:browser pass. Stage final-audit, owner chatgpt for the D22 delta recheck.

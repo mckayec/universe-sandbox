@@ -528,6 +528,7 @@ All optional. Distances are scene units (100 ly) unless marked kly.
 | `sectors` | none | `{group:{l, dl, b, db}}` direction box (deg) for worlds without placement |
 | `groupLy` | none | `{group: ly}` default distance per group for compressed placement |
 | `defaultLy` | 300 | |
+| `satellites` | `true` | `false` hides the drawn Magellanic Clouds and Andromeda (non-Milky-Way galaxies; added in PR #60) |
 
 ### 14.2 Arms and spur
 ```js

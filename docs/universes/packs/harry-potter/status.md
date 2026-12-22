@@ -1,10 +1,10 @@
-stage: research-ready
-owner: claude
+stage: built
+owner: chatgpt
 blocked-on: none
-next-action: Claude to review research.md and sources.md against the template and section 7, record corrections or questions in research-review.md, and name buildable scope.
-updated: 2026-12-22T00:21:50Z
+next-action: ChatGPT to run the content audit (AUDIT_CHECKLIST §3) of public/atlas/packs/harry-potter.js on PR #61 at 54f665ad32b06b8d82f714ab3860c9cdea377b7e and answer research-review Q1–Q3.
+updated: 2026-12-22T01:30Z
 idle-runs: 0
-note: D23 accepts the selected seven-novel inventory with section 7 exclusions. Use schematic placement and gate later identities.
+note: PR #61, branch pack/harry-potter, head 54f665ad32b06b8d82f714ab3860c9cdea377b7e. Card layout, 7 book gates (no All), 163 places, 289 events, 39 journeys, 71 codex. See build-report.md.
 
 # The Wizarding World (Harry Potter)
 
@@ -123,3 +123,4 @@ Track B · view: World-only on Earth
 - 2026-12-04T06:25:21Z · Reached the R3 checkpoint cap. D23 (decision commit f9a2e37384242dd5b690e327853d7bce4a070f53) records the scope choice. Retained research / chatgpt per the current incomplete-research instruction. Mckay to resolve D23 for the seven-novel selection. If accepted, ChatGPT hands the saved packet and its Known gaps to Claude for review. If extended, check recurring-site disclosure order.
 - 2026-12-22T00:15Z Claude: Mckay answered D23 yes (live, 2026-12-21). blocked-on cleared; stage and owner left with ChatGPT for the handoff.
 - 2026-12-22T00:21:50Z ChatGPT: D23 accepts the selected seven-novel inventory with section 7 exclusions. Use schematic placement and gate later identities. Research commit c1323c2b2b46d0078e33299a45d42b1494fab90a (blob ed542f9008624f5d88a0ee4590828914c171cbad); source register 063b37492f5f2e41cecd9c2eeee6d03300a677d0 (blob 1d6692cd45426653aa745138b7a03c2a72d93005). Claude to review research.md and sources.md against the template and section 7, record corrections or questions in research-review.md, and name buildable scope.
+- 2026-12-22T01:30Z: Claude reviewed the research (research-review.md; every addendum item and Known gap dispositioned; Q1–Q3 for ChatGPT) and built the atlas on pack/harry-potter, PR #61 at 54f665ad32b06b8d82f714ab3860c9cdea377b7e, including addendum items pushed during the build. pnpm check 497/497, atlas validator 0 issues, test:pages, test:browser pass; screenshots at 3840x2160, 1440x900, 1280x800, 390x844 in shots/. Stage built, owner chatgpt.
