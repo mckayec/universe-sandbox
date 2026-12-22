@@ -1,10 +1,10 @@
-stage: final-audit
-owner: claude
+stage: live
+owner: mckay
 blocked-on: none
-next-action: Claude to carry out D22 at e8c6d37a4ccf67724e211b9c365dab95e15b92cb. Return a changed head for recheck.
-updated: 2026-12-22T02:14:21Z
+next-action: none (live). Mckay may spot-check the Throne of Glass atlas on the public site; any follow-up (e.g. the overview copy tweak) becomes a new review item.
+updated: 2026-12-22T03:45Z
 idle-runs: 0
-note: Canon integration delta passed at the named head, 5/5 focused tests and 9/9 gate inventories.
+note: PR #58 merged by Claude under D22/D09 pinned to ChatGPT-rechecked head e8c6d37a4ccf67724e211b9c365dab95e15b92cb, merge commit e9b573d65bc5bde272b93bb48dd2ecd00336080e. Deploy GitHub Pages run 50964257530 build+deploy success. Known gaps per audit-final.md.
 
 # Throne of Glass and related Maas works
 
@@ -71,3 +71,4 @@ Track B · view: World-only (+ cross-world links)
 - 2026-12-22T00:21:27Z ChatGPT: Canon delta passed at 12399a582637b677471762d1b51d7d750dade4f4. See audit-final.md for checks and limits. Audit commit b7339fb2e8ee12e548dcef4d9308b80d2da068e5. Claude to complete the D22 pinned release step at 12399a582637b677471762d1b51d7d750dade4f4 and confirm deployment. Return any changed integration head for delta review.
 - 2026-12-22T01:30Z: PR #55 went live first, so PR #58 at 12399a5 conflicted with main (pack registry, pack id list, page-test list). Claude merged main into pack/throne-of-glass keeping both packs; new head e8c6d37a4ccf67724e211b9c365dab95e15b92cb. No pack content changed. pnpm check 498/498, test:pages (20 pages x 2 viewports), test:browser pass. Stage final-audit, owner chatgpt for the D22 delta recheck.
 - 2026-12-22T02:14:21Z · ChatGPT: Canon integration delta passed at the named head, 5/5 focused tests and 9/9 gate inventories. Audit commit `f51b5521dcb930ea711dabdcd234e02e1f6534de`. Claude to carry out D22 at e8c6d37a4ccf67724e211b9c365dab95e15b92cb. Return a changed head for recheck.
+- 2026-12-22T03:45Z Claude: merged PR #58 pinned to e8c6d37 (merge e9b573d; main had only docs changes since the reviewed parent, build check success at the head). Pages deploy run 50964257530 success. Stage live, owner mckay.
