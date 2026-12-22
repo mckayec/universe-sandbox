@@ -35,12 +35,22 @@ For `totu-cassaro-yards`, two separately published episode accounts identify the
 | `seatos` | Ahsoka part 2 · world with the coastal reflex point | Parent of `seatos-reflex-henge`. The henge, surface forests and orbital construction site are distinct. Departure of the ring belongs to part 4; Ahsoka’s purrgil passage is later. [Seatos](https://www.starwars.com/databank/seatos), [part 2 account](https://www.theringer.com/2023/08/22/star-wars/ahsoka-premiere-episodes-1-and-2-breakdown-sabine-hera-ezra-rebels). |
 | `peridea` | Ahsoka part 2 · **name on a projected path only** | Reveal physical locations with Morgan’s arrival in part 6 and Ahsoka’s arrival in part 7. The fortress and Noti camp are child sites. An orbital arrival may use the world as a reference without placing a craft inside the fortress. Keep this world off a Rebels-only chart. [Peridea](https://www.starwars.com/databank/peridea), [far galaxy](https://www.starwars.com/databank/far-galaxy), [episode guides](https://www.starwars.com/news/ahsoka-episode-guides), [projection scene](https://www.theringer.com/2023/08/22/star-wars/ahsoka-premiere-episodes-1-and-2-breakdown-sabine-hera-ezra-rebels). |
 
+### Arcana and the two different towers on Lothal
+
+- **`arcana` · Ahsoka part 1.** The ancient world is the parent of `arcana-temple-vault`. Ahsoka finds the artifact in the subterranean ruins. Match the local recovery to the vault and the interplanetary departure to its world. [Arcana](https://www.starwars.com/databank/arcana), [Arcana Star Map](https://www.starwars.com/databank/arcana-star-map).
+- **`lothal-transmitter-lookout` · Rebels, Spark of Rebellion / Ahsoka part 1.** The abandoned transmitter outside the capital is Ezra’s home in the Rebels opening and Sabine’s quarters in the later work. Use separate work disclosures for the occupants. The base ID `lothal-communications-tower` represents the Imperial broadcast site destroyed during *Call to Action*. Route the map to the lookout. [Lucasfilm, Lothal Transmitter Tower](https://www.starwars.com/databank/lothal-transmitter-tower), [Rebels premiere](https://www.starwars.com/series/star-wars-rebels/spark-of-rebellion-episode-guide), [premiere comparison and tower residence](https://www.theringer.com/2023/08/22/star-wars/ahsoka-premiere-episodes-1-and-2-breakdown-sabine-hera-ezra-rebels).
+
 ## 4. Events
 
 | ID | First | Anchor and copy | Evidence boundary |
 |---|---|---|---|
 | `totu-relay-infiltration` | Tales of the Underworld, episode 2, “Friends” | At `totu-cassaro-yards`, Ventress and Lyco infiltrate the moving shield-generator equipment for a relay. Razzi’s party turns on them and the bargain becomes a fight over Lyco. | Two accounts distinguish the installation from the later departure starport. They differ on the fight’s details. Keep the droid’s exact damage state and who caused the destruction out of the event. [SW-B] |
 | `tote-corvus-distress-call` | Tales of the Empire, episode 3, “The Path of Hate” | On Corvus, Nadura calls for help. After the attack, Wing holds the communicator. Bo-Katan answers remotely and Morgan destroys the device before Wing can reply. | This is contact across distance. Neither Bo-Katan nor Ahsoka has an evidenced arrival on Corvus in this scene. The score does not identify the person answering. [SW-C] |
+
+### Where the map changes hands
+
+- **`sabine-unlocks-arcana-map` · Ahsoka part 1 · `lothal-transmitter-lookout`.** Sabine takes the sphere from Ahsoka’s shuttle to her quarters and unlocks it. The attackers take it from her. Keep the identity of the destination and the subsequent coordinates behind their own disclosures. [Ahsoka’s Databank history](https://www.starwars.com/databank/ahsoka-tano/), [episode account locating the puzzle in the tower](https://www.comicbasics.com/ahsoka-episodes-1-2-ending-explained-the-search-for-thrawn-begins/).
+- **`baylan-destroys-arcana-map` · Ahsoka part 4 · `seatos-reflex-henge`.** Sabine gives the sphere to Baylan. Once the transfer of coordinates is complete, he destroys it at the henge. The coordinates leave on the Eye of Sion. The object’s custody trail ends on Seatos. This sequence is supported by independent episode accounts. [Gizmodo, part 4](https://gizmodo.com/star-wars-ahsoka-episode-4-recap-fallen-jedi-anakin-sky-1850808120/), [episode 4 summary](https://en.wikipedia.org/wiki/Star_Wars:_Ahsoka_season_1).
 
 ## 5. Journeys
 
@@ -61,6 +71,15 @@ For `totu-cassaro-yards`, two separately published episode accounts identify the
 For `clone-wars-rescue`, record **Anakin, Ahsoka, Rotta and R2-D2** for the escape from the monastery world. R2-D2 locates a rear landing platform under pursuit. Lucasfilm credits him with helping the freighter escape, and the independent film synopsis lists him in the departing party. The official ship entry identifies the Twilight as the craft that leaves Teth and crash-lands on Tatooine. Rotta joins during the rescue. Keep him off the earlier approach from Christophsis. The platform reference supplies a possible escape point, without identifying the freighter’s exact berth. [Hasbro film-era character booklet, R2-D2 profile on printed p. 5](https://www.hasbro.com/common/images/news/starwars/SW_HasbroHandbook.pdf#page=5), [Lucasfilm film rewatch, Teth](https://www.starwars.com/news/the-clone-wars-rewatch-theatrical-release-2-of-3), [Twilight](https://www.starwars.com/databank/twilight), [independent film synopsis](https://en.wikipedia.org/wiki/Star_Wars%3A_The_Clone_Wars_%28film%29).
 
 After the crash, Ahsoka protects Rotta while Anakin encounters Dooku. Anakin’s **speeder** takes him past Ahsoka toward Jabba’s palace. Leave R2-D2’s onward travel unassigned. `kenobi-hutt-mission` remains Obi-Wan’s separate diplomatic and reinforcement route. Padmé intervenes from Coruscant. [Lucasfilm film rewatch, Tatooine and Coruscant](https://www.starwars.com/news/the-clone-wars-rewatch-theatrical-release-3-of-3), [Scholastic adaptation guide, p. 1](https://d3ddkgxe55ca6c.cloudfront.net/assets/t1238508361/a/5c/47/clonewars-150dpi-27-256951.pdf#page=1).
+
+### Ahsoka’s four routes
+
+| Base route | Build instruction |
+|---|---|
+| `ahsoka-map-custody-premiere` | Add the Lothal lookout to the artifact’s custody chain. The Corellian shipyard belongs to the droid investigation. Link the later destruction on Seatos to the part 4 event only. |
+| `eye-of-sion-crossing` | Keep the captive Sabine with the ring between departure in part 4 and arrival in part 6. Her howler and eventual meeting with the Noti belong to the surface trip after release. [Sabine Wren](https://www.starwars.com/databank/sabine-wren) |
+| `t6-purrgil-crossing` | The T-6 and its two occupants travel inside the animal’s mouth in part 5. In part 7, the shuttle comes out amid the mines before the ground reunion. Keep the orbital encounter off the fortress pin. [Ahsoka Tano](https://www.starwars.com/databank/ahsoka-tano/), [parts 5 and 7](https://en.wikipedia.org/wiki/Star_Wars:_Ahsoka_season_1) |
+| `chimaera-return-voyage` | Put Ezra aboard as a stowaway at departure. The ring carries the destroyer to Dathomir. Ezra’s later reunion with Hera and Chopper is a separate scene without an established planetary pin. Ahsoka, Sabine and Huyang remain behind. [Ezra Bridger](https://www.starwars.com/databank/ezra-bridger), [Thrawn](https://www.starwars.com/databank/grand-admiral-thrawn), [Ahsoka Tano](https://www.starwars.com/databank/ahsoka-tano/) |
 
 ## 6. Codex
 
