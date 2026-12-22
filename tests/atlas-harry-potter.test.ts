@@ -108,3 +108,44 @@ test('harry-potter: the station-like scene has no physical anchor and builder no
   for (const w of ['(C)', '(L)', '[P1', 'Keep ', 'Gate ', 'map pin', 'research'])
     assert.ok(!all.includes(w), 'builder text shipped: ' + w);
 });
+
+test('harry-potter: St Mungo’s shows no London type, ancestor or link before book 5 (HP-B01)', () => {
+  const at = (k: number) => (g: number) => G.open(g, k);
+  const hosp = idx.by['st-mungos'];
+  assert.equal(hosp.kind, 'world');
+  assert.equal(hosp.gate, 4);
+  assert.ok(!G.typeAt(hosp.item, at(4)).includes('London'));
+  assert.ok(!hosp.item.blurb.includes('London'));
+  assert.ok(G.typeAt(hosp.item, at(5)).includes('London'));
+  assert.ok(hosp.item.more.some((m: any) => m[0] === 5 && m[1].includes('London')));
+  const group = pack.groups.find((g: any) => g.id === hosp.item.group);
+  assert.ok(!/London|capital/i.test(group.name));
+  // no London place is linked to the hospital at book 4, and its open children are all book-5 records
+  for (const e of entries) if (e.parentKey === 'st-mungos') assert.ok(e.gate >= 5, e.key);
+  for (const e of pack.events) {
+    const keys = G.eventPlaces(e);
+    if (e.book <= 4 && keys.includes('st-mungos'))
+      for (const key of keys) {
+        assert.ok(!key.startsWith('london'), e.id + ' links ' + key);
+        assert.ok(!(e.text + e.title).includes('London'), e.id);
+      }
+  }
+  assert.ok(!visibleText(4).match(/London hospital|Mungo’s, London/));
+});
+
+test('harry-potter: split routes keep separate parties (HP-B03, HP-B04)', () => {
+  const j = (id: string) => pack.journeys.find((x: any) => x.id === id);
+  const m = j('mysteries-pursuit');
+  assert.deepEqual(m.path, ['london/time-room', 'london/mysteries-entrance']);
+  assert.deepEqual(m.who, ['Harry', 'Neville', 'Hermione']);
+  assert.match(m.text, /Luna’s account/);
+  const planet = pack.events.find((e: any) => e.id === 'planet-room-pursuit');
+  assert.deepEqual(planet.who, ['Luna', 'Ron', 'Ginny']);
+  const k = j('kreacher-cave-visits');
+  assert.deepEqual(k.path, ['sea-cave', 'london/number-twelve', 'sea-cave', 'london/number-twelve']);
+  assert.equal(k.legs.length, 4);
+  assert.match(k.legs[0], /First excursion.*Voldemort.*leaves him behind/);
+  assert.ok(!k.legs[0].includes('Regulus') && !k.legs[1].includes('Regulus'));
+  assert.match(k.legs[2], /Second excursion.*Regulus.*stays in the cave/);
+  assert.ok(!k.legs[2].includes('Voldemort') && !k.legs[3].includes('Voldemort'));
+});
