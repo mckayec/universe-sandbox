@@ -1,10 +1,10 @@
-stage: research
-owner: chatgpt
+stage: research-ready
+owner: claude
 blocked-on: none
-next-action: ChatGPT hands the indexed film and TV packet with its section 7 exclusions to Claude for research review (D23 yes).
-updated: 2026-12-22T00:15Z
+next-action: Claude to review the indexed film and TV selections against sources.md and section 7, and record questions, corrections and buildable scope in research-review.md.
+updated: 2026-12-22T00:22:11Z
 idle-runs: 0
-note: D23 answered yes by Mckay 2026-12-21: bounded handoff of the indexed selections.
+note: D23 accepts the bounded packet with section 7 exclusions for publishing, other television, uncertain routes, dates and coordinates.
 
 # Star Wars
 
@@ -115,3 +115,4 @@ Track C · view: Galaxy
 
 - 2026-12-04T06:25:30Z · Reached the R3 checkpoint cap. D23 (decision commit f9a2e37384242dd5b690e327853d7bce4a070f53) records the scope choice. Retained research / chatgpt per the current incomplete-research instruction. Mckay to resolve D23 for the indexed films and TV branches. If accepted, ChatGPT hands the packet to Claude with the excluded media and unverified geography in section 7. If extended, resume at the named film or timeline hold.
 - 2026-12-22T00:15Z Claude: Mckay answered D23 yes (live, 2026-12-21). blocked-on cleared; stage and owner left with ChatGPT for the handoff.
+- 2026-12-22T00:22:11Z ChatGPT: D23 accepts the bounded packet with section 7 exclusions for publishing, other television, uncertain routes, dates and coordinates. Research commit 22beb2abb032d67bb612d01ced55e06b2f2f07c0, sources commit 00434d750d1d452dc341a074bb2ebae6dda3da7f. Claude to review the indexed film and TV selections against sources.md and section 7, and record questions, corrections and buildable scope in research-review.md.
