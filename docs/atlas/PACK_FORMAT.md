@@ -259,6 +259,31 @@ that set none of these fields behave exactly as before. The logic lives in `gate
 `resolveBook`), shared by both views and covered by `tests/atlas-gate.test.ts`.
 and `spoilers.dimMarker` (0.2 / 0.15).
 
+### 6.2 Independent works beside a cumulative sequence (optional)
+
+```js
+spoilers: {mode:"cumulative", start:1, all:false, independent:[7, 9, 11, 13]}
+```
+For a series whose main works are read in order but which also has side works a reader may have seen or not, in
+any combination (Star Wars: nine numbered films plus four standalone films). Default: none, and a pack without the
+field behaves exactly as before.
+
+* The listed book ids leave the "Reading" buttons and picker (which step through the remaining *sequence* only) and
+  get their own toggle row, `#also`, labelled `ui.alsoLabel` ("Also"), with `ui.alsoAria` for screen readers.
+* A sequence book *k* shows the sequence books `<= k`; each independent book is shown only while its toggle is on.
+  Picking one never unlocks any other book, and moving the sequence never adds one.
+* Everything gated by a book follows that set: worlds (`first`, or any entry of `books` that is shown), sites,
+  events, Chronicle columns (an unpicked one reads `ui.alsoLocked`), badges, codex entries (`first`, or any of
+  their `books`), `more` additions, world `eras`, links (14.6, a picked independent book counts as current), the
+  legend and the About panel's reading note (`ui.alsoNote`).
+* Because a world or codex entry can now be reached through a book other than its first one, its base `blurb`
+  (worlds) or `desc` (codex) should be neutral; put the first book's text in `eras:{<first>:{blurb}}` for worlds
+  and `eras:{<first>:{desc}}` for codex entries (codex `eras` are read only in packs that declare independent works).
+* The link keeps the choice: `#book=1&also=9.13` (ids joined by "."). A link without `also` keeps the visitor's
+  stored choice only when it names no `book` either; the choice is stored per pack (`atlas-also:<id>`).
+* Only for `mode:"cumulative"`; ignored if every book is listed, and a `start` that names an independent book
+  falls back to the first sequence book.
+
 ---------------------------------------------------------------------------------------------------
 
 ## 7. `ui` strings (all optional)
@@ -523,6 +548,7 @@ All optional. Distances are scene units (100 ly) unless marked kly.
 | field | default | notes |
 |---|---|---|
 | `sol` | `[0, 27.14]` | Sol in map kly (2.2) |
+| `satellites` | `true` | `false` hides the drawn Magellanic Clouds and Andromeda (for a galaxy that is not the Milky Way) |
 | `mirrorGal` | `false` | see 2.3 |
 | `seed` | 1977 | star-field seed |
 | `sectors` | none | `{group:{l, dl, b, db}}` direction box (deg) for worlds without placement |

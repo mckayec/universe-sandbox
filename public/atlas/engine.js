@@ -445,7 +445,12 @@ function normalise(P){
   const codex=ARR(P.codex).filter(t=>t&&t.id).map(t=>({id:t.id,t:t.title||t.id,list:ARR(t.list).filter(x=>x&&x.name)}));
   /* EC-1 (PACK_FORMAT 6.1): pack-declared starting gate and optional "All" */
   const gate=window.AtlasGate?window.AtlasGate.normSpoilers(P.spoilers,bookIds):{start:0,all:true,guard:false};
-  return {raw:P,id:P.id||"atlas",gate,meta,theme,mode,books,bookIds,worlds,events,groups,G,ui,codex,intro:P.intro||{},legend:P.legend,hooks:P.hooks||{},
+  /* independent works (PACK_FORMAT 6.2): cumulative packs only; never all books, and the start stays in the sequence */
+  let indep=mode==="cumulative"?[...new Set(ARR(P.spoilers&&P.spoilers.independent).map(Number).filter(b=>books[b]))]:[];
+  if(indep.length>=bookIds.length)indep=[];
+  const seqIds=bookIds.filter(b=>!indep.includes(b));
+  if(indep.includes(gate.start))gate.start=Math.min(...seqIds);
+  return {raw:P,id:P.id||"atlas",gate,meta,theme,mode,books,bookIds,indep,seqIds,worlds,events,groups,G,ui,codex,intro:P.intro||{},legend:P.legend,hooks:P.hooks||{},
     spoil:Object.assign({dimLabel:mode==="cumulative"?.4:.35,dimMarker:mode==="cumulative"?.2:.15},P.spoilers||{})};
 }
 
@@ -488,8 +493,10 @@ function buildShell(K){
  '<div class="controls"><button class="btn" id="idxBtn" aria-expanded="false" aria-controls="index">Worlds</button>'+
   (U.bookLabel?'<span class="seglbl">'+esc(U.bookLabel)+'</span>':"")+
   '<div class="seg'+(BOOK_PICK?" picker":"")+'" id="books" role="group" aria-label="'+esc(U.booksAria)+'">'+(K.gate.all?'<button data-b="0" aria-pressed="true" title="'+esc(U.allTitle)+'">All</button>':'')+
-  K.bookIds.map(b=>'<button data-b="'+b+'" aria-pressed="false" title="'+esc(K.books[b].title+(K.books[b].y?" ("+K.books[b].y+")":""))+'">'+esc(K.books[b].n)+'</button>').join("")+
-  (BOOK_PICK?window.AtlasLayers.renderBookPicker(K.books,K.bookIds,{label:U.booksAria,all:K.gate.all,allLabel:U.pickerAll||"All",prevLabel:U.pickerPrev,nextLabel:U.pickerNext}):"")+'</div>'+
+  K.seqIds.map(b=>'<button data-b="'+b+'" aria-pressed="false" title="'+esc(K.books[b].title+(K.books[b].y?" ("+K.books[b].y+")":""))+'">'+esc(K.books[b].n)+'</button>').join("")+
+  (BOOK_PICK?window.AtlasLayers.renderBookPicker(K.books,K.seqIds,{label:U.booksAria,all:K.gate.all,allLabel:U.pickerAll||"All",prevLabel:U.pickerPrev,nextLabel:U.pickerNext}):"")+'</div>'+
+  (K.indep.length?'<span class="seglbl">'+esc(U.alsoLabel||"Also")+'</span><div class="seg" id="also" role="group" aria-label="'+esc(U.alsoAria||"Independent works you have also read")+'">'+
+    K.indep.map(b=>'<button data-x="'+b+'" aria-pressed="false" title="'+esc(K.books[b].title+(K.books[b].y?" ("+K.books[b].y+")":""))+'">'+esc(K.books[b].n)+'</button>').join("")+'</div>':"")+
   chapterSelHTML(K)+
   '<button class="btn" id="galBtn">'+esc(U.galaxyButton)+'</button><button class="btn" id="webBtn">'+esc(U.homeButton)+'</button>'+
   '<button class="btn" id="cxBtn"'+(K.codex.length?"":" hidden")+'>Codex</button>'+
@@ -531,7 +538,7 @@ function start(pack){
   const K=normalise(pack);buildShell(K);
   const BOOKS=K.books,BOOK_IDS=K.bookIds,WORLDS=K.worlds,EVENTS=K.events,G=K.G,UI=K.ui,CUM=K.mode==="cumulative";
   const GROUP_BY={};K.groups.forEach(g=>GROUP_BY[g.id]=g);
-  const GROUP_NAME=g=>{const gr=GROUP_BY[g];if(!gr)return "";if(!gr.eras)return gr.name||"";let v=gr.name;const cur=S.book||99;Object.keys(gr.eras).map(Number).sort((a,b)=>a-b).forEach(k=>{if(cur>=k&&gr.eras[k]&&gr.eras[k].name)v=gr.eras[k].name;});return v||"";};
+  const GROUP_NAME=g=>{const gr=GROUP_BY[g];if(!gr)return "";if(!gr.eras)return gr.name||"";let v=gr.name;const cur=S.book||99;Object.keys(gr.eras).map(Number).sort((a,b)=>a-b).forEach(k=>{if(eraOn(k,cur)&&gr.eras[k]&&gr.eras[k].name)v=gr.eras[k].name;});return v||"";};
   let MOB=isMob();
   /* budgets fixed at start-up: phones and coarse pointers get the light versions even if the window later grows */
   const SMALL=MOB||matchMedia("(pointer:coarse)").matches;
@@ -645,13 +652,13 @@ function buildGalaxy(){
     const ctr=SOL.clone().add(lbToScene(sg.l,sg.b).multiplyScalar(sg.d));const p=new Float32Array(sg.n*3),c=new Float32Array(sg.n*3),s=new Float32Array(sg.n);
     for(let i=0;i<sg.n;i++){const bar=R()<.5;const v=new THREE.Vector3(gauss(R)*sg.r*(bar?1.4:1),gauss(R)*sg.r*.35,gauss(R)*sg.r*(bar?.45:1));
       p[i*3]=ctr.x+v.x;p[i*3+1]=ctr.y+v.y;p[i*3+2]=ctr.z+v.z;const yb=R()<.5;const b=.5+R()*.5;c[i*3]=(yb?.7:1)*b;c[i*3+1]=(yb?.8:.9)*b;c[i*3+2]=(yb?1:.8)*b;s[i]=1.4+R()*2.4;}
-    gal.add(new THREE.Points(pointsGeo(p,c,s),galMat));SAT[sg.name]=ctr;});
+    if(G.satellites!==false)gal.add(new THREE.Points(pointsGeo(p,c,s),galMat));SAT[sg.name]=ctr;});
   /* core glow */
   const core=glowSprite(glowTex([[0,"rgba(255,236,200,1)"],[.15,"rgba(255,200,140,.55)"],[.45,"rgba(200,120,80,.12)"],[1,"rgba(0,0,0,0)"]]),220,.75);gal.add(core);
   /* faint stars on the sky in every direction */
   skyStars(gal,MOB?2500:5000,30000,1.3);
   const and=glowSprite(glowTex([[0,"rgba(255,240,220,.9)"],[.3,"rgba(200,190,255,.25)"],[1,"rgba(0,0,0,0)"]]),900,.8);
-  and.position.copy(lbToScene(121.2,-21.6).multiplyScalar(25000).add(SOL));and.scale.set(1400,520,1);and.material.rotation=.6;gal.add(and);SAT.andromeda=and.position.clone();
+  and.position.copy(lbToScene(121.2,-21.6).multiplyScalar(25000).add(SOL));and.scale.set(1400,520,1);and.material.rotation=.6;if(G.satellites!==false)gal.add(and);SAT.andromeda=and.position.clone();
 }
 function glowTex(stops){const cv=document.createElement("canvas");cv.width=cv.height=128;const g=cv.getContext("2d");const gr=g.createRadialGradient(64,64,0,64,64,64);
   stops.forEach(s=>gr.addColorStop(s[0],s[1]));g.fillStyle=gr;g.fillRect(0,0,128,128);const t=new THREE.CanvasTexture(cv);t.encoding=THREE.sRGBEncoding;return t;}
@@ -1014,21 +1021,28 @@ const filterOk=it=>!LY||(LY.layerOk(it,S.layers)&&LY.timeOk(it,S.range));
 let TRV=null,TLV=null;
 const EV_BY={};EVENTS.forEach((e,i)=>{e.ord=i;EV_BY[e.id]=e;});
 const EFF=()=>S.book||99;
+/* independent works (PACK_FORMAT 6.2): visible only when picked in #also, whatever the sequence position.
+   Without them every test below is the plain cumulative "book <= S.book" one. */
+const INDEP=new Set(K.indep||[]);S.also=new Set();
+const upTo=b=>!S.book||(INDEP.has(+b)?S.also.has(+b):+b<=S.book);
+const anyUp=arr=>ARR(arr).some(upTo);
+const eraOn=(k,cur)=>INDEP.size?upTo(k):cur>=k;
 const firstOf=w=>w.first||(w.books&&w.books.length?Math.min(...w.books):1);
 /* optional book gating for labels, glows, territories and links: `books:[..]` = only in those books, `book`/`first` = from that book on */
-const gateOk=(it,b)=>{if(!it||!b)return true;if(it.books)return ARR(it.books).includes(b);const f=it.first!=null?it.first:it.gateBook;return f==null||b>=f;};
-const eraVal=(o,key)=>{let v=o[key];const cur=CUM?EFF():S.book;eraKeys(o).forEach(k=>{if(cur>=k&&o.eras[k][key]!=null)v=o.eras[k][key];});return v;};
+const gateOk=(it,b)=>{if(!it||!b)return true;if(it.books)return ARR(it.books).includes(b);const f=it.first!=null?it.first:it.gateBook;return f==null||(INDEP.size&&b===S.book?upTo(f):b>=f);};
+const eraVal=(o,key)=>{let v=o[key];const cur=CUM?EFF():S.book;eraKeys(o).forEach(k=>{if(eraOn(k,cur)&&o.eras[k][key]!=null)v=o.eras[k][key];});return v;};
 const realmOk=it=>{if(!it)return true;const r=it.realm||it.realms;if(!r||typeof r!=="string"&&!Array.isArray(r))return true;return ARR(r).includes(S.realm||"physical");};
-const seen=w=>(!CUM||!S.book||firstOf(w)<=S.book)&&realmOk(w)&&filterOk(w);
+const firstUp=w=>INDEP.size?upTo(firstOf(w))||anyUp(w.books):firstOf(w)<=S.book;
+const seen=w=>(!CUM||!S.book||firstUp(w))&&realmOk(w)&&filterOk(w);
 const inBook=w=>!S.book||(w.books||[]).includes(S.book);
 const siteEraOk=s=>{const b=S.book||0;return !(s.until&&b>=s.until)&&!(s.since&&b<s.since)&&filterOk(s);};
-const siteSeen=s=>siteEraOk(s)&&(!CUM||!S.book||!(s.books&&s.books.length)||Math.min(...s.books)<=S.book)&&realmOk(s);
+const siteSeen=s=>siteEraOk(s)&&(!CUM||!S.book||!(s.books&&s.books.length)||(INDEP.size?anyUp(s.books):Math.min(...s.books)<=S.book))&&realmOk(s);
 /* DWO-E2-F2: what may be shown for the current selection under the current book. A selected world (or site) the
    book does not reach yet - e.g. while a downgrade's leave/ascend is still in flight - is presented and written to
    the URL as if nothing (or only the world) were selected, so no later-book name or text appears meanwhile. */
 /* book gating only: layer filters and realms keep their own existing behaviour */
-const worldBookOk=w=>!CUM||!S.book||firstOf(w)<=S.book;
-const siteBookOk=s=>{const b=S.book||0;return !(s.until&&b>=s.until)&&!(s.since&&b<s.since)&&(!CUM||!b||!(s.books&&s.books.length)||Math.min(...s.books)<=b);};
+const worldBookOk=w=>!CUM||!S.book||firstUp(w);
+const siteBookOk=s=>{const b=S.book||0;return !(s.until&&b>=s.until)&&!(s.since&&b<s.since)&&(!CUM||!b||!(s.books&&s.books.length)||(INDEP.size?anyUp(s.books):Math.min(...s.books)<=b));};
 function hideUnseen(o){const w=o.sel&&WORLD_BY[o.sel];
   if(w&&!worldBookOk(w)){o.sel=null;o.site=null;o.lm=null;if(o.view!=="galaxy")o.view="galaxy";return o;}
   /* DWO-S1: a site id the world no longer has (stale link) is dropped like one the book does not reach yet */
@@ -1037,16 +1051,16 @@ function hideUnseen(o){const w=o.sel&&WORLD_BY[o.sel];
 function selHidden(){const v=hideUnseen({sel:S.sel,site:S.site,lm:S.lm,view:S.view});return v.sel!==S.sel||v.site!==S.site;}
 function asVisible(fn){const was={sel:S.sel,site:S.site,lm:S.lm,view:S.view};const v=hideUnseen(Object.assign({},was));
   if(v.sel===was.sel&&v.site===was.site)return fn();Object.assign(S,v);try{return fn();}finally{Object.assign(S,was);}}
-const evFor=(wid,site)=>EVENTS.filter(e=>e.world===wid&&(site==null||e.site===site)&&filterOk(e)&&(!S.book||(CUM?e.book<=S.book:e.book===S.book)));
+const evFor=(wid,site)=>EVENTS.filter(e=>e.world===wid&&(site==null||e.site===site)&&filterOk(e)&&(!S.book||(CUM?upTo(e.book):e.book===S.book)));
 const eraKeys=w=>w.eras?Object.keys(w.eras).map(Number).filter(k=>isFinite(k)&&w.eras[k]).sort((a,b)=>a-b):[];
-function statusFor(w){let s=w.status;eraKeys(w).forEach(k=>{if(S.book>=k&&w.eras[k].status)s=w.eras[k].status;});
+function statusFor(w){let s=w.status;eraKeys(w).forEach(k=>{if((INDEP.size?upTo(k):S.book>=k)&&w.eras[k].status)s=w.eras[k].status;});
   if(!S.book&&w.eras){
     if(CUM){const ks=eraKeys(w).filter(k=>w.eras[k].status);if(ks.length){const k=Math.max(...ks);s=w.status+" → "+w.eras[k].status;}}
     else{const ks=eraKeys(w);if(ks.length){const k=Math.max(...ks);if(w.eras[k].status)s=w.status+" → "+w.eras[k].status;}}}
   return s;}
 const bk1=b=>'<span class="bk bk'+b+'">'+esc(BOOKS[b].n)+'</span>';
 /* more than 12 badges (packs with many books) collapse to "first … last · N" */
-const bks=arr=>{const l=(arr||[]).filter(b=>BOOKS[b]&&(!CUM||!S.book||b<=S.book));
+const bks=arr=>{const l=(arr||[]).filter(b=>BOOKS[b]&&(!CUM||!S.book||upTo(b)));
   if(l.length>12)return '<span class="bks">'+bk1(l[0])+'<span class="bkgap">…</span>'+bk1(l[l.length-1])+'<span class="bkgap">'+l.length+'</span></span>';
   return '<span class="bks">'+l.map(bk1).join("")+'</span>';};
 const groupOpt=(w,k,def)=>{const g=GROUP_BY[w.group];return g&&g[k]!=null?g[k]:def;};
@@ -1372,7 +1386,7 @@ function layoutSiteLabels(W, H) {
 let ROUTE_EL = [];
 let routeSvg = null;
 const routeFirst = (r) => (r.first != null ? r.first : r.books && r.books.length ? Math.min(...r.books) : 1);
-const routeSeen = (r) => !!r && filterOk(r) && (!CUM || !S.book || routeFirst(r) <= S.book);
+const routeSeen = (r) => !!r && filterOk(r) && (!CUM || !S.book || upTo(routeFirst(r)));
 function worldRoutes(w) {
   return ARR(w && w.routes).filter((r) => r && r.id && routeSeen(r));
 }
@@ -1511,7 +1525,7 @@ function renderDossierNow(){let h="";const M=K.meta,IN=K.intro;
     h=grab(M.title,"About")+'<p class="eyebrow">'+esc([M.author,M.years].filter(Boolean).join(" · "))+'</p><h2>'+esc(M.series)+'</h2>'+realmCard(null)+
       (IN.text?'<p class="blurb">'+esc(IN.text)+'</p>':"")+
       (CUM?'<div class="rule"><span class="eyebrow">Reading through</span></div>'+
-      '<p class="shield">'+(S.book?'Showing <b>'+esc(BOOKS[S.book].title)+'</b> and the books before it. Worlds, events and fates from later books are hidden.':
+      '<p class="shield">'+(S.book?'Showing <b>'+esc(BOOKS[S.book].title)+'</b> and the books before it'+alsoNote()+'. Worlds, events and fates from later books are hidden.':
         (BOOK_IDS.length>1?'Showing all '+nBooksWord+' books. <b>Pick the book you are reading</b> in the bar above to hide later spoilers.':'Showing the whole book.'))+'</p>':"")+
       (ARR(IN.legend).length?'<div class="rule"><span class="eyebrow">How to read the map</span></div>'+
       '<dl class="facts">'+ARR(IN.legend).map(r=>'<dt>'+esc(r[0])+'</dt><dd>'+esc(r[1])+'</dd>').join("")+'</dl>':"")+
@@ -1551,9 +1565,12 @@ function renderDossierNow(){let h="";const M=K.meta,IN=K.intro;
     gb.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();toggleSheet();}});}
 }
 /* E4: places without a map point live in a codex tab; the world lists how many and opens it */
+/* the shield sentence for independent works: which are picked, and that the others stay hidden */
+function alsoNote(){if(!INDEP.size)return "";const on=[...INDEP].filter(b=>S.also.has(b)).map(b=>'<b>'+esc(BOOKS[b].title)+'</b>');
+  return (on.length?', plus '+on.join(", "):'')+' ('+esc(UI.alsoNote||"independent works count only when picked under Also")+')';}
 function refPlacesHtml(w){
   const tab=w.refPlaces&&K.codex.find(t=>t.id===w.refPlaces);if(!tab)return "";
-  const n=tab.list.filter(x=>!CUM||!S.book||cxFirst(x)<=S.book).length;
+  const n=tab.list.filter(x=>!CUM||!S.book||cxUp(x)).length;
   if(!n)return "";
   return '<div class="rule"><span class="eyebrow">'+esc(UI.refPlacesTitle||"Places without a map point")+'</span></div>'+
     '<p class="srcnote">'+esc(UI.refPlacesNote||"These places have no sourced coordinates yet, so they are listed as reference cards instead of pins.")+'</p>'+
@@ -1608,7 +1625,7 @@ dos.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.m
 /* ===================== CHRONICLE ===================== */
 const track=$("#track");const chron=$("#chron");
 function renderChron(){let h="";BOOK_IDS.forEach(b=>{
-  if(CUM&&S.book&&b>S.book){h+='<div class="book locked"><div class="book-t" style="color:var(--b'+b+')"><i>'+esc(BOOKS[b].n)+'</i>'+esc(BOOKS[b].title)+'</div><div class="lockmsg">Hidden until you reach it</div></div>';return;}
+  if(CUM&&S.book&&!upTo(b)){h+='<div class="book locked"><div class="book-t" style="color:var(--b'+b+')"><i>'+esc(BOOKS[b].n)+'</i>'+esc(BOOKS[b].title)+'</div><div class="lockmsg">'+(INDEP.has(b)?esc(UI.alsoLocked||"Hidden unless picked under Also"):"Hidden until you reach it")+'</div></div>';return;}
   const evs=EVENTS.filter(e=>e.book===b&&filterOk(e));
   h+='<div class="book'+(CUM&&S.book&&b<S.book?" past":"")+'"><div class="book-t" style="color:var(--b'+b+')"><i>'+esc(BOOKS[b].n)+'</i>'+esc(BOOKS[b].title)+'</div><div class="evs">'+
     evs.map(e=>'<button class="ev'+(!CUM&&S.book&&S.book!==b?" dim":"")+(S.ev===e.id?" hl":"")+(e.side?" side":"")+'" data-ev="'+esc(e.id)+'" style="--c:var(--b'+b+')"><span class="d"></span><span class="tt">'+esc(e.title)+'</span><span class="pl">'+esc(WORLD_BY[e.world]?WORLD_BY[e.world].name:"")+'</span></button>').join("")+'</div></div>';});
@@ -1733,7 +1750,7 @@ if(MOB)chron.classList.add("closed");
 function renderLegend(){const b=S.book;let L=[];
   if(typeof K.legend==="function"){try{L=ARR(K.legend(b,HOOK_API));}catch(e){console.warn(e);}}
   else ARR(K.legend).forEach(it=>{if(!it)return;
-    if(it.bookColors){if(b)L.push([BOOKS[b].c,(it.label||"")+" · "+BOOKS[b].title]);else L.push(["linear-gradient(90deg,"+BOOK_IDS.map(k=>BOOKS[k].c).join(",")+")",it.allLabel||it.label||""]);return;}
+    if(it.bookColors){if(b){L.push([BOOKS[b].c,(it.label||"")+" · "+BOOKS[b].title]);[...S.also].forEach(x=>L.push([BOOKS[x].c,BOOKS[x].title]));}else L.push(["linear-gradient(90deg,"+BOOK_IDS.map(k=>BOOKS[k].c).join(",")+")",it.allLabel||it.label||""]);return;}
     if(it.books&&b&&!ARR(it.books).includes(b))return;if(it.book!=null&&b&&b<it.book)return;
     L.push([it.color||"#fff",it.label||""]);});
   $("#legend").innerHTML=L.map(l=>'<span><i style="background:'+esc(l[0])+'"></i>'+esc(l[1])+'</span>').join("");}
@@ -1746,14 +1763,20 @@ const CX_BY={};
 K.codex.forEach(t=>t.list.forEach(x=>{if(x.id)CX_BY[x.id]={tab:t.id,x};}));
 function cxName(id){return CX_BY[id]?CX_BY[id].x.name:id;}
 function cxFirst(x){return x.first||(x.books&&x.books.length?Math.min(...x.books):1);}
+/* reached under the current gate; with independent works an entry also opens through any of its `books` */
+function cxUp(x){return INDEP.size?upTo(cxFirst(x))||anyUp(x.books):cxFirst(x)<=S.book;}
+/* codexSplit compares a number with the gate: with independent works pass 0 (reached) or Infinity (locked) */
+const cxGateOf=x=>INDEP.size?(cxUp(x)?0:Infinity):cxFirst(x);
 /* one codex entry; Track A entries also show their layer chips and dates. A reference card (x.id, PACK_FORMAT 13.1)
    keeps its cx-<id> element id, and gets the "hl" class when it is the card a reference-card link asked for
    (openCodex sets cxHl, then scrolls the codex body to that id). */
-function cxItem(x){const more=ARR(x.more).filter(m=>m&&m[0]<=EFF()).map(m=>m[1]).join(" ");
+function cxItem(x){const more=ARR(x.more).filter(m=>m&&(INDEP.size?upTo(m[0]):m[0]<=EFF())).map(m=>m[1]).join(" ");
   const lm=LY&&(x.layers||x.layer||x.when!=null)?'<span class="lmeta">'+LY.itemMeta(LAY,TL,x)+'</span>':"";
   const dk=x.key!=null?' data-key="'+esc(x.key)+'"':"";
   const hl=x.id&&x.id===cxHl?" hl":"",id=x.id?' id="cx-'+esc(x.id)+'"':"";
-  return '<div class="cx-item'+hl+'"'+id+dk+'><h3 tabindex="-1">'+esc(x.name)+'</h3>'+(x.role||x.books||lm?'<div class="r">'+esc(x.role||"")+(x.books?" "+bks(x.books):"")+lm+'</div>':"")+'<p>'+esc((x.desc||"")+(more?" "+more:""))+'</p>'+cxSrc(x)+cxSee(x)+'</div>';}
+  return '<div class="cx-item'+hl+'"'+id+dk+'><h3 tabindex="-1">'+esc(x.name)+'</h3>'+(x.role||x.books||lm?'<div class="r">'+esc(x.role||"")+(x.books?" "+bks(x.books):"")+lm+'</div>':"")+'<p>'+esc((cxDesc(x)||"")+(more?" "+more:""))+'</p>'+cxSrc(x)+cxSee(x)+'</div>';}
+/* PACK_FORMAT 6.2: with independent works an entry's `eras:{book:{desc}}` replaces its text once that book is shown */
+function cxDesc(x){return INDEP.size&&x.eras?eraVal(x,"desc"):x.desc;}
 /* optional source locators on a codex entry: src:[{t:"Moses 2",u:"https://…"}]; only https links are made */
 function cxSrc(x){const s=ARR(x.src).filter(r=>r&&r.t);if(!s.length)return"";
   return '<p class="cx-src">Source: '+s.map(r=>/^https:\/\/[^\s"<>]+$/.test(String(r.u||""))?'<a href="'+esc(r.u)+'" target="_blank" rel="noopener noreferrer">'+esc(r.t)+'</a>':esc(r.t)).join(" · ")+'</p>';}
@@ -1765,11 +1788,11 @@ function cxSrc(x){const s=ARR(x.src).filter(r=>r&&r.t);if(!s.length)return"";
 const CXK=new Map();
 K.codex.forEach(t=>t.list.forEach(x=>{if(x.key!=null&&!CXK.has(String(x.key)))CXK.set(String(x.key),{tab:t.id,x});}));
 function cxReach(x){
-  if(!LY)return CUM&&S.book&&cxFirst(x)>S.book?"locked":"ok";
-  const sp=LY.codexSplit([x],S.layers,S.range,CUM,S.book,cxFirst);
+  if(!LY)return CUM&&S.book&&!cxUp(x)?"locked":"ok";
+  const sp=LY.codexSplit([x],S.layers,S.range,CUM,S.book,cxGateOf);
   return sp.shown.length?"ok":sp.locked?"locked":"filtered";}
 function evReach(e){
-  if(CUM&&S.book&&e.book>S.book)return"locked";
+  if(CUM&&S.book&&!upTo(e.book))return"locked";
   return filterOk(e)&&(!S.book||CUM||e.book===S.book)?"ok":"filtered";}
 /* one See-also entry -> {kind,key,name,reach,rel} or null for an unknown key */
 function cxSeeRef(v){
@@ -1808,12 +1831,12 @@ function renderCodex(){if(!cxTab)return;$("#cxTabs").innerHTML=K.codex.map(t=>'<
   /* narrow screens show the same sections as one compact chooser instead of a wall of stacked tab buttons */
   $("#cxPick").innerHTML=K.codex.map(t=>'<option value="'+esc(t.id)+'"'+(t.id===cxTab?" selected":"")+'>'+esc(t.t)+'</option>').join("");
   const tab=K.codex.find(t=>t.id===cxTab)||K.codex[0];
-  const sp=LY?LY.codexSplit(tab.list,S.layers,S.range,CUM,S.book,cxFirst):null;
-  const list=sp?sp.shown:tab.list.filter(x=>!CUM||!S.book||cxFirst(x)<=S.book);const hid=sp?sp.locked:tab.list.length-list.length;const flt=sp?sp.filtered:0;
+  const sp=LY?LY.codexSplit(tab.list,S.layers,S.range,CUM,S.book,cxGateOf):null;
+  const list=sp?sp.shown:tab.list.filter(x=>!CUM||!S.book||cxUp(x));const hid=sp?sp.locked:tab.list.length-list.length;const flt=sp?sp.filtered:0;
   $("#cxBody").innerHTML=list.map(cxItem).join("")+
     (hid?'<p class="cx-hid">'+hid+' more entr'+(hid===1?"y unlocks":"ies unlock")+' in later books.</p>':"")+
     (flt?'<p class="cx-hid">'+flt+' entr'+(flt===1?"y is":"ies are")+' hidden by the layer or year filter.</p>':"");
-  $("#cxNote").textContent=CUM?(S.book?"Reading through "+BOOKS[S.book].title:(BOOK_IDS.length>1?"All "+nBooksWord+" books · spoilers":"")):"";}
+  $("#cxNote").textContent=CUM?(S.book?"Reading through "+BOOKS[S.book].title+[...S.also].map(b=>" + "+BOOKS[b].title).join(""):(BOOK_IDS.length>1?"All "+nBooksWord+" books · spoilers":"")):"";}
 /* RC64-O1: on wider screens, if the section buttons wrap past two rows, switch to the compact chooser. Measured with
    the buttons shown, so it adapts to label length, section count and window size; phones always use the chooser. */
 function cxFit(){const panel=$("#codex .panel"),tabs=$("#cxTabs");if(!panel||$("#codex").hidden)return;
@@ -2146,7 +2169,7 @@ let pendPrev=null,pendGen=0;
    superseded it), so S.site names a pending destination, not the rendered place */
 const entryPending=()=>!!pendPrev&&pendGen===placeGen;
 function evEligible(e){if(!e||!filterOk(e))return false;const w=WORLD_BY[e.world];if(!w||!seen(w))return false;
-  if(S.book&&!(CUM?e.book<=S.book:e.book===S.book))return false;return !e.site||canEnterEv(e);}
+  if(S.book&&!(CUM?upTo(e.book):e.book===S.book))return false;return !e.site||canEnterEv(e);}
 const AUD=window.AtlasPlacesAudio||null;let soundOn=false;try{soundOn=localStorage.getItem("atlas-sound")==="1";}catch(e){}
 /* DWT-01a: `own` (optional) is the caller's ownership check; a tour/event travel passes one so tour Stop or a newer
    step cancels an entry whose fade has not committed yet (nothing is built and its history marker is dropped). */
@@ -2284,13 +2307,27 @@ $("#books").addEventListener("click",e=>{const b=e.target.closest("[data-b]");if
   $("#books").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
   if(S.view==="world"&&S.sel){const w=WORLD_BY[S.sel];const k1=cacheKey(w,gfxFor(w,S.book));if(!PL||PL.key!==k1){descend(S.sel);return;}if(PLACES)syncSurfaceSites(w);}
   refreshAll();});
+/* independent works (PACK_FORMAT 6.2): each #also button adds or removes one work without moving the sequence
+   position. A selection the new choice hides is dropped the same way a lower book drops it. */
+function alsoChanged(){
+  document.querySelectorAll("#also [data-x]").forEach(x=>x.setAttribute("aria-pressed",String(S.also.has(+x.dataset.x))));
+  cancelEvFocus();placeGen++;evNav++;navNext=null;if(TOUR.on)tourStop();if(PLACES)PLACES.stopFx();
+  if(S.ev&&EV_BY[S.ev]&&!upTo(EV_BY[S.ev].book))S.ev=null;
+  if(S.sel&&!seen(WORLD_BY[S.sel])){
+    if(S.view==="world"||S.view==="place"){S.ev=null;S.lm=null;if(PLACES){SITE_EL.forEach(o=>o.el.remove());SITE_EL=[];clearRoutes();}
+      renderDossier();renderCrumbs();renderChron();announce();syncURL();ascend(()=>{S.sel=null;refreshAll();});return;}
+    S.sel=null;}
+  if(S.view==="world"&&S.sel&&PLACES)syncSurfaceSites(WORLD_BY[S.sel]);
+  refreshAll();}
+if($("#also"))$("#also").addEventListener("click",e=>{const b=e.target.closest("[data-x]");if(!b)return;const x=+b.dataset.x;
+  if(S.also.has(x))S.also.delete(x);else S.also.add(x);alsoChanged();});
 /* compact work picker (more than 12 books): the select and step buttons press the hidden data-b buttons */
 function bindBookPicker(){
   const box=$("#books"),sel=box.querySelector(".bkpick");if(!sel)return;
   const press=b=>{const el=box.querySelector('[data-b="'+b+'"]');if(el)el.click();};
   sel.addEventListener("change",()=>press(+sel.value));
   box.querySelectorAll(".bkstep").forEach(btn=>btn.addEventListener("click",()=>
-    press(window.AtlasLayers.stepBook(K.bookIds,S.book,+btn.dataset.step))));
+    press(window.AtlasLayers.stepBook(K.seqIds,S.book,+btn.dataset.step))));
   box.addEventListener("click",()=>{sel.value=String(S.book);});
   sel.value=String(S.book);}
 bindBookPicker();
@@ -2298,7 +2335,7 @@ $("#galBtn").addEventListener("click",flyGalaxy);
 $("#webBtn").addEventListener("click",flyHuman);
 function applyBookToScene(){const b=S.book;
   LINK_DEFS.forEach(d=>{const L=LINKS[d.id];if(!L)return;const op=d.op,R=d.L;
-    let a=!b?op.all:R.books?(ARR(R.books).includes(b)?op.cur:0):R.book!=null?(R.book===b?op.cur:R.book<b?op.past:0):op.cur;if(d.minBook!=null&&b&&b<d.minBook)a=0;if(!realmOk(R)||!filterOk(R))a=0;
+    let a=!b?op.all:R.books?(ARR(R.books).includes(b)?op.cur:0):R.book!=null?(R.book===b||INDEP.has(R.book)&&S.also.has(R.book)?op.cur:(INDEP.size?upTo(R.book):R.book<b)?op.past:0):op.cur;if(d.minBook!=null&&b&&b<d.minBook)a=0;if(!realmOk(R)||!filterOk(R))a=0;
     L.material.uniforms.uA.value=a;L.visible=a>0;});
   const dim=markerPts.geometry.attributes.aDim;WORLDS.forEach((w,i)=>dim.setX(i,!seen(w)?-1:inBook(w)?1:K.spoil.dimMarker));dim.needsUpdate=true;
   WORLDS.filter(w=>w.swarm).forEach(w=>{const s=GMARK[w.id+"_swarm"];if(s)s.visible=CUM?seen(w):(!b||inBook(w));});
@@ -2457,14 +2494,18 @@ const BOOK_KEY="atlas-book:"+(K.raw.id||K.meta.title||"pack");
 function storeBook(b){try{localStorage.setItem(BOOK_KEY,String(b||0));}catch(e){}}
 function storedBook(){try{const r=localStorage.getItem(BOOK_KEY);if(r==null)return null;const v=parseInt(r,10);return BOOKS[v]||(v===0&&K.gate.all)?v:null;}catch(e){return null;}}
 function urlFor(o){o=hideUnseen(Object.assign({book:S.book,sel:S.sel,site:S.site,realm:S.realm,view:S.view,lm:S.lm},o||{}));
-  const q=new URLSearchParams();if(o.book)q.set("book",o.book);if(o.book&&o.book===S.book&&S.chapter!=null)q.set("ch",S.chapter);if(o.sel)q.set("world",o.sel);if(o.site&&(o.view==="world"||o.view==="place"))q.set("site",o.site);
+  const q=new URLSearchParams();if(o.book)q.set("book",o.book);if(o.book&&S.also.size)q.set("also",[...S.also].sort((a,b)=>a-b).join("."));if(o.book&&o.book===S.book&&S.chapter!=null)q.set("ch",S.chapter);if(o.sel)q.set("world",o.sel);if(o.site&&(o.view==="world"||o.view==="place"))q.set("site",o.site);
   if(o.realm&&o.realm!=="physical")q.set("realm",o.realm);if(o.view==="world")q.set("view","surface");if(o.view==="place"){q.set("view","place");if(o.lm)q.set("lm",o.lm);}
   if(LY){const f=LY.encodeState(LAY,TL,S.layers,S.range);Object.keys(f).forEach(k=>q.set(k,f[k]));}
   if(TRV&&TRV.open)q.set("tree",TRV.sel||"1");
   if(TLV&&TLV.open){const lp=TLV.laneParams;q.set("tl",lp.tl);if(lp.tlc)q.set("tlc",lp.tlc);if(TLV.sel)q.set("tlsel",TLV.sel);}
   const h=q.toString();return location.pathname+location.search+(h?"#"+h:"");}
 function parseHash(){const q=new URLSearchParams((location.hash||"").replace(/^#/,""));const b=parseInt(q.get("book"),10);
-  return {book:BOOKS[b]?b:null,world:WORLD_BY[q.get("world")]?q.get("world"):null,site:q.get("site"),realm:q.get("realm"),surface:q.get("view")==="surface"||(!!PLACES&&q.get("view")==="place"),place:!!PLACES&&q.get("view")==="place",lm:q.get("lm"),filters:LY?LY.decodeState(LAY,TL,q):null,tree:q.get("tree"),ch:q.get("ch")};}
+  return {book:BOOKS[b]?b:null,world:WORLD_BY[q.get("world")]?q.get("world"):null,site:q.get("site"),realm:q.get("realm"),surface:q.get("view")==="surface"||(!!PLACES&&q.get("view")==="place"),place:!!PLACES&&q.get("view")==="place",lm:q.get("lm"),filters:LY?LY.decodeState(LAY,TL,q):null,tree:q.get("tree"),ch:q.get("ch"),also:q.has("also")?alsoParse(q.get("also")):null};}
+function alsoParse(v){return String(v||"").split(/[.,]/).map(Number).filter(b=>INDEP.has(b));}
+const ALSO_KEY="atlas-also:"+(K.raw.id||K.meta.title||"pack");
+function storeAlso(){if(!INDEP.size)return;try{localStorage.setItem(ALSO_KEY,[...S.also].join("."));}catch(e){}}
+function storedAlso(){try{const r=localStorage.getItem(ALSO_KEY);return r==null?null:alsoParse(r);}catch(e){return null;}}
 /* replaceState right away (not debounced): a delayed write could land after descend() pushed its entry and
    overwrite it with the galaxy view */
 function syncURL(){if(!urlReady||urlHold)return;const u=urlFor();if(u!==location.pathname+location.search+location.hash){try{history.replaceState(history.state,"",u);}catch(e){}}}
@@ -2474,9 +2515,10 @@ let urlReady=false,lastBook=null,lastAnn="";
 let urlHold=false;
 function afterRefresh(){
   if(urlReady&&S.book!==lastBook){lastBook=S.book;storeBook(S.book);}
+  if(urlReady)storeAlso();
   /* short announcement for screen readers instead of re-reading the whole panel */
   announce();syncURL();}
-function announce(){const ann=asVisible(()=>{const w=S.sel&&WORLD_BY[S.sel];return (w?(S.view==="place"&&S.site?siteName(w,S.site)+", inside, on "+w.name:w.name+(S.view==="world"?", on the surface":", selected")):"No world selected")+(S.book?". Reading "+BOOKS[S.book].title+(S.chapter!=null?", through chapter "+S.chapter:""):"");});
+function announce(){const ann=asVisible(()=>{const w=S.sel&&WORLD_BY[S.sel];return (w?(S.view==="place"&&S.site?siteName(w,S.site)+", inside, on "+w.name:w.name+(S.view==="world"?", on the surface":", selected")):"No world selected")+(S.book?". Reading "+BOOKS[S.book].title+(S.chapter!=null?", through chapter "+S.chapter:"")+[...S.also].map(b=>", plus "+BOOKS[b].title).join(""):"");});
   if(ann!==lastAnn){lastAnn=ann;const a=$("#announce");if(a)a.textContent=ann;}}
 /* one transaction: capture the incoming URL, apply the chapter first (so the timeline selection is gated by the
    incoming chapter), then the timeline state, and write one normalized URL at the end (TL25-R1) */
@@ -2512,6 +2554,7 @@ function popNav(st){
 function restoreFromURL(){const st=parseHash();
   const r=window.AtlasGate?window.AtlasGate.resolveBook({N:K.gate,bookIds:BOOK_IDS,url:st.book,stored:storedBook()}):{book:st.book!=null?st.book:storedBook()||0};
   const b=r.book==null?GATE_FIRST:r.book;
+  if(INDEP.size){const al=st.also||(st.book==null?storedAlso():null)||[];if(al.length)API.setAlso(al);}
   if(b!==S.book)API.setBook(b);
   /* the chapter only counts for the book the link itself names (never for a remembered book) */
   if(st.book!=null&&st.book===S.book){const c=chapterPosOf(S.book,st.ch);if(c!==S.chapter){S.chapter=c;refreshAll();}}
@@ -2536,7 +2579,8 @@ setTimeout(()=>{$("#splash").classList.add("out");if(!restored)hint(MOB?UI.hints
 $("#splash").addEventListener("click",()=>$("#splash").classList.add("out"));
 const API={pack:K.raw,LINKS,WORLD_BY,get PL(){return PL;},get SITE_EL(){return SITE_EL;},descend,ascend,selectWorld,flyHuman,flyGalaxy,selectSite,orbG,orbW,S,openEvent,
   enterPlace,leavePlace,selectLandmark,get PLACES(){return PLACES;},
-  setBook(b){const el=document.querySelector('#books [data-b="'+(b|0)+'"]');if(el)el.click();},setRealm};
+  setBook(b){const el=document.querySelector('#books [data-b="'+(b|0)+'"]');if(el)el.click();},setRealm,
+  setAlso(list){if(!INDEP.size)return;S.also=new Set(ARR(list).map(Number).filter(b=>INDEP.has(b)));alsoChanged();}};
 window.__atlas=API;
 try{restored=restoreFromURL();}catch(e){console.warn("Atlas: could not restore the link state",e);}
 urlReady=true;lastBook=S.book;syncURL();
