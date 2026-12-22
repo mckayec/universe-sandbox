@@ -13,7 +13,7 @@ function renderer(cxHl: string | null) {
     'cxHl',
     `const ARR=v=>Array.isArray(v)?v:v==null?[]:[v];const EFF=()=>99;const LY=null,LAY=null,TL=null;
      const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
-     const bks=()=>"";const cxSrc=()=>"";const cxSee=()=>"";
+     const bks=()=>"";const cxSrc=()=>"";const cxSee=()=>"";const INDEP=new Set();const upTo=()=>true;const cxDesc=x=>x.desc;
      ${src}return cxItem;`,
   );
   return make(cxHl) as (x: Record<string, unknown>) => string;

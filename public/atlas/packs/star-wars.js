@@ -14,8 +14,10 @@
    Tatooine (same cell, less than a parsec apart, research §2). Places below planet scale (cities, bases,
    buildings), mobile ships and worlds without a cell are reference cards, never pins. Routes are drawn as
    schematic connections between endpoints, not plotted hyperspace lanes (research §2, §5).
-   Gates: the atlas gate is the release order of the thirteen films (1977–2026). Historical dates (BBY/ABY)
-   appear only as attributed facts on the book list, never as gates (research §1 "Release gates").
+   Gates: the nine numbered films form a "watched through" sequence in release order; the four standalone films
+   (The Clone Wars 2008, Rogue One, Solo, The Mandalorian and Grogu) are separate picks that never unlock other films
+   (research §1, addendum Q1; engine `spoilers.independent`, PACK_FORMAT 6.2). Ids stay in release order (1–13).
+   Historical dates (BBY/ABY) appear only as attributed facts on the book list, never as gates (research §1).
    ===================================================================================================== */
 (window.ATLAS_PACKS = window.ATLAS_PACKS || {})['star-wars'] = (function () {
   const PART = ((window.ATLAS_PACK_PARTS || {})['star-wars'] || {}).data;
@@ -26,17 +28,23 @@
     1: { n: 'IV', title: 'A New Hope', y: 1977, c: '#e8b04a', group: 'Original trilogy' },
     2: { n: 'V', title: 'The Empire Strikes Back', y: 1980, c: '#7fa8e0', group: 'Original trilogy' },
     3: { n: 'VI', title: 'Return of the Jedi', y: 1983, c: '#6fbf73', group: 'Original trilogy' },
-    4: { n: 'I', title: 'The Phantom Menace', y: 1999, c: '#d9c36a', group: 'Prequel trilogy and The Clone Wars' },
-    5: { n: 'II', title: 'Attack of the Clones', y: 2002, c: '#c98a5a', group: 'Prequel trilogy and The Clone Wars' },
-    6: { n: 'III', title: 'Revenge of the Sith', y: 2005, c: '#d0553c', ink: '#fff', group: 'Prequel trilogy and The Clone Wars' },
-    7: { n: 'TCW', title: 'The Clone Wars (2008 film)', y: 2008, c: '#9fb4c8', group: 'Prequel trilogy and The Clone Wars' },
-    8: { n: 'VII', title: 'The Force Awakens', y: 2015, c: '#e07a3e', group: 'Sequel trilogy and standalone films' },
-    9: { n: 'RO', title: 'Rogue One', y: 2016, c: '#8fb0a0', group: 'Sequel trilogy and standalone films' },
-    10: { n: 'VIII', title: 'The Last Jedi', y: 2017, c: '#c8404a', ink: '#fff', group: 'Sequel trilogy and standalone films' },
-    11: { n: 'Solo', title: 'Solo', y: 2018, c: '#c9a070', group: 'Sequel trilogy and standalone films' },
-    12: { n: 'IX', title: 'The Rise of Skywalker', y: 2019, c: '#9a7ad8', ink: '#fff', group: 'Sequel trilogy and standalone films' },
-    13: { n: 'M&G', title: 'The Mandalorian and Grogu', y: 2026, c: '#b8c0c8', group: 'The Mandalorian and Grogu' },
+    4: { n: 'I', title: 'The Phantom Menace', y: 1999, c: '#d9c36a', group: 'Prequel trilogy' },
+    5: { n: 'II', title: 'Attack of the Clones', y: 2002, c: '#c98a5a', group: 'Prequel trilogy' },
+    6: { n: 'III', title: 'Revenge of the Sith', y: 2005, c: '#d0553c', ink: '#fff', group: 'Prequel trilogy' },
+    7: { n: 'TCW', title: 'The Clone Wars (2008 film)', y: 2008, c: '#9fb4c8', group: 'Standalone films' },
+    8: { n: 'VII', title: 'The Force Awakens', y: 2015, c: '#e07a3e', group: 'Sequel trilogy' },
+    9: { n: 'RO', title: 'Rogue One', y: 2016, c: '#8fb0a0', group: 'Standalone films' },
+    10: { n: 'VIII', title: 'The Last Jedi', y: 2017, c: '#c8404a', ink: '#fff', group: 'Sequel trilogy' },
+    11: { n: 'Solo', title: 'Solo', y: 2018, c: '#c9a070', group: 'Standalone films' },
+    12: { n: 'IX', title: 'The Rise of Skywalker', y: 2019, c: '#9a7ad8', ink: '#fff', group: 'Sequel trilogy' },
+    13: { n: 'M&G', title: 'The Mandalorian and Grogu', y: 2026, c: '#b8c0c8', group: 'Standalone films' },
   };
+  /* the four standalone films: picked on their own, never unlocked by (or unlocking) another film */
+  const STANDALONE = [7, 9, 11, 13];
+  const SOLO = new Set(STANDALONE);
+  /* can film `other` be shown while film `first` is hidden? Saga films are cumulative from A New Hope (always shown),
+     standalone films independent. */
+  const canLack = (first, other) => other !== first && (SOLO.has(first) || (SOLO.has(other) && first !== 1));
   /* historical position of the main action (research §1, addendum §1); attributed, never a gate */
   const STORY_YEAR = {
     1: 'Yavin epoch (0 BBY / 0 ABY)',
@@ -97,12 +105,16 @@
     kessel: ['T-10', 'Outer Rim'],
     savareen: ['Q-16', 'Outer Rim'],
     'numidian-prime': ['L-7', 'Mid Rim'],
+    /* addendum Q3 (Disney-hosted Star Systems of the Galaxy appendix): three of the four 2026 requests */
+    adelphi: ['P-17', 'Kibilini sector, Outer Rim Territories'],
+    'nal-hutta': ['S-12', 'Hutt Space'],
+    nevarro: ['K-20', 'Dalicron sector, Outer Rim Territories'],
   };
   /* bodies placed beside another gridded body instead of in a cell of their own */
   const BESIDE = {
-    'yavin-4': ['yavin', 0.35, 'Moon of the gas giant Yavin (research §3)'],
-    'kef-bir': ['endor-moon', 0.35, 'Moon in the Endor system (research §2)'],
-    geonosis: ['tatooine', 0.12, 'Same cell as Tatooine, less than a parsec away (research §2)'],
+    'yavin-4': ['yavin', 0.35, 'Moon of the gas giant Yavin'],
+    'kef-bir': ['endor-moon', 0.35, 'Moon in the Endor system'],
+    geonosis: ['tatooine', 0.12, 'In Tatooine’s grid cell, less than a parsec away'],
   };
   /* stable hash -> offset inside a 5-kly cell (sources give no within-cell position) */
   function hash(s) {
@@ -185,13 +197,16 @@
     kessel: { type: 'barren', pal: PAL.barren, sea: 0, atmo: '#9ac0ff' },
     savareen: { type: 'desert', pal: PAL.desert, sea: 0.35 },
     'numidian-prime': { type: 'forest', pal: PAL.jungle, sea: 0.4, clouds: 0.4 },
+    'nal-hutta': { type: 'toxic', pal: PAL.swamp, sea: 0.4, clouds: 0.5, cloudCol: '#a0a890' },
+    nevarro: { type: 'barren', pal: PAL.barren, sea: 0.1, clouds: 0.2 },
+    adelphi: { type: 'terran', pal: PAL.terran, sea: 0.35, clouds: 0.3 },
   };
-  /* Ships, stations and vehicles: reference cards. Some have a stated scene position (research §3), used only
-     to anchor that scene's Chronicle entry; the rest belong to "In transit". */
+  /* Ships, stations and vehicles: reference cards. Some have one stated scene position (research §3), used only
+     to anchor that scene's Chronicle entry; the rest belong to "In transit". The Executor moves between Hoth,
+     Bespin and Endor, so its scenes take their place from EVENT_AT below instead. */
   const SCENE_AT = {
     'tantive-iv': 'tatooine',
     khetanna: 'tatooine',
-    executor: 'hoth',
     'death-star-2': 'endor-moon',
     'home-one': 'endor-moon',
     'naboo-parley-ship': 'naboo',
@@ -226,10 +241,13 @@
     'throne-room-wreck': 'kef-bir', 'jedha-holy-city': 'jedha', cadera: 'jedha', 'scarif-citadel': 'scarif',
     'vader-fortress': 'mustafar', 'teth-monastery': 'teth', 'ziro-palace': 'coruscant',
     'coronet-spaceport': 'corellia', 'fort-ypso-lodge': 'vandor', 'pnakotic-refinery': 'savareen',
+    'adelphi-base': 'adelphi', 'nevarro-homestead': 'nevarro', 'nal-hutta-palace': 'nal-hutta',
   };
-  /* worlds of the 2026 film: no grid cell in the research, so reference cards only (research §3, Known gaps) */
-  const UNPLOTTED = new Set(['barro-base', 'adelphi-base', 'shakari', 'shakari-pits', 'nevarro-homestead', 'nal-hutta', 'nal-hutta-palace']);
-  /* addendum §3: Nevarro, parent of the homestead, first safe display in the 2026 film */
+  /* 2026 places with no grid cell (addendum Q3: Shakari's cell and orbital parent stay unknown; the mountain base's
+     world is unnamed), so reference cards only */
+  const UNPLOTTED = new Set(['barro-base', 'shakari', 'shakari-pits']);
+  /* addendum §3 and Q3: Nevarro (parent of the homestead) and Adelphi (the world hosting the base), first safe
+     display in the 2026 film */
   const ADD_PLACES = [
     {
       id: 'nevarro',
@@ -239,8 +257,15 @@
       parent: '',
       desc: 'World where Din and Grogu keep their homestead. Rotta’s departure and the Anzellan pursuit start from this world; no source makes the homestead the exact launch point of either craft.',
     },
+    {
+      id: 'adelphi',
+      b: 13,
+      name: 'Adelphi',
+      kind: 'world',
+      parent: '',
+      desc: 'World that hosts the New Republic’s Adelphi Base, where Din and Grogu meet Ward. The base has its own card.',
+    },
   ];
-  UNPLOTTED.add('nevarro');
 
   const places = D.places.concat(ADD_PLACES);
   const PLACE = {};
@@ -255,11 +280,86 @@
     return null;
   }
 
+  /* ---------- explicit scene places for events (audit SW-B03) ----------
+     An event's `at` list mixes the scene with places only named or used as endpoints. Every event with more than
+     one anchor gets its map world and reference card here, chosen from the role each place plays in the scene;
+     places that are only mentioned stay in the text. Single-anchor events take the anchor of their one place. */
+  const EVENT_AT = {
+    boarding: ['tatooine', 'tantive-iv'], // the capture is above Tatooine
+    'port-pursuit': ['tatooine', 'docking-bay-94'],
+    'base-interrogation': ['alderaan', 'death-star-1'], // aboard the station at the Alderaan encounter; Dantooine is only named
+    'alderaan-destroyed': ['alderaan', 'death-star-1'],
+    'plans-delivered': ['yavin-4', 'base-one'],
+    'battle-of-yavin': ['yavin-4', 'death-star-1'], // the attack on the station over the moon
+    evacuation: ['hoth', 'echo-base'],
+    'skiff-escape': ['tatooine', 'carkoon'],
+    'fleet-trap': ['endor-moon', 'home-one'],
+    'executor-loss': ['endor-moon', 'executor'], // the Endor battle, not Hoth where the ship was first seen
+    'core-passage': ['naboo', null], // the planet's flooded core between Otoh Gunga and Theed
+    'royal-escape': ['naboo', null], // the blockade run; Tatooine is the forced destination
+    'boonta-wager': ['tatooine', 'mos-espa-arena'],
+    'council-hearing': ['coruscant', 'jedi-temple'],
+    'zam-pursuit': ['coruscant', 'outlander-club'],
+    'fett-flight': ['kamino', null], // the escape from Kamino; Geonosis is the pursuit's destination
+    'shmi-search': ['tatooine', 'tusken-camp-shmi'], // Shmi dies at the camp; the farm is the lead and the burial
+    'relief-at-geonosis': ['geonosis', 'geonosis-arena'],
+    'chancellor-rescue': ['coruscant', 'invisible-hand'],
+    'twins-separated': ['alderaan', 'lars-farm'], // two destinations: Alderaan on the map, the farm as a card
+    'tie-escape': ['jakku', 'finalizer'],
+    'falcon-escape': ['jakku', 'niima'],
+    'hosnian-destruction': ['starkiller', null], // the weapon fires from Starkiller Base; Hosnian Prime is its target
+    'raid-on-takodana': ['takodana', 'maz-castle'],
+    'starkiller-strike': ['starkiller', null], // the attack is at the base; D'Qar is where the fighters launch
+    'dqar-rearguard': ['dqar', 'fulminatrix'],
+    'codebreaker-search': ['cantonica', 'canto-casino'],
+    'canto-escape': ['cantonica', 'canto-jail'],
+    'transport-evacuation': ['transit', 'raddus'], // boarding and losses in the moving fleet; Crait is the destination
+    'holdo-collision': ['transit', 'raddus'],
+    'crait-defense': ['crait', 'crait-base'],
+    'crait-projection': ['crait', null], // the projection faces Kylo on Crait; Luke stays on Ahch-To
+    'falcon-rescue': ['crait', 'crait-base'],
+    'exegol-path': ['exegol', null], // Rey's arrival; Ahch-To is the departure
+    'jedha-test': ['jedha', 'jedha-holy-city'],
+    'krennic-summons': ['mustafar', 'vader-fortress'],
+    'scarif-entry': ['scarif', 'scarif-gate'],
+    'scarif-uplink': ['scarif', 'scarif-citadel'],
+    'scarif-strike': ['scarif', null], // the station fires on the planet where Jyn and Cassian are
+    'plans-to-leia': ['scarif', 'profundity'],
+    'teth-ascent': ['teth', 'teth-monastery'],
+    'teth-escape': ['teth', 'teth-monastery'],
+    'padme-investigates': ['coruscant', 'ziro-palace'],
+    'vos-proposal': ['vandor', 'first-light'],
+    'vos-falls': ['savareen', 'first-light'],
+  };
+
+  /* later facts on a first-film card, each behind its own film (audit SW-B01; texts from the event rows) */
+  const LATER = {
+    'leia-organa': [[3, 'On Endor Luke tells her that they are siblings.']],
+    'luke-skywalker': [
+      [2, 'On Cloud City Vader claims to be his father.'],
+      [3, 'Yoda confirms Vader’s paternity, and Obi-Wan identifies Leia as Luke’s sister.'],
+    ],
+    vader: [
+      [2, 'On Cloud City he claims to be Luke’s father.'],
+      [6, 'Revenge of the Sith shows Anakin Skywalker becoming Darth Vader.'],
+    ],
+    'the-force': [
+      [2, 'On Dagobah Luke fights a spectral Vader in a vision inside the dark-side cave.'],
+      [10, 'Luke projects an image of himself from Ahch-To to face Kylo on Crait.'],
+    ],
+    rey: [[12, 'She learns her family’s connection to Palpatine and later gives her name as Skywalker.']],
+    executor: [[3, 'In the battle at Endor it loses control and crashes into the second Death Star.']],
+  };
+
   /* ---------- worlds ---------- */
-  const GROUP_OF = (p) => (p.b <= 3 ? 'ot' : p.b <= 7 ? 'pt' : p.b === 13 ? 'mg' : 'st');
+  const GROUP_OF = (p) => (SOLO.has(p.b) ? 'sa' : p.b <= 3 ? 'ot' : p.b <= 6 ? 'pt' : 'st');
   function childList(wid) {
     return places.filter((p) => ON[p.id] === wid).map((p) => p.id);
   }
+  const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+  /* a neutral line for a world or card reached through another film than its first one (addendum Q1: a shared
+     place name and the selected film's own account, which is its Chronicle) */
+  const neutral = (p) => cap(p.kind) + (p.parent ? ', ' + p.parent : '') + '. Its scenes in the films you have picked are in the Chronicle.';
   const worlds = places
     .filter((p) => gridded(p.id))
     .map((p) => {
@@ -272,7 +372,7 @@
         group: GROUP_OF(p),
         books: [p.b],
         first: p.b,
-        status: p.kind.charAt(0).toUpperCase() + p.kind.slice(1),
+        status: cap(p.kind),
         blurb: p.desc,
         est: true,
         gfx,
@@ -291,15 +391,17 @@
         w.facts = [['Placement', note]];
         w.distText = note + ' · schematic';
       }
-      if (p.parent) w.facts.push(['Research parent', p.parent]);
+      if (p.parent) w.facts.push(['Parent', p.parent]);
       const kids = childList(p.id);
       if (kids.length) w.refPlaces = 'sites';
       if (['tatooine', 'coruscant', 'naboo', 'yavin-4', 'hoth', 'endor-moon', 'jakku', 'scarif', 'exegol'].includes(p.id)) w.major = true;
       return w;
     });
-  /* where each world is used again in later films: badges only (descriptions stay at the first gate) */
+  const WORLD = {};
+  worlds.forEach((w) => (WORLD[w.id] = w));
+  /* where each world is used again in later films: badges, and the films through which it can be reached */
   function addBook(wid, b) {
-    const w = worlds.find((x) => x.id === wid);
+    const w = WORLD[wid];
     if (w && !w.books.includes(b)) w.books.push(b);
   }
   /* two shelves for things without a map point, kept above the disc so they never read as positions */
@@ -322,13 +424,13 @@
     },
     {
       id: 'unplotted',
-      name: 'Worlds without a grid cell',
+      name: 'Places without a grid cell',
       group: 'off',
       books: [13],
       first: 13,
       status: 'No sourced map position',
       blurb:
-        'The 2026 film’s worlds have no row in the official systems appendices used here, and Shakari’s orbital parent is unverified. They are reference cards until a map source is found.',
+        'Shakari has no row in either official systems appendix, and its orbital parent is unverified. The mountain base stands on an unnamed snowy world. Both stay reference cards until a map source is found; Adelphi, Nal Hutta and Nevarro now have grid cells.',
       pos3: [560, 0, 320],
       noSurface: true,
       distText: 'No sourced position (this marker is a shelf, not a location)',
@@ -336,6 +438,8 @@
       gfx: { type: 'barren', pal: PAL.dark, atmoK: 0 },
     },
   );
+  WORLD.transit = worlds[worlds.length - 2];
+  WORLD.unplotted = worlds[worlds.length - 1];
 
   /* ---------- events (research §4) ---------- */
   const SMALL = new Set(['of', 'the', 'and', 'to', 'at', 'on', 'in', 'a', 'from', 'for', 'with']);
@@ -346,21 +450,27 @@
       .map((w, i) => NAMES[w] || (i && SMALL.has(w) ? w : w.charAt(0).toUpperCase() + w.slice(1)))
       .join(' ');
   }
+  /* films through which each reference card is reached (its own film, plus scenes that point at it) */
+  const CARD_BOOKS = {};
+  const cardBook = (id, b) => {
+    const l = (CARD_BOOKS[id] = CARD_BOOKS[id] || [PLACE[id].b]);
+    if (!l.includes(b)) l.push(b);
+  };
   const events = [];
   D.events.forEach((e) => {
     const ids = e.at.filter((x) => PLACE[x]);
-    let world = null;
-    for (const x of ids) {
-      const a = anchorOf(x);
-      if (a && a !== 'transit' && a !== 'unplotted') {
-        world = a;
-        break;
-      }
+    let world;
+    let ref;
+    if (EVENT_AT[e.id]) [world, ref] = EVENT_AT[e.id];
+    else {
+      world = anchorOf(ids[0]) || 'transit';
+      ref = gridded(ids[0]) ? null : ids[0];
     }
-    if (!world) world = ids.map(anchorOf).find(Boolean) || 'transit';
-    const ref = ids.find((x) => !gridded(x));
-    const ev = { id: e.id, book: e.b, world, title: title(e.id), text: e.text };
-    if (ref) ev.ref = 'p-' + ref;
+    const ev = { id: e.id, book: e.b, world, title: title(e.id), text: e.text, scene: ref || world };
+    if (ref) {
+      ev.ref = 'p-' + ref;
+      cardBook(ref, e.b);
+    }
     events.push(ev);
     if (world !== 'transit' && world !== 'unplotted') addBook(world, e.b);
   });
@@ -376,24 +486,56 @@
     'zeb-palace-pickup': ' The named pickup rests on a scene recap; a second account confirms the rescue but not the pilot.',
     'rotta-tanker-departure': ' The destination stays unknown.',
   };
-  const links = [];
-  const journeyCards = D.journeys.map((j) => {
-    const stops = j.route
-      .split('→')
-      .map((s) => s.trim().replace(/\s*\(.*\)$/, ''))
-      .map((s) => (PLACE[s] ? s : s.toLowerCase() === 'nevarro' ? 'nevarro' : null));
-    const path = [];
-    stops.forEach((s) => {
-      const a = s && anchorOf(s);
-      if (a && a !== 'transit' && a !== 'unplotted' && path[path.length - 1] !== a) path.push(a);
+  /* map lines (audit SW-B05): stops keep their order; a stop without a map point breaks the line instead of being
+     skipped, and the card names it. Consecutive stops on one world merge into one point. */
+  const located = (s) => {
+    const a = s && anchorOf(s);
+    return a && a !== 'transit' && a !== 'unplotted' ? a : null;
+  };
+  const slug = (s) => s.toLowerCase().replace(/\s+/g, '-');
+  const stopName = (s, raw) => (s ? PLACE[s].name : '“' + raw + '”');
+  const joinNames = (l) => (l.length < 2 ? l[0] : l.slice(0, -1).join(', ') + ' and ' + l[l.length - 1]);
+  function routeOf(j) {
+    const raw = j.route.split('→').map((s) => s.trim());
+    const stops = raw.map((s) => s.replace(/\s*\(.*\)$/, '')).map((s) => (PLACE[s] ? s : PLACE[slug(s)] ? slug(s) : null));
+    const segs = [];
+    const gaps = [];
+    const worldsOn = new Set();
+    let seg = [];
+    stops.forEach((s, i) => {
+      const a = located(s);
+      if (a) {
+        worldsOn.add(a);
+        if (seg[seg.length - 1] !== a) seg.push(a);
+        return;
+      }
+      gaps.push(stopName(s, raw[i]));
+      if (seg.length) segs.push(seg);
+      seg = [];
     });
-    if (path.length >= 2) links.push({ id: 'j-' + j.id, path, book: j.b, label: j.who });
-    const route = j.route
-      .split('→')
+    if (seg.length) segs.push(seg);
+    const lines = segs.filter((x) => x.length >= 2);
+    let note;
+    if (lines.length && gaps.length)
+      note = ' Map line: drawn only between stops with a map point; ' + joinNames(gaps) + (gaps.length > 1 ? ' have' : ' has') + ' none.';
+    else if (lines.length) note = '';
+    else if (!gaps.length) note = ' No map line: every stop is on ' + PLACE[[...worldsOn][0]].name + '.';
+    else note = ' No map line: ' + joinNames(gaps) + (gaps.length > 1 ? ' have' : ' has') + ' no map point.';
+    return { raw, lines, gaps, note, local: !gaps.length && worldsOn.size === 1 };
+  }
+  const links = [];
+  const ROUTES = {};
+  const journeyCards = D.journeys.map((j) => {
+    const r = (ROUTES[j.id] = routeOf(j));
+    r.lines.forEach((path, k) => {
+      links.push({ id: 'j-' + j.id + (k ? '-' + (k + 1) : ''), path, book: j.b, label: j.who });
+      path.forEach((wid) => addBook(wid, j.b));
+    });
+    const route = r.raw
       .map((s) => {
-        const k = s.trim().replace(/\s*\(.*\)$/, '');
+        const k = s.replace(/\s*\(.*\)$/, '');
         const q = (s.match(/\((.*)\)/) || [])[1];
-        return (PLACE[k] ? PLACE[k].name : s.trim()) + (PLACE[k] && q ? ' (' + q + ')' : '');
+        return (PLACE[k] ? PLACE[k].name : s) + (PLACE[k] && q ? ' (' + q + ')' : '');
       })
       .join(' → ');
     return {
@@ -403,20 +545,30 @@
       role: WHO_FIX[j.id] || j.who,
       first: j.b,
       books: [j.b],
-      desc: route + '. ' + j.text + (NOTE_FIX[j.id] || '') + (path.length >= 2 ? '' : ' No map line: an endpoint has no map point.'),
+      desc: route + '. ' + j.text + (NOTE_FIX[j.id] || '') + r.note,
     };
   });
 
-  /* ---------- codex ---------- */
-  const card = (p) => ({
-    id: 'p-' + p.id,
-    key: p.id,
-    name: p.name,
-    role: [p.kind, p.parent].filter(Boolean).join(' · '),
-    first: p.b,
-    books: [p.b],
-    desc: p.desc,
+  /* worlds reached through a film other than their first get a neutral base text; the first film's text is an era
+     (engine: eras apply once their film is shown, PACK_FORMAT 6.2) */
+  worlds.forEach((w) => {
+    const p = PLACE[w.id];
+    if (!p || !w.books.some((b) => canLack(w.first, b))) return;
+    w.blurb = neutral(p);
+    w.eras = { [w.first]: { blurb: p.desc } };
   });
+
+  /* ---------- codex ---------- */
+  const card = (p) => {
+    const books = CARD_BOOKS[p.id] || [p.b];
+    const c = { id: 'p-' + p.id, key: p.id, name: p.name, role: [p.kind, p.parent].filter(Boolean).join(' · '), first: p.b, books, desc: p.desc };
+    if (books.some((b) => canLack(p.b, b))) {
+      c.desc = neutral(p);
+      c.eras = { [p.b]: { desc: p.desc } };
+    }
+    if (LATER[p.id]) c.more = LATER[p.id];
+    return c;
+  };
   const siteCards = places.filter((p) => !gridded(p.id) && !CRAFT.has(p.id)).map(card);
   const shipCards = places.filter((p) => CRAFT.has(p.id)).map(card);
   const NAME_FIX = {
@@ -424,20 +576,17 @@
     tarkin: 'Tarkin', yoda: 'Yoda', 'lando-calrissian': 'Lando Calrissian', 'rebel-transport': 'Rebel transport',
     snowspeeder: 'Snowspeeder', sarlacc: 'Sarlacc', wicket: 'Wicket',
   };
-  const people = D.codex.map((c) => ({
-    id: 'c-' + c.id,
-    key: c.id,
-    name: c.name || NAME_FIX[c.id] || title(c.id),
-    role: c.role || undefined,
-    first: c.b,
-    books: [c.b],
-    desc: c.text,
-  }));
+  const people = D.codex.map((c) => {
+    const x = { id: 'c-' + c.id, key: c.id, name: c.name || NAME_FIX[c.id] || title(c.id), role: c.role || undefined, first: c.b, books: [c.b], desc: c.text };
+    if (LATER[c.id]) x.more = LATER[c.id];
+    return x;
+  });
 
   const groupsMeta = [
     { id: 'ot', name: 'Worlds first seen in the original trilogy', chip: { border: 'rgba(232,176,74,.55)', color: '#e8b04a' } },
-    { id: 'pt', name: 'Worlds first seen in the prequels and The Clone Wars', chip: { border: 'rgba(217,195,106,.5)', color: '#d9c36a' } },
-    { id: 'st', name: 'Worlds first seen in the sequels and standalone films', chip: { border: 'rgba(224,122,62,.55)', color: '#e07a3e' } },
+    { id: 'pt', name: 'Worlds first seen in the prequel trilogy', chip: { border: 'rgba(217,195,106,.5)', color: '#d9c36a' } },
+    { id: 'st', name: 'Worlds first seen in the sequel trilogy', chip: { border: 'rgba(224,122,62,.55)', color: '#e07a3e' } },
+    { id: 'sa', name: 'Worlds first seen in the standalone films', chip: { border: 'rgba(159,180,200,.55)', color: '#9fb4c8' } },
     { id: 'off', name: 'Without a map point', chip: { border: 'rgba(184,192,200,.5)', color: '#c8d0d8' } },
   ];
 
@@ -475,10 +624,14 @@
         '<g fill="none" stroke="url(#cg)" stroke-linecap="round"><circle cx="24" cy="24" r="9" stroke-width="1.6"/><ellipse cx="24" cy="24" rx="18" ry="5.5" stroke-width="1.1" transform="rotate(-18 24 24)"/><path d="M5 38 L43 10" stroke-width=".9" stroke-dasharray="2 3"/></g>',
     },
     books: BOOKS,
-    spoilers: { mode: 'cumulative', start: 1, all: false },
+    spoilers: { mode: 'cumulative', start: 1, all: false, independent: STANDALONE },
     ui: {
       bookLabel: 'Watched through',
-      booksAria: 'The last film you have watched, in release order',
+      booksAria: 'The last numbered Star Wars film you have watched, in release order',
+      alsoLabel: 'Also watched',
+      alsoAria: 'Standalone films you have also watched; each one counts only on its own',
+      alsoNote: 'each standalone film counts only when picked under Also watched',
+      alsoLocked: 'Hidden unless picked under Also watched',
       bookPicker: true,
       indexTitle: 'Worlds of the films',
       homeButton: 'Home',
@@ -499,7 +652,7 @@
     },
     intro: {
       text:
-        'A spoiler-gated atlas of the thirteen released Star Wars films, from A New Hope (1977) to The Mandalorian and Grogu (2026). Pick the last film you have watched, in release order: worlds, events and routes from later films stay hidden. Story years such as 19 BBY appear as notes, not as gates.',
+        'A spoiler-gated atlas of the thirteen released Star Wars films, from A New Hope (1977) to The Mandalorian and Grogu (2026). Under Watched through, pick the last numbered film you have seen, in release order. The four standalone films (The Clone Wars, Rogue One, Solo, The Mandalorian and Grogu) are separate: switch each one on under Also watched. Worlds, events and routes from films you have not picked stay hidden. Story years such as 19 BBY appear as notes, not as gates.',
       legend: [
         ['Bright points', 'Worlds with an official grid cell. Each sits somewhere inside its 5,000-light-year cell; the exact spot is schematic'],
         ['Lines', 'Journeys in each film’s colour. They join endpoints and are not plotted hyperspace routes'],
@@ -521,12 +674,14 @@
         list: Object.keys(BOOKS).map((k) => ({
           id: 'film-' + k,
           name: BOOKS[k].title + ' (' + BOOKS[k].y + ')',
-          role: 'Gate ' + k + ' of 13, release order',
+          role: SOLO.has(+k) ? 'Standalone film · picked under Also watched' : 'Numbered film · picked under Watched through',
           first: +k,
           books: [+k],
           desc:
             (STORY_YEAR[k] ? 'Main action: ' + STORY_YEAR[k] + ' (secondary date lists; I–IV also on licensed DK pages).' : 'Story year not dated in this build.') +
-            ' Selecting this film shows it and every film released before it.',
+            (SOLO.has(+k)
+              ? ' Picking it shows this film only; it never unlocks another film.'
+              : ' Picking it shows this film and the numbered films released before it.'),
         })),
       },
     ],
