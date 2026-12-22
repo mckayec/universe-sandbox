@@ -27,6 +27,14 @@ For `totu-cassaro-yards`, two separately published episode accounts identify the
 - `tote-cave-escape` · Barriss instructs her two helpers to take the family aboard **her** starship. The family leaves with them. Lyn carries Barriss out separately. Leave the destination and Barriss’s subsequent fate open. [SW-D]
 - `zeb-palace-pickup` · The scene recap identifies Din, Grogu and Rotta at the pickup. An independent review confirms a Republic rescue of the trio but gives no pilot identification for this maneuver. Grogu flying the Razor Crest in the final shot establishes no destination. Retain secondary attribution for the named pickup. [SW-E]
 
+### Droids aboard three numbered-film journeys
+
+| Journey | Release gate | Corrected traveler field and split |
+|---|---|---|
+| `luke-to-bespin` | V | Add R2-D2 aboard Luke’s X-wing from Hoth to Dagobah and on to Cloud City. Once the two are separated, the droid rejoins the escaping party. Luke’s duel is his own scene. [R2-D2, History](https://www.starwars.com/databank/r2-d2) |
+| `rey-finds-luke` | VII | Add R2-D2 with Rey and Chewbacca on the Falcon from D’Qar to Ahch-To. Keep the actual hillside approach and offer of the lightsaber with Rey. [R2-D2, History](https://www.starwars.com/databank/r2-d2) |
+| `canto-mission` | VIII | Add BB-8 with Finn and Rose from the fleet to Canto Bight. The droid gets into the jail independently, helps steal a ship, infiltrates the Supremacy and helps the pair escape to Crait. DJ joins en route and has no evidenced onward leg with the trio to Crait. [BB-8, History](https://www.starwars.com/databank/bb-8), [Rose Tico](https://www.starwars.com/databank/rose-tico) |
+
 ## 6. Codex
 
 Keep `lord-janu-coin` behind the film’s disclosure and `totu-niro` behind separate episode gates for the deputy and marshal roles. Film and television biographies summarize across these boundaries. [SW-E, SW-F]
