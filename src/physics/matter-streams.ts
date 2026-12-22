@@ -137,6 +137,14 @@ export function ensureMatterStream(donor: Body, receiver: Body, kind: MatterStre
       intensity: 0,
       lastActive: app.elapsed,
     };
+    // A leftover disk around this receiver (its donor already swallowed) is folded into the new stream's disk.
+    for (const other of [...matterStreams.values()])
+      if (other.receiverId === receiver.id && !bodies.some(b => b.id === other.donorId)) {
+        stream.diskLevel = Math.max(stream.diskLevel ?? 0, other.diskLevel ?? other.intensity);
+        stream.diskScale ??= other.diskScale;
+        stream.flowSign ??= other.flowSign;
+        removeMatterStream(other);
+      }
     matterStreams.set(key, stream);
   }
   stream.intensity = THREE.MathUtils.lerp(stream.intensity, THREE.MathUtils.clamp(intensity, 0.08, 1), 0.35);
@@ -166,20 +174,86 @@ function bezier(
     p0.z * a + p1.z * b + p2.z * c + p3.z * d,
   );
 }
+/** Simulated seconds for a disk to drain to about a third of its brightness once nothing feeds it. */
+const DISK_DRAIN_SECONDS = 9;
+/**
+ * A receiver that already draws its own disk (a black hole, or a protostar's disk): the stream feeds that disk
+ * instead of a second transfer disk being drawn at a slightly different angle.
+ */
+function hasOwnDisk(receiver: Body) {
+  return (
+    (receiver.kind === 'blackhole' || receiver.kind === 'protostar') && receiver.mesh.userData.diskTilt !== undefined
+  );
+}
+function hideStream(stream: MatterStream) {
+  for (const part of [stream.ribbon, stream.line, stream.points, stream.flare, stream.donorFlare])
+    (part.material as THREE.Material & { opacity: number }).opacity = 0;
+}
+/** Place, scale and light the transfer disk around the receiver (skipped when the receiver draws its own). */
+function updateStreamDisk(
+  stream: MatterStream,
+  receiver: Body,
+  donor: Body | undefined,
+  ownDisk: boolean,
+  dt: number,
+  diskDt: number,
+) {
+  const level = stream.diskLevel ?? 0,
+    flowSign = stream.flowSign ?? 1,
+    // A draining disk settles inward as its gas spirals onto the receiver.
+    targetScale =
+      Math.max(
+        0.38,
+        receiver.radius * (receiver.kind === 'blackhole' ? 1.12 : receiver.kind === 'pulsar' ? 0.88 : 0.82),
+      ) *
+      (0.78 + stream.intensity * 0.28) *
+      (donor ? 1 : 0.62 + 0.38 * Math.sqrt(level)),
+    // Disks grow and fade smoothly instead of breathing with every flicker in the transfer rate.
+    diskScale = (stream.diskScale = THREE.MathUtils.lerp(
+      stream.diskScale ?? targetScale,
+      targetScale,
+      1 - Math.exp(-dt * 1.4),
+    ));
+  for (const layer of [stream.disk, stream.outerDisk]) {
+    layer.visible = !ownDisk;
+    if (ownDisk) continue;
+    layer.position.copy(receiver.mesh.position).setY(receiver.mesh.position.y + 0.12);
+    layer.rotation.set(TRANSFER_TILT, 0, 0);
+    layer.scale.setScalar(diskScale);
+    const material = layer.material as THREE.ShaderMaterial;
+    material.uniforms.time.value += diskDt;
+    material.uniforms.spin.value = flowSign;
+    material.uniforms.intensity.value = level * (receiver.kind === 'blackhole' ? 0.72 : 1);
+  }
+  if (!ownDisk) updateTransferDiskTide(stream, receiver, donor, diskDt > 0 ? diskDt : dt);
+}
 export function updateMatterStreams(dt: number) {
   if (!matterStreams.size) return;
-  const byId = new Map(bodies.map(body => [body.id, body] as const));
+  const byId = new Map(bodies.map(body => [body.id, body] as const)),
+    diskDt = app.paused ? 0 : dt * Math.min(app.speed, 4);
   for (const stream of [...matterStreams.values()]) {
     const donor = byId.get(stream.donorId),
       receiver = byId.get(stream.receiverId);
-    if (!donor || !receiver) {
+    if (!receiver) {
       removeMatterStream(stream);
       continue;
     }
-    const stale = app.elapsed - stream.lastActive > 0.075;
+    const stale = !donor || app.elapsed - stream.lastActive > 0.075;
     if (stale) stream.intensity *= Math.exp(-dt * 5.2);
-    if (stream.intensity < 0.018 && stale) {
+    // The disk brightens with the stream at once but drains slowly (on simulated time) once the feed stops.
+    stream.diskLevel = Math.max(
+      stream.intensity,
+      (stream.diskLevel ?? stream.intensity) * Math.exp(-diskDt / DISK_DRAIN_SECONDS),
+    );
+    const ownDisk = hasOwnDisk(receiver);
+    if (stale && stream.intensity < 0.018 && (ownDisk || stream.diskLevel < 0.02)) {
       removeMatterStream(stream);
+      continue;
+    }
+    if (!donor) {
+      // The donor has been swallowed: the ribbon is gone, but the disk it built keeps orbiting and drains away.
+      hideStream(stream);
+      updateStreamDisk(stream, receiver, undefined, ownDisk, dt, diskDt);
       continue;
     }
     const axis = receiver.mesh.position.clone().sub(donor.mesh.position),
@@ -194,7 +268,6 @@ export function updateMatterStreams(dt: number) {
         donor.velocity.x - receiver.velocity.x,
         donor.velocity.z - receiver.velocity.z,
       )),
-      ownDisk = receiver.kind === 'blackhole' && receiver.mesh.userData.diskTilt !== undefined,
       tilt = ownDisk ? Number(receiver.mesh.userData.diskTilt) : TRANSFER_TILT,
       donorOffset = donor.kind === 'nebula' ? Math.min(donor.radius * 0.62, distance * 0.42) : donor.radius * 0.76,
       diskRadius = receiver.radius * (receiver.kind === 'blackhole' ? 3.7 : receiver.kind === 'pulsar' ? 2.7 : 2.35),
@@ -280,33 +353,7 @@ export function updateMatterStreams(dt: number) {
     }
     pointAttr.needsUpdate = true;
     (stream.points.material as THREE.PointsMaterial).opacity = Math.min(1, intensity * 0.95);
-    const targetScale =
-        Math.max(
-          0.38,
-          receiver.radius * (receiver.kind === 'blackhole' ? 1.12 : receiver.kind === 'pulsar' ? 0.88 : 0.82),
-        ) *
-        (0.78 + intensity * 0.28),
-      // Disks grow and fade smoothly instead of breathing with every flicker in the transfer rate.
-      diskScale = (stream.diskScale = THREE.MathUtils.lerp(
-        stream.diskScale ?? targetScale,
-        targetScale,
-        1 - Math.exp(-dt * 1.4),
-      )),
-      diskDt = app.paused ? 0 : dt * Math.min(app.speed, 4);
-    for (const layer of [stream.disk, stream.outerDisk]) {
-      // A black hole already has its own disk: the stream feeds and brightens that one rather than adding a
-      // second disk at a slightly different angle.
-      layer.visible = !ownDisk;
-      if (ownDisk) continue;
-      layer.position.copy(receiver.mesh.position).setY(receiver.mesh.position.y + 0.12);
-      layer.rotation.set(tilt, 0, 0);
-      layer.scale.setScalar(diskScale);
-      const material = layer.material as THREE.ShaderMaterial;
-      material.uniforms.time.value += diskDt;
-      material.uniforms.spin.value = flowSign;
-      material.uniforms.intensity.value = intensity * (receiver.kind === 'blackhole' ? 0.72 : 1);
-    }
-    if (!ownDisk) updateTransferDiskTide(stream, receiver, donor, diskDt > 0 ? diskDt : dt);
+    updateStreamDisk(stream, receiver, donor, ownDisk, dt, diskDt);
     stream.flare.position.copy(end);
     stream.flare.position.y += 0.12;
     stream.flare.scale.setScalar(
