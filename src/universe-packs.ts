@@ -292,12 +292,14 @@ export const UNIVERSE_PACKS: readonly UniversePackDefinition[] = [
     'atlas/?pack=lord-of-the-rings',
     'Selected scenes from every chapter of the five volumes; places are listed without positions. Unofficial fan work.',
   ),
-  plannedPack(
+  atlasPack(
     'star-wars',
+    'The Star Wars Atlas',
     'Star Wars',
-    'Planned fan pack',
-    'A galaxy-scale atlas designed for systems, planets, eras, and character routes.',
-    '#7fc9ff',
+    'The thirteen released Star Wars films as a schematic galaxy of worlds, events and journeys, gated by the last film you watched.',
+    '#f2c46a',
+    'atlas/?pack=star-wars',
+    'Films only: worlds sit inside their official grid cells (positions within a cell are schematic); cities, bases and ships are reference cards. Unofficial fan work.',
   ),
 ] as const;
 

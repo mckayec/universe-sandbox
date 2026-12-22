@@ -645,13 +645,13 @@ function buildGalaxy(){
     const ctr=SOL.clone().add(lbToScene(sg.l,sg.b).multiplyScalar(sg.d));const p=new Float32Array(sg.n*3),c=new Float32Array(sg.n*3),s=new Float32Array(sg.n);
     for(let i=0;i<sg.n;i++){const bar=R()<.5;const v=new THREE.Vector3(gauss(R)*sg.r*(bar?1.4:1),gauss(R)*sg.r*.35,gauss(R)*sg.r*(bar?.45:1));
       p[i*3]=ctr.x+v.x;p[i*3+1]=ctr.y+v.y;p[i*3+2]=ctr.z+v.z;const yb=R()<.5;const b=.5+R()*.5;c[i*3]=(yb?.7:1)*b;c[i*3+1]=(yb?.8:.9)*b;c[i*3+2]=(yb?1:.8)*b;s[i]=1.4+R()*2.4;}
-    gal.add(new THREE.Points(pointsGeo(p,c,s),galMat));SAT[sg.name]=ctr;});
+    if(G.satellites!==false)gal.add(new THREE.Points(pointsGeo(p,c,s),galMat));SAT[sg.name]=ctr;});
   /* core glow */
   const core=glowSprite(glowTex([[0,"rgba(255,236,200,1)"],[.15,"rgba(255,200,140,.55)"],[.45,"rgba(200,120,80,.12)"],[1,"rgba(0,0,0,0)"]]),220,.75);gal.add(core);
   /* faint stars on the sky in every direction */
   skyStars(gal,MOB?2500:5000,30000,1.3);
   const and=glowSprite(glowTex([[0,"rgba(255,240,220,.9)"],[.3,"rgba(200,190,255,.25)"],[1,"rgba(0,0,0,0)"]]),900,.8);
-  and.position.copy(lbToScene(121.2,-21.6).multiplyScalar(25000).add(SOL));and.scale.set(1400,520,1);and.material.rotation=.6;gal.add(and);SAT.andromeda=and.position.clone();
+  and.position.copy(lbToScene(121.2,-21.6).multiplyScalar(25000).add(SOL));and.scale.set(1400,520,1);and.material.rotation=.6;if(G.satellites!==false)gal.add(and);SAT.andromeda=and.position.clone();
 }
 function glowTex(stops){const cv=document.createElement("canvas");cv.width=cv.height=128;const g=cv.getContext("2d");const gr=g.createRadialGradient(64,64,0,64,64,64);
   stops.forEach(s=>gr.addColorStop(s[0],s[1]));g.fillStyle=gr;g.fillRect(0,0,128,128);const t=new THREE.CanvasTexture(cv);t.encoding=THREE.sRGBEncoding;return t;}

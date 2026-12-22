@@ -13,5 +13,6 @@ window.ATLAS_REGISTRY = [
   {id: "narnia", title: "The Narnia Atlas", blurb: "C. S. Lewis · seven connected stories as linked place cards, gated by the books you have read", accent: "#9fcf8f"},
   {id: "hierarchy", title: "The Hierarchy Atlas", blurb: "James Islington · a spoiler-gated reference prototype of places, episodes and ideas", accent: "#c9a46a"},
   {id: "wheel-of-time", title: "The Wheel of Time Atlas", blurb: "Robert Jordan · a chapter-gated preview of the opening of The Eye of the World", accent: "#7fa37c"},
-  {id: "lord-of-the-rings", title: "The Middle-earth Atlas", blurb: "J.R.R. Tolkien · The Hobbit, The Lord of the Rings and The Silmarillion, gated by the books you have read", accent: "#8fae7c"}
+  {id: "lord-of-the-rings", title: "The Middle-earth Atlas", blurb: "J.R.R. Tolkien · The Hobbit, The Lord of the Rings and The Silmarillion, gated by the books you have read", accent: "#8fae7c"},
+  {id: "star-wars", title: "The Star Wars Atlas", blurb: "Lucasfilm · the thirteen released films as a schematic galaxy, gated by the last film you watched", accent: "#f2c46a", parts: ["data"]}
 ];
