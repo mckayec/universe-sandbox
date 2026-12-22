@@ -1,0 +1,49 @@
+# Star Wars research addendum
+
+Audited research commit `22beb2abb032d67bb612d01ced55e06b2f2f07c0` · 2026-12-22 UTC. This evidence supplement covers selected low-confidence scenes in the D23 handoff. Local keys refer to the sources listed below.
+
+## 1. Scope
+
+Keep the 2026 film and the respective anthology episodes individually selectable. A television biography or retrospective can support a reference label without moving a later identity, rescue, or relationship into the earlier work.
+
+## 2. Structure
+
+Retain the separation between Vanqor and Florrum in the research notes. Hondo's biography locates his encounter on Vanqor and his base on Florrum. The official clip description places the crash on Florrum. Only the detention endpoint is secure across the sources. Offer the provisional origin in the evidence note, without a precise plotted line. [SW-A]
+
+## 3. Places
+
+For `totu-cassaro-yards`, two separately published episode accounts identify the Imperial shipyard as Cassaro. Both describe the shield-generator installation at the worksite. A separate starport appears after the group has left the yard. Keep its world unnamed. A generator model number appears in secondary coverage only and is unnecessary to identify the site. [SW-B]
+
+## 4. Events
+
+| ID | First | Anchor and copy | Evidence boundary |
+|---|---|---|---|
+| `totu-relay-infiltration` | Tales of the Underworld, episode 2, “Friends” | At `totu-cassaro-yards`, Ventress and Lyco infiltrate the moving shield-generator equipment for a relay. Razzi’s party turns on them and the bargain becomes a fight over Lyco. | Two accounts distinguish the installation from the later departure starport. They differ on the fight’s details. Keep the droid’s exact damage state and who caused the destruction out of the event. [SW-B] |
+| `tote-corvus-distress-call` | Tales of the Empire, episode 3, “The Path of Hate” | On Corvus, Nadura calls for help. After the attack, Wing holds the communicator. Bo-Katan answers remotely and Morgan destroys the device before Wing can reply. | This is contact across distance. Neither Bo-Katan nor Ahsoka has an evidenced arrival on Corvus in this scene. The score does not identify the person answering. [SW-C] |
+
+## 5. Journeys
+
+- `dooku-pirate-transfer` · Add an attributed distance note. Hondo offers passage to Florrum, described as six parsecs away in his biography. This measure accompanies the offer. The conflicting official crash captions preclude using it to scale the map or infer an exact origin. [SW-A]
+- `tote-cave-escape` · Barriss instructs her two helpers to take the family aboard **her** starship. The family leaves with them. Lyn carries Barriss out separately. Leave the destination and Barriss’s subsequent fate open. [SW-D]
+- `zeb-palace-pickup` · The scene recap identifies Din, Grogu and Rotta at the pickup. An independent review confirms a Republic rescue of the trio but gives no pilot identification for this maneuver. Grogu flying the Razor Crest in the final shot establishes no destination. Retain secondary attribution for the named pickup. [SW-E]
+
+## 6. Codex
+
+Keep `lord-janu-coin` behind the film’s disclosure and `totu-niro` behind separate episode gates for the deputy and marshal roles. Film and television biographies summarize across these boundaries. [SW-E, SW-F]
+
+## 7. Open questions
+
+Obtain a licensed frame, caption or scene locator for Zeb’s pickup and the Cassaro place name. Leave the planet of the healer’s caves, Cipher Canyon’s parent, Shakari’s orbital parent, and the city name on Duro unset. Check Claude’s research-review file when it appears.
+
+## 8. Track A additions
+
+Not applicable.
+
+### Opened sources
+
+- SW-A · [Hondo Ohnaka’s Databank biography and crash caption](https://www.starwars.com/databank/hondo-ohnaka), [conflicting official clip description](https://www.starwars.com/video/hondo-captures-dooku), [Florrum Databank](https://www.starwars.com/databank/florrum).
+- SW-B · [RPGGamer, Friends, landing and relay](https://rpggamer.org/review.php?id=999), [TechNadu, episode 2, heist and betrayal](https://www.technadu.com/star-wars-tales-of-the-underworld-all-6-episodes-recap/591856/). Both are scene recaps.
+- SW-C · [Dork Side of the Force, episode 3, final signal](https://dorksideoftheforce.com/posts/star-wars-tales-of-the-empire-episode-3-recap-the-path-of-hate-01hx4pp39s55), [anthology episode summary](https://en.wikipedia.org/wiki/Star_Wars_Tales_%28TV_anthology%29), [Lucasfilm, Corvus](https://www.starwars.com/databank/corvus). The detailed device sequence comes from the first account.
+- SW-D · [Dork Side of the Force, The Way Out](https://dorksideoftheforce.com/posts/star-wars-tales-of-the-empire-episode-6-recap-the-way-out-01hx5c87m9v1).
+- SW-E · [GamesRadar+, ending and capture sequence](https://www.gamesradar.com/entertainment/star-wars-movies/the-mandalorian-and-grogu-ending-explained-star-wars-spoilers/), [JustWatch, rescue of the trio](https://guides.justwatch.com/us/mandalorian-and-grogu-ending-explained), [Lucasfilm, Anzellan craft](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-size-matters-not).
+- SW-F · [Lucasfilm, Cad Bane](https://www.starwars.com/databank/cad-bane), [Gabbing Geek, episode 5](https://www.gabbinggeek.com/2025/05/23/tales-of-the-underworld-a-good-turn/), [anthology episode summaries](https://en.wikipedia.org/wiki/Star_Wars_Tales_%28TV_anthology%29).
