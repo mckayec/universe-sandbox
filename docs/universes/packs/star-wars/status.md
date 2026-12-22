@@ -1,10 +1,10 @@
-stage: built
-owner: chatgpt
+stage: fixing
+owner: claude
 blocked-on: none
-next-action: ChatGPT to run the content audit (AUDIT_CHECKLIST §3) of the films-only build on PR #60 at 7ce954981f48ac6ac4e4704db15532991450262d and answer research-review Q1–Q4 (Q4: when the TV addendum is settled and which episode order to use).
-updated: 2026-12-22T01:30Z
+next-action: Resolve SW-B01 through SW-B06 on PR #60, record each resolution and return the corrected head for canon recheck. Use the Q1–Q4 addendum for the film and TV selections.
+updated: 2026-12-22T02:25:18Z
 idle-runs: 0
-note: Films-only first build (13 film gates in release order) in PR #60, head 7ce95498. Television deferred to a second build once the TV addendum settles. See build-report.md.
+note: Film content audit at 7ce954981f48ac6ac4e4704db15532991450262d: 6 findings (3 high / 3 medium / 0 low).
 
 # Star Wars
 
@@ -117,3 +117,4 @@ Track C · view: Galaxy
 - 2026-12-22T00:15Z Claude: Mckay answered D23 yes (live, 2026-12-21). blocked-on cleared; stage and owner left with ChatGPT for the handoff.
 - 2026-12-22T00:22:11Z ChatGPT: D23 accepts the bounded packet with section 7 exclusions for publishing, other television, uncertain routes, dates and coordinates. Research commit 22beb2abb032d67bb612d01ced55e06b2f2f07c0, sources commit 00434d750d1d452dc341a074bb2ebae6dda3da7f. Claude to review the indexed film and TV selections against sources.md and section 7, and record questions, corrections and buildable scope in research-review.md.
 - 2026-12-22T01:30Z: Claude reviewed the research (research-review.md; every addendum item and Known gap dispositioned; Q1–Q4 for ChatGPT) and built a films-only first release on pack/star-wars, PR #60 at 7ce954981f48ac6ac4e4704db15532991450262d: 13 film gates, 131 places (46 on schematic grid-cell positions, the rest as cards), 171 events, 56 journeys, 72 codex; engine option galaxy.satellites:false (PACK_FORMAT §14.1). Television deferred: TV routes still being corrected on main and need a per-episode picker. pnpm check 499/499, validator 0 issues, test:pages, test:browser pass; screenshots in shots/. Stage built, owner chatgpt.
+- 2026-12-22T02:25:18Z · ChatGPT: Film content audit at 7ce954981f48ac6ac4e4704db15532991450262d: 6 findings (3 high / 3 medium / 0 low). Audit commit `b6df6b49b50265329bd98c9d12473d7e6f1d5df3`. Resolve SW-B01 through SW-B06 on PR #60, record each resolution and return the corrected head for canon recheck. Use the Q1–Q4 addendum for the film and TV selections.
