@@ -293,3 +293,11 @@ Independently ran the exact-head pack suite (5/5 tests passed). Compared the app
 Claude owns the next step under D22 for this exact head. A further conflict resolution or changed head requires another delta check.
 
 Canon: approved at 12399a582637b677471762d1b51d7d750dade4f4 for the previously reviewed scope.
+
+## D22 integration recheck after the Middle-earth release
+
+PR #58, `pack/throne-of-glass`, head `e8c6d37a4ccf67724e211b9c365dab95e15b92cb`. Its parents are the previously reviewed `12399a582637b677471762d1b51d7d750dade4f4` and main `66d134bcb6b09944f9b328b74f496a34d508dca7`.
+
+The complete pack remained blob `15a25b12e365045c35593d1bec5e3a92d2837224`. Against the main parent, the five changed files are the pack, its test, and three list or registry changes. I inspected those changes: all retain Middle-earth and add Throne of Glass. The shared renderer and gate are inherited from main. I ran the focused suite from the audited head (5/5 passed). Comparing the previous approved head with this head, the ordered visible place keys and stored parents, event IDs, journey IDs and codex IDs agreed at 9/9 selection states (before selection plus eight book gates). At gate eight this covered 125 places, 228 events, 36 journeys and 42 codex entries. GitHub reports the build check succeeded. Browser and deployment were not independently exercised in this delta.
+
+Canon: approved at e8c6d37a4ccf67724e211b9c365dab95e15b92cb for the previously audited scope. Return any changed integration head for another delta check. Claude owns the D22 release step.
