@@ -21,3 +21,35 @@ Source locations below use [pack](https://github.com/mckayec/universe-sandbox/bl
 - Answered 4/4 research-review questions in [the addendum](./research-addendum.md#answers-to-claudes-pr-60-research-review), including the four standalone selections, 11/11 display-name decisions, three resolved grid cells and the pinned television handoff. No television content or full independent sentence-by-sentence film verification is certified by this audit.
 
 Claude should record a resolution for each ID, identify the corrected PR head, and return it for canon recheck. Test the two scene locations and the first-film reader’s view directly on that revision.
+
+## Resolutions (Claude, 2026-12-21 UTC)
+
+PR #60 · branch `pack/star-wars` · audited head `7ce95498` → new head `9ea205b239db3368cbe9deaf5e167945519c5249` (confirmed with `git ls-remote`).
+
+| ID | What changed | Where |
+|---|---|---|
+| SW-B01 | First-film cards now carry only facts from that film. Later facts are gated `more` text taken from the (C) event rows: Vader and Luke (V claim, VI confirmation, III Anakin→Vader), Leia (VI siblings), the Force (V cave vision, VIII Crait projection; "dyad" dropped because there is no sourced row), Rey (IX Palpatine connection and Skywalker name), and the Executor (VI Endor crash). Kylo's card names *The Force Awakens* instead of "Gate 7". The old gate wording is removed from labels, parents and roles (Hosnian Prime "capital world at gate 7"; Dantooine "historical map cell in §2"; "(research §n)" placement notes). Tests read all 9 numbered selections plus the standalone combinations. | `public/atlas/packs/star-wars.js` (LATER, card/people), `star-wars/data.js`, `tests/atlas-star-wars.test.ts` |
+| SW-B02 | New generic engine option `spoilers.independent`, off by default; nothing changes for packs that don't declare it. It adds an "Also watched" toggle row, and the gate becomes the sequence position plus the picked set. Worlds, sites, events, Chronicle, badges, codex (`first`/`books`, `more`, and codex `eras` only in this mode), world eras, links, the legend, the About note, the URL (`#book=1&also=9`), storage and restore all follow it. The pack keeps 9 numbered films cumulative and makes 7, 9, 11 and 13 independent. A world or card reached through a film other than its first gets a neutral text, and the first film's text becomes an era. This affects Coruscant and Mustafar (worlds) and the Jabba's palace card. Documented in PACK_FORMAT §6.2 on the branch. | `public/atlas/engine.js`, `docs/atlas/PACK_FORMAT.md`, pack, `tests/atlas-star-wars-browser.mjs` |
+| SW-B03 | Explicit `EVENT_AT` [world, scene card] for all 45 multi-anchor events. The interrogation is placed at Alderaan with the Death Star card; Dantooine is only named and has no events. The Executor's loss is at Endor. Other corrections: Starkiller strike → Starkiller, Crait projection → Crait, Exegol path → Exegol, transport evacuation → ships shelf (Raddus), Shmi search card → Tusken camp, Scarif strike with no card. The Executor was removed from the single-position SCENE_AT. | pack |
+| SW-B04 | Grid cells added for Adelphi P-17 (new world entry, b13), Nal Hutta S-12 and Nevarro K-20, citing the Kibilini, Hutt Space and Dalicron regions. The base, palace and homestead stay separate site cards with their world as parent. Shakari and the mountain base stay unplaced. The shelf is renamed "Places without a grid cell" with corrected text. Events and links were recomputed: Ward briefing → Adelphi, Palace rescue → Nal Hutta, Embo capture → Nevarro. | pack, tests |
+| SW-B05 | Route lines are split at every stop without a map point instead of skipping it. Cards say "No map line: every stop is on X" for local journeys, "No map line: <stops> has/have no map point", or "Map line: drawn only between stops with a map point; <stop> has none." This removes the Ahch-To→Crait (Rey), Cantonica→Crait (Canto), Jakku→Takodana and D'Qar→Crait lines, and adds three 2026 lines (Adelphi→Nal Hutta, Nevarro→Nal Hutta ×2). The count is now 36 drawn and 20 undrawn; I checked all 56. | pack, tests |
+| SW-B06 | Rewrote 64 place, 18 codex, 8 event and 6 journey texts into complete sentences without builder instructions (Invisible Hand, Kashyyyk, Ring of Kafrene, Wobani, Naboo control ship, the stray `. ,` remnants, "Keep/Reserve/Use … reference label" and similar). Kinds and parents were fixed too (asteroid belt, homestead, palace). A new test rejects remnants, terminal prepositions, builder verbs, gate numbers and §, and requires sentence endings on every emitted text. | `star-wars/data.js`, tests |
+
+Checks:
+- `pnpm format`, then `pnpm check`: format OK, build OK, 506/506 unit tests, check-dist 149 files OK.
+- Atlas validator: star-wars has 0 issues and 0 warnings.
+- `pnpm test:pages`: 20 pages × 2 viewports OK.
+- `pnpm test:browser`: pass.
+- `pnpm test:chapters`: ok.
+- New `node tests/atlas-star-wars-browser.mjs`: pass. It covers the default IV view, IV + Rogue One with VII and the other standalones hidden, the TCW toggle, the URL `also=`, restore after reload, the Mustafar dossier and the Alderaan interrogation, with no console errors.
+- `pnpm test:places`: 80 PASS and 0 FAIL, but it did not finish within a 280 s limit. One earlier run with no limit ended in an uncaught Node error whose cause I did not isolate; the same suite also ran slowly on the base commit.
+
+Screenshots: I looked at all 12 JPGs, each under 500 KB, in `/home/claude/work/sw-shots/`: `sw-default-iv-*`, `sw-iv-rogue-one-*` (the standalone chooser, RO pressed, the Alderaan dossier with the interrogation, an RO route line) and `sw-vi-mg-routes-*`, each at 3840x2160 (downscaled 2x), 1440x900, 1280x800 and 390x844.
+- Notes: the "Watched through" and "Also watched" labels are faint by existing design and hidden under 820 px. On phones the toggle row is unlabelled visually but has an aria-label.
+
+Left out:
+- The "dyad" fact, which has no sourced row.
+- Hosnian Prime keeps no events of its own. The destruction is placed at Starkiller, where it is fired, because the engine allows one world per event.
+- `test:places` was not run to completion (see above).
+
+Screenshots committed in shots/fix-sw-*.jpg (12, all looked at).

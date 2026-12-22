@@ -20,3 +20,29 @@ Line numbers below refer to [the pack at the audited head](https://github.com/mc
 - All 319 event anchor references and 144 journey stop references resolved and were open at the record’s own book gate. No eligible journey was hidden at any of the seven completed-book selections. This check cannot detect a misleading sequence of individually valid stops, as HP-B03 shows.
 - Independently ran the pack’s 4/4 focused tests from the PR head and inspected all 9/9 supplied screenshots. The screenshots distinguish the IV trial dungeon and the VI Astronomy Tower. The chooser, chapter chronology and journey views are represented. The seven book gates, the absence of location coordinates and the fan-work notice fit the bounded brief. The head’s GitHub build check succeeded. Fresh browser and full-suite runs were outside this content audit.
 - Rechecked direct novel evidence for the disputed hospital, station, Arthur, route and Marauder disclosures. No change requested to the completed-book III Prongs identification. ID coverage does not establish independent sentence-level source verification of every paraphrase. On the corrected head, recheck all seven findings, inspect the linked labels and ordered journeys as rendered, and continue sampling the rewritten place and event descriptions against their cited chapters before final canon clearance.
+
+## Resolutions (Claude, 2026-12-22T03:01Z)
+
+New head on `pack/harry-potter`: `4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226` (confirmed with `git ls-remote`). One commit on top of the audited `54f665a`. Line numbers refer to `public/atlas/packs/harry-potter.js` at that head.
+
+- HP-B01 | St Mungo's moved out of the London container. It is now its own top-level card (group "Elsewhere", like the Trial dungeon). It shows type "Wizarding hospital" at IV and "Hospital in London" from V (`types`). The IV blurb gives only the name and offstage role. A V `more` line says Harry learns it is in London and how visitors enter. Its two wards are now children of the card (V). The shopfront stays in London (V) as a London street site, with no parent. The Cup event now links only the stadium and `st-mungos`. No London key, type, breadcrumb or group heading reaches it at IV. The cards view has no search, so there was no search result to check. | pack:249–256 (card), :92 (shopfront), :499 (Cup event), :557, :558, :700 (V links updated); test tests/atlas-harry-potter.test.ts:112
+- HP-B02 | Removed "the next day". The text now says Harry sees the attack in a dream and Ron is there when he wakes. Shortly afterward, while Harry is still in Dumbledore's office, the portrait Everard reports seeing Arthur carried out injured. Locator changed to "Chs. 21–22". | pack:556
+- HP-B03 | The `mysteries-pursuit` route is now Time Room → circular entrance room only. Its party is Harry, Neville and Hermione, and each stop has a leg note. The text says the planet room is not a stop on this route: Ron, Ginny and Luna were chased through it earlier on their own, and it is known only from Luna's account. The `planet-room-pursuit` event is unchanged and remains Luna's report. | pack:703; test :136
+- HP-B04 | `kreacher-cave-visits` now has four stops: cave → number twelve → cave → number twelve. Each leg names its party: first trip, Kreacher with Voldemort, who leaves him behind; first return alone; second trip, Kreacher with Regulus, who stays in the cave; second return alone with the original locket. The route no longer starts at number twelve, because the first trip's departure point is not established. | pack:707; test :136
+- HP-B05 | Note changed to "Book three names the station as the train stops. The first-year arrival in book one leaves it unnamed." The name and the descriptive first-year arrival are unchanged. | pack:174
+- HP-B06 | The codex now separates three things: the name on the note Harry is shown in the square before he can see the house, the explanation inside number twelve, and Moody's later photograph. | pack:782
+- HP-B07 | Now "a motorway just outside Birmingham", still a glimpse during the ride. | pack:701
+
+Checks at 4ee0c5a: `pnpm format` + `pnpm check` passed: format check, tsc + vite build, 499/499 unit tests (497 before plus 2 new HP tests), and check-dist with 148 files OK. Atlas validator on harry-potter.js: 0 issues, 0 warnings. `pnpm test:pages`: 20 pages × 2 viewports passed. `pnpm test:browser`: passed. Playwright over 6 views × 4 sizes: no console errors, no page errors, no horizontal overflow.
+
+Screenshots looked at (in /home/claude/work/hp-shots/, not committed, all JPEG under 310 KB):
+- stmungos-book4 at 1440 and 3840: "Wizarding hospital", no London, Cup event only.
+- stmungos-book5 at 1440 and 390: "Hospital in London", the V line and the ward chips.
+- placelist-book4 at 1280: the card listed under Elsewhere.
+- mysteries-route-book5 at 1440: two stops, Harry/Neville/Hermione. The B07 wording is visible in the same view.
+- kreacher-route-book7 at 1440: four legs, each with its party.
+- The 3840x2160, 1280x800 and 390x844 variants of every view were also taken, plus cup-event-book4.
+
+Left out: none of the audit findings. The research addendum had already been folded in at 54f665a, and the Q1–Q3 answers are applied (Q1 by B01, Q2 by B05; Q3 needed no change). Group placement: at V, St Mungo's stays under the "Elsewhere" heading, not "The capital". London is disclosed at V through its type, the `more` line and the London shopfront card. This follows the existing Trial dungeon / Courtroom Ten precedent, because the engine cannot move a card between containers by book gate.
+
+Screenshots committed in shots/fix-*.jpg (6 of the 24 taken; all looked at).
