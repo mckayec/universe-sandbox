@@ -61,7 +61,7 @@ test('harry-potter: every research place, event, journey and codex record is bui
   const js = new Set(pack.journeys.map((j: any) => j.id));
   for (const id of journeyIds) assert.ok(js.has(id), id);
   assert.ok(js.has('detention-unicorn-trail'));
-  assert.equal(codex.length, 68);
+  assert.equal(codex.length, 71);
 });
 
 test('harry-potter: seven publication-order gates, choose-first start, no "All", no coordinates', () => {
