@@ -18,6 +18,7 @@ export type UniversePackId =
   | 'narnia'
   | 'hierarchy'
   | 'wheel-of-time'
+  | 'lord-of-the-rings'
   | 'star-wars';
 export type UniversePackStatus = 'ready' | 'atlas' | 'source-required';
 export type LocationScale = 'universe' | 'galaxy' | 'cluster' | 'system' | 'world' | 'surface';
@@ -281,6 +282,15 @@ export const UNIVERSE_PACKS: readonly UniversePackDefinition[] = [
     '#7fa37c',
     'atlas/?pack=wheel-of-time',
     'Book 1 preview only: the opening chapter plus selected passages; geography schematic, no dates or distances.',
+  ),
+  atlasPack(
+    'lord-of-the-rings',
+    'The Middle-earth Atlas',
+    'Middle-earth',
+    "J.R.R. Tolkien's Hobbit, Lord of the Rings and Silmarillion as linked place cards, events and journeys, gated by the last book you finished.",
+    '#8fae7c',
+    'atlas/?pack=lord-of-the-rings',
+    'Selected scenes from every chapter of the five volumes; places are listed without positions. Unofficial fan work.',
   ),
   plannedPack(
     'star-wars',

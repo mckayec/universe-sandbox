@@ -936,6 +936,7 @@ ignored. Fields:
 | `blurb` / `desc` | world / site | the card text |
 | `type` or `status` | both | short kind shown on the card and in the list ("city", "world") |
 | `parent` | site | another site of the same world: nests it (any depth); the card shows the breadcrumb chain |
+| `lift` | site | `true` = the site may open before its `parent` (its own `first` applies). Until the parent opens, the list, breadcrumbs and "Within" chips show it under its nearest open ancestor; afterwards it nests normally. Use it when a source names a place before the region that contains it |
 | `first` / `books` | both | gate. A site never shows before its parent: its effective gate is the largest gate on its chain |
 | `editorial` | both, codex | `true` = the label or grouping is the atlas's choice. Shown as an "Editorial label" badge (`ui.editorialLabel`); its tooltip is the record's own `editorialNote`, else `ui.editorialNote`, else the neutral default "This atlas supplies this grouping or display label." The default never says the source gives no name, so use `editorialNote` to explain a specific case (e.g. a named world shown as an atlas grouping) |
 | `more`, `facts`, `note`, `src`, `aka` | both | gated additions `[[book,text]]`, fact pairs, a visible caveat, a short source line, alternative names (not displayed) |
@@ -955,6 +956,18 @@ after the journey's book. `ui.journeysNote` adds a caveat at the top of the tab.
 **Book order (EC-4).** Give books a numeric `chron` (in-world order) and the header gains a Published /
 Chronological switch (remembered per pack; `ui.order:"chronological"` makes it the default). It reorders the book
 buttons, the gate chooser and the Chronicle's book sections only. Gates still follow the book keys (reading order).
+
+**Opt-in sections (EC-5).** `extras:[{id, name, from, tip, hidden}]` declares switches that are **off** until the
+reader turns them on (e.g. a volume's appendices, which a reader who finished the last chapter may still be saving).
+A switch appears in the header once book `from` is reached and is remembered per pack (never read from the
+address). A place, event, journey or codex entry with `layer:"<id>"` is shown only while that switch is on;
+`layerFree:b` lets it show without the switch from book `b` (a later book discloses it too). A `more` line takes the
+switch as an optional third element, `[4, "Annal text", "<id>"]`, and an optional fourth, the book from which it shows
+without the switch (`[4, "Alias", "<id>", 5]`, like `layerFree`). A lifted or ordinary child of a hidden place is
+listed under its nearest shown ancestor. The Chronicle names the switch where it hides cards in an open book
+(`hidden` overrides that note), and the About tab lists each switch with its `tip`. A display name may change with
+the gate: `names:[[3, "Later name"]]` on a place or codex entry replaces `name` once that book is open, and
+`types:[[3, "Later kind"]]` on a place replaces its `type` the same way (use it when the kind itself is a later disclosure).
 
 **Strings.** `ui.bookLabel` (default "Completed through"), `ui.booksAria`, `ui.allTitle`, `ui.tabs:{places, chron,
 journeys, codex, about}`, `ui.placesTitle`, `ui.gateTitle`, `ui.gateText`, `ui.gateAbout`, `ui.moreNote`,

@@ -132,7 +132,11 @@ body.cards-body {
   background: var(--ca-chrome-grad);
   color: var(--ca-ink) !important;
 }
-.ca-order button {
+.ca-seg[hidden] {
+  display: none;
+}
+.ca-order button,
+.ca-extras button {
   font: 500 0.7rem var(--ca-f-hud) !important;
   letter-spacing: 0.1em;
   text-transform: uppercase;
