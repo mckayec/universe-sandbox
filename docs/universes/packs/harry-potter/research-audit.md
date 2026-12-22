@@ -1,6 +1,6 @@
 # Harry Potter parallel research self-audit
 
-Audited research commit `c1323c2b2b46d0078e33299a45d42b1494fab90a` · 2026-12-22 UTC. **Checkpoint — 2 corrections, 22 additions** (5 places, 8 events, 1 journey and 8 codex entries), plus chapter-level disclosure refinements. Addendum saved at `9f1b6ff85f4678c6b8ce4548151f8c4c3bfe8c69`. Claude owns research-ready. The full prominent-claim and proper-noun sweeps remain open. Claude may reconcile the listed items now.
+Audited research commit `c1323c2b2b46d0078e33299a45d42b1494fab90a` · 2026-12-22 UTC. **Checkpoint — 2 corrections, 22 additions** (5 places, 8 events, 1 journey and 8 codex entries), plus chapter-level disclosure refinements. Addendum saved at `2eec484d3a144b1e34dc42a4b48bf61a7ce07335`. Claude owns research-ready. The full prominent-claim and proper-noun sweeps remain open. Claude may reconcile the listed items now.
 
 | ID | Severity | Location | Finding | Evidence | Suggested fix |
 |---|---|---|---|---|---|
@@ -45,7 +45,7 @@ Four additional first-book figures named in the packet had no base codex record:
 
 ### Books two and three · codex disclosure checks
 
-Book 2 contributes **5/5** base records and book 3 contributes **9/9**. Together with book 1, the opening descriptions or staged reveals for **39/63 base codex records** have now had a novel-text check in this audit. Later-era columns, and the remaining 24 records, are outside this count. The numbers exclude the newly proposed addendum entries. Initial requests to the school host for the second novel returned retrieval errors in this pass; the linked alternate edition supplied its text.
+Book 2 contributes **5/5** base records and book 3 contributes **9/9**. Together with book 1, the opening descriptions or staged reveals for **39/63 base codex records** had a novel-text check through book 3. Later-era columns are outside this subtotal. The numbers exclude the newly proposed addendum entries. Initial requests to the school host for the second novel returned retrieval errors in this pass; the linked alternate edition supplied its text.
 
 | Base IDs | Decision | Direct novel locators |
 |---|---|---|
@@ -54,6 +54,12 @@ Book 2 contributes **5/5** base records and book 3 contributes **9/9**. Together
 | `remus-lupin`, `knight-bus`, `dementors` | The Knight Bus is passenger transport. In 3.5 the battered case supplies Lupin’s name and the stopped train is the scene of the Dementor encounter. | [p. 34](https://webapi.entab.info/api/image/TAFS/public/pdf/book15.pdf#page=34), [p. 64](https://webapi.entab.info/api/image/TAFS/public/pdf/book15.pdf#page=64), [p. 71](https://webapi.entab.info/api/image/TAFS/public/pdf/book15.pdf#page=71) |
 | `animagi`, `fidelius-charm`, `marauders`, `marauders-map` | Separate McGonagall’s class demonstration, the aliases on the map, the pub’s account of the Secret-Keeper and the Shack revelations. Lupin names James as Prongs in 3.18. Harry infers his father’s animal form at the lake; Lupin confirms it in 3.22. | [p. 87](https://webapi.entab.info/api/image/TAFS/public/pdf/book15.pdf#page=87), [p. 148](https://webapi.entab.info/api/image/TAFS/public/pdf/book15.pdf#page=148), [p. 156](https://webapi.entab.info/api/image/TAFS/public/pdf/book15.pdf#page=156), [p. 264](https://webapi.entab.info/api/image/TAFS/public/pdf/book15.pdf#page=264), [p. 305](https://webapi.entab.info/api/image/TAFS/public/pdf/book15.pdf#page=305), [p. 313](https://webapi.entab.info/api/image/TAFS/public/pdf/book15.pdf#page=313) |
 | `patronus`, `hermione-time-turner` | Lupin teaches the charm using a Boggart in 3.12. Hermione names the device and Harry sees his own stag Patronus in 3.21. | [p. 179](https://webapi.entab.info/api/image/TAFS/public/pdf/book15.pdf#page=179), [p. 180](https://webapi.entab.info/api/image/TAFS/public/pdf/book15.pdf#page=180), [p. 293](https://webapi.entab.info/api/image/TAFS/public/pdf/book15.pdf#page=293), [p. 305](https://webapi.entab.info/api/image/TAFS/public/pdf/book15.pdf#page=305) |
+
+### Books four through seven · codex disclosure checks
+
+The addendum identifies the novel passages for **5/5** fourth-book, **7/7** fifth-book, **5/5** sixth-book and **7/7** seventh-book records. Across the seven novels the count is **63/63 base codex records** with at least one opening description or staged claim checked against the text. A record with several eras can still contain unverified claims.
+
+Apply four changes to reader-facing gates. The Order’s name reaches Harry outdoors in 5.3. The unexplained corridor dreams begin in 5.1. The Ministry leaflet names Side-Along Apparition in 6.3. Xenophilius wears the symbol in 7.8, well before he explains it in 7.21. Offer early descriptions at the discovery scene and hold the later identities or interpretations for their own chapters. The addendum links the primary text for each.
 
 ### Record checks and continuation
 
@@ -69,5 +75,5 @@ Book 2 contributes **5/5** base records and book 3 contributes **9/9**. Together
   - **Book 5.** [Birmingham, ch. 24](https://webapi.entab.info/api/image/TAFS/public/pdf/book17.pdf#page=468) is an observed waypoint. [Luna’s account, ch. 35](https://webapi.entab.info/api/image/TAFS/public/pdf/book17.pdf#page=705) locates her group in the planet room after the split.
   - **Book 6.** [Chapter 8](https://www.hp-lexicon.org/source/the-harry-potter-novels/hbp/hbp8/) distinguishes Tonks’s escort from Snape’s. [Chapter 27](https://www.litcharts.com/lit/harry-potter-and-the-half-blood-prince/chapter-twenty-seven-the-lightning-struck-tower) places the return to Hogsmeade before the flight to the tower.
   - **Book 7.** The chapter 23 guide could not be retrieved in this pass. The [official Dobby account](https://www.harrypotter.com/features/chapter-that-made-us-fall-in-love-with-dobby) identifies the first rescue party. [Chapter 36](https://www.hp-lexicon.org/source/the-harry-potter-novels/dh/dh36/) covers the last battle and subsequent visit to the study. The mental station remains outside the physical route.
-- Next pass: enumerate the remaining prominent first-year labels and journey assertions; start with chapters 2–7 (zoo, letters, shopping, rail and water transfers, arrival) and the named figures from chapters 8–17. Record claim-level decisions and direct locators, then carry the same ledger through books 2–7. Check intermediate passengers and legs still lacking direct evidence across the 38 journeys, first disclosures across the remaining 24 codex entries (books 4–7), later-era claims across all 63, and report remaining unverified proper nouns and adaptations. The absence of dangling IDs measures structure only.
+- Next pass: enumerate the remaining prominent first-year labels and journey assertions; start with chapters 2–7 (zoo, letters, shopping, rail and water transfers, arrival) and the named figures from chapters 8–17. Record claim-level decisions and direct locators, then carry the same ledger through books 2–7. Check intermediate passengers and legs still lacking direct evidence across the 38 journeys, later-era claims across all 63 codex entries, and report remaining unverified proper nouns and adaptations. The absence of dangling IDs measures structure only.
 - No Claude research-review file existed at verification. Reopen on new questions or research changes. No pack status edit belongs to this audit.
