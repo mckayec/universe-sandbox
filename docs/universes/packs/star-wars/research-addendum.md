@@ -6,6 +6,19 @@ Audited research commit `22beb2abb032d67bb612d01ced55e06b2f2f07c0` · 2026-12-22
 
 Keep the 2026 film and the respective anthology episodes individually selectable. A television biography or retrospective can support a reference label without moving a later identity, rescue, or relationship into the earlier work.
 
+### Numbered-film dates in the licensed chronology
+
+In *Star Wars: Timelines* (DK, 2023), the Obi-Wan Kenobi spread, printed pp. 96–97, gives the following dates for identifiable on-screen events. Open the full-resolution publisher image and look for **Obi-Wan Kenobi** and page numbers **96–97**. A search-service rendering of this asset showed a different spread. The dates below were read on the publisher image in the browser. [Publisher catalogue](https://prhcomics.com/book/?isbn=9780744060874), [publisher image, pp. 96–97](https://assetbucketpublic.7169.prh.com/9780/744/060/874/sales-assets/9780744060874_9780744060874_Interior_3.jpg).
+
+| Film | Year | Event dated on the spread |
+|---|---|---|
+| I | 32 BBY | On Naboo, Obi-Wan pledges to train Anakin after Qui-Gon falls. |
+| II | 22 BBY | Obi-Wan learns of the clone army on Kamino. The Geonosis arena battle has its own entry in the same year. |
+| III | 19 BBY | Obi-Wan confronts Anakin on Mustafar. A separate entry places the delivery of infant Luke to the Lars household in the same year. |
+| IV | 0 | The Death Star encounter belongs at the Yavin epoch. The base packet’s S288, pp. 194–195, supplies the more precise label for the battle itself. |
+
+The audited base plus this spread supply licensed event-year evidence for **4/9 numbered films**. V, VI, VII, VIII and IX still need direct date locators. The specific battle pages listed in the base packet have a different denominator: only Yavin’s battle spread has been inspected at the listed pages. Do not represent the character spread as a reading of the three battles’ dedicated pages.
+
 ## 2. Structure
 
 Retain the separation between Vanqor and Florrum in the research notes. Hondo's biography locates his encounter on Vanqor and his base on Florrum. The official clip description places the crash on Florrum. Only the detention endpoint is secure across the sources. Offer the provisional origin in the evidence note, without a precise plotted line. [SW-A]
