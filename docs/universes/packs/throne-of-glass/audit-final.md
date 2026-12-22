@@ -281,3 +281,15 @@ Screenshots looked at (`shots/final-tech-*.jpg`, all < 300 KB): final-tech-3840x
 Non-blocking known gaps: the overview note still says "Some chapter-guide details are still awaiting a full canon audit" — now conservative after the canon sign-off; a one-line copy update can follow in a later revision without blocking release. The phone tab row scrolls inside its strip (About partly off-screen at 390 px; shared card layout, same as Wheel of Time and Middle-earth). Chapter-level gating and cross-series links are not built (engine limits, per build-report.md). Software GL and emulation only; no physical device.
 
 Technical: approved at 267d724eb818149564034baa0cd9d4ba30750b98
+
+## Integration delta · 2026-12-22T00:21:27Z · ChatGPT
+
+PR #58, `12399a582637b677471762d1b51d7d750dade4f4`, merges `7f685037b5d4013294095b950c81ac6601e0912a` into the previously audited `267d724eb818149564034baa0cd9d4ba30750b98`. Compared both complete Git trees and read the PR files at the integrated head. The pack blob `15a25b12e365045c35593d1bec5e3a92d2837224` and its focused canon test are identical to the first parent. Earlier findings and scope exclusions still apply.
+
+The PR against the integration base adds the pack and its canon test. The other three files add its ID to the registry, the simulator catalogue and the standalone page test list while retaining Wheel of Time. The catalogue points to the same pack ID as the registry.
+
+Independently ran the exact-head pack suite (5/5 tests passed). Compared the approved and integrated gate functions on the actual pack at 9/9 states (before book selection and all eight completed-book gates). Ordered place keys, visible names, displayed parents, event IDs and journey IDs matched in every state tested. These were function checks. GitHub [run 50930462581](https://github.com/mckayec/universe-sandbox/actions/runs/50930462581) separately records successful build, unit tests, distribution, standalone browser pages and mobile touch checks at this head. No fresh manual screenshot or physical-device review in this delta.
+
+Claude owns the next step under D22 for this exact head. A further conflict resolution or changed head requires another delta check.
+
+Canon: approved at 12399a582637b677471762d1b51d7d750dade4f4 for the previously reviewed scope.

@@ -124,7 +124,9 @@
   /* Flatten worlds and their sites into one place index: key "world" or "world/site".
      Each entry: {key, kind:"world"|"site", world, site, item, parentKey, gate, depth}.
      A site's parent is another site (`parent`) or its world. The effective gate is the largest gate on the chain, so
-     a child never shows before its parent. With `books`, a record's `ch` (chapter) refines its gate (itemGate). */
+     a child never shows before its parent, unless the site sets `lift:true`: then its own gate applies (never earlier
+     than its world) and, until the parent opens, views list it under its nearest open ancestor (see shownParent).
+     With `books`, a record's `ch` (chapter) refines its gate (itemGate). */
   function placeIndex(worlds, books) {
     const gateOf = (x, def) => (books ? itemGate(books, x, def) : firstOf(x, def));
     const by = {};
@@ -154,7 +156,7 @@
           gate:
             s.first == null && !ARR(s.books).length && s.ch == null
               ? pe.gate
-              : Math.max(pe.gate, gateOf(s, Math.ceil(pe.gate))),
+              : Math.max(s.lift ? we.gate : pe.gate, gateOf(s, Math.ceil(pe.gate))),
           depth: pe.depth + 1,
         };
         by[k] = e;
@@ -182,6 +184,15 @@
       e = e.parentKey ? idx.by[e.parentKey] : null;
     }
     return out;
+  }
+
+  /* the nearest ancestor of a place that is open (isOpen(entry)); null for a world. Only `lift` sites can be open
+     while an ancestor is still closed, so for every other place this is simply its parent. */
+  function shownParent(idx, key, isOpen) {
+    const e = idx.by[key];
+    let p = e && e.parentKey ? idx.by[e.parentKey] : null;
+    while (p && !isOpen(p)) p = p.parentKey ? idx.by[p.parentKey] : null;
+    return p ? p.key : null;
   }
 
   /* direct children of a place (or the worlds, for null), in pack order */
@@ -216,7 +227,66 @@
     });
   }
 
+  /* ---------- EC-5: opt-in reference layers (`extras`, card packs) ---------- */
+
+  /* pack.extras → [{id, name, from, tip}]: switches that are off until the reader turns them on and are offered only
+     once book `from` is reached (e.g. a volume's appendices). Unknown or duplicate ids are dropped. */
+  function normExtras(list, bookIds) {
+    const ids = ARR(bookIds).map(Number);
+    const seen = new Set();
+    return ARR(list)
+      .filter(x => x && /^[a-z0-9_-]+$/.test(String(x.id)) && !seen.has(String(x.id)) && seen.add(String(x.id)))
+      .map(x => ({
+        id: String(x.id),
+        name: x.name || String(x.id),
+        from: ids.includes(Number(x.from)) ? Number(x.from) : ids.length ? Math.min(...ids) : 1,
+        tip: x.tip || '',
+        hidden: x.hidden || '',
+      }));
+  }
+
+  /* may an item with `layer` (and optional `layerFree`) show? on: Set of switched-on extra ids whose `from` is open;
+     isOpen(gate): the reading gate. `layerFree:b` = from book b the item no longer needs its layer (a later book
+     discloses it too). Items without `layer` always pass. */
+  function extraOk(x, on, isOpen) {
+    if (!x || x.layer == null) return true;
+    if (x.layerFree != null && isOpen(x.layerFree)) return true;
+    return !!on && on.has(String(x.layer));
+  }
+
+  /* a `more` line [book, text, layer?, layerFree?]: like `layerFree` on an item, the fourth element is the book
+     from which the line no longer needs its layer */
+  function moreOk(m, on, isOpen) {
+    if (!m || !isOpen(m[0])) return false;
+    if (m[2] == null) return true;
+    if (m[3] != null && isOpen(m[3])) return true;
+    return !!on && on.has(String(m[2]));
+  }
+
+  /* the display name at a gate: `names:[[book, name], ...]` replaces `name` once that book is open */
+  function nameAt(x, isOpen) {
+    let n = x && x.name;
+    ARR(x && x.names).forEach(r => {
+      if (r && isOpen(r[0])) n = r[1];
+    });
+    return n;
+  }
+
+  /* the display kind at a gate: `types:[[book, type], ...]` replaces `type` (or `status`) once that book is open */
+  function typeAt(x, isOpen) {
+    let t = x && (x.type || x.status);
+    ARR(x && x.types).forEach(r => {
+      if (r && isOpen(r[0])) t = r[1];
+    });
+    return t;
+  }
+
   const api = {
+    normExtras,
+    extraOk,
+    moreOk,
+    nameAt,
+    typeAt,
     normSpoilers,
     validBook,
     resolveBook,
@@ -226,6 +296,7 @@
     placeIndex,
     open,
     chain,
+    shownParent,
     children,
     placeKey,
     eventPlaces,

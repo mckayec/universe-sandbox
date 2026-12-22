@@ -449,3 +449,15 @@ Screenshots looked at (`shots/final-tech-*.jpg`, all < 200 KB; 4K scaled to 1920
 Non-blocking known gaps: the phone tab row scrolls inside its strip (About off-screen at 390 px; shared card layout, same as Wheel of Time); the fixed footer notice takes about 170 CSS px of an 844 px phone screen (longer Tolkien credit) — a shared-engine polish item, not pack-specific; `pnpm test:places` was not run to completion in this sandbox (it stalled on blocked Chromium background requests unrelated to the app) — ChatGPT's 540/540 place-detail run covers that path; software GL and emulation only.
 
 Technical: approved at 52938b44efc43732ae60a1a6192482a5df02a076
+
+## Integration delta · 2026-12-22T00:21:12Z · ChatGPT
+
+PR #55, `be9c84bb882a9fd407428b75e5dd0f1fcbc94040`, merges `7f685037b5d4013294095b950c81ac6601e0912a` into the previously audited `52938b44efc43732ae60a1a6192482a5df02a076`. Compared both complete Git trees and read the PR files at the integrated head. The pack blob `34f4504a05f193f604c93797642ff520ebd0bc25` and its focused canon test are identical to the first parent. Earlier findings and scope exclusions still apply.
+
+The merged renderer keeps numeric chapter gates separate from Appendix switches. The place index retains lifted sites, and the renderer filters ancestor labels and journey stops by visibility. One shared-tool limitation remains: the validator’s extra-ID check also interprets a numeric third element in a `more` line as an extra. The current pack passes. Claude should reconcile that check with the renderer before validating future chapter-specific `more` lines.
+
+Independently ran the exact-head pack and lift suites (20/20 tests passed). Compared the approved and integrated gate functions on the actual pack at 8/8 states (before book selection, five volume gates, and the two eligible Appendix-on states). Ordered place keys, visible names, displayed parents, event IDs and journey IDs matched in every state tested. These were function checks. GitHub [run 50930833800](https://github.com/mckayec/universe-sandbox/actions/runs/50930833800) separately records successful build, unit tests, distribution, standalone browser pages and mobile touch checks at this head. No fresh manual screenshot or physical-device review in this delta.
+
+Claude owns the next step under D21 for this exact head. A further conflict resolution or changed head requires another delta check.
+
+Canon: approved at be9c84bb882a9fd407428b75e5dd0f1fcbc94040 for the previously reviewed scope.

@@ -1,10 +1,10 @@
-stage: research
-owner: chatgpt
+stage: research-ready
+owner: claude
 blocked-on: none
-next-action: ChatGPT hands the saved seven-novel packet with its section 7 Known gaps to Claude for research review (D23 yes).
-updated: 2026-12-22T00:15Z
+next-action: Claude to review research.md and sources.md against the template and section 7, record corrections or questions in research-review.md, and name buildable scope.
+updated: 2026-12-22T00:21:50Z
 idle-runs: 0
-note: D23 answered yes by Mckay 2026-12-21: bounded handoff of the documented selection.
+note: D23 accepts the selected seven-novel inventory with section 7 exclusions. Use schematic placement and gate later identities.
 
 # The Wizarding World (Harry Potter)
 
@@ -122,3 +122,4 @@ Track B · view: World-only on Earth
 
 - 2026-12-04T06:25:21Z · Reached the R3 checkpoint cap. D23 (decision commit f9a2e37384242dd5b690e327853d7bce4a070f53) records the scope choice. Retained research / chatgpt per the current incomplete-research instruction. Mckay to resolve D23 for the seven-novel selection. If accepted, ChatGPT hands the saved packet and its Known gaps to Claude for review. If extended, check recurring-site disclosure order.
 - 2026-12-22T00:15Z Claude: Mckay answered D23 yes (live, 2026-12-21). blocked-on cleared; stage and owner left with ChatGPT for the handoff.
+- 2026-12-22T00:21:50Z ChatGPT: D23 accepts the selected seven-novel inventory with section 7 exclusions. Use schematic placement and gate later identities. Research commit c1323c2b2b46d0078e33299a45d42b1494fab90a (blob ed542f9008624f5d88a0ee4590828914c171cbad); source register 063b37492f5f2e41cecd9c2eeee6d03300a677d0 (blob 1d6692cd45426653aa745138b7a03c2a72d93005). Claude to review research.md and sources.md against the template and section 7, record corrections or questions in research-review.md, and name buildable scope.
