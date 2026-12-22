@@ -19,6 +19,7 @@ export type UniversePackId =
   | 'hierarchy'
   | 'wheel-of-time'
   | 'lord-of-the-rings'
+  | 'harry-potter'
   | 'star-wars';
 export type UniversePackStatus = 'ready' | 'atlas' | 'source-required';
 export type LocationScale = 'universe' | 'galaxy' | 'cluster' | 'system' | 'world' | 'surface';
@@ -291,6 +292,15 @@ export const UNIVERSE_PACKS: readonly UniversePackDefinition[] = [
     '#8fae7c',
     'atlas/?pack=lord-of-the-rings',
     'Selected scenes from every chapter of the five volumes; places are listed without positions. Unofficial fan work.',
+  ),
+  atlasPack(
+    'harry-potter',
+    'The Wizarding World Atlas',
+    'Harry Potter',
+    "J. K. Rowling's seven Harry Potter novels as linked place cards, events and journeys, gated by the last book you finished.",
+    '#e2b85c',
+    'atlas/?pack=harry-potter',
+    'Selected scenes from every chapter of the seven novels; places are listed without positions. Unofficial fan work.',
   ),
   plannedPack(
     'star-wars',

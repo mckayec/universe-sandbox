@@ -73,6 +73,7 @@ const PACKS = [
   'hierarchy',
   'wheel-of-time',
   'lord-of-the-rings',
+  'harry-potter',
 ];
 /* Atlases whose pack opens straight onto a planet surface (PACK_FORMAT 20.4 `start`). Under software WebGL
    (SwiftShader on CI) the first surface frames take tens of seconds of GPU work, and the page's main thread
