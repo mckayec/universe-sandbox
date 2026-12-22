@@ -29,7 +29,18 @@ Little Hangleton contains the village pub. The Riddle estate overlooks the villa
 | `cook-reports-arrest` | 4.1 · `hanged-man-pub` | In the earlier investigation, the cook tells the villagers of Frank’s arrest. The report fuels speculation about the gardener. [HP-B, HP-C] |
 | `bryce-questioned` | 4.1 · `great-hangleton-police-station` | The next morning Frank maintains his innocence and describes a boy he saw. Distinguish his testimony from the police response and villagers’ judgment. [HP-B] |
 
+### First-year events omitted from chapters 10 and 13
+
+| ID | Chapter and place | Evidence for the build |
+|---|---|---|
+| `first-levitation-lesson` | 1.10 · Charms lesson, within `hogwarts-castle` | Hermione lifts a feather during Flitwick’s lesson. Ron uses the same charm in the later bathroom rescue. Preserve the order and the separate rooms. [Novel, PDF p. 131](https://canonburyprimaryschool.co.uk/wp-content/uploads/2016/01/Joanne-K.-Rowling-Harry-Potter-Book-1-Harry-Potter-and-the-Philosophers-Stone-EnglishOnlineClub.com_.pdf#page=131), [official charm entry](https://www.harrypotter.com/fact-file/spells/the-levitation-charm) |
+| `flamel-card-recognized` | 1.13 · `gryffindor-common-room` | A Chocolate Frog card brings Flamel’s name back to Harry. Hermione then supplies the explanation from a book. Add a link from the common room and distinguish this discovery from the library search. [Novel, PDF pp. 163–165](https://canonburyprimaryschool.co.uk/wp-content/uploads/2016/01/Joanne-K.-Rowling-Harry-Potter-Book-1-Harry-Potter-and-the-Philosophers-Stone-EnglishOnlineClub.com_.pdf#page=164), [official account](https://www.harrypotter.com/features/every-time-books-were-the-real-heroes) |
+| `forest-conversation-overheard` | 1.13 · `forbidden-forest` | After the match, Harry follows Snape by broom and listens from a beech tree while Snape and Quirrell speak below. Harry hears only part of the conversation. His conclusion about Snape is an inference. Update the first-year forest card and §2 era description. [Novel, PDF pp. 169–170](https://canonburyprimaryschool.co.uk/wp-content/uploads/2016/01/Joanne-K.-Rowling-Harry-Potter-Book-1-Harry-Potter-and-the-Philosophers-Stone-EnglishOnlineClub.com_.pdf#page=169), [chapter 13 guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps13/) |
+
 ## 5. Journeys
+
+**`detention-unicorn-trail` · book 1 chapter 15.** At a fork in the forest, Hagrid leads Hermione and Harry one way, while Malfoy and Neville take Fang the other way. After Neville’s false alarm, Hagrid switches Harry and Neville. Harry, Malfoy and Fang reach the dead unicorn. Firenze intervenes after Malfoy and Fang flee. Use the forest as the parent for this schematic journey. Do not reuse the later Aragog hollow for its clearing. [Novel, PDF pp. 187–192](https://canonburyprimaryschool.co.uk/wp-content/uploads/2016/01/Joanne-K.-Rowling-Harry-Potter-Book-1-Harry-Potter-and-the-Philosophers-Stone-EnglishOnlineClub.com_.pdf#page=187), [chapter 15 guide](https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps15/), [official Firenze entry](https://www.harrypotter.com/fact-file/characters-and-pets/firenze).
+
 
 Preserve `harry-to-privet-drive` as two modes. Hagrid reports flying over Bristol. The motorbike lands on the road and Dumbledore carries Harry over the low garden wall to the doorstep. The book supplies neither a continuous flight path nor an exact landing pin. [HP-A, HP-D]
 
