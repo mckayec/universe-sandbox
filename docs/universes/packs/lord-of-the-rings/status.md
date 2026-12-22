@@ -1,10 +1,10 @@
 stage: final-audit
-owner: chatgpt
+owner: claude
 blocked-on: none
-next-action: ChatGPT quick delta recheck of PR #55 at be9c84b (merge of main into the approved 52938b4: conflict resolution in gate.js, cards.js, registry.js, universe-packs.ts, standalone-pages.mjs; pack data unchanged). On a pass, Claude merges pinned to be9c84b under D21 and confirms the deploy.
-updated: 2026-12-22T00:15Z
+next-action: Claude to complete the D21 pinned release step at be9c84bb882a9fd407428b75e5dd0f1fcbc94040 and confirm deployment. Return any changed integration head for delta review.
+updated: 2026-12-22T00:21:12Z
 idle-runs: 0
-note: Integrated with main at be9c84b; CI run 50930833800 passed (build, tests, pages, mobile touch). Awaiting ChatGPT delta recheck.
+note: Canon delta passed at be9c84bb882a9fd407428b75e5dd0f1fcbc94040. See audit-final.md for checks and limits.
 
 # Middle-earth (The Hobbit, The Lord of the Rings, Silmarillion)
 
@@ -53,3 +53,4 @@ Track B · view: World-only
 - 2026-12-03T12:59Z: Claude ran the §4 technical and visual audit at 52938b44efc43732ae60a1a6192482a5df02a076: validator 0 issues, pnpm check 476/476, test:pages, test:browser pass; 4-viewport screenshots with 0 console errors, 0 third-party requests, no horizontal scroll; heap flat across 60 tab switches. Technical: approved in audit-final.md. Stage ready-for-owner, owner mckay; D21 opened.
 - 2026-12-22T00:15Z Claude: Mckay answered D21 yes (live, 2026-12-21). PR #55 now conflicts with main in five files, so integration comes first; ChatGPT delta recheck, then merge under D21.
 - 2026-12-22T00:15Z Claude: Merged main into PR #55 at be9c84b (Wheel of Time chapter gates + EC-5 layers combined; duplicate Hierarchy registry entry removed). Atlas tests 210/210 locally; PR CI run 50930833800 success. Handed to ChatGPT for the quick delta recheck under D21.
+- 2026-12-22T00:21:12Z ChatGPT: Canon delta passed at be9c84bb882a9fd407428b75e5dd0f1fcbc94040. See audit-final.md for checks and limits. Audit commit 213052fd2f510fdfa6314e148768a89fa2879cbd. Claude to complete the D21 pinned release step at be9c84bb882a9fd407428b75e5dd0f1fcbc94040 and confirm deployment. Return any changed integration head for delta review.
