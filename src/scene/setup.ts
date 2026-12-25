@@ -9,16 +9,41 @@ import { ShaderPass } from 'three/examples/jsm/postprocessing/ShaderPass.js';
 import { CSS2DRenderer } from 'three/examples/jsm/renderers/CSS2DRenderer.js';
 import { setNebulaRenderer } from '../nebula-hd.ts';
 import { detectDeviceTier, loadPreferences, PerformanceMonitor } from '../exhibit-runtime.ts';
+import {
+  isTouchHardware,
+  LITE_STORAGE_KEY,
+  liteFromQuery,
+  parseStoredLite,
+  wantsLiteRendering,
+  type DeviceSignals,
+} from '../device-profile.ts';
 
+const deviceSignals: DeviceSignals = {
+  userAgent: navigator.userAgent,
+  platform: navigator.platform,
+  maxTouchPoints: navigator.maxTouchPoints,
+  coarsePointer: matchMedia('(pointer: coarse)').matches,
+  anyFinePointer: matchMedia('(any-pointer: fine)').matches,
+  deviceMemory: (navigator as Navigator & { deviceMemory?: number }).deviceMemory,
+};
+/** `?lite=1` / `?lite=0` is remembered, so an installed home-screen app keeps the choice. */
+function liteOverride(): boolean | null {
+  const fromQuery = liteFromQuery(location.search);
+  try {
+    if (fromQuery !== null) localStorage.setItem(LITE_STORAGE_KEY, fromQuery ? '1' : '0');
+    return fromQuery ?? parseStoredLite(localStorage.getItem(LITE_STORAGE_KEY));
+  } catch {
+    return fromQuery;
+  }
+}
 export const container = document.querySelector<HTMLDivElement>('#viewport')!,
   scene = new THREE.Scene(),
-  isIPadDesktopMode = navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1,
-  mobileHardware =
-    (/Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || isIPadDesktopMode) &&
-    matchMedia('(pointer: coarse)').matches,
-  isCompact = mobileHardware;
-export const preferences = loadPreferences(matchMedia('(prefers-reduced-motion: reduce)').matches),
-  deviceTier = detectDeviceTier(isCompact),
+  // Touch tablets stay compact even when the browser requests the desktop site (Silk, Chrome on Android).
+  mobileHardware = isTouchHardware(deviceSignals),
+  isCompact = mobileHardware,
+  liteRendering = wantsLiteRendering(deviceSignals, liteOverride());
+export const preferences = loadPreferences(matchMedia('(prefers-reduced-motion: reduce)').matches || liteRendering),
+  deviceTier = detectDeviceTier(isCompact, liteRendering),
   performanceMonitor = new PerformanceMonitor();
 scene.fog = new THREE.FogExp2(0x050711, 0.004);
 export const camera = new THREE.PerspectiveCamera(52, innerWidth / innerHeight, 0.1, 4000),
@@ -31,9 +56,9 @@ camera.lookAt(viewTarget);
 function createRenderer(): THREE.WebGLRenderer {
   try {
     return new THREE.WebGLRenderer({
-      antialias: deviceTier !== 'mobile',
+      antialias: deviceTier !== 'mobile' && deviceTier !== 'lite',
       alpha: true,
-      powerPreference: 'high-performance',
+      powerPreference: deviceTier === 'lite' ? 'default' : 'high-performance',
     });
   } catch (error) {
     const notice = document.createElement('div');
@@ -48,9 +73,12 @@ function createRenderer(): THREE.WebGLRenderer {
   }
 }
 export const renderer = createRenderer();
-renderer.setPixelRatio(
-  Math.min(devicePixelRatio, deviceTier === 'performance' ? 2 : deviceTier === 'balanced' ? 1.75 : 1.35),
-);
+// Highest pixel ratios per tier; quality.ts scales below these. Lite renders at no more than one pixel per CSS pixel.
+export const RENDERER_RATIO_CAP =
+    deviceTier === 'performance' ? 2 : deviceTier === 'balanced' ? 1.75 : deviceTier === 'lite' ? 1 : 1.35,
+  COMPOSER_RATIO_CAP =
+    deviceTier === 'performance' ? 1.8 : deviceTier === 'balanced' ? 1.55 : deviceTier === 'lite' ? 0.9 : 1.2;
+renderer.setPixelRatio(Math.min(devicePixelRatio, RENDERER_RATIO_CAP));
 renderer.setSize(innerWidth, innerHeight);
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
@@ -69,10 +97,8 @@ export const lensingPass = new ShaderPass({
 });
 setNebulaRenderer(renderer, deviceTier);
 export const composer = new EffectComposer(renderer),
-  BASE_BLOOM = deviceTier === 'mobile' ? 0.48 : 0.66;
-composer.setPixelRatio(
-  Math.min(devicePixelRatio, deviceTier === 'performance' ? 1.8 : deviceTier === 'balanced' ? 1.55 : 1.2),
-);
+  BASE_BLOOM = deviceTier === 'mobile' || deviceTier === 'lite' ? 0.48 : 0.66;
+composer.setPixelRatio(Math.min(devicePixelRatio, COMPOSER_RATIO_CAP));
 composer.addPass(new RenderPass(scene, camera));
 composer.addPass(lensingPass);
 export const bloom = new UnrealBloomPass(new THREE.Vector2(innerWidth, innerHeight), BASE_BLOOM, 0.72, 0.9);

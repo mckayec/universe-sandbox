@@ -2643,6 +2643,79 @@ dd {
   font-size: 12px;
   font-weight: 500;
 }
+/* Kids Add tray: every object as a big button, above the Kids bar. */
+.kids-picker {
+  position: absolute;
+  z-index: 14;
+  left: 50%;
+  bottom: calc(max(14px, var(--safe-bottom)) + 102px);
+  width: min(760px, calc(100vw - 24px));
+  max-height: min(60vh, calc(100dvh - 190px));
+  overflow-y: auto;
+  padding: 12px;
+  transform: translateX(-50%);
+  border: 1px solid #5c6b8866;
+  border-radius: 22px;
+  background: #0b1222f2;
+  box-shadow: 0 16px 45px #000a;
+  overscroll-behavior: contain;
+}
+.kids-picker[hidden] {
+  display: none;
+}
+.kids-picker-title {
+  margin: 0 4px 10px;
+  color: #e9efff;
+  font:
+    600 16px system-ui,
+    sans-serif;
+}
+.kids-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  gap: 8px;
+}
+.kids-picker button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 84px;
+  padding: 10px 6px;
+  color: #e9efff;
+  border: 1px solid #5c6b8888;
+  border-radius: 16px;
+  background: #151d2c;
+  font:
+    600 14px/1.15 system-ui,
+    sans-serif;
+  text-align: center;
+  cursor: pointer;
+}
+.kids-picker button.active {
+  border-color: #9bb7ff;
+  background: #2a4a8a;
+}
+.kids-picker button:focus-visible {
+  outline: 3px solid #ffd36b;
+  outline-offset: 2px;
+}
+.kids-icon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+}
+.kids-icon .swatch {
+  transform: scale(1.45);
+}
+.kids-icon .swatch.lenticular {
+  transform: scale(1.45) scaleY(0.55);
+}
+.kids-icon .swatch.elliptical {
+  transform: scale(1.45) scaleX(0.78);
+}
 .kids-mode .universe-toolbar,
 .kids-mode .tool-panel,
 .kids-mode .zoom-controls,

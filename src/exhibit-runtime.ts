@@ -2,7 +2,7 @@ import { parseFeedbackMode, type FeedbackMode } from './feedback.ts';
 
 export type RealismMode = 'exhibit' | 'educational' | 'realistic';
 export type EffectsMode = 'full' | 'gentle';
-export type DeviceTier = 'mobile' | 'balanced' | 'performance';
+export type DeviceTier = 'lite' | 'mobile' | 'balanced' | 'performance';
 
 export type ExhibitPreferences = {
   realism: RealismMode;
@@ -54,13 +54,15 @@ export function transferFactor(mode: RealismMode) {
   return mode === 'exhibit' ? 1 : mode === 'educational' ? 0.65 : 0.38;
 }
 
-export function detectDeviceTier(compact: boolean): DeviceTier {
+export function detectDeviceTier(compact: boolean, lite = false): DeviceTier {
   const cores = typeof navigator === 'undefined' ? 4 : navigator.hardwareConcurrency || 4;
   const memory =
     typeof navigator === 'undefined' ? 4 : ((navigator as Navigator & { deviceMemory?: number }).deviceMemory ?? 4);
   // Viewport width is a layout concern, not a reliable measure of GPU capability.
   // Only a genuinely mobile/coarse-pointer device is passed as compact; desktop
   // browsers can then let the adaptive monitor tune quality from observed FPS.
+  // Low-end tablets (Amazon Fire and other 2 GB devices) get the lightest renderer.
+  if (lite) return 'lite';
   if (compact) return 'mobile';
   if (cores >= 10 && memory >= 8) return 'performance';
   return 'balanced';
