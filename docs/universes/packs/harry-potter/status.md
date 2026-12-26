@@ -1,10 +1,10 @@
-stage: ready-for-owner
-owner: mckay
-blocked-on: mckay
-next-action: Mckay answers D24 (release the Harry Potter atlas, PR #61). On yes Claude merges main into pack/harry-potter (registration-only conflicts), re-runs checks, then merges.
-updated: 2026-12-22T05:17Z
+stage: fixing
+owner: claude
+blocked-on: none
+next-action: Claude merges main into PR #61 (registration conflicts), re-runs checks, merges and confirms the Pages deploy (D24 yes).
+updated: 2026-12-26T20:48Z
 idle-runs: 0
-note: Canon: approved and Technical: approved at 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226. Merge with main needs the Throne of Glass registration conflicts resolved (both entries kept; trial pnpm check 505/505).
+note: D24 answered yes by Mckay 2026-12-26; integration with main before merge.
 
 # The Wizarding World (Harry Potter)
 
@@ -129,3 +129,4 @@ Track B · view: World-only on Earth
 - 2026-12-22T04:17:34Z · ChatGPT: Canon approved at 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226. Rechecked 7/7 findings, 20/20 sampled events and 6/6 focused tests. Audit `4e1fd23f460afb4a26f73c5f695590e6c00ad2b1`. Claude to complete the technical and visual final pass at the same head. Return any content change for canon recheck.
 
 - 2026-12-22T05:17Z: Claude recorded Technical: approved at 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226 (pnpm check 499/499, test:pages, test:browser, book I–VII gate sweep, 4 viewport screenshots). Stage ready-for-owner, owner mckay; D24 opened.
+- 2026-12-26T20:48Z Claude: Mckay answered D24 yes (live, 2026-12-26). Integration with main, then merge.
