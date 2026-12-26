@@ -20,6 +20,7 @@ export type UniversePackId =
   | 'wheel-of-time'
   | 'lord-of-the-rings'
   | 'throne-of-glass'
+  | 'harry-potter'
   | 'star-wars';
 export type UniversePackStatus = 'ready' | 'atlas' | 'source-required';
 export type LocationScale = 'universe' | 'galaxy' | 'cluster' | 'system' | 'world' | 'surface';
@@ -301,6 +302,15 @@ export const UNIVERSE_PACKS: readonly UniversePackDefinition[] = [
     '#a9c3d9',
     'atlas/?pack=throne-of-glass',
     'Built from chapter-by-chapter research of all eight books and the printed maps; places are listed without positions.',
+  ),
+  atlasPack(
+    'harry-potter',
+    'The Wizarding World Atlas',
+    'Harry Potter',
+    "J. K. Rowling's seven Harry Potter novels as linked place cards, events and journeys, gated by the last book you finished.",
+    '#e2b85c',
+    'atlas/?pack=harry-potter',
+    'Selected scenes from every chapter of the seven novels; places are listed without positions. Unofficial fan work.',
   ),
   plannedPack(
     'star-wars',
