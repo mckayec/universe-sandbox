@@ -15,5 +15,6 @@ window.ATLAS_REGISTRY = [
   {id: "wheel-of-time", title: "The Wheel of Time Atlas", blurb: "Robert Jordan · a chapter-gated preview of the opening of The Eye of the World", accent: "#7fa37c"},
   {id: "lord-of-the-rings", title: "The Middle-earth Atlas", blurb: "J.R.R. Tolkien · The Hobbit, The Lord of the Rings and The Silmarillion, gated by the books you have read", accent: "#8fae7c"},
   {id: "throne-of-glass", title: "The Throne of Glass Atlas", blurb: "Sarah J. Maas · eight books of places, scenes and journeys, gated by the last book you finished", accent: "#a9c3d9"},
-  {id: "harry-potter", title: "The Wizarding World Atlas", blurb: "J. K. Rowling · the seven Harry Potter novels, gated by the books you have read", accent: "#e2b85c"}
+  {id: "harry-potter", title: "The Wizarding World Atlas", blurb: "J. K. Rowling · the seven Harry Potter novels, gated by the books you have read", accent: "#e2b85c"},
+  {id: "star-wars", title: "The Star Wars Atlas", blurb: "Lucasfilm · the thirteen released films as a schematic galaxy, gated by the last film you watched", accent: "#f2c46a", parts: ["data"]}
 ];

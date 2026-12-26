@@ -54,12 +54,10 @@ try {
   assert.equal(await page.getByRole('heading', { name: 'Choose a universe' }).isVisible(), true);
   // Atlas packs (e.g. Cosmere) open their own page, so only check that the card is offered as an atlas.
   assert.match(await page.locator('[data-universe="cosmere"]').textContent(), /OPEN ATLAS/);
-  // planned packs must not claim a licence we do not have
+  // Star Wars was the last planned pack; it is now an atlas and must not claim a licence we do not have.
+  // (With no source-required pack left, the planned-pack details panel has nothing to open here.)
+  assert.match(await page.locator('[data-universe="star-wars"]').textContent(), /OPEN ATLAS/);
   assert.doesNotMatch(await page.locator('[data-universe="star-wars"]').textContent(), /licensed/i);
-  // Packs still awaiting source material show the details panel instead.
-  await page.locator('[data-universe="star-wars"]').click();
-  assert.equal(await page.locator('#pack-details').isVisible(), true);
-  assert.match(await page.locator('#pack-source').textContent(), /authorized source files/i);
   await page.getByRole('button', { name: 'Close universe library' }).click();
   await page.getByRole('button', { name: 'Exhibits' }).click();
   assert.equal(await page.getByRole('button', { name: /Witness a Supernova/ }).isVisible(), true);
