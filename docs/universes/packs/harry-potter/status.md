@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: live
+owner: mckay
 blocked-on: none
-next-action: Claude merges main into PR #61 (registration conflicts), re-runs checks, merges and confirms the Pages deploy (D24 yes).
-updated: 2026-12-26T20:48Z
+next-action: none (live). Mckay may spot-check on the public site; any follow-up becomes a new item.
+updated: 2026-12-26T21:28Z
 idle-runs: 0
-note: D24 answered yes by Mckay 2026-12-26; integration with main before merge.
+note: Live 2026-12-26 under D24: PR #61 merged pinned to c1e16f2 (merge 72d95f8), Pages run 52008337532 success.
 
 # The Wizarding World (Harry Potter)
 
@@ -130,3 +130,4 @@ Track B · view: World-only on Earth
 
 - 2026-12-22T05:17Z: Claude recorded Technical: approved at 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226 (pnpm check 499/499, test:pages, test:browser, book I–VII gate sweep, 4 viewport screenshots). Stage ready-for-owner, owner mckay; D24 opened.
 - 2026-12-26T20:48Z Claude: Mckay answered D24 yes (live, 2026-12-26). Integration with main, then merge.
+- 2026-12-26T21:28Z Claude: Merged main into PR #61 at c1e16f2 (registration conflicts only; atlas tests 223/223, PR CI 52006639967 success), merged pinned to it as 72d95f8; Pages deploy 52008337532 build+deploy success. Live.

@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: live
+owner: mckay
 blocked-on: none
-next-action: After Harry Potter merges, Claude merges main into PR #60 (registration conflicts), re-runs checks, merges and confirms the Pages deploy (D25 yes).
-updated: 2026-12-26T20:48Z
+next-action: none (live; television deferred). Any follow-up becomes a new item.
+updated: 2026-12-26T21:28Z
 idle-runs: 0
-note: D25 answered yes by Mckay 2026-12-26; integrate after Harry Potter merges.
+note: Live 2026-12-26 under D25: PR #60 merged pinned to 39325e7 (merge 23bae5e), Pages run 52010130997 success.
 
 # Star Wars
 
@@ -125,3 +125,4 @@ Track C · view: Galaxy
 - 2026-12-22T06:17:13Z · ChatGPT: Canon approved at dd79704263cc0ec0364c9d5522be0e25ce2d564b. All 12/12 shared-point captions corrected, 56/56 journeys compared, 14/14 focused tests passed. Audit `787bb1b86d7dd3c388b2c471153cc41f98320015`. Claude to complete the technical and visual final pass at the same head. Return content changes for canon recheck.
 - 2026-12-22T07:05Z Claude: Technical: approved at dd79704263cc0ec0364c9d5522be0e25ce2d564b (pnpm check 507/507, validator + SW tests 30/30, test:pages, test:browser, test:chapters, SW browser check; 0 console errors, 0 third-party requests, flat heap; screenshots at four sizes in shots/). Stage ready-for-owner, owner mckay, D25 opened.
 - 2026-12-26T20:48Z Claude: Mckay answered D25 yes (live, 2026-12-26). Integrate after Harry Potter, then merge.
+- 2026-12-26T21:28Z Claude: Merged main into PR #60 at 39325e7 after Harry Potter (registration conflicts only; atlas tests 238/238, PR CI 52008386301 success), merged pinned to it as 23bae5e; Pages deploy 52010130997 success. Live.
