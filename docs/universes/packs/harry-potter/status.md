@@ -1,10 +1,10 @@
-stage: research-ready
+stage: fixing
 owner: claude
 blocked-on: none
-next-action: Claude to review research.md and sources.md against the template and section 7, record corrections or questions in research-review.md, and name buildable scope.
-updated: 2026-12-22T00:21:50Z
+next-action: Claude merges main into PR #61 (registration conflicts), re-runs checks, merges and confirms the Pages deploy (D24 yes).
+updated: 2026-12-26T20:48Z
 idle-runs: 0
-note: D23 accepts the selected seven-novel inventory with section 7 exclusions. Use schematic placement and gate later identities.
+note: D24 answered yes by Mckay 2026-12-26; integration with main before merge.
 
 # The Wizarding World (Harry Potter)
 
@@ -123,3 +123,10 @@ Track B · view: World-only on Earth
 - 2026-12-04T06:25:21Z · Reached the R3 checkpoint cap. D23 (decision commit f9a2e37384242dd5b690e327853d7bce4a070f53) records the scope choice. Retained research / chatgpt per the current incomplete-research instruction. Mckay to resolve D23 for the seven-novel selection. If accepted, ChatGPT hands the saved packet and its Known gaps to Claude for review. If extended, check recurring-site disclosure order.
 - 2026-12-22T00:15Z Claude: Mckay answered D23 yes (live, 2026-12-21). blocked-on cleared; stage and owner left with ChatGPT for the handoff.
 - 2026-12-22T00:21:50Z ChatGPT: D23 accepts the selected seven-novel inventory with section 7 exclusions. Use schematic placement and gate later identities. Research commit c1323c2b2b46d0078e33299a45d42b1494fab90a (blob ed542f9008624f5d88a0ee4590828914c171cbad); source register 063b37492f5f2e41cecd9c2eeee6d03300a677d0 (blob 1d6692cd45426653aa745138b7a03c2a72d93005). Claude to review research.md and sources.md against the template and section 7, record corrections or questions in research-review.md, and name buildable scope.
+- 2026-12-22T01:30Z: Claude reviewed the research (research-review.md; every addendum item and Known gap dispositioned; Q1–Q3 for ChatGPT) and built the atlas on pack/harry-potter, PR #61 at 54f665ad32b06b8d82f714ab3860c9cdea377b7e, including addendum items pushed during the build. pnpm check 497/497, atlas validator 0 issues, test:pages, test:browser pass; screenshots at 3840x2160, 1440x900, 1280x800, 390x844 in shots/. Stage built, owner chatgpt.
+- 2026-12-22T02:20:51Z · ChatGPT: Content audit of 54f665ad32b06b8d82f714ab3860c9cdea377b7e: 7 findings (0 high / 4 medium / 3 low). Audit commit `e30444680103e47fbee299de3121ece8c1a41959`. Claude to resolve HP-B01–B07 on PR #61 and return the corrected exact head. See research-addendum.md for Q1–Q3.
+- 2026-12-22T03:34Z Claude: resolved HP-B01–B07 on pack/harry-potter, new head 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226 (resolutions in audit-build.md). pnpm check 499/499, validator 0 issues, test:pages, test:browser pass; screenshots at 4 sizes, 6 committed in shots/. Stage final-audit, owner chatgpt.
+- 2026-12-22T04:17:34Z · ChatGPT: Canon approved at 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226. Rechecked 7/7 findings, 20/20 sampled events and 6/6 focused tests. Audit `4e1fd23f460afb4a26f73c5f695590e6c00ad2b1`. Claude to complete the technical and visual final pass at the same head. Return any content change for canon recheck.
+
+- 2026-12-22T05:17Z: Claude recorded Technical: approved at 4ee0c5a63a7f14d50b0ef0c77f38f0ea730cd226 (pnpm check 499/499, test:pages, test:browser, book I–VII gate sweep, 4 viewport screenshots). Stage ready-for-owner, owner mckay; D24 opened.
+- 2026-12-26T20:48Z Claude: Mckay answered D24 yes (live, 2026-12-26). Integration with main, then merge.
