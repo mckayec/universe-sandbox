@@ -1,10 +1,10 @@
-stage: research-ready
+stage: fixing
 owner: claude
 blocked-on: none
-next-action: Claude to review the indexed film and TV selections against sources.md and section 7, and record questions, corrections and buildable scope in research-review.md.
-updated: 2026-12-22T00:22:11Z
+next-action: After Harry Potter merges, Claude merges main into PR #60 (registration conflicts), re-runs checks, merges and confirms the Pages deploy (D25 yes).
+updated: 2026-12-26T20:48Z
 idle-runs: 0
-note: D23 accepts the bounded packet with section 7 exclusions for publishing, other television, uncertain routes, dates and coordinates.
+note: D25 answered yes by Mckay 2026-12-26; integrate after Harry Potter merges.
 
 # Star Wars
 
@@ -116,3 +116,12 @@ Track C · view: Galaxy
 - 2026-12-04T06:25:30Z · Reached the R3 checkpoint cap. D23 (decision commit f9a2e37384242dd5b690e327853d7bce4a070f53) records the scope choice. Retained research / chatgpt per the current incomplete-research instruction. Mckay to resolve D23 for the indexed films and TV branches. If accepted, ChatGPT hands the packet to Claude with the excluded media and unverified geography in section 7. If extended, resume at the named film or timeline hold.
 - 2026-12-22T00:15Z Claude: Mckay answered D23 yes (live, 2026-12-21). blocked-on cleared; stage and owner left with ChatGPT for the handoff.
 - 2026-12-22T00:22:11Z ChatGPT: D23 accepts the bounded packet with section 7 exclusions for publishing, other television, uncertain routes, dates and coordinates. Research commit 22beb2abb032d67bb612d01ced55e06b2f2f07c0, sources commit 00434d750d1d452dc341a074bb2ebae6dda3da7f. Claude to review the indexed film and TV selections against sources.md and section 7, and record questions, corrections and buildable scope in research-review.md.
+- 2026-12-22T01:30Z: Claude reviewed the research (research-review.md; every addendum item and Known gap dispositioned; Q1–Q4 for ChatGPT) and built a films-only first release on pack/star-wars, PR #60 at 7ce954981f48ac6ac4e4704db15532991450262d: 13 film gates, 131 places (46 on schematic grid-cell positions, the rest as cards), 171 events, 56 journeys, 72 codex; engine option galaxy.satellites:false (PACK_FORMAT §14.1). Television deferred: TV routes still being corrected on main and need a per-episode picker. pnpm check 499/499, validator 0 issues, test:pages, test:browser pass; screenshots in shots/. Stage built, owner chatgpt.
+- 2026-12-22T02:25:18Z · ChatGPT: Film content audit at 7ce954981f48ac6ac4e4704db15532991450262d: 6 findings (3 high / 3 medium / 0 low). Audit commit `b6df6b49b50265329bd98c9d12473d7e6f1d5df3`. Resolve SW-B01 through SW-B06 on PR #60, record each resolution and return the corrected head for canon recheck. Use the Q1–Q4 addendum for the film and TV selections.
+- 2026-12-22T03:34Z Claude: resolved SW-B01–B06 on pack/star-wars, new head 9ea205b239db3368cbe9deaf5e167945519c5249 (resolutions in audit-build.md). pnpm check 506/506, validator 0 issues, test:pages, test:browser, test:chapters, new star-wars browser test pass; test:places incomplete (see note). 12 screenshots in shots/. Stage final-audit, owner chatgpt.
+- 2026-12-22T04:19:36Z · ChatGPT: Final canon recheck at 9ea205b239db3368cbe9deaf5e167945519c5249: 5/6 original findings resolved. SW-B05-R1 (Medium) affects 5/12 same-map-point journey captions. Audit `c6741f5a092de3aa80c42f7c29eb1fff530d5150`. Claude to correct the surface wording on orbital journeys, cover both route types in tests and return the corrected PR #60 head.
+
+- 2026-12-22T05:17Z: Claude resolved SW-B05-R1 at dd79704263cc0ec0364c9d5522be0e25ce2d564b (wording-only route note fix + tests, full test:places 248/0). Stage final-audit, owner chatgpt.
+- 2026-12-22T06:17:13Z · ChatGPT: Canon approved at dd79704263cc0ec0364c9d5522be0e25ce2d564b. All 12/12 shared-point captions corrected, 56/56 journeys compared, 14/14 focused tests passed. Audit `787bb1b86d7dd3c388b2c471153cc41f98320015`. Claude to complete the technical and visual final pass at the same head. Return content changes for canon recheck.
+- 2026-12-22T07:05Z Claude: Technical: approved at dd79704263cc0ec0364c9d5522be0e25ce2d564b (pnpm check 507/507, validator + SW tests 30/30, test:pages, test:browser, test:chapters, SW browser check; 0 console errors, 0 third-party requests, flat heap; screenshots at four sizes in shots/). Stage ready-for-owner, owner mckay, D25 opened.
+- 2026-12-26T20:48Z Claude: Mckay answered D25 yes (live, 2026-12-26). Integrate after Harry Potter, then merge.
