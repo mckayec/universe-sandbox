@@ -275,6 +275,22 @@
           '</dl>'
         : '';
     const src = x => (x.src ? '<p class="ca-src">Source: ' + ESC(x.src) + '</p>' : '');
+    /* EC-6 figure: an original inline SVG (pack data, no external files) with its own text alternative. `label`
+       marks it as an interpretation or schematic; it inherits the gate of the record that carries it. */
+    const fig = x => {
+      const f = x && x.fig;
+      if (!f || typeof f.svg !== 'string' || !/^\s*<svg[\s>]/.test(f.svg)) return '';
+      return (
+        '<figure class="ca-fig"><div class="ca-fig-art" role="img" aria-label="' +
+        ESC(f.alt || '') +
+        '">' +
+        f.svg.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/\son\w+="[^"]*"/gi, '') +
+        '</div><figcaption>' +
+        (f.label ? '<span class="ca-fig-label">' + ESC(f.label) + '</span> ' : '') +
+        ESC(f.caption || '') +
+        '</figcaption></figure>'
+      );
+    };
 
     /* ---------- header ---------- */
     /* chapter-level progress picker (books with `chapters`): one select, grouped by book */
@@ -534,7 +550,7 @@
         ESC(nm(x)) +
         '</h2>' +
         badges(x);
-      h += '<p class="ca-desc">' + ESC(x.desc || x.blurb || '') + '</p>' + more(x) + facts(x) + src(x);
+      h += '<p class="ca-desc">' + ESC(x.desc || x.blurb || '') + '</p>' + fig(x) + more(x) + facts(x) + src(x);
       if (x.note) h += '<p class="ca-note">' + ESC(x.note) + '</p>';
       const kids = shownKids(key);
       if (kids.length)
@@ -688,6 +704,7 @@
           .join('') +
         '</ol>' +
         (j.text ? '<p>' + ESC(j.text) + '</p>' : '') +
+        fig(j) +
         (j.note ? '<p class="ca-note">' + ESC(j.note) + '</p>' : '') +
         '</article>'
       );

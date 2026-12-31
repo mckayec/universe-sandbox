@@ -378,6 +378,23 @@ export function validatePacks(dir = PACK_DIR) {
           issues.push(`${t}: stop ${k} gate ${pe.gate} > journey book ${j.book} (journey never shown)`);
       });
     });
+    // EC-6 figures (cards layout): inline SVG only, with a text alternative and no external references
+    const figRecs = [];
+    worlds.forEach(w => {
+      figRecs.push([w, `world ${w.id}`]);
+      (w.sites || []).forEach(s => figRecs.push([s, `site ${w.id}/${s.id}`]));
+    });
+    (P.journeys || []).forEach(j => figRecs.push([j, `journey ${j.id}`]));
+    figRecs.forEach(([r, t]) => {
+      if (!r.fig) return;
+      const f = r.fig;
+      if (typeof f.svg !== 'string' || !/^\s*<svg[\s>]/.test(f.svg))
+        issues.push(`${t}: fig.svg must be inline <svg> markup`);
+      else if (/(?:href|src)\s*=\s*["'](?!#)|url\((?!#)|<script|\son\w+=/i.test(f.svg))
+        issues.push(`${t}: fig.svg references an external resource or script`);
+      if (!f.alt) issues.push(`${t}: fig has no alt text`);
+      if (!f.label) issues.push(`${t}: fig has no label (e.g. "Visual interpretation")`);
+    });
     stats.journeys = (P.journeys || []).length;
     stats.worldsWithoutSites = noSites;
     stats.polarSites = polar;
@@ -573,7 +590,12 @@ export function validatePacks(dir = PACK_DIR) {
       if (P.layout === 'cards') {
         const moreOf = x =>
           (Array.isArray(x && x.more) ? x.more : []).forEach(m => {
-            if (Array.isArray(m) && m[2] != null && !lids.has(String(m[2])))
+            // a numeric third element is a chapter gate (cards.js moreShown), not a switch
+            if (Array.isArray(m) && typeof m[2] === 'number') {
+              const n = GATE.chapters(P.books || {}, m[0]);
+              if (!n || !Number.isInteger(m[2]) || m[2] < 1 || m[2] > n)
+                issues.push(`more line "${String(m[1]).slice(0, 40)}": chapter ${m[2]} outside book ${m[0]}`);
+            } else if (Array.isArray(m) && m[2] != null && !lids.has(String(m[2])))
               issues.push(`more line "${String(m[1]).slice(0, 40)}": unknown extra "${m[2]}"`);
           });
         worlds.forEach(w => {

@@ -676,3 +676,36 @@ body.cards-body {
       color 0.15s;
   }
 }
+
+/* EC-6 figures: original inline SVG interpretations and schematics, scaled to the card width */
+.ca-fig {
+  margin: 0.8rem 0;
+  padding: 0;
+}
+.ca-fig-art {
+  border: 1px solid var(--ca-line);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background: var(--ca-deep);
+}
+.ca-fig-art svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ca-fig figcaption {
+  margin-top: 0.4rem;
+  color: var(--ca-muted);
+  font-size: 0.85rem;
+}
+.ca-fig-label {
+  display: inline-block;
+  padding: 0.05rem 0.4rem;
+  border: 1px solid var(--ca-line-strong);
+  border-radius: 0.3rem;
+  color: var(--ca-accent-hi);
+  font-family: var(--ca-f-hud);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
