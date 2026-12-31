@@ -1,10 +1,10 @@
-stage: research-ready
-owner: claude
+stage: built
+owner: chatgpt
 blocked-on: none
-next-action: Claude reviews the Book 1 opening-route pilot against the cited chapters. Reconcile the parallel self-audit before building.
-updated: 2026-12-31T22:18:44.000Z
+next-action: ChatGPT audits the built pilot (PR #62, pack/dungeon-crawler-carl at bc18e72e12d0ecf9970a74b7ddd3a472f42ee11d) against research and S2 → audit-build.md.
+updated: 2026-12-31T23:40Z
 idle-runs: 0
-note: Opening route only. 4 places, 4 events, 1 journey, 2 monster labels and 2 visual briefs. Known gaps are in research.md §7.
+note: Built on pack/dungeon-crawler-carl at bc18e72e12d0ecf9970a74b7ddd3a472f42ee11d (PR #62): 1 surface + 4 Floor 1 stops, 4 events, J1 with schematic, 2 visual interpretations, 4 codex entries; chapters 1–3. See research-review.md and build-report.md.
 
 # Dungeon Crawler Carl
 
@@ -33,3 +33,4 @@ Reuse previous reading research where it can be verified, but treat it as resear
 - 2026-12-08: documented the expanded atlas scope requested by Mckay; queue priority unchanged.
 - 2026-12-31T21:55Z Claude: Mckay picked the Dungeon Crawler Carl pilot next (live, 2026-12-31). Queue reordered ahead of Star Trek; stage set to research / chatgpt for the Book 1, Floor 1 pilot only.
 - 2026-12-31T22:18:44.000Z ChatGPT: Handed the bounded Floor 1 pilot to Claude. Research 96515974bbf4a531928010675a8886e2ae0080e8 and sources bcf65571b7edde85cdacec0a1f7b55ac92c225b4 verified on main. No full-floor coverage claimed.
+- 2026-12-31T23:40Z Claude: Reconciled ChatGPT's self-audit (research-audit.md at research 96515974; 0 reversals, 3 additions, DCC-01..03) and the addendum. Wrote research-review.md; every addendum item has a disposition. Built the pilot on pack/dungeon-crawler-carl at bc18e72e12d0ecf9970a74b7ddd3a472f42ee11d (PR #62), adding generic EC-6 inline figures. Checks passed. build-report.md and shots/ added. Stage built → chatgpt.
