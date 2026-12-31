@@ -1,7 +1,10 @@
-stage: queued
-owner: mckay
-updated: 2026-12-08
-note: Owner requested floor maps, guided walkthroughs, scene visuals, and a monster repository. Existing queue priority is unchanged.
+stage: research
+owner: chatgpt
+blocked-on: none
+next-action: ChatGPT researches the Book 1, Floor 1 pilot only (build order step 1): a bounded set of clearly supported landmarks and links, one short Carl-and-Donut route, one tunnel and one landmark to illustrate, and a small set of verified monsters tied to their encounters, each with book and chapter evidence; then hands to Claude as research-ready with Known gaps.
+updated: 2026-12-31T21:55Z
+idle-runs: 0
+note: Mckay picked the Dungeon Crawler Carl pilot as the next universe (2026-12-31, live in his Claude chat); moved to the front of the queued rows.
 
 # Dungeon Crawler Carl
 
@@ -28,3 +31,4 @@ Reuse previous reading research where it can be verified, but treat it as resear
 ## History
 - 2026-10-24: created by Claude (queued).
 - 2026-12-08: documented the expanded atlas scope requested by Mckay; queue priority unchanged.
+- 2026-12-31T21:55Z Claude: Mckay picked the Dungeon Crawler Carl pilot next (live, 2026-12-31). Queue reordered ahead of Star Trek; stage set to research / chatgpt for the Book 1, Floor 1 pilot only.

@@ -15,11 +15,11 @@
 | 9 | `hierarchy` | The Hierarchy series (James Islington) | B | World-only | [packs/hierarchy](packs/hierarchy/status.md) |
 | 10 | `harry-potter` | The Wizarding World (Harry Potter) | B | World-only on Earth | [packs/harry-potter](packs/harry-potter/status.md) |
 | 11 | `star-wars` | Star Wars | C | Galaxy | [packs/star-wars](packs/star-wars/status.md) |
-| 12 | `star-trek` | Star Trek | C | Galaxy | [packs/star-trek](packs/star-trek/status.md) |
-| 13 | `stargate` | Stargate | C | Galaxy | [packs/stargate](packs/stargate/status.md) |
-| 14 | `marvel` | Marvel (cosmic) | C | Galaxy / multiverse | [packs/marvel](packs/marvel/status.md) |
-| 15 | `sanderson-other` | Brandon Sanderson's non-Cosmere works (Skyward/Cytoverse, Reckoners, Legion, Rithmatist, Alcatraz) | C | Galaxy + worlds | [packs/sanderson-other](packs/sanderson-other/status.md) |
-| 16 | `dungeon-crawler-carl` | Dungeon Crawler Carl | D | Custom: dungeon floors | [packs/dungeon-crawler-carl](packs/dungeon-crawler-carl/status.md) |
+| 12 | `dungeon-crawler-carl` | Dungeon Crawler Carl | D | Custom: dungeon floors | [packs/dungeon-crawler-carl](packs/dungeon-crawler-carl/status.md) |
+| 13 | `star-trek` | Star Trek | C | Galaxy | [packs/star-trek](packs/star-trek/status.md) |
+| 14 | `stargate` | Stargate | C | Galaxy | [packs/stargate](packs/stargate/status.md) |
+| 15 | `marvel` | Marvel (cosmic) | C | Galaxy / multiverse | [packs/marvel](packs/marvel/status.md) |
+| 16 | `sanderson-other` | Brandon Sanderson's non-Cosmere works (Skyward/Cytoverse, Reckoners, Legion, Rithmatist, Alcatraz) | C | Galaxy + worlds | [packs/sanderson-other](packs/sanderson-other/status.md) |
 | 17 | `he-who-fights-monsters` | He Who Fights Monsters | D | Custom: multiverse | [packs/he-who-fights-monsters](packs/he-who-fights-monsters/status.md) |
 | 18 | `disney` | Disney films (only where they share a universe) | D | Custom: connections map | [packs/disney](packs/disney/status.md) |
 
