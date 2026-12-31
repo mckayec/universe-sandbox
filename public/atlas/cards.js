@@ -135,6 +135,7 @@
       order: 'publication',
       optin: [],
       extras: new Set(),
+      q: '',
     };
     /* chapter-level progress (gate.js): offered when any book declares `chapters` */
     const CHAPTERED = BOOK_IDS.some(b => Gt.chapters(BOOKS, b));
@@ -177,6 +178,8 @@
     const cxTabOf = x => K.codex.find(t => t.list.includes(x));
     const cxSeen = x => cxGateOpen(x) && xOk(x) && optedIn(cxTabOf(x) || {});
     const cxTabs = () => K.codex.filter(t => t.list.some(cxGateOpen));
+    /* EC-7 cross-links and lookup (cards-find.js); every target passes the same gate checks */
+    const FIND = root.AtlasFind || null;
     const started = b => S.book != null && Gt.bookStarted(BOOKS, b, k());
     const orderIds = () => Gt.bookOrder(BOOKS, BOOK_IDS, S.order);
 
@@ -615,7 +618,7 @@
         (S.ev === e.id ? ' is-sel' : '') +
         '" id="ev-' +
         ESC(e.id) +
-        '"><header>' +
+        '" tabindex="-1"><header>' +
         (compact ? badge(e.book) : '') +
         (e.locator ? '<span class="ca-loc">' + ESC(e.locator) + '</span>' : '') +
         '</header><h3>' +
@@ -627,7 +630,102 @@
         '<p class="ca-meta">' +
         (compact ? '' : pl.map(placeBtn).join('<span aria-hidden="true"> · </span>')) +
         (ARR(e.who).length ? '<span class="ca-who">' + ESC(ARR(e.who).join(', ')) + '</span>' : '') +
-        '</p></article>'
+        '</p>' +
+        xlinks(UI.evCodexLabel || 'In the codex', FIND ? FIND.entriesForEvent(K.codex, e.id).filter(r => cxSeen(r.x)).map(entryBtn) : []) +
+        '</article>'
+      );
+    }
+    /* ---------- cross-links (EC-7) ---------- */
+    function xlinks(label, btns) {
+      if (!btns.length) return '';
+      return (
+        '<p class="ca-meta ca-xlinks"><span class="ca-xl">' +
+        ESC(label) +
+        '</span>' +
+        btns.join('<span aria-hidden="true"> · </span>') +
+        '</p>'
+      );
+    }
+    function entryBtn(r) {
+      return '<button class="ca-link" data-entry="' + ESC(r.x.id) + '">' + ESC(nm(r.x)) + '</button>';
+    }
+    function evBtn(e) {
+      const where = Gt.eventPlaces(e).map(placeName).filter(Boolean).join(', ');
+      return (
+        '<button class="ca-link" data-ev="' +
+        ESC(e.id) +
+        '">' +
+        ESC(e.title) +
+        (where ? ' <span class="ca-xw">· ' + ESC(where) + '</span>' : '') +
+        '</button>'
+      );
+    }
+    function entryLinks(x) {
+      if (!FIND) return '';
+      const evs = ARR(x.events)
+        .map(id => K.events.find(e => e.id === id))
+        .filter(e => e && evSeen(e));
+      const rel = FIND.related(K.codex, x).filter(r => cxSeen(r.x));
+      return (
+        xlinks(UI.cxEventsLabel || 'Encounters', evs.map(evBtn)) + xlinks(UI.cxRelatedLabel || 'Related', rel.map(entryBtn))
+      );
+    }
+    /* ---------- lookup over unlocked records (EC-7) ---------- */
+    function findRecords() {
+      const recs = [];
+      IDX.list.forEach(e => {
+        if (!placeSeen(e.key)) return;
+        const x = e.item;
+        recs.push({ kind: 'place', id: e.key, name: nm(x), label: UI.placesTitle + ' · ' + (ty(x) || 'Place'), text: x.desc || x.blurb || '' });
+      });
+      K.events.filter(evSeen).forEach(e =>
+        recs.push({ kind: 'ev', id: e.id, name: e.title, label: UI.tabs.chron + ' · ' + Gt.eventPlaces(e).map(placeName).join(', '), text: e.text || '' }),
+      );
+      cxTabs().forEach(t =>
+        t.list
+          .filter(x => x.id && cxSeen(x))
+          .forEach(x => recs.push({ kind: 'entry', id: x.id, name: nm(x), label: x.role && x.role.indexOf(t.title) === 0 ? x.role : t.title + (x.role ? ' · ' + x.role : ''), text: x.desc || '' })),
+      );
+      return recs;
+    }
+    function findResults() {
+      if (!FIND || !S.q.trim()) return '';
+      const hits = FIND.find(findRecords(), S.q, 30);
+      if (!hits.length) return '<p class="ca-more">' + ESC(UI.findNone || 'Nothing unlocked matches that.') + '</p>';
+      const attr = { place: 'data-place', ev: 'data-ev', entry: 'data-entry' };
+      return (
+        '<ul class="ca-hits">' +
+        hits
+          .map(
+            r =>
+              '<li><button class="ca-link" ' +
+              attr[r.kind] +
+              '="' +
+              ESC(r.id) +
+              '">' +
+              ESC(r.name) +
+              '</button><span class="ca-loc">' +
+              ESC(r.label) +
+              '</span><span class="ca-snip">' +
+              ESC(FIND.snippet(r.text, S.q)) +
+              '</span></li>',
+          )
+          .join('') +
+        '</ul>'
+      );
+    }
+    function findBox() {
+      if (!FIND) return '';
+      return (
+        '<div class="ca-find" role="search"><label for="caQ">' +
+        ESC(UI.findLabel || 'Find') +
+        '</label><input id="caQ" type="search" autocomplete="off" spellcheck="false" placeholder="' +
+        ESC(UI.findHint || 'Search what you have unlocked') +
+        '" value="' +
+        ESC(S.q) +
+        '"><div id="caQres" aria-live="polite">' +
+        findResults() +
+        '</div></div>'
       );
     }
     function chronView() {
@@ -728,7 +826,9 @@
         return (
           '<div class="ca-col"><h2 class="ca-eyebrow">' +
           ESC(UI.tabs.codex) +
-          '</h2><p class="ca-more">' +
+          '</h2>' +
+          findBox() +
+          '<p class="ca-more">' +
           ESC(UI.moreNote) +
           '</p></div>'
         );
@@ -759,6 +859,7 @@
             '</div>'
           : '') +
         (UI.codexNote ? '<p class="ca-note">' + ESC(UI.codexNote) + '</p>' : '') +
+        findBox() +
         (tab.note ? '<p class="ca-note">' + ESC(tab.note) + '</p>' : '') +
         optBox +
         '<div class="ca-grid">' +
@@ -766,7 +867,7 @@
           .map(
             x =>
               '<article class="ca-card"' +
-              (x.id ? ' id="cx-' + ESC(x.id) + '"' : '') +
+              (x.id ? ' id="cx-' + ESC(x.id) + '" tabindex="-1"' : '') +
               '><header>' +
               badges(x) +
               (x.role ? '<span class="ca-loc">' + ESC(x.role) + '</span>' : '') +
@@ -779,6 +880,7 @@
               '</p>' +
               more(x) +
               (x.note ? '<p class="ca-note">' + ESC(x.note) + '</p>' : '') +
+              entryLinks(x) +
               src(x) +
               '</article>',
           )
@@ -932,10 +1034,28 @@
       } else if (t.dataset.cx) {
         S.cx = t.dataset.cx;
         render();
+      } else if (t.dataset.ev) {
+        const e = K.events.find(x => x.id === t.dataset.ev);
+        if (!e || !evSeen(e)) return toast(UI.lockedLink);
+        S.tab = 'chron';
+        S.ev = e.id;
+        render('ev-' + e.id);
+      } else if (t.dataset.entry) {
+        const r = FIND && FIND.entryById(K.codex, t.dataset.entry);
+        if (!r || !cxSeen(r.x)) return toast(UI.lockedLink);
+        S.tab = 'codex';
+        S.cx = r.tab.id;
+        render('cx-' + r.x.id);
       } else if (t.dataset.optin) {
         if (!S.optin.includes(t.dataset.optin)) S.optin.push(t.dataset.optin);
         render();
       }
+    });
+    app.addEventListener('input', ev => {
+      if (!ev.target || ev.target.id !== 'caQ') return;
+      S.q = ev.target.value;
+      const out = $('#caQres');
+      if (out) out.innerHTML = findResults();
     });
     app.addEventListener('change', ev => {
       const t = ev.target;

@@ -8,6 +8,7 @@ import vm from 'node:vm';
 // with no later alias (DCC-02), the sightline kept out of the map (DCC-03), and labelled inline figures (EC-6).
 const ctx: { window: Record<string, any> } = { window: {} };
 vm.runInNewContext(readFileSync(new URL('../public/atlas/gate.js', import.meta.url), 'utf8'), ctx);
+vm.runInNewContext(readFileSync(new URL('../public/atlas/cards-find.js', import.meta.url), 'utf8'), ctx);
 const SRC = readFileSync(new URL('../public/atlas/packs/dungeon-crawler-carl.js', import.meta.url), 'utf8');
 vm.runInNewContext(SRC, ctx);
 const G = ctx.window.AtlasGate;
@@ -95,4 +96,72 @@ test('dungeon-crawler-carl: figures are inline, labelled and carry alt text', ()
   }
   const labels = figs.map((r: any) => r.fig.label).sort();
   assert.deepEqual(labels, ['Schematic · not to scale', 'Visual interpretation', 'Visual interpretation']);
+});
+
+test('dungeon-crawler-carl: no public copy names the destination before chapter 2 (DCC-B01)', () => {
+  const reg = readFileSync(new URL('../public/atlas/packs/registry.js', import.meta.url), 'utf8');
+  const entry = reg.split('\n').find(l => l.includes('"dungeon-crawler-carl"')) || '';
+  const site = readFileSync(new URL('../src/universe-packs.ts', import.meta.url), 'utf8');
+  const tsEntry = site.slice(site.indexOf("'dungeon-crawler-carl'"), site.indexOf('] as const'));
+  const surface = pack.worlds[0];
+  const ungated = [
+    entry,
+    tsEntry,
+    pack.meta.tagline,
+    pack.intro.text,
+    pack.intro.coverage,
+    surface.blurb,
+    surface.note,
+  ];
+  ungated.push(...Object.values(pack.ui).filter((v: any) => typeof v === 'string'));
+  for (const s of ungated) {
+    assert.ok(!/guild|mordecai/i.test(String(s)), 'destination named: ' + s);
+    assert.ok(!/entry threshold/i.test(String(s)), 'locked stop named: ' + s);
+  }
+});
+
+test('dungeon-crawler-carl: the last leg ends before the next junction, not at the end of the hall (DCC-B02)', () => {
+  const legs = pack.journeys[0].legs;
+  assert.equal(legs[3], 'They reach the guild door before the next junction.');
+  assert.ok(!/\bends\b/.test(legs.join(' ')));
+});
+
+test('dungeon-crawler-carl: four monster/encounter links, engineer related to goblin (DCC-B03)', () => {
+  const by = Object.fromEntries(codex.map((x: any) => [x.id, x]));
+  assert.deepEqual(by.goblin.events, ['e2-sign', 'e4-guild-door']);
+  assert.deepEqual(by['goblin-engineer'].events, ['e2-sign', 'e3-junction']);
+  assert.deepEqual(by['goblin-engineer'].related, ['goblin']);
+  assert.ok(!/Seen at/.test(SRC));
+  const F = ctx.window.AtlasFind;
+  assert.deepEqual(
+    F.entriesForEvent(pack.codex, 'e2-sign')
+      .map((r: any) => String(r.x.id))
+      .join(),
+    ['goblin', 'goblin-engineer'].join(),
+  );
+  assert.deepEqual(
+    F.entriesForEvent(pack.codex, 'e3-junction')
+      .map((r: any) => String(r.x.id))
+      .join(),
+    ['goblin-engineer'].join(),
+  );
+  assert.deepEqual(
+    F.entriesForEvent(pack.codex, 'e4-guild-door')
+      .map((r: any) => String(r.x.id))
+      .join(),
+    ['goblin'].join(),
+  );
+  assert.deepEqual(
+    F.related(pack.codex, by.goblin)
+      .map((r: any) => String(r.x.id))
+      .join(),
+    ['goblin-engineer'].join(),
+  );
+});
+
+test('dungeon-crawler-carl: the sightline estimate stays with Carl and claims no route distances (DCC-B05)', () => {
+  const sign = pack.worlds[1].sites.find((s: any) => s.id === 'alley-sign');
+  assert.match(sign.note, /Before he goes over to it/);
+  assert.match(sign.note, /no measured distances between stops/);
+  assert.ok(!/nothing else on this route/.test(sign.note));
 });

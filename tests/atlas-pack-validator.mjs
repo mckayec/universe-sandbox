@@ -480,6 +480,19 @@ export function validatePacks(dir = PACK_DIR) {
       else if (okBook(e.book) && (x.first || 1) > e.book)
         warn.push(`event ${e.id}: ref ${e.ref} first book ${x.first} > event book ${e.book} (spoiler line)`);
     });
+    // EC-7 cross-links: codex entries name events and related entries; no link may point at later material
+    const evById = new Map((P.events || []).map(e => [e.id, e]));
+    (P.codex || []).forEach(t =>
+      (t.list || []).forEach(x => {
+        (x.events || []).forEach(id => {
+          const e = evById.get(id);
+          if (!e) issues.push(`codex ${t.id}/${x.name}: events -> missing event "${id}"`);
+        });
+        (x.related || []).forEach(id => {
+          if (!cxIds.has(id)) issues.push(`codex ${t.id}/${x.name}: related -> missing entry "${id}"`);
+        });
+      }),
+    );
     (P.worlds || []).forEach(w => {
       if (w.refPlaces != null && !cxTabs.has(w.refPlaces))
         issues.push(`world ${w.id}: refPlaces -> missing codex tab "${w.refPlaces}"`);

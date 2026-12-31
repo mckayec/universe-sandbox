@@ -329,7 +329,7 @@ export const UNIVERSE_PACKS: readonly UniversePackDefinition[] = [
     "A chapter-gated pilot of Matt Dinniman's Dungeon Crawler Carl: the four-stop opening route on Floor 1, a schematic route, original scene drawings and a small bestiary.",
     '#d9822b',
     'atlas/?pack=dungeon-crawler-carl',
-    'Book 1 pilot only: chapters 1 to 3, from the floor entrance to the Tutorial Guild; layout schematic, no distances.',
+    'Book 1 pilot only: chapters 1 to 3, four stops on the opening route of Floor 1; layout schematic, no distances.',
   ),
 ] as const;
 

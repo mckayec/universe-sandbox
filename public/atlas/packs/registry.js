@@ -17,5 +17,5 @@ window.ATLAS_REGISTRY = [
   {id: "throne-of-glass", title: "The Throne of Glass Atlas", blurb: "Sarah J. Maas · eight books of places, scenes and journeys, gated by the last book you finished", accent: "#a9c3d9"},
   {id: "harry-potter", title: "The Wizarding World Atlas", blurb: "J. K. Rowling · the seven Harry Potter novels, gated by the books you have read", accent: "#e2b85c"},
   {id: "star-wars", title: "The Star Wars Atlas", blurb: "Lucasfilm · the thirteen released films as a schematic galaxy, gated by the last film you watched", accent: "#f2c46a", parts: ["data"]},
-  {id: "dungeon-crawler-carl", title: "The Dungeon Crawler Carl Atlas", blurb: "Matt Dinniman · a chapter-gated Floor 1 pilot: the opening route to the Tutorial Guild", accent: "#d9822b"}
+  {id: "dungeon-crawler-carl", title: "The Dungeon Crawler Carl Atlas", blurb: "Matt Dinniman · a chapter-gated Floor 1 pilot: four stops on the opening route", accent: "#d9822b"}
 ];

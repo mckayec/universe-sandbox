@@ -163,7 +163,7 @@
       series: 'Dungeon Crawler Carl',
       author: 'Matt Dinniman',
       years: '2020',
-      tagline: 'A <b>Floor 1 pilot</b>: the opening route to the Tutorial Guild, gated by chapter',
+      tagline: 'A <b>Floor 1 pilot</b>: four stops on the opening route, gated by chapter',
       credits: 'Fan-made, simplified educational model of Matt Dinniman’s <i>Dungeon Crawler Carl</i> (2020).',
       notice:
         'Unofficial, non-commercial fan atlas. Based on Matt Dinniman’s Dungeon Crawler Carl; text copyright Matt Dinniman. All original rights remain with their respective holders. This is a four-stop pilot and a simplified educational model: places are linked cards, the route figure is a schematic with no scale, and the scene images are original interpretations, not official art.',
@@ -210,11 +210,17 @@
         'Stops in order only. The schematic shows sequence, not distance or direction; untraveled branches are left open.',
       pickHint: 'Pick a place to open its card. Encounters are listed under each stop and in the Chronicle.',
       codexNote: 'Monsters, equipment and named characters met on the opening route. Levels describe these individuals.',
+      findLabel: 'Look up',
+      findHint: 'Search what you have unlocked: places, scenes, monsters',
+      findNone: 'Nothing you have unlocked matches that.',
+      evCodexLabel: 'Monsters here',
+      cxEventsLabel: 'Encounters',
+      cxRelatedLabel: 'Related',
     },
     intro: {
-      text: 'A chapter-gated pilot of Matt Dinniman’s first Dungeon Crawler Carl novel. Carl and Princess Donut enter a dungeon staged for an intergalactic audience; this atlas follows their first route on Floor 1, from the entry threshold to the Tutorial Guild.',
+      text: 'A chapter-gated pilot of Matt Dinniman’s first Dungeon Crawler Carl novel. Carl and Princess Donut enter a dungeon staged for an intergalactic audience; this atlas follows four stops on the opening route of Floor 1.',
       coverage:
-        'Book 1 pilot only: four stops from the floor entrance to the Tutorial Guild, using chapters 1 to 3. The rest of Floor 1, later floors, bonus material and adaptations are not included. Layout is schematic.',
+        'Book 1 pilot only: four stops on the opening route of Floor 1, using chapters 1 to 3. The rest of Floor 1, later floors, bonus material and adaptations are not included. Layout is schematic.',
       legend: [
         ['Read through', 'Choose the last chapter you have finished; later material stays hidden, including in links'],
         ['Schematic', 'Order of stops only: no distances, compass or floor plan'],
@@ -238,7 +244,7 @@
         editorial: true,
         editorialNote: 'This atlas supplies this display label for the opening at the surface.',
         blurb: 'The way into the dungeon first appears as an opening at the surface.',
-        note: 'What lies below is shown from chapter 2, as a separate card (Entry threshold).',
+        note: 'More opens in chapter 2.',
         src: S2('ch. 1, pp. 9–10'),
       },
       {
@@ -273,7 +279,7 @@
             editorial: true,
             editorialNote: 'An atlas label, kept distinct from the Tutorial Guild entrance farther along.',
             desc: 'A neon sign along the main passage. Its arrow points into a dark side alley.',
-            note: 'Carl guesses the sign is roughly 100 metres off when he first sees it. That is one sightline, not a measured distance; nothing else on this route has a distance.',
+            note: 'Before he goes over to it, Carl guesses the sign is roughly 100 metres from where he stands. That is his own estimate along one sightline; the atlas has no measured distances between stops.',
             src: S2('ch. 2, pp. 17–18'),
           },
           {
@@ -385,7 +391,7 @@
           'Into the torchlit main passage.',
           'Carl approaches the sign; his detour at the alley mouth is told on this stop’s card.',
           'Along the main passage to the junction, then the right-hand branch.',
-          'The right-hand hall ends at the guild door.',
+          'They reach the guild door before the next junction.',
         ],
         fig: {
           svg: routeSvg(),
@@ -411,7 +417,8 @@
             role: 'Monster',
             locator: 'Book 1, ch. 2',
             desc: 'Two green goblins labelled level 2 ride with the crew. At the guild door both chase on foot with clubs.',
-            note: 'Levels belong to these two individuals, not to goblins in general. Seen at: Alley sign, Tutorial Guild entrance.',
+            note: 'Levels belong to these two individuals, not to goblins in general.',
+            events: ['e2-sign', 'e4-guild-door'],
             src: S2('ch. 2, pp. 18–22'),
           },
           {
@@ -422,7 +429,9 @@
             role: 'Monster · goblin role',
             locator: 'Book 1, ch. 2',
             desc: 'One goblin labelled a level-3 engineer, wearing a pot as headgear, drives the crew’s vehicle.',
-            note: 'A labelled goblin role (see Goblin); the level belongs to this individual. Seen at: Alley sign, Chase junction.',
+            note: 'A labelled goblin role; the level belongs to this individual.',
+            events: ['e2-sign', 'e3-junction'],
+            related: ['goblin'],
             src: S2('ch. 2, pp. 18–20'),
           },
         ],
