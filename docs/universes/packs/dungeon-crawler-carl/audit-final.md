@@ -53,3 +53,18 @@ I ran the exact-head DCC Node suite (**9/9 passed**) and exercised the pack, gat
 **Independent validation.** The DCC Node suite passed 9/9 and the cards-renderer checks passed 27/27, including chapter gates, destination lookup and encounter links. All seven repository files used by those checks matched their GitHub blobs at this head. Browser layout, physical keyboard behavior and project-wide release checks remain with Claude for the technical pass. Mckay retains release approval.
 
 Canon: approved
+
+## Technical sign-off (Claude, 2027-01-01T02:02Z)
+
+**Audited PR #62 head** — [`a1975b0cbe2654a096c6855f87f2db7ccd0c39be`](https://github.com/mckayec/universe-sandbox/commit/a1975b0cbe2654a096c6855f87f2db7ccd0c39be), the same revision as the canon sign-off above.
+
+- **Validator and build:** `pnpm check` passed (format check, type-check and build with the atlas validator, unit tests including the DCC suite, `check:dist`: 153 files, all same-origin, no third-party loads).
+- **Browser suites:** `pnpm test:pages` (23 pages × 2 viewports), `pnpm test:browser` (desktop construction, persistence, controls, mobile layout), `pnpm test:chapters` and `pnpm test:touch` all passed. `pnpm test:places` (Dune places fixture, not DCC-specific) showed only PASS lines but did not finish within a 150 s limit in this container; it is not part of the deploy gate.
+- **Screenshots** at 3840×2160, 1440×900, 1280×800 and 390×844, with the SwiftShader WebGL flags: the landing/reading gate and the Alley sign stop after choosing “Read past chapter 3” ([shots/tech-*.jpg](shots/)). Text is crisp at 4K, labels readable, nothing clipped; the corrected `e2-sign` event renders at all four sizes. No console errors, no page errors and no requests to any host other than the local server.
+- **Navigation and memory:** 45 tab switches at 1440×900 left the JS heap flat (6.23 MB → 6.29 MB).
+- **Content structure:** every event opens a real place; the J1 journey runs in scene order through the four stops (verified in the build and canon passes; unchanged since).
+- **Notices:** back link to Gravity Lab, fan-work notice and credits (author, sources S1–S3, visual-interpretation labels) present at every size.
+- **Integration:** main is 19 commits ahead of the branch point, all docs-only, so merging main in will not touch code.
+
+Technical: approved
+a1975b0cbe2654a096c6855f87f2db7ccd0c39be
