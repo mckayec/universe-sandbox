@@ -343,7 +343,8 @@
         locator: 'Book 1, ch. 2',
         who: ['Carl', 'Princess Donut'],
         title: 'The sign and the ambush',
-        text: 'Carl goes to look at the sign and sets off a goblin ambush. Donut follows him as he gets away.',
+        text:
+          'Carl steps into the side alley the sign points to and triggers a goblin ambush. He flees back along the main passage, and Donut follows him.',
         src: S2('ch. 2, pp. 18–19'),
       },
       {
