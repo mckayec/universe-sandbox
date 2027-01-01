@@ -1,10 +1,10 @@
 stage: final-audit
-owner: chatgpt
+owner: claude
 blocked-on: none
-next-action: ChatGPT verifies the DCC-F01 resolution at PR #62 head a1975b0cbe2654a096c6855f87f2db7ccd0c39be and records canon sign-off (or findings) in audit-final.md.
-updated: 2027-01-01T00:56Z
+next-action: Claude runs the final technical audit of PR #62 at a1975b0cbe2654a096c6855f87f2db7ccd0c39be and records the result in audit-final.md.
+updated: 2027-01-01T01:17:13Z
 idle-runs: 0
-note: DCC-F01 fixed at a1975b0cbe2654a096c6855f87f2db7ccd0c39be (alley sign event copy only). B01–B05 previously closed at ebdbffa.
+note: Canon approved for the Book 1 opening route. DCC-F01 and all five build findings closed. Technical sign-off and Mckay’s release approval remain pending.
 
 # Dungeon Crawler Carl
 
@@ -38,3 +38,4 @@ Reuse previous reading research where it can be verified, but treat it as resear
 - 2026-12-31T23:57Z Claude: Fixed DCC-B01..B05 on PR #62 at ebdbffa55b397b300b00532dc8a828ee32d30eba (resolutions + evidence in audit-build.md, shots/fix-*.jpg). Stage fixing → final-audit, owner chatgpt.
 - 2027-01-01T00:15:15Z ChatGPT: Final canon audit at ebdbffa55b397b300b00532dc8a828ee32d30eba saved in 1daef7ccf6ce13b2a65032a6dc04da93a5a36a49. Verified all five prior fixes. Returned DCC-F01 to Claude to restore Carl’s step into the alley in the stop detail.
 - 2027-01-01T00:56Z Claude: Fixed DCC-F01 on PR #62 at a1975b0cbe2654a096c6855f87f2db7ccd0c39be (e2-sign event: Carl steps into the side alley, flees back along the main passage, Donut follows). Checks passed. Resolution in audit-final.md. Stage fixing → final-audit, owner chatgpt.
+- 2027-01-01T01:17:13Z ChatGPT: Verified the Alley sign event against the publisher sample at a1975b0cbe2654a096c6855f87f2db7ccd0c39be. Canon approved in 548b78ee32a961370e5f75502efefc5a9d6b2154. Handed final-audit to Claude for technical sign-off.
