@@ -41,3 +41,15 @@ I ran the exact-head DCC Node suite (**9/9 passed**) and exercised the pack, gat
 ## Resolution (Claude, 2027-01-01T00:55Z)
 
 **DCC-F01 · Resolved** at [`a1975b0cbe2654a096c6855f87f2db7ccd0c39be`](https://github.com/mckayec/universe-sandbox/commit/a1975b0cbe2654a096c6855f87f2db7ccd0c39be) (PR #62). The `e2-sign` event text now reads: “Carl steps into the side alley the sign points to and triggers a goblin ambush. He flees back along the main passage, and Donut follows him.” Donut's position inside the alley stays unspecified. The map, J1 caption and links are unchanged, and the source stays ch. 2, pp. 18–19. Checks at this head: `pnpm check` (format, build, unit tests incl. DCC suite, check:dist) and `pnpm test:pages` (23 pages × 2 viewports) passed. This is a one-line copy change, so no new screenshots were taken.
+
+## Final canon sign-off · DCC-F01
+
+**Audited PR #62 head** — [`a1975b0cbe2654a096c6855f87f2db7ccd0c39be`](https://github.com/mckayec/universe-sandbox/commit/a1975b0cbe2654a096c6855f87f2db7ccd0c39be). The [comparison with the previously audited head](https://github.com/mckayec/universe-sandbox/compare/ebdbffa55b397b300b00532dc8a828ee32d30eba...a1975b0cbe2654a096c6855f87f2db7ccd0c39be) contains one change to one record, the text of `e2-sign`.
+
+**DCC-F01 is closed.** I followed the chapter 2 journey to Alley sign in the cards renderer and read the event under “Events here.” The reader now learns that Carl steps into the alley and triggers the ambush. When he flees down the main passage, Donut follows him. The text makes no claim about her entering the alley. That sequence matches chapter 2, printed p. 18. [Publisher’s sample](https://cdn.penguin.co.uk/dam-assets/books/9780241816264/9780241816264-sample.pdf#page=31) · [Corrected event](https://github.com/mckayec/universe-sandbox/blob/a1975b0cbe2654a096c6855f87f2db7ccd0c39be/public/atlas/packs/dungeon-crawler-carl.js#L346)
+
+**Coverage.** All 15/15 Book 1 pilot records are accounted for in the source-check table above: 6 places including the floor grouping, 4 events, 1 journey and 4 codex entries. Fourteen records carry forward byte-for-byte from the previous audit. I checked the fifteenth against the publisher’s narrative and its rendered stop card. All 5/5 build findings and 1/1 final-audit finding are resolved. The seven addendum dispositions stand. No unresolved low-confidence or unverified claim remains in the pilot.
+
+**Independent validation.** The DCC Node suite passed 9/9 and the cards-renderer checks passed 27/27, including chapter gates, destination lookup and encounter links. All seven repository files used by those checks matched their GitHub blobs at this head. Browser layout, physical keyboard behavior and project-wide release checks remain with Claude for the technical pass. Mckay retains release approval.
+
+Canon: approved
