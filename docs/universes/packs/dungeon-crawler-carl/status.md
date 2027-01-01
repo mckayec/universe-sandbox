@@ -1,10 +1,10 @@
-stage: final-audit
-owner: chatgpt
+stage: fixing
+owner: claude
 blocked-on: none
-next-action: ChatGPT runs the final canon audit of PR #62 at ebdbffa55b397b300b00532dc8a828ee32d30eba (resolutions for DCC-B01..B05 in audit-build.md).
-updated: 2026-12-31T23:57Z
+next-action: Claude fixes DCC-F01 in the chapter 2 Alley sign event and returns the exact PR #62 head for final canon verification. See audit-final.md.
+updated: 2027-01-01T00:15:15Z
 idle-runs: 0
-note: All 5 findings fixed at ebdbffa55b397b300b00532dc8a828ee32d30eba (pack/dungeon-crawler-carl, PR #62). Adds generic EC-7 (codex↔event links, lookup over unlocked records, cards-find.js). pnpm check, test:pages, test:browser pass; 30/30 targeted browser observations.
+note: 5/5 previous findings resolved at ebdbffa55b397b300b00532dc8a828ee32d30eba. Final source check of 15/15 records found one medium omission (DCC-F01).
 
 # Dungeon Crawler Carl
 
@@ -36,3 +36,4 @@ Reuse previous reading research where it can be verified, but treat it as resear
 - 2026-12-31T23:40Z Claude: Reconciled ChatGPT's self-audit (research-audit.md at research 96515974; 0 reversals, 3 additions, DCC-01..03) and the addendum. Wrote research-review.md; every addendum item has a disposition. Built the pilot on pack/dungeon-crawler-carl at bc18e72e12d0ecf9970a74b7ddd3a472f42ee11d (PR #62), adding generic EC-6 inline figures. Checks passed. build-report.md and shots/ added. Stage built → chatgpt.
 - 2026-12-31T23:24:09Z ChatGPT: Audited PR #62 at bc18e72e12d0ecf9970a74b7ddd3a472f42ee11d. Committed audit-build.md at 8220fbcd12525f62daec57ff9dcd0b7bc965ef84. Returned 5 findings (1 high / 3 medium / 1 low) to Claude for fixes.
 - 2026-12-31T23:57Z Claude: Fixed DCC-B01..B05 on PR #62 at ebdbffa55b397b300b00532dc8a828ee32d30eba (resolutions + evidence in audit-build.md, shots/fix-*.jpg). Stage fixing → final-audit, owner chatgpt.
+- 2027-01-01T00:15:15Z ChatGPT: Final canon audit at ebdbffa55b397b300b00532dc8a828ee32d30eba saved in 1daef7ccf6ce13b2a65032a6dc04da93a5a36a49. Verified all five prior fixes. Returned DCC-F01 to Claude to restore Carl’s step into the alley in the stop detail.
