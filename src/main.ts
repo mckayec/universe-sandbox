@@ -9,7 +9,12 @@ import { saveRecoverySnapshot } from './sandbox-state.ts';
 import { animate, bindFrameTimingReset } from './app/loop.ts';
 import { refreshGroupNavigator } from './bodies/groups.ts';
 import { addBody } from './bodies/registry.ts';
-import { applyExhibitPreferences, applyQualityScale, updateQualityModeButton } from './scene/quality.ts';
+import {
+  applyExhibitPreferences,
+  applyQualityScale,
+  INITIAL_QUALITY_SCALE,
+  updateQualityModeButton,
+} from './scene/quality.ts';
 import { camera, labelRenderer, lensingPass } from './scene/setup.ts';
 import { app, bodies } from './state/app-state.ts';
 import { updateHistoryButtons } from './state/history.ts';
@@ -19,7 +24,14 @@ import { installTestProbe } from './ui/test-probe.ts';
 import { prewarmEffectTextures } from './visuals/textures.ts';
 
 if (import.meta.env.PROD && 'serviceWorker' in navigator)
-  addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => undefined));
+  addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => undefined);
+    // After start-up, let the worker fill in the atlases and other pages for offline use, one file at a time.
+    setTimeout(
+      () => navigator.serviceWorker.ready.then(registration => registration.active?.postMessage('precache-extra')),
+      8000,
+    );
+  });
 
 bindPointerEvents();
 bindToolbar();
@@ -36,6 +48,8 @@ refreshGroupNavigator();
 updateHistoryButtons();
 updateScienceModeButton();
 updateQualityModeButton();
+// Size the bloom chain for this tier before the first frame (identical to setup.ts's sizing at scale 1).
+applyQualityScale(INITIAL_QUALITY_SCALE);
 applyExhibitPreferences();
 // Query-driven Kids start runs last, after every adult default above (SC6-K2).
 startKidsFromQuery();
