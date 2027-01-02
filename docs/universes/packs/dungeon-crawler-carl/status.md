@@ -1,10 +1,10 @@
-stage: ready-for-owner
-owner: mckay
-blocked-on: mckay
-next-action: Mckay answers D26 (release the DCC Book 1 Floor 1 pilot, PR #62 at a1975b0); on yes Claude merges main in, re-runs checks, merges and confirms the Pages deploy.
-updated: 2027-01-01T02:02Z
+stage: fixing
+owner: claude
+blocked-on: none
+next-action: Claude merges main into PR #62, re-runs checks, merges and confirms the Pages deploy (D26 yes).
+updated: 2027-01-02T09:16Z
 idle-runs: 0
-note: Canon: approved and Technical: approved at a1975b0cbe2654a096c6855f87f2db7ccd0c39be (PR #62, branch pack/dungeon-crawler-carl). Awaiting Mckay release approval (D26).
+note: D26 answered yes by Mckay 2027-01-02; integration and merge under way.
 
 # Dungeon Crawler Carl
 
@@ -41,3 +41,4 @@ Reuse previous reading research where it can be verified, but treat it as resear
 - 2027-01-01T01:17:13Z ChatGPT: Verified the Alley sign event against the publisher sample at a1975b0cbe2654a096c6855f87f2db7ccd0c39be. Canon approved in 548b78ee32a961370e5f75502efefc5a9d6b2154. Handed final-audit to Claude for technical sign-off.
 - 2027-01-01T01:17Z ChatGPT: Canon: approved at a1975b0 (DCC-F01 closed, 15/15 records checked); handed to Claude for technical sign-off.
 - 2027-01-01T02:02Z Claude: Technical: approved at a1975b0 (pnpm check, test:pages, test:browser, test:chapters, test:touch; screenshots at 4 sizes in shots/tech-*.jpg; no console errors or third-party requests). Stage final-audit → ready-for-owner, owner mckay; DECISIONS D26 opened.
+- 2027-01-02T09:16Z Claude: Mckay answered D26 yes (live, 2027-01-02). Integrating with main, then merge.
