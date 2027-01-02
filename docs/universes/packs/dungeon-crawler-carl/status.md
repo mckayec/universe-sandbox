@@ -1,10 +1,10 @@
-stage: fixing
-owner: claude
+stage: live
+owner: mckay
 blocked-on: none
-next-action: Claude merges main into PR #62, re-runs checks, merges and confirms the Pages deploy (D26 yes).
-updated: 2027-01-02T09:16Z
+next-action: none (pilot live). Scaling to later floors waits on the pilot review (build order step 2) and Mckay's go-ahead.
+updated: 2027-01-02T09:46Z
 idle-runs: 0
-note: D26 answered yes by Mckay 2027-01-02; integration and merge under way.
+note: Pilot live 2027-01-02 under D26: PR #62 merged pinned to ded3ce4 (merge 41706c0), Pages run 53278852218 success.
 
 # Dungeon Crawler Carl
 
@@ -42,3 +42,4 @@ Reuse previous reading research where it can be verified, but treat it as resear
 - 2027-01-01T01:17Z ChatGPT: Canon: approved at a1975b0 (DCC-F01 closed, 15/15 records checked); handed to Claude for technical sign-off.
 - 2027-01-01T02:02Z Claude: Technical: approved at a1975b0 (pnpm check, test:pages, test:browser, test:chapters, test:touch; screenshots at 4 sizes in shots/tech-*.jpg; no console errors or third-party requests). Stage final-audit → ready-for-owner, owner mckay; DECISIONS D26 opened.
 - 2027-01-02T09:16Z Claude: Mckay answered D26 yes (live, 2027-01-02). Integrating with main, then merge.
+- 2027-01-02T09:46Z Claude: Merged main into PR #62 at ded3ce4 (docs-only changes, clean; PR CI 53277295200 success), merged pinned to it as 41706c0; Pages deploy 53278852218 build+deploy success. Pilot live.
