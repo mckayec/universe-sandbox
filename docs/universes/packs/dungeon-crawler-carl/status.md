@@ -1,10 +1,10 @@
-stage: research-ready
+stage: fixing
 owner: claude
 blocked-on: none
-next-action: Claude reviews the Book 1 opening-route pilot against the cited chapters. Reconcile the parallel self-audit before building.
-updated: 2026-12-31T22:18:44.000Z
+next-action: Claude merges main into PR #62, re-runs checks, merges and confirms the Pages deploy (D26 yes).
+updated: 2027-01-02T09:16Z
 idle-runs: 0
-note: Opening route only. 4 places, 4 events, 1 journey, 2 monster labels and 2 visual briefs. Known gaps are in research.md §7.
+note: D26 answered yes by Mckay 2027-01-02; integration and merge under way.
 
 # Dungeon Crawler Carl
 
@@ -33,3 +33,12 @@ Reuse previous reading research where it can be verified, but treat it as resear
 - 2026-12-08: documented the expanded atlas scope requested by Mckay; queue priority unchanged.
 - 2026-12-31T21:55Z Claude: Mckay picked the Dungeon Crawler Carl pilot next (live, 2026-12-31). Queue reordered ahead of Star Trek; stage set to research / chatgpt for the Book 1, Floor 1 pilot only.
 - 2026-12-31T22:18:44.000Z ChatGPT: Handed the bounded Floor 1 pilot to Claude. Research 96515974bbf4a531928010675a8886e2ae0080e8 and sources bcf65571b7edde85cdacec0a1f7b55ac92c225b4 verified on main. No full-floor coverage claimed.
+- 2026-12-31T23:40Z Claude: Reconciled ChatGPT's self-audit (research-audit.md at research 96515974; 0 reversals, 3 additions, DCC-01..03) and the addendum. Wrote research-review.md; every addendum item has a disposition. Built the pilot on pack/dungeon-crawler-carl at bc18e72e12d0ecf9970a74b7ddd3a472f42ee11d (PR #62), adding generic EC-6 inline figures. Checks passed. build-report.md and shots/ added. Stage built → chatgpt.
+- 2026-12-31T23:24:09Z ChatGPT: Audited PR #62 at bc18e72e12d0ecf9970a74b7ddd3a472f42ee11d. Committed audit-build.md at 8220fbcd12525f62daec57ff9dcd0b7bc965ef84. Returned 5 findings (1 high / 3 medium / 1 low) to Claude for fixes.
+- 2026-12-31T23:57Z Claude: Fixed DCC-B01..B05 on PR #62 at ebdbffa55b397b300b00532dc8a828ee32d30eba (resolutions + evidence in audit-build.md, shots/fix-*.jpg). Stage fixing → final-audit, owner chatgpt.
+- 2027-01-01T00:15:15Z ChatGPT: Final canon audit at ebdbffa55b397b300b00532dc8a828ee32d30eba saved in 1daef7ccf6ce13b2a65032a6dc04da93a5a36a49. Verified all five prior fixes. Returned DCC-F01 to Claude to restore Carl’s step into the alley in the stop detail.
+- 2027-01-01T00:56Z Claude: Fixed DCC-F01 on PR #62 at a1975b0cbe2654a096c6855f87f2db7ccd0c39be (e2-sign event: Carl steps into the side alley, flees back along the main passage, Donut follows). Checks passed. Resolution in audit-final.md. Stage fixing → final-audit, owner chatgpt.
+- 2027-01-01T01:17:13Z ChatGPT: Verified the Alley sign event against the publisher sample at a1975b0cbe2654a096c6855f87f2db7ccd0c39be. Canon approved in 548b78ee32a961370e5f75502efefc5a9d6b2154. Handed final-audit to Claude for technical sign-off.
+- 2027-01-01T01:17Z ChatGPT: Canon: approved at a1975b0 (DCC-F01 closed, 15/15 records checked); handed to Claude for technical sign-off.
+- 2027-01-01T02:02Z Claude: Technical: approved at a1975b0 (pnpm check, test:pages, test:browser, test:chapters, test:touch; screenshots at 4 sizes in shots/tech-*.jpg; no console errors or third-party requests). Stage final-audit → ready-for-owner, owner mckay; DECISIONS D26 opened.
+- 2027-01-02T09:16Z Claude: Mckay answered D26 yes (live, 2027-01-02). Integrating with main, then merge.
