@@ -676,3 +676,101 @@ body.cards-body {
       color 0.15s;
   }
 }
+
+/* EC-6 figures: original inline SVG interpretations and schematics, scaled to the card width */
+.ca-fig {
+  margin: 0.8rem 0;
+  padding: 0;
+}
+.ca-fig-art {
+  border: 1px solid var(--ca-line);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background: var(--ca-deep);
+}
+.ca-fig-art svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ca-fig figcaption {
+  margin-top: 0.4rem;
+  color: var(--ca-muted);
+  font-size: 0.85rem;
+}
+.ca-fig-label {
+  display: inline-block;
+  padding: 0.05rem 0.4rem;
+  border: 1px solid var(--ca-line-strong);
+  border-radius: 0.3rem;
+  color: var(--ca-accent-hi);
+  font-family: var(--ca-f-hud);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* EC-7: codex <-> event cross-links and the lookup over unlocked records */
+.ca-xlinks {
+  margin-top: 0.55rem;
+}
+.ca-xl {
+  font: 400 0.66rem var(--ca-f-hud);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ca-faint);
+}
+.ca-xw {
+  color: var(--ca-muted);
+  font-size: 0.9em;
+}
+.ca-card[tabindex='-1']:focus {
+  outline: 2px solid var(--ca-accent);
+  outline-offset: 2px;
+}
+.ca-find {
+  margin: 0.9rem 0 1rem;
+}
+.ca-find label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font: 400 0.7rem var(--ca-f-hud);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ca-muted);
+}
+.ca-find input {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 28rem;
+  min-height: 2.6rem;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--ca-line-strong, rgba(255, 255, 255, 0.3));
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.35);
+  color: var(--ca-text);
+  font: 400 1rem var(--ca-f-body, inherit);
+}
+.ca-find input:focus-visible {
+  outline: 2px solid var(--ca-accent);
+  outline-offset: 1px;
+}
+.ca-hits {
+  list-style: none;
+  margin: 0.6rem 0 0;
+  padding: 0;
+}
+.ca-hits li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.7rem;
+  align-items: baseline;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--ca-line, rgba(255, 255, 255, 0.1));
+}
+.ca-snip {
+  flex-basis: 100%;
+  color: var(--ca-muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}

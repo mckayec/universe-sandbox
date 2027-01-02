@@ -31,7 +31,7 @@ body.choosing{overflow:auto;background:#04050b}
 </head><body>
 <script src="packs/registry.js"></script>
 <script>
-/* Loads three.js r128, gate.js, layers/tree helpers, cards.js (world-only packs), engine.js, any registry `parts` and packs/<id>.js for ?pack=<id>; with no pack, lists the registry. */
+/* Loads three.js r128, gate.js, layers/tree helpers, cards-find.js + cards.js (world-only packs), engine.js, any registry `parts` and packs/<id>.js for ?pack=<id>; with no pack, lists the registry. */
 (function(){
   var REG=window.ATLAS_REGISTRY||[];
   var id=new URLSearchParams(location.search).get("pack");
@@ -56,6 +56,7 @@ body.choosing{overflow:auto;background:#04050b}
     .then(function(){return load("timeline.js");})
     .then(function(){return load("timeline-grounding.js");})
     .then(function(){return load("timeline-view.js");})
+    .then(function(){return load("cards-find.js");})
     .then(function(){return load("cards.js");})
     .then(function(){return load("engine.js");})
     .then(function(){return load("places-lm.js");})

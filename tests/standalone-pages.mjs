@@ -76,6 +76,7 @@ const PACKS = [
   'throne-of-glass',
   'harry-potter',
   'star-wars',
+  'dungeon-crawler-carl',
 ];
 /* Atlases whose pack opens straight onto a planet surface (PACK_FORMAT 20.4 `start`). Under software WebGL
    (SwiftShader on CI) the first surface frames take tens of seconds of GPU work, and the page's main thread
@@ -235,6 +236,14 @@ async function visit(page, vp) {
       await tab.selectOption('#gateSel', '1ch1');
       const listed = await tab.$$eval('.ca-node span', a => a.map(x => x.textContent));
       if (!listed.includes('Winespring Inn')) errs.push('chapter 1 places missing at chapter 1');
+    }
+    if (page.path === 'atlas/?pack=dungeon-crawler-carl') {
+      if (!(await tab.$('#gateSel'))) errs.push('chapter chooser not shown to a fresh visitor');
+      if ((await tab.$$('.ca-node')).length) errs.push('places listed before a chapter was chosen');
+      await tab.selectOption('#gateSel', '1ch1');
+      const listed = await tab.$$eval('.ca-node span', a => a.map(x => x.textContent));
+      if (!listed.includes('Surface entrance')) errs.push('chapter 1 surface marker missing at chapter 1');
+      if (listed.includes('Entry threshold')) errs.push('chapter 2 threshold listed at chapter 1');
     }
     // no notice overlay (three.js missing, WebGL lost) should be up
     if (await tab.$('.gl-notice')) errs.push('an error notice is showing');

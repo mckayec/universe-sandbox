@@ -21,7 +21,8 @@ export type UniversePackId =
   | 'lord-of-the-rings'
   | 'throne-of-glass'
   | 'harry-potter'
-  | 'star-wars';
+  | 'star-wars'
+  | 'dungeon-crawler-carl';
 export type UniversePackStatus = 'ready' | 'atlas' | 'source-required';
 export type LocationScale = 'universe' | 'galaxy' | 'cluster' | 'system' | 'world' | 'surface';
 
@@ -320,6 +321,15 @@ export const UNIVERSE_PACKS: readonly UniversePackDefinition[] = [
     '#f2c46a',
     'atlas/?pack=star-wars',
     'Films only: worlds sit inside their official grid cells (positions within a cell are schematic); cities, bases and ships are reference cards. Unofficial fan work.',
+  ),
+  atlasPack(
+    'dungeon-crawler-carl',
+    'The Dungeon Crawler Carl Atlas',
+    'Dungeon Crawler Carl',
+    "A chapter-gated pilot of Matt Dinniman's Dungeon Crawler Carl: the four-stop opening route on Floor 1, a schematic route, original scene drawings and a small bestiary.",
+    '#d9822b',
+    'atlas/?pack=dungeon-crawler-carl',
+    'Book 1 pilot only: chapters 1 to 3, four stops on the opening route of Floor 1; layout schematic, no distances.',
   ),
 ] as const;
 
